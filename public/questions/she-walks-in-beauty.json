@@ -1,0 +1,782 @@
+[
+  {
+    "topic": "Subject Matter",
+    "question": "She Walks in Beauty was written by",
+    "options": [
+      "George Gordon, Lord Byron",
+      "John Keats",
+      "Percy Bysshe Shelley",
+      "William Wordsworth"
+    ],
+    "correct": 0,
+    "explanation": "Title and author of the poem."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "The poem is mainly about",
+    "options": [
+      "lost love",
+      "the stars",
+      "a walk at night",
+      "the beauty of a woman, outward and inward"
+    ],
+    "correct": 3,
+    "explanation": "Whole poem."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The opening line compares the woman's beauty to",
+    "options": [
+      "the sea",
+      "the night",
+      "a rose",
+      "the dawn"
+    ],
+    "correct": 1,
+    "explanation": "Line 1: 'She walks in Beauty, like the night'."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The first line contains a",
+    "options": [
+      "hyperbole",
+      "simile",
+      "metaphor only",
+      "personification of death"
+    ],
+    "correct": 1,
+    "explanation": "'like the night' is a comparison using 'like'."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The night in line 2 is one 'Of cloudless climes and",
+    "options": [
+      "starry skies'",
+      "gentle breeze'",
+      "silver moon'",
+      "deep repose'"
+    ],
+    "correct": 0,
+    "explanation": "Line 2."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The words 'cloudless climes' show the poetic device of",
+    "options": [
+      "oxymoron",
+      "alliteration",
+      "onomatopoeia",
+      "irony"
+    ],
+    "correct": 1,
+    "explanation": "Repetition of the initial 'cl' sound."
+  },
+  {
+    "topic": "Themes",
+    "question": "'And all that's best of dark and bright / Meet in her aspect and her eyes' suggests that her beauty is",
+    "options": [
+      "only dark",
+      "artificial",
+      "a perfect balance of opposites",
+      "only bright"
+    ],
+    "correct": 2,
+    "explanation": "Lines 3-4."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The contrast of 'dark and bright' is an example of",
+    "options": [
+      "simile",
+      "antithesis (contrast)",
+      "pun",
+      "rhetorical question"
+    ],
+    "correct": 1,
+    "explanation": "Line 3."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Her beauty is 'mellowed to that tender light / Which Heaven to gaudy day",
+    "options": [
+      "denies'",
+      "supplies'",
+      "belongs'",
+      "reveals'"
+    ],
+    "correct": 0,
+    "explanation": "Lines 5-6."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The poet describes the day as 'gaudy', meaning",
+    "options": [
+      "holy",
+      "peaceful",
+      "too showy and bright",
+      "gloomy"
+    ],
+    "correct": 2,
+    "explanation": "Line 6: the soft light of night is preferred to the glare of day."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "The 'tender light' of the woman's beauty is something Heaven",
+    "options": [
+      "takes away at night",
+      "gives only to the stars",
+      "gives to all women",
+      "denies to gaudy day"
+    ],
+    "correct": 3,
+    "explanation": "Lines 5-6."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "In stanza 2, 'One shade the more, one ray the less' means that",
+    "options": [
+      "she is fading",
+      "any small change would spoil her perfect balance",
+      "she is too dark",
+      "she needs more light"
+    ],
+    "correct": 1,
+    "explanation": "Lines 7-8."
+  },
+  {
+    "topic": "Quotations",
+    "question": "A change of 'one shade' or 'one ray' would have 'half impaired the",
+    "options": [
+      "raven tress'",
+      "starry skies'",
+      "nameless grace'",
+      "smiles that win'"
+    ],
+    "correct": 2,
+    "explanation": "Line 8."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The 'nameless grace' is a grace that",
+    "options": [
+      "belongs to no one",
+      "has no beauty",
+      "cannot be fully described in words",
+      "is forgotten"
+    ],
+    "correct": 2,
+    "explanation": "Line 8."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The woman's hair is described as",
+    "options": [
+      "golden curls",
+      "silver locks",
+      "raven (black) tresses",
+      "red braids"
+    ],
+    "correct": 2,
+    "explanation": "Line 9: 'Which waves in every raven tress'."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "'Raven tress' is an example of",
+    "options": [
+      "hyperbole",
+      "metaphor/imagery comparing her hair to a raven's colour",
+      "personification",
+      "onomatopoeia"
+    ],
+    "correct": 1,
+    "explanation": "Line 9."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Line 10 says the grace 'softly lightens o'er her",
+    "options": [
+      "heart'",
+      "face'",
+      "eyes'",
+      "brow'"
+    ],
+    "correct": 1,
+    "explanation": "Line 10."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "In stanza 2 her face is described as the dwelling-place of",
+    "options": [
+      "sad memories",
+      "thoughts serenely sweet",
+      "proud desires",
+      "dark secrets"
+    ],
+    "correct": 1,
+    "explanation": "Lines 11-12."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "'How pure, how dear their dwelling-place' presents her face as",
+    "options": [
+      "a home for pure thoughts",
+      "a church",
+      "a palace of pride",
+      "a prison"
+    ],
+    "correct": 0,
+    "explanation": "Line 12: metaphor."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The repetition in 'How pure, how dear' is an example of",
+    "options": [
+      "enjambment",
+      "anaphora / repetition for emphasis",
+      "a question",
+      "rhyme"
+    ],
+    "correct": 1,
+    "explanation": "Line 12."
+  },
+  {
+    "topic": "Themes",
+    "question": "Stanza 2 moves the focus from her outward beauty towards",
+    "options": [
+      "her clothes",
+      "the goodness of her mind",
+      "the beauty of nature",
+      "the poet's sorrow"
+    ],
+    "correct": 1,
+    "explanation": "Lines 11-12."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Stanza 3 describes her cheek and brow as 'So soft, so calm, yet",
+    "options": [
+      "silent'",
+      "cold'",
+      "eloquent'",
+      "proud'"
+    ],
+    "correct": 2,
+    "explanation": "Line 14."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "Calling her cheek and brow 'eloquent' means they",
+    "options": [
+      "express her inner goodness without words",
+      "talk a lot",
+      "are painted",
+      "are loud"
+    ],
+    "correct": 0,
+    "explanation": "Line 14: a kind of personification."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "'The smiles that win, the tints that glow' refers to",
+    "options": [
+      "the stars",
+      "her winning smiles and glowing complexion",
+      "the sunset",
+      "her jewels"
+    ],
+    "correct": 1,
+    "explanation": "Line 15."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Her smiles and glow 'But tell of days in",
+    "options": [
+      "pleasure spent'",
+      "darkness spent'",
+      "goodness spent'",
+      "sorrow spent'"
+    ],
+    "correct": 2,
+    "explanation": "Line 16."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The poem ends by praising 'A mind at peace with all below, / A heart whose love is",
+    "options": [
+      "innocent!'",
+      "divine!'",
+      "lost!'",
+      "eternal!'"
+    ],
+    "correct": 0,
+    "explanation": "Lines 17-18."
+  },
+  {
+    "topic": "Themes",
+    "question": "The final two lines stress the woman's",
+    "options": [
+      "inner peace and innocence",
+      "outward wealth",
+      "power over men",
+      "sadness"
+    ],
+    "correct": 0,
+    "explanation": "Lines 17-18."
+  },
+  {
+    "topic": "Themes",
+    "question": "A central theme of the poem is that",
+    "options": [
+      "night is evil",
+      "love brings pain",
+      "beauty fades quickly",
+      "outer beauty reflects inner goodness"
+    ],
+    "correct": 3,
+    "explanation": "Whole poem."
+  },
+  {
+    "topic": "Themes",
+    "question": "The poem presents harmony and balance through",
+    "options": [
+      "the union of dark and light",
+      "a story of conflict",
+      "a lament",
+      "a debate"
+    ],
+    "correct": 0,
+    "explanation": "Stanzas 1-2."
+  },
+  {
+    "topic": "Themes",
+    "question": "The theme of innocence is most directly stated in",
+    "options": [
+      "the first line",
+      "line 6",
+      "the last line",
+      "line 9"
+    ],
+    "correct": 2,
+    "explanation": "Line 18."
+  },
+  {
+    "topic": "Themes",
+    "question": "The speaker's attitude to the woman is one of",
+    "options": [
+      "admiration and reverence",
+      "pity",
+      "jealousy",
+      "anger"
+    ],
+    "correct": 0,
+    "explanation": "Tone of the whole poem."
+  },
+  {
+    "topic": "Themes",
+    "question": "The tone of the poem is best described as",
+    "options": [
+      "comic",
+      "despairing",
+      "angry and bitter",
+      "calm, admiring and gentle"
+    ],
+    "correct": 3,
+    "explanation": "Whole poem."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The poem is made up of",
+    "options": [
+      "one sonnet of fourteen lines",
+      "three stanzas of six lines each",
+      "four quatrains",
+      "two stanzas of nine lines"
+    ],
+    "correct": 1,
+    "explanation": "Structure: 18 lines in three sestets."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "Each six-line stanza of the poem is called a",
+    "options": [
+      "couplet",
+      "quatrain",
+      "sestet",
+      "octave"
+    ],
+    "correct": 2,
+    "explanation": "Structure."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The rhyme scheme of each stanza is",
+    "options": [
+      "ABCABC",
+      "AABBCC",
+      "ABBA ABBA",
+      "ABABAB"
+    ],
+    "correct": 3,
+    "explanation": "e.g. night/skies/bright/eyes/light/denies."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "In stanza 1, 'night' rhymes with 'bright' and",
+    "options": [
+      "'light'",
+      "'denies'",
+      "'skies'",
+      "'eyes'"
+    ],
+    "correct": 0,
+    "explanation": "Lines 1, 3, 5."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "In stanza 1, 'skies' rhymes with 'eyes' and",
+    "options": [
+      "'denies'",
+      "'bright'",
+      "'light'",
+      "'night'"
+    ],
+    "correct": 0,
+    "explanation": "Lines 2, 4, 6."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "In stanza 2, 'less' rhymes with 'tress' and",
+    "options": [
+      "'place'",
+      "'grace'",
+      "'face'",
+      "'express'"
+    ],
+    "correct": 3,
+    "explanation": "Lines 7, 9, 11."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "In stanza 2, 'grace' rhymes with",
+    "options": [
+      "'night' and 'light'",
+      "'brow' and 'glow'",
+      "'face' and 'place'",
+      "'less' and 'tress'"
+    ],
+    "correct": 2,
+    "explanation": "Lines 8, 10, 12."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "In stanza 3, 'brow' rhymes with 'glow' and",
+    "options": [
+      "'spent'",
+      "'eloquent'",
+      "'innocent'",
+      "'below'"
+    ],
+    "correct": 3,
+    "explanation": "Lines 13, 15, 17."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "In stanza 3, 'eloquent' rhymes with",
+    "options": [
+      "'glow' and 'win'",
+      "'face' and 'grace'",
+      "'brow' and 'below'",
+      "'spent' and 'innocent'"
+    ],
+    "correct": 3,
+    "explanation": "Lines 14, 16, 18."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The regular rhyme and metre of the poem reflect",
+    "options": [
+      "anger",
+      "the harmony and balance of the woman's beauty",
+      "the chaos of night",
+      "confusion"
+    ],
+    "correct": 1,
+    "explanation": "Form mirrors meaning."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "Most lines of the poem have",
+    "options": [
+      "ten syllables (pentameter)",
+      "six syllables",
+      "no regular rhythm",
+      "eight syllables in four iambic feet (iambic tetrameter)"
+    ],
+    "correct": 3,
+    "explanation": "e.g. 'She WALKS in BEAUty, LIKE the NIGHT'."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The poem is best classified as",
+    "options": [
+      "a dramatic monologue",
+      "an epic",
+      "a ballad",
+      "a lyric poem"
+    ],
+    "correct": 3,
+    "explanation": "A short poem expressing personal feeling."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The poem is written from the point of view of",
+    "options": [
+      "a rival",
+      "the night",
+      "the woman herself",
+      "an admiring observer"
+    ],
+    "correct": 3,
+    "explanation": "The speaker describes 'she'."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "The woman in the poem is never named, which",
+    "options": [
+      "means she is imaginary only",
+      "shows she is unimportant",
+      "makes her an ideal of beauty and goodness",
+      "hides a scandal"
+    ],
+    "correct": 2,
+    "explanation": "Interpretation from the text."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The movement through the three stanzas is from",
+    "options": [
+      "joy to sorrow",
+      "youth to age",
+      "night to day",
+      "outward appearance to inner character"
+    ],
+    "correct": 3,
+    "explanation": "Structure of ideas."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "Line 1 runs on into line 2 without a pause, an example of",
+    "options": [
+      "end-stopped line",
+      "refrain",
+      "caesura",
+      "enjambment"
+    ],
+    "correct": 3,
+    "explanation": "'like the night / Of cloudless climes'."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The words 'starry skies' contain",
+    "options": [
+      "alliteration of the s sound",
+      "assonance only",
+      "a pun",
+      "onomatopoeia"
+    ],
+    "correct": 0,
+    "explanation": "Line 2."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The phrase 'thoughts serenely sweet' contains",
+    "options": [
+      "a question",
+      "sibilance (repeated s sounds)",
+      "irony",
+      "a simile"
+    ],
+    "correct": 1,
+    "explanation": "Line 11."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "In 'Where thoughts serenely sweet express', thoughts are given the human ability to",
+    "options": [
+      "express themselves, a form of personification",
+      "see",
+      "walk",
+      "sleep"
+    ],
+    "correct": 0,
+    "explanation": "Line 11."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The imagery of the poem is drawn mainly from",
+    "options": [
+      "the sea",
+      "the city",
+      "war",
+      "light and darkness"
+    ],
+    "correct": 3,
+    "explanation": "Night, stars, light, shade, ray."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The poet prefers the light of night to day because night's light is",
+    "options": [
+      "holier",
+      "brighter",
+      "tender and soft",
+      "warmer"
+    ],
+    "correct": 2,
+    "explanation": "Lines 5-6."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The capital B in 'Beauty' in line 1 suggests that",
+    "options": [
+      "it is a name",
+      "it begins a new sentence",
+      "it is a printing error",
+      "she embodies Beauty itself"
+    ],
+    "correct": 3,
+    "explanation": "Line 1."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The word 'aspect' in line 4 means",
+    "options": [
+      "her clothing",
+      "her opinion",
+      "her appearance or face",
+      "her direction"
+    ],
+    "correct": 2,
+    "explanation": "Line 4."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The word 'climes' in line 2 means",
+    "options": [
+      "times",
+      "climbs",
+      "regions or climates",
+      "clouds"
+    ],
+    "correct": 2,
+    "explanation": "Line 2."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The word 'impaired' in line 8 means",
+    "options": [
+      "paired",
+      "improved",
+      "damaged or spoiled",
+      "hidden"
+    ],
+    "correct": 2,
+    "explanation": "Line 8."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The word 'tress' in line 9 means",
+    "options": [
+      "a dress",
+      "a tear",
+      "a lock of hair",
+      "a tree"
+    ],
+    "correct": 2,
+    "explanation": "Line 9."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "The word 'serenely' in line 11 means",
+    "options": [
+      "quickly",
+      "proudly",
+      "sadly",
+      "calmly and peacefully"
+    ],
+    "correct": 3,
+    "explanation": "Line 11."
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "The line 'A mind at peace with all below' suggests the woman",
+    "options": [
+      "looks down on others",
+      "is in harmony with the world around her",
+      "lives in a valley",
+      "is dead"
+    ],
+    "correct": 1,
+    "explanation": "Line 17."
+  },
+  {
+    "topic": "Themes",
+    "question": "The poem praises a beauty that is",
+    "options": [
+      "artificial and painted",
+      "natural and modest rather than showy",
+      "proud and cold",
+      "dangerous"
+    ],
+    "correct": 1,
+    "explanation": "Contrast with 'gaudy day'."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Which line shows that her goodness has shaped her looks over time?",
+    "options": [
+      "'But tell of days in goodness spent'",
+      "'Which waves in every raven tress'",
+      "'She walks in Beauty, like the night'",
+      "'Of cloudless climes and starry skies'"
+    ],
+    "correct": 0,
+    "explanation": "Line 16."
+  },
+  {
+    "topic": "Language & Imagery",
+    "question": "Which of these is NOT an image used in the poem?",
+    "options": [
+      "a red rose",
+      "starry skies",
+      "tender light",
+      "raven tresses"
+    ],
+    "correct": 0,
+    "explanation": "There is no rose in the poem."
+  },
+  {
+    "topic": "Structure & Form",
+    "question": "The poem ends with",
+    "options": [
+      "an exclamation mark expressing strong admiration",
+      "a dash",
+      "a full stop of doubt",
+      "a question"
+    ],
+    "correct": 0,
+    "explanation": "Line 18: 'innocent!'"
+  },
+  {
+    "topic": "Subject Matter",
+    "question": "The word 'walks' in the title suggests that her beauty is",
+    "options": [
+      "seen in her graceful movement",
+      "only in a dream",
+      "fading",
+      "only in a picture"
+    ],
+    "correct": 0,
+    "explanation": "Title and line 1."
+  }
+]

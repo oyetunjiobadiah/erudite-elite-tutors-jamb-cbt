@@ -1,0 +1,1886 @@
+[
+  {
+    "topic": "Setting",
+    "question": "Antony and Cleopatra opens in",
+    "options": [
+      "Athens, in Antony's house",
+      "Rome, in Caesar's house",
+      "Alexandria, in Cleopatra's palace",
+      "Messina, in Pompey's house"
+    ],
+    "correct": 2,
+    "explanation": "Act 1 Scene 1 is set in a room in Cleopatra's palace, Alexandria."
+  },
+  {
+    "topic": "Setting",
+    "question": "The action of the play moves mainly between",
+    "options": [
+      "Syria and Gaul",
+      "Greece and Persia",
+      "Egypt and Rome",
+      "Sicily and Spain"
+    ],
+    "correct": 2,
+    "explanation": "The play alternates between Alexandria (Egypt) and Rome, with scenes elsewhere in the Roman world."
+  },
+  {
+    "topic": "Setting",
+    "question": "Pompey and his men are first seen at",
+    "options": [
+      "Actium, in Antony's camp",
+      "Messina, in Pompey's house",
+      "Alexandria, in the market-place",
+      "Rome, in Lepidus's house"
+    ],
+    "correct": 1,
+    "explanation": "Act 2 Scene 1: Messina. Pompey's house."
+  },
+  {
+    "topic": "Setting",
+    "question": "Where does Pompey entertain the triumvirs at a feast?",
+    "options": [
+      "In Lepidus's house in Rome",
+      "On board his galley, off Misenum",
+      "In a tent near Actium",
+      "In Cleopatra's palace"
+    ],
+    "correct": 1,
+    "explanation": "Act 2 Scene 7: On board Pompey's galley, off Misenum."
+  },
+  {
+    "topic": "Setting",
+    "question": "Ventidius's victory over the Parthians takes place on",
+    "options": [
+      "the walls of Alexandria",
+      "a plain in Syria",
+      "a hill near Misenum",
+      "the sea near Actium"
+    ],
+    "correct": 1,
+    "explanation": "Act 3 Scene 1: A plain in Syria; the body of Pacorus is carried before him."
+  },
+  {
+    "topic": "Setting",
+    "question": "After his marriage, Antony lives with Octavia for a time in",
+    "options": [
+      "Tarentum",
+      "Sicily",
+      "Alexandria",
+      "Athens"
+    ],
+    "correct": 3,
+    "explanation": "Act 3 Scene 4 is set in Antony's house in Athens; Octavia later tells Caesar 'My lord, in Athens.'"
+  },
+  {
+    "topic": "Setting",
+    "question": "The great sea-battle in which Cleopatra's ships flee is fought near",
+    "options": [
+      "Actium",
+      "Pharsalia",
+      "Modena",
+      "Philippi"
+    ],
+    "correct": 0,
+    "explanation": "Act 3 Scenes 7 to 10 are near Actium."
+  },
+  {
+    "topic": "Setting",
+    "question": "Cleopatra takes refuge, and finally dies, in her",
+    "options": [
+      "garden",
+      "barge",
+      "temple of Isis",
+      "monument"
+    ],
+    "correct": 3,
+    "explanation": "Charmian advises 'To the monument!' (4.13); Act 5 Scene 2 is in the monument."
+  },
+  {
+    "topic": "Setting",
+    "question": "Enobarbus first described Cleopatra meeting Antony on the river",
+    "options": [
+      "Euphrates",
+      "Tiber",
+      "Nile",
+      "Cydnus"
+    ],
+    "correct": 3,
+    "explanation": "'When she first met Mark Antony, she pursed up his heart, upon the river of Cydnus.'"
+  },
+  {
+    "topic": "Setting",
+    "question": "The setting of Egypt in the play is generally associated with",
+    "options": [
+      "duty, discipline and order",
+      "religion and fasting",
+      "poverty and hard labour",
+      "pleasure, feasting and passion"
+    ],
+    "correct": 3,
+    "explanation": "Egypt stands for feasting and love; Rome for duty and politics, as Caesar's criticism of Antony shows."
+  },
+  {
+    "topic": "Setting",
+    "question": "Rome in the play is mainly associated with",
+    "options": [
+      "luxury and idleness",
+      "magic and prophecy",
+      "music and revelry",
+      "political duty, war and calculation"
+    ],
+    "correct": 3,
+    "explanation": "Rome represents duty and politics, the opposite of Egyptian pleasure."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the opening of the play, Philo complains that Antony's love for Cleopatra is",
+    "options": [
+      "a pretence to deceive Caesar",
+      "a wise political alliance",
+      "too cold and distant",
+      "dotage that o'erflows the measure"
+    ],
+    "correct": 3,
+    "explanation": "'Nay, but this dotage of our general's / O'erflows the measure.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "When news comes from Rome in the first scene, Antony at first",
+    "options": [
+      "refuses to hear the messengers",
+      "orders the messengers to be whipped",
+      "leaves at once for Rome",
+      "sends Enobarbus to Caesar"
+    ],
+    "correct": 0,
+    "explanation": "Antony says 'Grates me: the sum' and 'No messenger, but thine'; he will not hear the ambassadors."
+  },
+  {
+    "topic": "Plot",
+    "question": "The soothsayer tells Charmian that she shall",
+    "options": [
+      "marry three kings in a forenoon",
+      "outlive the lady whom she serves",
+      "become queen of Egypt",
+      "have a child at fifty"
+    ],
+    "correct": 1,
+    "explanation": "Soothsayer: 'You shall outlive the lady whom you serve.' She does, but only by moments."
+  },
+  {
+    "topic": "Plot",
+    "question": "The news that finally makes Antony decide to leave Egypt is that",
+    "options": [
+      "Fulvia his wife is dead and Pompey threatens Rome",
+      "Cleopatra has betrayed him",
+      "Lepidus has been imprisoned",
+      "Octavia wishes to marry him"
+    ],
+    "correct": 0,
+    "explanation": "The second messenger brings 'Fulvia thy wife is dead'; letters also report Sextus Pompeius's challenge to Caesar."
+  },
+  {
+    "topic": "Plot",
+    "question": "Fulvia had made war first against",
+    "options": [
+      "Antony's brother Lucius, then joined him against Caesar",
+      "Pompey",
+      "the Parthians",
+      "Cleopatra"
+    ],
+    "correct": 0,
+    "explanation": "Messenger: Fulvia came into the field against Lucius; then they joined force 'gainst Caesar."
+  },
+  {
+    "topic": "Plot",
+    "question": "Fulvia died at",
+    "options": [
+      "Misenum",
+      "Athens",
+      "Rome",
+      "Sicyon"
+    ],
+    "correct": 3,
+    "explanation": "'Where died she?' - 'In Sicyon.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Labienus is reported to have",
+    "options": [
+      "joined Pompey at sea",
+      "deserted to Cleopatra",
+      "killed Fulvia",
+      "conquered parts of Asia with his Parthian force"
+    ],
+    "correct": 3,
+    "explanation": "Messenger: Labienus with his Parthian force hath extended Asia from Euphrates."
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra tells Alexas that if he finds Antony sad he should",
+    "options": [
+      "tell him she is asleep",
+      "say she is sick",
+      "bring him to her at once",
+      "say she is dancing"
+    ],
+    "correct": 3,
+    "explanation": "'If you find him sad, / Say I am dancing; if in mirth, report / That I am sudden sick.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "When Charmian advises Cleopatra to 'cross him nothing', Cleopatra replies that this is",
+    "options": [
+      "excellent counsel",
+      "too late now",
+      "the way to lose him",
+      "what she always does"
+    ],
+    "correct": 2,
+    "explanation": "'Thou teachest like a fool; the way to lose him.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "In Act 1 Scene 4, Caesar recalls that after Modena Antony",
+    "options": [
+      "endured famine like a soldier, drinking the stale of horses",
+      "fled from the battle",
+      "was carried off wounded to Egypt",
+      "made peace with Hirtius and Pansa"
+    ],
+    "correct": 0,
+    "explanation": "Caesar praises how Antony once drank 'the stale of horses' and ate strange flesh on the Alps, borne like a soldier."
+  },
+  {
+    "topic": "Plot",
+    "question": "Alexas brings Cleopatra a gift from Antony of",
+    "options": [
+      "an orient pearl",
+      "a golden crown",
+      "a white horse",
+      "a jewelled sword"
+    ],
+    "correct": 0,
+    "explanation": "'He kiss'd ... This orient pearl.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra asks to drink mandragora so that she might",
+    "options": [
+      "dream of Julius Caesar",
+      "sleep out the gap of time Antony is away",
+      "forget Antony entirely",
+      "kill herself"
+    ],
+    "correct": 1,
+    "explanation": "'That I might sleep out this great gap of time / My Antony is away.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Pompey believes he is safe because",
+    "options": [
+      "Caesar has no money",
+      "the gods have promised him victory",
+      "Antony is sitting at dinner in Egypt",
+      "Lepidus has joined him"
+    ],
+    "correct": 2,
+    "explanation": "'Mark Antony / In Egypt sits at dinner, and will make / No wars without doors.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Varrius brings Pompey the news that",
+    "options": [
+      "Caesar is dead",
+      "Cleopatra has sailed to Rome",
+      "Antony is expected in Rome every hour",
+      "Lepidus is ill"
+    ],
+    "correct": 2,
+    "explanation": "Varrius: 'Mark Antony is every hour in Rome / Expected.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar's chief complaints against Antony at their meeting in Rome include that",
+    "options": [
+      "Antony had stolen his fleet",
+      "Antony's wife and brother made war on him and Antony ignored his letters",
+      "Antony had married Cleopatra",
+      "Antony had killed Lepidus"
+    ],
+    "correct": 1,
+    "explanation": "Caesar mentions the wars of Antony's wife and brother and that Antony 'did pocket up my letters'."
+  },
+  {
+    "topic": "Plot",
+    "question": "Who suggests that Antony should marry Octavia?",
+    "options": [
+      "Enobarbus",
+      "Lepidus",
+      "Agrippa",
+      "Mecaenas"
+    ],
+    "correct": 2,
+    "explanation": "Agrippa: 'Thou hast a sister by the mother's side, / Admired Octavia: great Mark Antony / Is now a widower.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The purpose of Antony's marriage to Octavia is to",
+    "options": [
+      "punish Cleopatra",
+      "make Antony king of Rome",
+      "bind Antony and Caesar in friendship",
+      "win Pompey's support"
+    ],
+    "correct": 2,
+    "explanation": "Agrippa: 'To hold you in perpetual amity, / To make you brothers.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "When Enobarbus speaks bluntly at the reconciliation, Antony tells him",
+    "options": [
+      "'Thou art a soldier only: speak no more.'",
+      "'Thou art wiser than us all.'",
+      "'Thou shalt be whipped.'",
+      "'Go back to Egypt.'"
+    ],
+    "correct": 0,
+    "explanation": "Antony silences Enobarbus with these words in Act 2 Scene 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "The soothsayer warns Antony to stay away from Caesar because",
+    "options": [
+      "Caesar plans to poison him",
+      "Octavia will betray him",
+      "Antony's spirit becomes afraid near Caesar's",
+      "Pompey will attack Rome"
+    ],
+    "correct": 2,
+    "explanation": "'Thy demon ... near him, thy angel / Becomes a fear, as being o'erpower'd.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "After the soothsayer leaves, Antony decides privately that",
+    "options": [
+      "he will stay loyal to Octavia for ever",
+      "he will join Pompey",
+      "he will kill Caesar",
+      "he will go back to Egypt, for his pleasure lies in the east"
+    ],
+    "correct": 3,
+    "explanation": "'I will to Egypt: / And though I make this marriage for my peace, / I' the east my pleasure lies.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony sends Ventidius to",
+    "options": [
+      "Egypt",
+      "Sicily",
+      "Athens",
+      "Parthia"
+    ],
+    "correct": 3,
+    "explanation": "'O, come, Ventidius, / You must to Parthia: your commission's ready.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "When the messenger tells Cleopatra that Antony is married to Octavia, she",
+    "options": [
+      "strikes him and draws a knife on him",
+      "rewards him with gold",
+      "laughs at the news",
+      "faints silently"
+    ],
+    "correct": 0,
+    "explanation": "Stage directions: she strikes him, hales him up and down, and draws a knife."
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra later asks Alexas to find out from the messenger Octavia's",
+    "options": [
+      "wealth and lands",
+      "religion",
+      "features, years, inclination and the colour of her hair",
+      "family history"
+    ],
+    "correct": 2,
+    "explanation": "'Bid him / Report the feature of Octavia, her years, / Her inclination ... The colour of her hair.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The triumvirs offer Pompey peace in return for",
+    "options": [
+      "the consulship of Rome",
+      "Sicily and Sardinia, if he rids the sea of pirates and sends wheat to Rome",
+      "a share of Egypt",
+      "the hand of Octavia"
+    ],
+    "correct": 1,
+    "explanation": "Pompey: 'You have made me offer / Of Sicily, Sardinia; and I must / Rid all the sea of pirates; then, to send / Measures of wheat to Rome.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "On Pompey's galley, Menas offers to make Pompey lord of all the world by",
+    "options": [
+      "poisoning Cleopatra",
+      "cutting the cable and killing the three triumvirs",
+      "burning Caesar's fleet",
+      "bribing Lepidus"
+    ],
+    "correct": 1,
+    "explanation": "'Let me cut the cable; / And, when we are put off, fall to their throats.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Pompey refuses Menas's offer because",
+    "options": [
+      "he fears the gods",
+      "his honour, not his profit, leads him",
+      "he loves Antony",
+      "he plans to marry Octavia"
+    ],
+    "correct": 1,
+    "explanation": "''Tis not my profit that does lead mine honour; / Mine honour, it.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "After Pompey refuses his plan, Menas decides",
+    "options": [
+      "never to follow Pompey's fortunes again",
+      "to kill Pompey himself",
+      "to confess to Caesar",
+      "to join Cleopatra"
+    ],
+    "correct": 0,
+    "explanation": "'For this, / I'll never follow thy pall'd fortunes more.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Which triumvir becomes so drunk on Pompey's galley that he is carried ashore?",
+    "options": [
+      "Lepidus",
+      "Pompey",
+      "Caesar",
+      "Antony"
+    ],
+    "correct": 0,
+    "explanation": "Enobarbus points to the attendant carrying Lepidus: 'A' bears the third part of the world.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Ventidius decides not to pursue the Parthians further because",
+    "options": [
+      "his army is too weak",
+      "Antony ordered a retreat",
+      "the Parthians surrendered",
+      "a subordinate who wins too much fame loses his master's favour"
+    ],
+    "correct": 3,
+    "explanation": "'Who does i' the wars more than his captain can / Becomes his captain's captain.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Ventidius carries before his army the body of",
+    "options": [
+      "Sextus Pompeius",
+      "Pacorus, son of the Parthian king Orodes",
+      "Labienus",
+      "Marcus Crassus"
+    ],
+    "correct": 1,
+    "explanation": "'Thy Pacorus, Orodes, / Pays this for Marcus Crassus.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra is pleased when the messenger reports that Octavia is",
+    "options": [
+      "young and witty",
+      "shorter than Cleopatra and low-voiced",
+      "shrill-tongued and proud",
+      "taller and very beautiful"
+    ],
+    "correct": 1,
+    "explanation": "'Is she as tall as me?' - 'She is not, madam.' ... 'she is low-voiced.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The messenger guesses Octavia's age to be about",
+    "options": [
+      "fifty",
+      "thirty",
+      "forty",
+      "twenty"
+    ],
+    "correct": 1,
+    "explanation": "'And I do think she's thirty.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "In Athens, Antony complains that Caesar has",
+    "options": [
+      "seized Egypt",
+      "killed Lepidus",
+      "waged new wars against Pompey and spoken scantly of him",
+      "divorced Octavia"
+    ],
+    "correct": 2,
+    "explanation": "Antony: 'he hath waged / New wars 'gainst Pompey; made his will ... Spoke scantly of me.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Octavia's request to Antony in Athens is to be allowed to",
+    "options": [
+      "return to Egypt with him",
+      "stay in Athens alone",
+      "lead an army",
+      "go between him and her brother as a reconciler"
+    ],
+    "correct": 3,
+    "explanation": "'Yourself shall go between 's' - she wishes to be 'Your reconciler'."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eros tells Enobarbus that after the war against Pompey, Caesar",
+    "options": [
+      "made Lepidus ruler of Egypt",
+      "gave Lepidus Sicily",
+      "deposed and imprisoned Lepidus",
+      "killed Lepidus in battle"
+    ],
+    "correct": 2,
+    "explanation": "'Upon his own appeal, seizes him: so the poor third is up, till death enlarge his confine.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar is angry that in Alexandria Antony and Cleopatra were",
+    "options": [
+      "secretly married in a temple",
+      "living in poverty",
+      "publicly enthroned in chairs of gold and gave away kingdoms",
+      "planning to visit Rome"
+    ],
+    "correct": 2,
+    "explanation": "Caesar describes the tribunal silvered, chairs of gold, and kingdoms given to Cleopatra and her sons."
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar says Octavia has come to Rome like",
+    "options": [
+      "a prisoner",
+      "a general with an army",
+      "a market-maid",
+      "a queen in triumph"
+    ],
+    "correct": 2,
+    "explanation": "'But you are come / A market-maid to Rome.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar tells Octavia that Antony is no longer in Athens because",
+    "options": [
+      "he is ill",
+      "he has gone to fight the Parthians",
+      "Cleopatra hath nodded him to her",
+      "he is sailing to Rome"
+    ],
+    "correct": 2,
+    "explanation": "'Cleopatra / Hath nodded him to her.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Enobarbus objects to Cleopatra's presence in the war because",
+    "options": [
+      "she has no ships",
+      "it will distract Antony",
+      "she is ill",
+      "Caesar has asked for her"
+    ],
+    "correct": 1,
+    "explanation": "'Your presence needs must puzzle Antony.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony decides to fight Caesar at sea at Actium mainly because",
+    "options": [
+      "his land army has deserted",
+      "Enobarbus advises it",
+      "his navy is better manned",
+      "Caesar dares him to it"
+    ],
+    "correct": 3,
+    "explanation": "'For that he dares us to't.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Enobarbus warns that Antony's ships are",
+    "options": [
+      "too light and fast",
+      "already burnt",
+      "commanded by traitors",
+      "badly manned with muleteers and reapers"
+    ],
+    "correct": 3,
+    "explanation": "'Your mariners are muleters, reapers, people / Ingross'd by swift impress.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "How many ships does Cleopatra say she brings to the battle?",
+    "options": [
+      "Sixty",
+      "A hundred",
+      "Twenty",
+      "Two hundred"
+    ],
+    "correct": 0,
+    "explanation": "'I have sixty sails, Caesar none better.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony gives the command of his land army at Actium to",
+    "options": [
+      "Eros",
+      "Scarus",
+      "Canidius",
+      "Enobarbus"
+    ],
+    "correct": 2,
+    "explanation": "'Canidius, / Our nineteen legions thou shalt hold by land.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar's lieutenant commanding his land army at Actium is",
+    "options": [
+      "Taurus",
+      "Proculeius",
+      "Dolabella",
+      "Agrippa"
+    ],
+    "correct": 0,
+    "explanation": "'Who's his lieutenant?' - 'They say, one Taurus.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "During the battle of Actium,",
+    "options": [
+      "Caesar is wounded",
+      "Cleopatra's ships flee and Antony follows her",
+      "Pompey joins Antony",
+      "Antony's ships defeat Caesar's fleet"
+    ],
+    "correct": 1,
+    "explanation": "Scarus: she 'Hoists sails and flies' and Antony 'like a doting mallard ... flies after her.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "After Actium, Canidius decides to",
+    "options": [
+      "kill himself",
+      "follow Antony to Egypt",
+      "fight on alone",
+      "yield his legions and horse to Caesar"
+    ],
+    "correct": 3,
+    "explanation": "'To Caesar will I render / My legions and my horse.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "After Actium, Antony tells his friends to",
+    "options": [
+      "sail to Rome",
+      "prepare for another sea-battle",
+      "take a ship laden with gold, and make peace with Caesar",
+      "kill Cleopatra"
+    ],
+    "correct": 2,
+    "explanation": "'I have a ship / Laden with gold; take that, divide it; fly, / And make your peace with Caesar.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony's ambassador to Caesar after Actium is",
+    "options": [
+      "his schoolmaster, Euphronius",
+      "Eros",
+      "Enobarbus",
+      "Alexas"
+    ],
+    "correct": 0,
+    "explanation": "Dolabella: ''tis his schoolmaster'; the ambassador is Euphronius."
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony's request to Caesar after Actium is to be allowed to live in Egypt or, failing that,",
+    "options": [
+      "in Parthia as a king",
+      "as a private man in Athens",
+      "in Rome as a senator",
+      "in exile in Spain"
+    ],
+    "correct": 1,
+    "explanation": "'To let him breathe between the heavens and earth, / A private man in Athens.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar's reply to Antony's ambassador is that he",
+    "options": [
+      "will not listen to Antony, but Cleopatra will be heard if she drives Antony out or kills him",
+      "will fight Antony in single combat",
+      "accepts all of Antony's requests",
+      "will pardon both of them"
+    ],
+    "correct": 0,
+    "explanation": "'For Antony, / I have no ears to his request ... so she / From Egypt drive her all-disgraced friend, / Or take his life there.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar sends Thyreus to",
+    "options": [
+      "spy on Pompey",
+      "win Cleopatra away from Antony",
+      "challenge Antony to single combat",
+      "bring Octavia home"
+    ],
+    "correct": 1,
+    "explanation": "'From Antony win Cleopatra: promise, / And in our name, what she requires.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony orders Thyreus to be whipped because",
+    "options": [
+      "Thyreus refused to deliver a letter",
+      "he finds Thyreus kissing Cleopatra's hand",
+      "Thyreus tried to kill him",
+      "Thyreus insulted Antony's soldiers"
+    ],
+    "correct": 1,
+    "explanation": "Antony enters as Thyreus lays his duty on her hand: 'Favours, by Jove that thunders!'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony challenges Caesar to",
+    "options": [
+      "a chariot race",
+      "a sea-battle at Misenum",
+      "single combat, sword against sword",
+      "a game of dice"
+    ],
+    "correct": 2,
+    "explanation": "'I dare him therefore ... answer me declined, sword against sword, / Ourselves alone.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "At the end of Act 3, Enobarbus resolves to",
+    "options": [
+      "seek some way to leave Antony",
+      "kill Cleopatra",
+      "fight beside Antony to the death",
+      "return to Rome as a senator"
+    ],
+    "correct": 0,
+    "explanation": "'I will seek / Some way to leave him.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra declares that the night of Antony's 'gaudy night' is",
+    "options": [
+      "the anniversary of Cydnus",
+      "her wedding night",
+      "her birthday",
+      "the feast of Isis"
+    ],
+    "correct": 2,
+    "explanation": "'It is my birth-day: I had thought to have held it poor.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar's response to Antony's challenge to single combat is",
+    "options": [
+      "to accept it at once",
+      "to send Agrippa instead",
+      "'let the old ruffian know I have many other ways to die'",
+      "to flee to Rome"
+    ],
+    "correct": 2,
+    "explanation": "Act 4 Scene 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "On the night before the battle, Antony makes his servants weep by",
+    "options": [
+      "ordering them to fight",
+      "thanking them and saying they may serve another master tomorrow",
+      "dismissing them all",
+      "telling them Cleopatra is dead"
+    ],
+    "correct": 1,
+    "explanation": "'Perchance to-morrow / You'll serve another master.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The soldiers on guard hear strange music, which one says is",
+    "options": [
+      "Caesar's army approaching",
+      "the god Hercules, whom Antony loved, now leaving him",
+      "Cleopatra's musicians",
+      "the ghost of Julius Caesar"
+    ],
+    "correct": 1,
+    "explanation": "''Tis the god Hercules, whom Antony loved, / Now leaves him.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Who helps to put on Antony's armour before the battle?",
+    "options": [
+      "Cleopatra and Eros",
+      "Enobarbus and Scarus",
+      "Mardian and Alexas",
+      "Charmian and Iras"
+    ],
+    "correct": 0,
+    "explanation": "Antony calls for Eros; Cleopatra says 'Nay, I'll help too.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "When Antony learns that Enobarbus has deserted, he",
+    "options": [
+      "curses him and burns his goods",
+      "weeps and refuses to fight",
+      "orders him to be hunted down",
+      "sends his treasure after him with gentle greetings"
+    ],
+    "correct": 3,
+    "explanation": "'Go, Eros, send his treasure after; do it; / Detain no jot.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Enobarbus learns that Caesar has hanged",
+    "options": [
+      "Alexas",
+      "Menas",
+      "Mardian",
+      "Canidius"
+    ],
+    "correct": 0,
+    "explanation": "'Alexas did revolt ... for this pains / Caesar hath hang'd him.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "What finally breaks Enobarbus's heart?",
+    "options": [
+      "Caesar's cruelty to him",
+      "a wound received in battle",
+      "Cleopatra's betrayal",
+      "Antony's generosity in sending his treasure after him"
+    ],
+    "correct": 3,
+    "explanation": "'O Antony, / Thou mine of bounty ... This blows my heart.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Enobarbus dies",
+    "options": [
+      "by falling on his sword",
+      "in battle against Antony",
+      "by poison",
+      "of grief, calling on Antony's name"
+    ],
+    "correct": 3,
+    "explanation": "He dies crying 'O Antony! O Antony!' after asking the moon to witness his repentance."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scarus jokes that his wound, once like a T,",
+    "options": [
+      "is now made an H",
+      "has now healed",
+      "is now an X",
+      "is now a cross"
+    ],
+    "correct": 0,
+    "explanation": "'I had a wound here that was like a T, / But now 'tis made an H.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra rewards Scarus for his bravery with",
+    "options": [
+      "an armour all of gold",
+      "her own hand in marriage",
+      "a golden crown",
+      "a province of Egypt"
+    ],
+    "correct": 0,
+    "explanation": "'I'll give thee, friend, / An armour all of gold; it was a king's.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "In the final sea-battle, Antony's fleet",
+    "options": [
+      "defeats Caesar's ships",
+      "is burnt by Antony himself",
+      "is sunk by a storm",
+      "yields to the enemy and joins them"
+    ],
+    "correct": 3,
+    "explanation": "'My fleet hath yielded to the foe; and yonder / They cast their caps up and carouse together.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Charmian advises the frightened Cleopatra to",
+    "options": [
+      "go to Caesar's camp",
+      "flee to Rome",
+      "lock herself in the monument and send word she is dead",
+      "hide in the temple of Isis"
+    ],
+    "correct": 2,
+    "explanation": "'To the monument! / There lock yourself, and send him word you are dead.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Who carries the false news of Cleopatra's death to Antony?",
+    "options": [
+      "Diomedes",
+      "Alexas",
+      "Mardian",
+      "Charmian"
+    ],
+    "correct": 2,
+    "explanation": "'Mardian, go tell him I have slain myself.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Eros, ordered to kill Antony,",
+    "options": [
+      "kills himself instead",
+      "refuses and flees",
+      "runs to Caesar",
+      "kills Antony quickly"
+    ],
+    "correct": 0,
+    "explanation": "'Thus I do escape the sorrow / Of Antony's death.' Kills himself."
+  },
+  {
+    "topic": "Plot",
+    "question": "Antony's attempt at suicide",
+    "options": [
+      "succeeds at once",
+      "fails because his sword breaks",
+      "is stopped by Cleopatra",
+      "leaves him badly wounded but not dead"
+    ],
+    "correct": 3,
+    "explanation": "'How! not dead? not dead? / The guard, ho! O, dispatch me!'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Dercetas takes Antony's sword in order to",
+    "options": [
+      "bury it with him",
+      "win favour with Caesar",
+      "kill himself",
+      "give it to Cleopatra"
+    ],
+    "correct": 1,
+    "explanation": "'This sword but shown to Caesar, with this tidings, / Shall enter me with him.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Diomedes comes to tell the dying Antony that",
+    "options": [
+      "Caesar has surrendered",
+      "Octavia is dead",
+      "the fleet has returned",
+      "Cleopatra is alive, locked in her monument"
+    ],
+    "correct": 3,
+    "explanation": "'Lock'd in her monument ... hath sent / Me to proclaim the truth; and I am come, / I dread, too late.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra will not come down from the monument to Antony because",
+    "options": [
+      "she is angry with him",
+      "she fears being taken by Caesar",
+      "she does not believe he is wounded",
+      "the doors are locked from outside"
+    ],
+    "correct": 1,
+    "explanation": "'I dare not ... Lest I be taken.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The dying Antony advises Cleopatra to trust, of all Caesar's men, only",
+    "options": [
+      "Proculeius",
+      "Thyreus",
+      "Agrippa",
+      "Dolabella"
+    ],
+    "correct": 0,
+    "explanation": "'None about Caesar trust but Proculeius.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar's reaction to the news of Antony's death is to",
+    "options": [
+      "weep and praise him as his brother and mate in empire",
+      "ignore it",
+      "rejoice openly",
+      "order the body thrown into the Nile"
+    ],
+    "correct": 0,
+    "explanation": "Caesar laments 'thou, my brother, my competitor ... my mate in empire'."
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar sends Proculeius to Cleopatra chiefly because he",
+    "options": [
+      "wants her alive to show in his triumph in Rome",
+      "wants to return Egypt to her",
+      "wants her to kill herself",
+      "wishes to marry her"
+    ],
+    "correct": 0,
+    "explanation": "'For her life in Rome / Would be eternal in our triumph.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra is taken prisoner in the monument when",
+    "options": [
+      "she walks out to meet Caesar",
+      "Charmian opens the gate",
+      "Dolabella breaks down the door",
+      "soldiers climb in by a ladder at a window"
+    ],
+    "correct": 3,
+    "explanation": "Stage direction: Proculeius and two of the Guard ascend the monument by a ladder placed against a window."
+  },
+  {
+    "topic": "Plot",
+    "question": "Who secretly tells Cleopatra that Caesar intends to lead her in triumph?",
+    "options": [
+      "Gallus",
+      "Dolabella",
+      "Seleucus",
+      "Proculeius"
+    ],
+    "correct": 1,
+    "explanation": "'He'll lead me, then, in triumph?' - 'Madam, he will; I know't.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Seleucus embarrasses Cleopatra by revealing that she has",
+    "options": [
+      "kept back treasure from the list she gave Caesar",
+      "plotted to kill Caesar",
+      "hidden Antony's body",
+      "written to Octavia"
+    ],
+    "correct": 0,
+    "explanation": "Seleucus: she has kept back 'Enough to purchase what you have made known.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Cleopatra excuses the treasure she kept back by saying some of it was meant as gifts for",
+    "options": [
+      "Charmian and Iras",
+      "the priests of Isis",
+      "Livia and Octavia",
+      "her children"
+    ],
+    "correct": 2,
+    "explanation": "'Some nobler token I have kept apart / For Livia and Octavia, to induce / Their mediation.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Dolabella tells Cleopatra that within three days Caesar will",
+    "options": [
+      "give her back Egypt",
+      "send her and her children before him through Syria",
+      "set her free",
+      "marry her"
+    ],
+    "correct": 1,
+    "explanation": "'Caesar through Syria / Intends his journey; and within three days / You with your children will he send before.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The asps are brought to Cleopatra hidden in a basket of",
+    "options": [
+      "flowers",
+      "figs",
+      "bread",
+      "grapes"
+    ],
+    "correct": 1,
+    "explanation": "The Guard: 'He brings you figs.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The first of Cleopatra's women to die is",
+    "options": [
+      "Mardian",
+      "Octavia",
+      "Charmian",
+      "Iras"
+    ],
+    "correct": 3,
+    "explanation": "Stage direction: Kisses them. Iras falls and dies."
+  },
+  {
+    "topic": "Plot",
+    "question": "The last of the three women to die in the monument is",
+    "options": [
+      "Iras",
+      "Octavia",
+      "Charmian",
+      "Cleopatra"
+    ],
+    "correct": 2,
+    "explanation": "Charmian mends the queen's crown, applies an asp, and dies after the Guard enters."
+  },
+  {
+    "topic": "Plot",
+    "question": "Caesar's final order concerning Cleopatra is that she",
+    "options": [
+      "shall be carried to Rome",
+      "shall be buried by her Antony",
+      "shall be thrown into the Nile",
+      "shall be buried alone in Egypt"
+    ],
+    "correct": 1,
+    "explanation": "'She shall be buried by her Antony: / No grave upon the earth shall clip in it / A pair so famous.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "The guard explains how Cleopatra died by pointing to",
+    "options": [
+      "an aspic's trail and slime on the fig-leaves",
+      "a dagger wound",
+      "a cup of poison",
+      "marks of strangling"
+    ],
+    "correct": 0,
+    "explanation": "'This is an aspic's trail: and these fig-leaves / Have slime upon them.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Enobarbus is best described as Antony's",
+    "options": [
+      "ambitious rival",
+      "blunt, witty and loyal follower who finally deserts him",
+      "Egyptian adviser",
+      "cowardly servant"
+    ],
+    "correct": 1,
+    "explanation": "Enobarbus speaks plainly, mocks folly, deserts after Actium and dies of remorse."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Octavius Caesar is presented as",
+    "options": [
+      "cold, calculating and self-controlled",
+      "romantic and impulsive",
+      "foolish and drunken",
+      "generous and pleasure-loving"
+    ],
+    "correct": 0,
+    "explanation": "He dislikes drinking ('I could well forbear't') and plans everything, even Cleopatra's triumph."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lepidus is presented as",
+    "options": [
+      "a weak triumvir who flatters both and is easily made drunk",
+      "the strongest of the three rulers",
+      "a brilliant general",
+      "Cleopatra's secret ally"
+    ],
+    "correct": 0,
+    "explanation": "Pompey: 'Lepidus flatters both'; he is carried drunk from the galley and later deposed."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Octavia is described by Enobarbus as being of",
+    "options": [
+      "a cunning and greedy mind",
+      "a merry and wild spirit",
+      "a holy, cold, and still conversation",
+      "a fiery and passionate nature"
+    ],
+    "correct": 2,
+    "explanation": "Enobarbus to Menas in Act 2 Scene 6."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Octavia's position in the play is that of",
+    "options": [
+      "a jealous rival who plots against Cleopatra",
+      "a warrior queen",
+      "a spy for Pompey",
+      "a gentle woman torn between her husband and her brother"
+    ],
+    "correct": 3,
+    "explanation": "'Husband win, win brother, / Prays, and destroys the prayer.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Cleopatra's moods and behaviour throughout the play are",
+    "options": [
+      "humble and obedient",
+      "cold and silent",
+      "changeable, theatrical and passionate",
+      "steady and predictable"
+    ],
+    "correct": 2,
+    "explanation": "Enobarbus speaks of her 'infinite variety'; she plays sick, dances, rages and grieves."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Which character is the faithful freed servant who kills himself rather than kill Antony?",
+    "options": [
+      "Diomedes",
+      "Mardian",
+      "Dercetas",
+      "Eros"
+    ],
+    "correct": 3,
+    "explanation": "Antony reminds him 'When I did make thee free, sworest thou not then / To do this?'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Charmian and Iras are",
+    "options": [
+      "priestesses of Isis",
+      "Cleopatra's devoted attendants who die with her",
+      "Octavia's maids",
+      "Roman spies in the palace"
+    ],
+    "correct": 1,
+    "explanation": "Both die with the queen in the monument."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mardian is",
+    "options": [
+      "a pirate",
+      "a eunuch in Cleopatra's service",
+      "a soothsayer",
+      "a Roman general"
+    ],
+    "correct": 1,
+    "explanation": "Cleopatra: 'Thou, eunuch Mardian!'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Menas and Menecrates are described as",
+    "options": [
+      "Egyptian priests",
+      "Antony's generals",
+      "famous pirates serving Pompey",
+      "Roman senators"
+    ],
+    "correct": 2,
+    "explanation": "Messenger: 'Menecrates and Menas, famous pirates.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Antony's treatment of the deserter Enobarbus shows his",
+    "options": [
+      "cruelty",
+      "generosity",
+      "greed",
+      "cowardice"
+    ],
+    "correct": 1,
+    "explanation": "He sends the treasure after him; a soldier says 'Your emperor / Continues still a Jove.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Antony's character in the play is mainly a conflict between",
+    "options": [
+      "a merchant and a farmer",
+      "a priest and a king",
+      "a father and a son",
+      "the Roman soldier and the lover of Cleopatra"
+    ],
+    "correct": 3,
+    "explanation": "He swings between 'These strong Egyptian fetters I must break' and 'I' the east my pleasure lies.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Pompey is shown to be",
+    "options": [
+      "a coward who flees the triumvirs",
+      "a drunken fool",
+      "proud of his honour, but he misses his chance of power",
+      "a loyal friend of Cleopatra"
+    ],
+    "correct": 2,
+    "explanation": "He rejects Menas's plan for honour; Menas: 'Who seeks, and will not take when once 'tis offer'd, / Shall never find it more.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Seleucus is Cleopatra's",
+    "options": [
+      "general",
+      "treasurer",
+      "son",
+      "physician"
+    ],
+    "correct": 1,
+    "explanation": "'This is my treasurer.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Agrippa and Mecaenas are",
+    "options": [
+      "Pompey's pirates",
+      "Antony's officers",
+      "Egyptian nobles",
+      "Caesar's friends and officers"
+    ],
+    "correct": 3,
+    "explanation": "They accompany Caesar throughout and advise him."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Caesarion is described by Caesar as",
+    "options": [
+      "a Parthian prince",
+      "Antony's eldest son",
+      "Octavia's son",
+      "the son whom they call my father's son"
+    ],
+    "correct": 3,
+    "explanation": "'Caesarion, whom they call my father's son.' He was Cleopatra's son by Julius Caesar."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Antony calls Cleopatra his",
+    "options": [
+      "star of Athens",
+      "serpent of old Nile",
+      "lion of Egypt",
+      "dove of Rome"
+    ],
+    "correct": 1,
+    "explanation": "Cleopatra imagines him murmuring ''Where's my serpent of old Nile?' / For so he calls me.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "A central theme of the play is the conflict between",
+    "options": [
+      "science and religion",
+      "love and duty",
+      "youth and old age",
+      "wealth and poverty"
+    ],
+    "correct": 1,
+    "explanation": "Antony is torn between Cleopatra (love) and Rome (duty)."
+  },
+  {
+    "topic": "Themes",
+    "question": "Antony's flight after Cleopatra at Actium most clearly shows the theme of",
+    "options": [
+      "religious faith",
+      "passion overcoming reason",
+      "honest friendship",
+      "family loyalty"
+    ],
+    "correct": 1,
+    "explanation": "Enobarbus: Antony 'would make his will / Lord of his reason.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "Enobarbus's desertion and death explore the theme of",
+    "options": [
+      "loyalty and betrayal",
+      "the evils of drink",
+      "the power of magic",
+      "the duty of children"
+    ],
+    "correct": 0,
+    "explanation": "He leaves Antony, then dies of shame: 'I am alone the villain of the earth.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "Antony's marriage to Octavia shows that in Rome marriage is often",
+    "options": [
+      "forbidden to soldiers",
+      "a tool of politics",
+      "arranged by the priests",
+      "a matter of true love only"
+    ],
+    "correct": 1,
+    "explanation": "Menas: 'the policy of that purpose made more in the marriage than the love of the parties.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "The fall of Antony from 'the triple pillar of the world' illustrates the theme of",
+    "options": [
+      "the decline of a great man",
+      "the rise of the common people",
+      "the dangers of the sea",
+      "the triumph of religion"
+    ],
+    "correct": 0,
+    "explanation": "Philo calls him 'The triple pillar of the world transform'd / Into a strumpet's fool.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "Cleopatra's refusal to be shown in Caesar's triumph in Rome relates to the theme of",
+    "options": [
+      "the love of money",
+      "the evil of war",
+      "honour and pride in death",
+      "obedience to the gods"
+    ],
+    "correct": 2,
+    "explanation": "She will not be 'chastised with the sober eye / Of dull Octavia', and dies 'after the high Roman fashion.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "The contrast between Egypt and Rome represents",
+    "options": [
+      "poverty against wealth",
+      "pleasure and passion against duty and order",
+      "Christianity against paganism",
+      "the countryside against the city"
+    ],
+    "correct": 1,
+    "explanation": "This East-West contrast runs through the whole play."
+  },
+  {
+    "topic": "Themes",
+    "question": "The many messengers who are beaten or rewarded in the play help to develop the theme of",
+    "options": [
+      "friendship between classes",
+      "the value of education",
+      "power and its abuse",
+      "the beauty of nature"
+    ],
+    "correct": 2,
+    "explanation": "Cleopatra beats the messenger; Antony has Thyreus whipped."
+  },
+  {
+    "topic": "Themes",
+    "question": "Pompey's rejection of Menas's plan raises the theme of",
+    "options": [
+      "honour against self-interest",
+      "town against country",
+      "youth against age",
+      "love against hate"
+    ],
+    "correct": 0,
+    "explanation": "''Tis not my profit that does lead mine honour; / Mine honour, it.'"
+  },
+  {
+    "topic": "Themes",
+    "question": "Antony's own words 'Not Caesar's valour hath o'erthrown Antony, / But Antony's hath triumph'd on itself' suggest that",
+    "options": [
+      "the gods destroyed him",
+      "Caesar is the better soldier",
+      "Antony is defeated mainly by himself",
+      "Cleopatra killed him"
+    ],
+    "correct": 2,
+    "explanation": "He claims a noble suicide: none but Antony could conquer Antony."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The play's frequent short scenes, especially during the battles in Acts 3 and 4, create",
+    "options": [
+      "comic relief only",
+      "a single unchanging setting",
+      "a sense of speed and wide movement across the empire",
+      "a slow and calm mood"
+    ],
+    "correct": 2,
+    "explanation": "The battle scenes are very short and shift quickly between camps."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Enobarbus's description of Cleopatra on her barge is an example of",
+    "options": [
+      "a stage fight",
+      "dramatic irony only",
+      "a soliloquy of despair",
+      "vivid descriptive imagery"
+    ],
+    "correct": 3,
+    "explanation": "'The barge she sat in, like a burnish'd throne, / Burn'd on the water.'"
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The opening speech by Philo serves mainly to",
+    "options": [
+      "show the Roman view of Antony's love before we see the lovers",
+      "tell us of Fulvia's death",
+      "introduce Caesar",
+      "describe the battle of Actium"
+    ],
+    "correct": 0,
+    "explanation": "Philo judges Antony first: 'behold and see.'"
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Enobarbus's asides and comments in many scenes act as",
+    "options": [
+      "a dream sequence",
+      "a love song",
+      "a prophecy of the gods",
+      "a chorus-like commentary on Antony's decline"
+    ],
+    "correct": 3,
+    "explanation": "His asides judge events: 'I see men's judgments are / A parcel of their fortunes.'"
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The soothsayer's prophecy that Charmian will outlive her mistress is an example of",
+    "options": [
+      "an aside",
+      "comic relief only",
+      "foreshadowing",
+      "a flashback"
+    ],
+    "correct": 2,
+    "explanation": "Charmian outlives Cleopatra by moments in Act 5."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The scene in which soldiers hear music under the stage is used to create",
+    "options": [
+      "a love scene",
+      "a celebration of victory",
+      "a supernatural omen of Antony's fall",
+      "a comic break"
+    ],
+    "correct": 2,
+    "explanation": "''Tis the god Hercules, whom Antony loved, / Now leaves him.'"
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The Clown's comic talk about the 'worm' just before Cleopatra's death provides",
+    "options": [
+      "the main plot twist",
+      "a battle report",
+      "a prayer to Isis",
+      "comic relief that heightens the tragedy"
+    ],
+    "correct": 3,
+    "explanation": "His jokes ('I wish you joy o' the worm') come just before the tragic climax."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Cleopatra's false message that she is dead leads to Antony's suicide. This is an example of",
+    "options": [
+      "tragic irony",
+      "comic misunderstanding with no result",
+      "a dream",
+      "a happy ending"
+    ],
+    "correct": 0,
+    "explanation": "Diomedes arrives with the truth 'too late'."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Shakespeare's Antony and Cleopatra is a",
+    "options": [
+      "tragedy",
+      "comedy",
+      "history of an English king",
+      "romance with a happy ending"
+    ],
+    "correct": 0,
+    "explanation": "Both lovers die; Caesar calls it a story 'No less in pity than his glory.'"
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Antony's speech about clouds that look like a dragon, a bear or a horse uses this image to show",
+    "options": [
+      "his skill at prophecy",
+      "his love of nature",
+      "the weather before battle",
+      "that he feels he is losing his identity"
+    ],
+    "correct": 3,
+    "explanation": "'Here I am Antony: / Yet cannot hold this visible shape.'"
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The play is written mainly in",
+    "options": [
+      "free verse",
+      "blank verse, with some prose",
+      "prose only",
+      "rhyming couplets throughout"
+    ],
+    "correct": 1,
+    "explanation": "Nobles speak blank verse; comic and low passages (e.g. the servants, the Clown) are in prose."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'There's beggary in the love that can be reckon'd.' The speaker is",
+    "options": [
+      "Philo",
+      "Cleopatra",
+      "Antony",
+      "Enobarbus"
+    ],
+    "correct": 2,
+    "explanation": "Act 1 Scene 1, in reply to 'If it be love indeed, tell me how much.'"
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Let Rome in Tiber melt, and the wide arch / Of the ranged empire fall! Here is my space.' This shows Antony",
+    "options": [
+      "planning to destroy Rome",
+      "choosing love in Egypt over Rome",
+      "praising Caesar",
+      "longing to return to Rome"
+    ],
+    "correct": 1,
+    "explanation": "Act 1 Scene 1."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Age cannot wither her, nor custom stale / Her infinite variety.' This is said by",
+    "options": [
+      "Enobarbus about Cleopatra",
+      "Caesar about Cleopatra",
+      "Antony about Octavia",
+      "Charmian about Iras"
+    ],
+    "correct": 0,
+    "explanation": "Act 2 Scene 2, when Mecaenas says Antony must now leave her."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'My salad days, / When I was green in judgment.' Cleopatra uses these words to describe",
+    "options": [
+      "her old age",
+      "her first meeting with Antony",
+      "her childhood in Egypt",
+      "her early love for Julius Caesar"
+    ],
+    "correct": 3,
+    "explanation": "She is answering Charmian's teasing praise of Caesar: 'Did I ... Ever love Caesar so?'"
+  },
+  {
+    "topic": "Quotations",
+    "question": "'The barge she sat in, like a burnish'd throne, / Burn'd on the water.' The speaker is",
+    "options": [
+      "Enobarbus",
+      "Antony",
+      "Mecaenas",
+      "Agrippa"
+    ],
+    "correct": 0,
+    "explanation": "Act 2 Scene 2."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'I will to Egypt: / And though I make this marriage for my peace, / I' the east my pleasure lies.' This shows that Antony",
+    "options": [
+      "loves Octavia deeply",
+      "has married Octavia only for political convenience",
+      "will never return to Egypt",
+      "plans to divorce Cleopatra"
+    ],
+    "correct": 1,
+    "explanation": "Act 2 Scene 3, after the soothsayer's warning."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Who seeks, and will not take when once 'tis offer'd, / Shall never find it more.' The speaker is",
+    "options": [
+      "Menas",
+      "Pompey",
+      "Enobarbus",
+      "Lepidus"
+    ],
+    "correct": 0,
+    "explanation": "Menas, aside, after Pompey refuses his plan (2.7)."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Egypt, thou knew'st too well / My heart was to thy rudder tied by the strings.' Antony says this",
+    "options": [
+      "when he first meets Cleopatra",
+      "as he dies in the monument",
+      "when he marries Octavia",
+      "after following Cleopatra's fleeing ships at Actium"
+    ],
+    "correct": 3,
+    "explanation": "Act 3 Scene 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Let's have one other gaudy night.' Antony says this",
+    "options": [
+      "at Pompey's feast",
+      "as he dies",
+      "after Actium, as he regains his courage",
+      "before marrying Octavia"
+    ],
+    "correct": 2,
+    "explanation": "Act 3 Scene 13, after his reconciliation with Cleopatra."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'I am alone the villain of the earth.' The speaker is",
+    "options": [
+      "Thyreus",
+      "Seleucus",
+      "Enobarbus",
+      "Menas"
+    ],
+    "correct": 2,
+    "explanation": "Act 4 Scene 6, after Antony sends his treasure after him."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Unarm, Eros; the long day's task is done, / And we must sleep.' Antony says this after hearing",
+    "options": [
+      "that Octavia has left him",
+      "that Cleopatra is dead",
+      "that Enobarbus has deserted",
+      "that he has won a battle"
+    ],
+    "correct": 1,
+    "explanation": "Act 4 Scene 14, after Mardian's report."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'I am dying, Egypt, dying.' The speaker is",
+    "options": [
+      "Caesar",
+      "Eros",
+      "Enobarbus",
+      "Antony"
+    ],
+    "correct": 3,
+    "explanation": "Act 4 Scene 15, in the monument."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'O, wither'd is the garland of the war, / The soldier's pole is fall'n.' Cleopatra speaks these words",
+    "options": [
+      "at the death of Iras",
+      "after the battle of Actium",
+      "when she hears of Octavia",
+      "at the death of Antony"
+    ],
+    "correct": 3,
+    "explanation": "Act 4 Scene 15."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'His legs bestrid the ocean: his rear'd arm / Crested the world.' Cleopatra says this to",
+    "options": [
+      "Dolabella, describing her dream of Antony",
+      "Caesar, begging for Egypt",
+      "Proculeius, asking for mercy",
+      "Charmian, before her death"
+    ],
+    "correct": 0,
+    "explanation": "Act 5 Scene 2."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Give me my robe, put on my crown; I have / Immortal longings in me.' Cleopatra says this",
+    "options": [
+      "as she prepares to die",
+      "before the battle of Actium",
+      "on her birthday feast",
+      "when Antony returns from Rome"
+    ],
+    "correct": 0,
+    "explanation": "Act 5 Scene 2, just before the asps."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Dost thou not see my baby at my breast, / That sucks the nurse asleep?' The 'baby' is",
+    "options": [
+      "her youngest son",
+      "a doll",
+      "Caesarion",
+      "the asp"
+    ],
+    "correct": 3,
+    "explanation": "She has applied the asp to her breast (5.2)."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Now boast thee, death, in thy possession lies / A lass unparallel'd.' The speaker is",
+    "options": [
+      "Iras",
+      "Dolabella",
+      "Charmian",
+      "Caesar"
+    ],
+    "correct": 2,
+    "explanation": "Charmian over the dead Cleopatra (5.2)."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'It is well done, and fitting for a princess / Descended of so many royal kings.' Charmian says this",
+    "options": [
+      "to the Guard, defending Cleopatra's death",
+      "to Caesar at his entrance",
+      "to Antony as he dies",
+      "to Iras before she dies"
+    ],
+    "correct": 0,
+    "explanation": "Act 5 Scene 2, just before Charmian dies."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'The triple pillar of the world transform'd / Into a strumpet's fool.' Philo refers to Antony as a 'triple pillar' because",
+    "options": [
+      "he has three wives",
+      "he has won three battles",
+      "he is one of the three rulers of the Roman world",
+      "he owns three palaces"
+    ],
+    "correct": 2,
+    "explanation": "Antony is one of the triumvirs with Caesar and Lepidus."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'Mine honesty and I begin to square.' In this aside Enobarbus means that",
+    "options": [
+      "he is planning to marry",
+      "he is angry with Cleopatra's women",
+      "his loyalty to Antony is beginning to fight with his good sense",
+      "he has decided to stay honest"
+    ],
+    "correct": 2,
+    "explanation": "Act 3 Scene 13: he begins to think of leaving."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'She shall be buried by her Antony.' These words are spoken by",
+    "options": [
+      "Dolabella",
+      "Proculeius",
+      "Charmian",
+      "Octavius Caesar"
+    ],
+    "correct": 3,
+    "explanation": "Caesar's final orders in Act 5 Scene 2."
+  },
+  {
+    "topic": "Quotations",
+    "question": "'The crown o' the earth doth melt.' Cleopatra uses this image for",
+    "options": [
+      "the dying Antony",
+      "the fall of Rome",
+      "the sinking of her fleet",
+      "the death of Iras"
+    ],
+    "correct": 0,
+    "explanation": "Act 4 Scene 15, as Antony dies."
+  }
+]

@@ -1,0 +1,5606 @@
+[
+  {
+    "topic": "Quotations",
+    "question": "The epigraph of To Kill a Mockingbird, from Charles Lamb, is:",
+    "options": [
+      "'Justice is blind.'",
+      "'Shoot all the bluejays you want.'",
+      "'Ignorance is bliss.'",
+      "'Lawyers, I suppose, were children once.'"
+    ],
+    "correct": 3,
+    "explanation": "Epigraph."
+  },
+  {
+    "topic": "Plot",
+    "question": "The novel opens by mentioning that when he was nearly thirteen Jem",
+    "options": [
+      "shot a mad dog",
+      "got his arm badly broken at the elbow",
+      "won a football match",
+      "met Boo Radley"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1: the story is a flashback to how this happened."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The narrator of To Kill a Mockingbird is",
+    "options": [
+      "Jem Finch",
+      "Scout (Jean Louise Finch), looking back on her childhood",
+      "an omniscient outsider",
+      "Atticus Finch"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1: first-person retrospective narration."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout maintains that the events leading to Jem's accident were started by",
+    "options": [
+      "Boo Radley",
+      "Aunt Alexandra",
+      "the Ewells",
+      "Dill"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1: Jem says it began when Dill came."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem is how many years older than Scout?",
+    "options": [
+      "Six",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Finch family's ancestor, Simon Finch, was",
+    "options": [
+      "a lawyer from Boston",
+      "a fur-trapping apothecary from Cornwall",
+      "a slave trader from Mobile",
+      "a preacher from Montgomery"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Setting",
+    "question": "Simon Finch's homestead on the Alabama River was called",
+    "options": [
+      "Old Sarum",
+      "Finch's Landing",
+      "Maycomb",
+      "Saint Stephens"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus's first two clients were",
+    "options": [
+      "the Ewells",
+      "the Cunninghams",
+      "the last two persons hanged in the Maycomb County jail",
+      "the Radleys"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1: the Haverfords; perhaps the start of his distaste for criminal law."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus's younger brother, who studied medicine in Boston, is",
+    "options": [
+      "Jimmy Finch",
+      "Heck Tate",
+      "Nathan Radley",
+      "John Hale Finch (Uncle Jack)"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Setting",
+    "question": "Maycomb is described as 'a tired old town', which sets the scene of",
+    "options": [
+      "the poverty and slowness of the Depression-era South",
+      "a seaside resort",
+      "a frontier town",
+      "a busy industrial city"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1: 'nothing to fear but fear itself' places it in the 1930s."
+  },
+  {
+    "topic": "Setting",
+    "question": "The phrase 'nothing to fear but fear itself' places the story in the time of",
+    "options": [
+      "the First World War",
+      "the Great Depression of the 1930s",
+      "the 1960s",
+      "the Civil War"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Finches' cook, who had been with them since Jem was born, is",
+    "options": [
+      "Calpurnia",
+      "Mrs. Dubose",
+      "Miss Stephanie",
+      "Miss Maudie"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout's mother died when Scout was",
+    "options": [
+      "a baby of two weeks",
+      "two",
+      "six",
+      "ten"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1: of a sudden heart attack."
+  },
+  {
+    "topic": "Setting",
+    "question": "The children's summertime boundaries were Mrs. Dubose's house to the north and",
+    "options": [
+      "Miss Maudie's house",
+      "the Radley Place to the south",
+      "the school",
+      "the courthouse"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill's full name is",
+    "options": [
+      "Jeremy Atticus Finch",
+      "Charles Baker Harris",
+      "Walter Cunningham",
+      "Charles Lamb"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill spends his summers in Maycomb with his aunt,",
+    "options": [
+      "Miss Rachel Haverford",
+      "Miss Maudie Atkinson",
+      "Aunt Alexandra",
+      "Miss Stephanie Crawford"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1: he is from Meridian, Mississippi."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Dill's first boast to Jem and Scout is",
+    "options": [
+      "'I've seen Boo Radley.'",
+      "'I can swim.'",
+      "'I can read.'",
+      "'I'm seven.'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill wins respect from Jem because he has seen the film",
+    "options": [
+      "Dracula",
+      "Tarzan",
+      "Tom Swift",
+      "The Gray Ghost"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When Scout asks about Dill's father, Dill says",
+    "options": [
+      "'I haven't got one.'",
+      "'He's in Meridian.'",
+      "'He's a lawyer.'",
+      "'He's dead.'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1: a hint of Dill's lonely family life."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout calls Dill 'a pocket Merlin' because",
+    "options": [
+      "he was always lost",
+      "he was very old",
+      "he could do magic",
+      "his head teemed with eccentric plans and fancies"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "It was Dill who gave the children the idea of",
+    "options": [
+      "going to the trial",
+      "visiting Finch's Landing",
+      "building a treehouse",
+      "making Boo Radley come out"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Maycomb gossip blames Boo Radley for",
+    "options": [
+      "any stealthy small crimes in the town",
+      "Tom Robinson's arrest",
+      "the fire at Miss Maudie's",
+      "the Depression"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1: he is a 'malevolent phantom'."
+  },
+  {
+    "topic": "Setting",
+    "question": "The schoolchildren believed that pecans from the Radley trees",
+    "options": [
+      "belonged to Atticus",
+      "were poisoned by Calpurnia",
+      "would kill you",
+      "were the best in town"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "As a teenager, Arthur Radley got into trouble with a gang made up of some of",
+    "options": [
+      "the Haverfords",
+      "the Ewells",
+      "the Cunninghams from Old Sarum",
+      "the Finches"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "Instead of sending Arthur to the state industrial school, Mr. Radley",
+    "options": [
+      "sent him to Tuscaloosa",
+      "kept him at home, and he was not seen for fifteen years",
+      "had him jailed",
+      "sent him to Pensacola"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "According to Miss Stephanie Crawford, Boo once drove scissors into",
+    "options": [
+      "Mr. Conner's hand",
+      "his father's leg",
+      "his mother's arm",
+      "the sheriff's leg"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Stephanie Crawford is best described as",
+    "options": [
+      "a lawyer",
+      "a kind teacher",
+      "a neighbourhood scold and gossip",
+      "the children's aunt"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says of Boo's confinement that 'there were other ways of making people into",
+    "options": [
+      "mockingbirds'",
+      "saints'",
+      "criminals'",
+      "ghosts'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When old Mr. Radley dies, Calpurnia calls him",
+    "options": [
+      "'a fine Christian man'",
+      "'the meanest man ever God blew breath into'",
+      "'a mockingbird'",
+      "'a poor sick soul'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "After Mr. Radley's death, his place is taken by his elder son,",
+    "options": [
+      "Mr. Nathan Radley",
+      "Uncle Jack",
+      "Arthur Radley",
+      "Mr. Conner"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Jem's description of Boo as six and a half feet tall, eating raw squirrels with bloodstained hands, shows",
+    "options": [
+      "children's imagination fed by gossip",
+      "Calpurnia's stories",
+      "the truth about Boo",
+      "Atticus's teaching"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1: Boo becomes a figure of Gothic legend."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem finally touches the Radley house because Dill",
+    "options": [
+      "pushed him",
+      "paid him a dollar",
+      "threatened to tell Atticus",
+      "said folks in Meridian were not as scared as folks in Maycomb"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1: Jem had never declined a dare."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "At the end of Chapter 1 the children think they see",
+    "options": [
+      "an inside shutter of the Radley house move",
+      "a light in the house",
+      "Nathan Radley at the gate",
+      "Boo at the window"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1: 'Flick.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout's first-grade teacher is",
+    "options": [
+      "Miss Gates",
+      "Miss Caroline Fisher",
+      "Miss Maudie",
+      "Miss Blount"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "Miss Caroline comes from",
+    "options": [
+      "Old Sarum",
+      "Meridian, Mississippi",
+      "Montgomery",
+      "Winston County in North Alabama"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "Miss Caroline is displeased that Scout",
+    "options": [
+      "can already read",
+      "has no shoes",
+      "cannot read",
+      "is late"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2: she tells Scout's father to stop teaching her."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout says she learned to read by",
+    "options": [
+      "sitting in Atticus's lap as he read each night",
+      "attending Sunday school",
+      "reading comics with Jem",
+      "Calpurnia's lessons only"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Scout reflects: 'Until I feared I would lose it, I never loved to read. One does not love",
+    "options": [
+      "breathing.'",
+      "school.'",
+      "sleeping.'",
+      "eating.'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Jem mistakenly calls Miss Caroline's new teaching method",
+    "options": [
+      "the Montessori Method",
+      "the Dewey Decimal System",
+      "the Winston Way",
+      "the Bullfinch System"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2: an example of comic irony."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Calpurnia taught Scout to write by having her copy",
+    "options": [
+      "a cookbook",
+      "a chapter of the Bible",
+      "Atticus's letters",
+      "the newspaper"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Walter Cunningham has no lunch, and refuses Miss Caroline's quarter because",
+    "options": [
+      "he is not hungry",
+      "he has money at home",
+      "his father forbids school",
+      "the Cunninghams never take what they can't pay back"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mr. Cunningham paid Atticus for legal work with",
+    "options": [
+      "cash",
+      "a mule",
+      "stovewood, hickory nuts, smilax and holly, and turnip greens",
+      "cotton"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "Atticus explains that the Cunninghams were hit hardest by",
+    "options": [
+      "the war",
+      "the crash",
+      "the Ewells",
+      "the flood"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2: they are poor farmers."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Atticus says, 'We are indeed', he is answering Scout's question:",
+    "options": [
+      "'Are we rich?'",
+      "'Are we poor, Atticus?'",
+      "'Is Boo real?'",
+      "'Are you a good lawyer?'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "Miss Caroline punishes Scout for explaining about Walter by",
+    "options": [
+      "making her write lines",
+      "patting her hand with a ruler and sending her to the corner",
+      "calling Atticus",
+      "sending her home"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Caroline's misunderstanding of Walter's pride shows her",
+    "options": [
+      "ignorance of local ways as an outsider",
+      "dislike of Atticus",
+      "cruelty to poor children",
+      "love of Scout"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem stops Scout from rubbing Walter's nose in the dirt and then",
+    "options": [
+      "invites Walter home to dinner",
+      "takes Walter to the Radley Place",
+      "tells Miss Caroline",
+      "fights Walter himself"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "At dinner Walter shocks Scout by",
+    "options": [
+      "pouring syrup all over his vegetables and meat",
+      "eating with his hands",
+      "refusing to eat",
+      "stealing a spoon"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Calpurnia scolds Scout: 'anybody sets foot in this house's yo'",
+    "options": [
+      "enemy'",
+      "servant'",
+      "comp'ny'",
+      "family'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3: a lesson in hospitality and respect."
+  },
+  {
+    "topic": "Themes",
+    "question": "Calpurnia's lesson to Scout about Walter teaches that",
+    "options": [
+      "Scout should not invite boys home",
+      "guests must be treated with respect whatever their class",
+      "the Cunninghams are better than the Finches",
+      "poor people should eat in the kitchen"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When Scout asks Atticus to dismiss Calpurnia, he",
+    "options": [
+      "agrees",
+      "laughs",
+      "sends Scout to her room",
+      "refuses firmly, saying they could not operate a single day without her"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "Miss Caroline screams 'It's alive!' because",
+    "options": [
+      "Walter fainted",
+      "a cootie (louse) crawled out of Burris Ewell's hair",
+      "a mouse ran across the floor",
+      "a snake was in her desk"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The born gentleman who calms Miss Caroline is",
+    "options": [
+      "Walter Cunningham",
+      "Burris Ewell",
+      "Cecil Jacobs",
+      "Little Chuck Little"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Burris Ewell says he has 'done done my time' because the Ewells",
+    "options": [
+      "finished school early",
+      "were in prison",
+      "attend only the first day of school each year",
+      "were expelled"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Burris Ewell leaves the classroom after",
+    "options": [
+      "apologising",
+      "washing his hair",
+      "insulting Miss Caroline until she cries",
+      "fighting Little Chuck"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3: he shows the Ewells' meanness."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Calpurnia makes crackling bread for Scout and says she",
+    "options": [
+      "was glad to be rid of her",
+      "missed her that day",
+      "was proud of her",
+      "would leave the Finches"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Scout, 'You never really understand a person until you consider things from his point of view... until you climb into his",
+    "options": [
+      "skin and walk around in it.'",
+      "mind and think.'",
+      "house and look around.'",
+      "shoes and run.'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 3: a key moral lesson of the novel."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus's advice to see things from another's point of view introduces the theme of",
+    "options": [
+      "empathy and understanding",
+      "wealth",
+      "superstition",
+      "revenge"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus says the Ewells have been the disgrace of Maycomb for",
+    "options": [
+      "two years",
+      "ten years",
+      "a century",
+      "three generations"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Setting",
+    "question": "Bob Ewell is allowed to hunt and trap out of season because",
+    "options": [
+      "he pays a fee",
+      "he is the sheriff's friend",
+      "it is legal for him",
+      "his children would otherwise go hungry, as he drinks his relief checks"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus defines a compromise as",
+    "options": [
+      "bending the law",
+      "a fight",
+      "a punishment",
+      "an agreement reached by mutual concessions"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3: Scout will go to school and they will keep reading at night."
+  },
+  {
+    "topic": "Plot",
+    "question": "The compromise between Atticus and Scout is that she goes to school and",
+    "options": [
+      "she need not wear dresses",
+      "she gets a dime a day",
+      "she can skip Fridays",
+      "they keep on reading every night"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus tells Scout not to mention their reading agreement at school because",
+    "options": [
+      "it is illegal",
+      "Jem would be jealous",
+      "Miss Caroline would 'get after' him",
+      "Calpurnia disapproves"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "Inspired by a newspaper story, Jem spends a Saturday",
+    "options": [
+      "reading law",
+      "fishing",
+      "sitting in the treehouse like a flagpole-sitter",
+      "spying on the Radleys"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout's view of school as 'twelve years of unrelieved boredom' satirises",
+    "options": [
+      "Atticus",
+      "the Radleys",
+      "the educational methods of the Maycomb school system",
+      "Calpurnia"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout first finds in the knot-hole of the Radley oak tree",
+    "options": [
+      "soap dolls",
+      "two pieces of chewing gum",
+      "two Indian-head pennies",
+      "a watch"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "The gum Scout finds is",
+    "options": [
+      "peppermint",
+      "bubble gum",
+      "Juicy Fruit",
+      "Wrigley's Double-Mint"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "On the last day of school Jem and Scout find in the knot-hole",
+    "options": [
+      "a small box with two Indian-head pennies",
+      "a ball of twine",
+      "a broken watch",
+      "a spelling medal"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem believes the Indian-head pennies are",
+    "options": [
+      "real strong magic that bring good luck",
+      "Calpurnia's",
+      "worthless",
+      "stolen"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "The gifts in the knot-hole are, the reader later realises, left by",
+    "options": [
+      "Dill",
+      "Nathan Radley",
+      "Boo Radley",
+      "Miss Maudie"
+    ],
+    "correct": 2,
+    "explanation": "Chapters 4-7: an attempt at friendship."
+  },
+  {
+    "topic": "Setting",
+    "question": "Cecil Jacobs walks a mile out of his way each school day to avoid",
+    "options": [
+      "the Ewells",
+      "the courthouse",
+      "the school bus",
+      "the Radley Place and Mrs. Dubose"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When he returns, Dill claims his father",
+    "options": [
+      "is dead",
+      "is a lawyer",
+      "is in jail",
+      "is president of the L & N Railroad with a black pointed beard"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 4: one of his tall tales."
+  },
+  {
+    "topic": "Setting",
+    "question": "Jem describes a 'Hot Steam' as",
+    "options": [
+      "a ghost from the Radley house",
+      "someone who can't get to heaven and wanders lonesome roads",
+      "a kind of train",
+      "a fever"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4: an example of childish superstition."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Jem pushes the tire with all his force, Scout",
+    "options": [
+      "rolls into Miss Maudie's flowers",
+      "lands at the Radley front steps",
+      "breaks her arm",
+      "falls in the creek"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "While lying dazed in the Radley yard, Scout hears",
+    "options": [
+      "a dog barking",
+      "a gunshot",
+      "someone inside the house laughing",
+      "Boo calling her name"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 4: she keeps this secret."
+  },
+  {
+    "topic": "Plot",
+    "question": "The children's new game in Chapter 4 is",
+    "options": [
+      "Tarzan",
+      "acting out the story of Boo Radley",
+      "the Rover Boys",
+      "cowboys"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "In the Boo Radley game Jem plays Boo and Scout plays",
+    "options": [
+      "Miss Stephanie",
+      "Mr. Radley",
+      "Mrs. Radley",
+      "the sheriff"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus interrupts the Radley game and asks",
+    "options": [
+      "'Does this by any chance have anything to do with the Radleys?'",
+      "'Why are you outside?'",
+      "'Where is Calpurnia?'",
+      "'Who is Boo?'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The children's play about Boo is 'woven from bits and scraps of",
+    "options": [
+      "newspaper reports'",
+      "gossip and neighbourhood legend'",
+      "Atticus's stories'",
+      "truth'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4: it shows how rumour shapes Boo's image."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Jem and Dill shut her out, Scout spends summer evenings with",
+    "options": [
+      "Mrs. Dubose",
+      "Miss Maudie Atkinson on her porch",
+      "Calpurnia in the kitchen",
+      "Miss Stephanie Crawford"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie is described as a 'chameleon lady' because she",
+    "options": [
+      "is a spy",
+      "changes the colour of her house",
+      "changes her mind often",
+      "works in her garden in coveralls but appears in magisterial beauty after five"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The only plant Miss Maudie hates is",
+    "options": [
+      "nut grass",
+      "mimosa",
+      "azaleas",
+      "camellias"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie tells Scout that Boo's real name is",
+    "options": [
+      "Nathan",
+      "Jack",
+      "Arthur, and he's alive",
+      "Boo Radley Junior"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 5: she knows because she 'hasn't seen him carried out yet'."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie explains that old Mr. Radley was",
+    "options": [
+      "an atheist",
+      "a Catholic",
+      "a foot-washing Baptist who thought anything pleasurable a sin",
+      "a Methodist preacher"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie says 'sometimes the Bible in the hand of one man is worse than",
+    "options": [
+      "a knife in the dark",
+      "a lie in the mouth of a fool",
+      "a gun in the hand of a child",
+      "a whiskey bottle in the hand of...' another"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5: criticism of religious hypocrisy."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie calls the gossip about Boo 'three-fourths colored folks and one-fourth",
+    "options": [
+      "Jem Finch'",
+      "Stephanie Crawford'",
+      "Atticus Finch'",
+      "Dill Harris'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie remembers that as a boy Arthur Radley",
+    "options": [
+      "always spoke nicely to her",
+      "never spoke at all",
+      "was cruel to animals",
+      "was a bully"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie says Atticus Finch is",
+    "options": [
+      "a poor lawyer",
+      "afraid of the Radleys",
+      "the same in his house as he is on the public streets",
+      "too soft with his children"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 5: a tribute to his integrity."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Uncle Jack Finch teases Miss Maudie every Christmas by",
+    "options": [
+      "cutting her flowers",
+      "stealing her cake",
+      "writing her letters",
+      "shouting across the street for her to marry him"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Plot",
+    "question": "In Chapter 5 Jem and Dill try to deliver a note to Boo using",
+    "options": [
+      "the knot-hole",
+      "Calpurnia",
+      "the mail",
+      "a fishing pole through a loose shutter"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dill's note asks Boo to come out and promises to",
+    "options": [
+      "keep it secret",
+      "take him to the picture show",
+      "give him money",
+      "buy him an ice cream"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill's tall tales include claims that his grandfather was",
+    "options": [
+      "a Confederate spy",
+      "President of the railroad",
+      "the governor",
+      "Brigadier General Joe Wheeler"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus catches the children with the note and orders them to",
+    "options": [
+      "go to Boo's front door",
+      "apologise to Nathan Radley",
+      "write a better letter",
+      "stop tormenting that man"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says the children were 'putting his life's history on display for",
+    "options": [
+      "the newspaper'",
+      "the edification of the neighborhood'",
+      "the court'",
+      "money'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Jem realises he was 'done in by the oldest lawyer's trick on record' because",
+    "options": [
+      "Atticus lied to him",
+      "Atticus paid him",
+      "Atticus got him to admit what they were doing",
+      "Atticus called the sheriff"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Plot",
+    "question": "On Dill's last night of the summer, the children creep into the Radley back yard to",
+    "options": [
+      "steal pecans",
+      "fetch the tire",
+      "leave a gift",
+      "peep through the window at Boo"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "On the Radley back porch the children see",
+    "options": [
+      "a dog",
+      "Nathan with a lamp",
+      "Boo's face",
+      "the shadow of a man with a hat on"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "As the children flee, Nathan Radley",
+    "options": [
+      "chases them",
+      "calls the sheriff",
+      "fires a shotgun",
+      "sets a dog on them"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem loses his trousers when they",
+    "options": [
+      "tear on the gate",
+      "are taken by Boo",
+      "fall in the creek",
+      "catch on the Radley fence"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "To explain Jem's missing pants, Dill claims they had been playing",
+    "options": [
+      "strip poker by the fishpool",
+      "tag",
+      "football",
+      "hide and seek"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Setting",
+    "question": "Miss Stephanie reports that Mr. Radley says he shot at",
+    "options": [
+      "the children",
+      "a dog",
+      "a Negro in his collard patch",
+      "a burglar"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 6: his assumption reflects the town's racism."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem goes back for his pants at night because",
+    "options": [
+      "Dill dared him",
+      "they cost money",
+      "Scout made him",
+      "Atticus has never whipped him and he wants to keep it that way"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout says the night Jem went back for his pants was when she and Jem",
+    "options": [
+      "quarrelled with Atticus",
+      "became best friends",
+      "first began to part company",
+      "met Boo"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 6: a sign Jem is growing up."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem later tells Scout that when he returned, his pants were",
+    "options": [
+      "folded across the fence and crudely sewn up",
+      "hanging on the porch",
+      "torn to pieces",
+      "gone"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "The crude sewing of Jem's pants suggests that",
+    "options": [
+      "Nathan sewed them",
+      "Calpurnia found them",
+      "Boo Radley mended them, knowing Jem would come back",
+      "Miss Maudie mended them"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "In the knot-hole the children later find soap carvings that are",
+    "options": [
+      "a dog and a cat",
+      "almost perfect miniatures of Jem and Scout",
+      "figures of Atticus and Calpurnia",
+      "angels"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "The items left in the knot-hole include gum, pennies, twine, soap dolls, a spelling medal and",
+    "options": [
+      "a pocket watch on a chain with an aluminium knife",
+      "a Bible",
+      "a letter",
+      "a gun"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem and Scout write a thank-you letter, but the next morning",
+    "options": [
+      "the knot-hole has been filled with cement",
+      "the tree is cut down",
+      "the letter is answered",
+      "Boo appears"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "Nathan Radley says he cemented the hole because the tree",
+    "options": [
+      "attracted bees",
+      "was hollow",
+      "was too old",
+      "is dying"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 7: Atticus says the tree looks healthy."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Nathan Radley's cementing of the knot-hole symbolises",
+    "options": [
+      "the death of the tree",
+      "his love for Boo",
+      "the end of summer",
+      "the cutting off of Boo's only contact with the children"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem cries at the end of Chapter 7 because he realises",
+    "options": [
+      "Boo's friendship has been cruelly cut off",
+      "Atticus was angry",
+      "Dill has left",
+      "he lost the watch"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7: his growing understanding of Boo."
+  },
+  {
+    "topic": "Themes",
+    "question": "After the shotgun night, Scout tries to 'climb into Jem's skin and walk around in it', showing",
+    "options": [
+      "she is applying Atticus's lesson of empathy",
+      "she fears Boo",
+      "she is angry",
+      "she wants to be a boy"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus jokes that Jem's 'Egyptian Period' description would be facts if Scout would",
+    "options": [
+      "read more",
+      "stop talking",
+      "delete the adjectives",
+      "ask Calpurnia"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mr. Avery blames the unusual snow on",
+    "options": [
+      "bad children who disobey their parents",
+      "the Radleys",
+      "the government",
+      "Atticus"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8: he cites the Rosetta Stone."
+  },
+  {
+    "topic": "Setting",
+    "question": "It had not snowed in Maycomb County since",
+    "options": [
+      "1900",
+      "1885",
+      "1929",
+      "1865"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Maycomb's leading telephone operator, who announces there will be no school, is",
+    "options": [
+      "Eula May",
+      "Miss Stephanie",
+      "Miss Rachel",
+      "Mrs. Dubose"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Because there is little snow, Jem builds his snowman out of",
+    "options": [
+      "straw",
+      "only snow",
+      "mud covered with snow",
+      "sand"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem's snowman is a caricature of",
+    "options": [
+      "Mr. Avery",
+      "Mr. Nathan Radley",
+      "Atticus",
+      "Miss Stephanie"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus warns that the snowman is 'a near libel', so Jem disguises it with",
+    "options": [
+      "Calpurnia's shawl",
+      "Miss Maudie's sunhat and hedge-clippers",
+      "an apron and broom",
+      "Atticus's hat"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie calls the disguised snowman",
+    "options": [
+      "'a disgrace'",
+      "'an absolute morphodite'",
+      "'Mr. Avery's twin'",
+      "'a work of art'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "That night the house that burns down belongs to",
+    "options": [
+      "Miss Maudie",
+      "the Radleys",
+      "Mrs. Dubose",
+      "Miss Stephanie"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus tells the children to wait during the fire in front of",
+    "options": [
+      "Miss Rachel's",
+      "the Radley Place",
+      "the courthouse",
+      "the school"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mr. Avery is hurt in the fire when he",
+    "options": [
+      "slips from a pillar and falls into the shrubbery",
+      "is hit by a hose",
+      "is burnt",
+      "is crushed by furniture"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "During the fire, someone secretly puts around Scout's shoulders",
+    "options": [
+      "Atticus's coat",
+      "a quilt",
+      "a brown woollen blanket",
+      "Jem's jacket"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus concludes that the blanket was put on Scout by",
+    "options": [
+      "Miss Maudie",
+      "Nathan Radley",
+      "Mr. Avery",
+      "Boo Radley"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Quotations",
+    "question": "In his outburst Jem tells Atticus that Boo 'coulda cut my throat from ear to ear that night but he",
+    "options": [
+      "ran away'",
+      "laughed'",
+      "called the sheriff'",
+      "tried to mend my pants instead'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie's reaction to losing her house is",
+    "options": [
+      "to leave Maycomb",
+      "cheerful: she always wanted a smaller house and more yard",
+      "anger at the firemen",
+      "bitter despair"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8: her courage and optimism."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie plans to bake a Lane cake for",
+    "options": [
+      "Mr. Avery",
+      "Atticus",
+      "Miss Stephanie",
+      "Jem"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie's response to the fire shows the quality of",
+    "options": [
+      "resilience",
+      "greed",
+      "hypocrisy",
+      "self-pity"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Cecil Jacobs provokes Scout by announcing that her father",
+    "options": [
+      "was a drunkard",
+      "was a Yankee",
+      "was poor",
+      "defended Negroes"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9: the first sign of the town's hostility."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus tells Scout not to use the word 'nigger' because it is",
+    "options": [
+      "Yankee talk",
+      "a swear word",
+      "common",
+      "illegal"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The man Atticus is defending is",
+    "options": [
+      "Tom Robinson",
+      "Bob Ewell",
+      "Zeebo",
+      "Walter Cunningham"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Tom Robinson is a member of",
+    "options": [
+      "the Methodist church",
+      "the Cunningham clan",
+      "the Ewell family",
+      "Calpurnia's church"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus says the main reason he must defend Tom is that otherwise he",
+    "options": [
+      "would lose money",
+      "couldn't hold up his head in town",
+      "would be jailed",
+      "would lose his house"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Scout to 'try fighting with your",
+    "options": [
+      "fists'",
+      "feet'",
+      "heart'",
+      "head for a change'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Scout asks if they will win the case, Atticus answers",
+    "options": [
+      "'I don't know.'",
+      "'Yes, of course.'",
+      "'Maybe on appeal.'",
+      "'No, honey.'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says: 'Simply because we were licked a hundred years before we started is no reason for us",
+    "options": [
+      "to fight'",
+      "to give up'",
+      "to be afraid'",
+      "not to try to win'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9: moral courage."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says this time 'we aren't fighting the Yankees, we're fighting",
+    "options": [
+      "the Ewells'",
+      "the law'",
+      "the Cunninghams'",
+      "our friends'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout walks away from Cecil Jacobs's challenge because",
+    "options": [
+      "Jem stops her",
+      "she does not want to let Atticus down",
+      "she is afraid of Cecil",
+      "the teacher is watching"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 9: the first time she walks away from a fight."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Maycomb County's sole surviving Confederate veteran is",
+    "options": [
+      "Mr. Avery",
+      "Uncle Jimmy",
+      "Cousin Ike Finch",
+      "Mr. Conner"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Finches spend every Christmas at",
+    "options": [
+      "Finch's Landing with Aunt Alexandra",
+      "Uncle Jack's in Nashville",
+      "Meridian",
+      "Montgomery"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout compares Aunt Alexandra to Mount Everest because she was",
+    "options": [
+      "tall and white",
+      "far away",
+      "hard to climb",
+      "cold and there"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Aunt Alexandra insists that to be a lady Scout should stop wearing",
+    "options": [
+      "dresses",
+      "shoes",
+      "breeches (overalls)",
+      "hats"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "For Christmas Jem and Scout receive from Atticus",
+    "options": [
+      "bicycles",
+      "a radio",
+      "books",
+      "air rifles"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9: Uncle Jack buys them."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Uncle Jack's cat is named",
+    "options": [
+      "Hodge",
+      "Lady",
+      "Tim Johnson",
+      "Rose Aylmer"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout's cousin at Finch's Landing, whom she finds the most boring child she ever met, is",
+    "options": [
+      "Walter Cunningham",
+      "Henry Hancock",
+      "Cecil Jacobs",
+      "Francis Hancock"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Francis tells Scout that Dill",
+    "options": [
+      "is Atticus's nephew",
+      "is rich",
+      "has no home and gets passed around from relative to relative",
+      "is a liar"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout splits her knuckle on Francis's teeth because he",
+    "options": [
+      "broke her rifle",
+      "stole her present",
+      "insulted Jem",
+      "called Atticus a 'nigger-lover'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Uncle Jack punishes Scout without first",
+    "options": [
+      "warning her",
+      "hearing her side of the story",
+      "telling Aunt Alexandra",
+      "asking Atticus"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 9: she tells him he doesn't understand children much."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout makes Uncle Jack promise not to tell Atticus the reason for the fight because",
+    "options": [
+      "Atticus would punish Francis",
+      "Jem would laugh",
+      "she was ashamed of her words",
+      "she had promised Atticus not to be provoked by what people said"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Jack: 'When a child asks you something, answer him... Children can spot an",
+    "options": [
+      "untruth at once'",
+      "error faster'",
+      "enemy easily'",
+      "evasion quicker than adults'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus fears his children may catch",
+    "options": [
+      "typhoid",
+      "hookworms",
+      "Maycomb's usual disease: unreason where race is concerned",
+      "bad language"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus says the evidence in Tom's case boils down to",
+    "options": [
+      "fingerprints",
+      "a doctor's report",
+      "a black man's word against the Ewells'",
+      "a confession"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The judge who appointed Atticus to defend Tom is",
+    "options": [
+      "Link Deas",
+      "Mr. Gilmer",
+      "Heck Tate",
+      "John Taylor"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 9: 'You're It.'"
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout later realised that Atticus",
+    "options": [
+      "lied to Jack",
+      "was angry with her",
+      "wanted her to hear every word he said to Uncle Jack",
+      "did not know she was listening"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "At the start of Chapter 10 the children think Atticus is 'feeble' because he",
+    "options": [
+      "is ill",
+      "has lost a case",
+      "is blind",
+      "is nearly fifty and does nothing to arouse admiration"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus is nearly blind in his",
+    "options": [
+      "left eye",
+      "right eye",
+      "neither eye",
+      "both eyes"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 10: 'the tribal curse of the Finches'."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Jem: 'Shoot all the bluejays you want, if you can hit 'em, but remember it's a sin to",
+    "options": [
+      "shoot on Sunday'",
+      "waste bullets'",
+      "kill a mockingbird'",
+      "aim at people'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10: the source of the title."
+  },
+  {
+    "topic": "Themes",
+    "question": "Miss Maudie explains that it is a sin to kill a mockingbird because mockingbirds",
+    "options": [
+      "belong to God alone",
+      "eat harmful insects",
+      "are rare",
+      "do nothing but make music for us to enjoy"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The mockingbird in the novel symbolises",
+    "options": [
+      "the law",
+      "the South's pride",
+      "innocent people who do no harm, like Tom Robinson and Boo Radley",
+      "the Ewells"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10 and throughout."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie tells Scout that Atticus is the best",
+    "options": [
+      "singer",
+      "checker-player in town",
+      "hunter",
+      "football player"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 10: he also plays a Jew's harp."
+  },
+  {
+    "topic": "Plot",
+    "question": "The mad dog that comes down the street in February is",
+    "options": [
+      "Old Blue",
+      "Tim Johnson",
+      "Hodge",
+      "Rose Aylmer"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The first person to recognise that the dog is mad and to telephone Atticus is",
+    "options": [
+      "Jem",
+      "Miss Maudie",
+      "Calpurnia",
+      "Heck Tate"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Calpurnia runs to warn the Radleys by",
+    "options": [
+      "telephoning them",
+      "sending Jem",
+      "banging on their front door",
+      "shouting from the porch"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10: they have no phone."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The sheriff of Maycomb County is",
+    "options": [
+      "Mr. Heck Tate",
+      "Mr. Gilmer",
+      "Mr. Link Deas",
+      "Mr. Underwood"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Heck Tate hands Atticus the rifle because",
+    "options": [
+      "Atticus asked for it",
+      "his gun is broken",
+      "it is a one-shot job and he cannot shoot that well",
+      "he is afraid of the dog"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus kills the mad dog with",
+    "options": [
+      "a shotgun blast",
+      "three shots",
+      "two shots",
+      "a single shot"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus's childhood nickname, revealed by Miss Maudie, was",
+    "options": [
+      "Deadeye",
+      "Ol' One-Shot",
+      "Ace",
+      "the Judge"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Miss Maudie says Atticus stopped shooting because",
+    "options": [
+      "guns were banned",
+      "he lost his glasses",
+      "he hated noise",
+      "God had given him an unfair advantage over most living things"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie says 'People in their right minds never take",
+    "options": [
+      "the law into their hands'",
+      "a gun to church'",
+      "sides'",
+      "pride in their talents'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem's response to Atticus's marksmanship, 'Atticus is a gentleman, just like me!', shows that Jem",
+    "options": [
+      "admires his father's modesty",
+      "plans to hunt",
+      "wants to boast at school",
+      "is angry"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The mad dog episode can be read as symbolic of",
+    "options": [
+      "the snowstorm",
+      "Boo's escape",
+      "the Great Depression",
+      "Atticus facing the 'madness' of racism in Maycomb"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs. Dubose is rumoured to keep among her shawls",
+    "options": [
+      "a CSA (Confederate) pistol",
+      "morphine",
+      "a Bible",
+      "a knife"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus always greets Mrs. Dubose with",
+    "options": [
+      "'Good evening, Mrs. Dubose! You look like a picture this evening.'",
+      "silence",
+      "'Go inside, madam.'",
+      "a complaint"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout thinks Atticus is the bravest man because he",
+    "options": [
+      "fought in the war",
+      "shot the dog",
+      "defends Tom",
+      "is courteous to Mrs. Dubose despite her insults"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem buys himself a steam engine and buys Scout",
+    "options": [
+      "a doll",
+      "a book",
+      "a twirling baton",
+      "a dress"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 11: for his twelfth birthday."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem cuts the tops off Mrs. Dubose's camellias because she said Atticus",
+    "options": [
+      "lawed for niggers and trash",
+      "was poor",
+      "was a drunk",
+      "was a coward"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "As punishment, Jem must",
+    "options": [
+      "pay for the camellias",
+      "read to Mrs. Dubose every afternoon for a month",
+      "apologise in church",
+      "work for Miss Maudie"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "The book Jem reads to Mrs. Dubose is",
+    "options": [
+      "The Gray Ghost",
+      "Tom Swift",
+      "the Bible",
+      "Ivanhoe by Sir Walter Scott"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs. Dubose's servant is",
+    "options": [
+      "Zeebo",
+      "Jessie",
+      "Calpurnia",
+      "Lula"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Scout, 'The one thing that doesn't abide by majority rule is",
+    "options": [
+      "a jury'",
+      "the law'",
+      "the church'",
+      "a person's conscience'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says of Tom Robinson's case, 'I couldn't go to church and worship God if I",
+    "options": [
+      "lied to the jury'",
+      "didn't try to help that man'",
+      "lost the case'",
+      "took money for it'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Scout that 'it's never an insult to be called what somebody thinks is a bad name. It just shows you",
+    "options": [
+      "who your friends are'",
+      "the truth'",
+      "how strong you are'",
+      "how poor that person is'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "Each day the alarm clock at Mrs. Dubose's",
+    "options": [
+      "rings at five exactly",
+      "breaks",
+      "rings a little later",
+      "rings earlier"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 11: she was lengthening the time without morphine."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mrs. Dubose's 'fits' were caused by",
+    "options": [
+      "Jem's reading",
+      "her withdrawal from morphine addiction",
+      "epilepsy",
+      "madness"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mrs. Dubose wanted to leave this world",
+    "options": [
+      "beholden to nothing and nobody",
+      "rich",
+      "forgiven by Atticus",
+      "with a clean house"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "After her death Mrs. Dubose sends Jem",
+    "options": [
+      "a letter of apology",
+      "her pistol",
+      "a white Snow-on-the-Mountain camellia in a candy box",
+      "money"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus defines real courage as",
+    "options": [
+      "winning every fight",
+      "a man with a gun in his hand",
+      "never being afraid",
+      "knowing you're licked before you begin but beginning anyway and seeing it through"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11: Mrs. Dubose was 'the bravest person I ever knew'."
+  },
+  {
+    "topic": "Themes",
+    "question": "Mrs. Dubose's fight against morphine parallels",
+    "options": [
+      "Boo's confinement",
+      "Atticus's hopeless but brave defence of Tom Robinson",
+      "the Ewells' poverty",
+      "Dill's running away"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus calls Mrs. Dubose 'a great lady' because she",
+    "options": [
+      "agreed with him",
+      "was rich",
+      "liked his children",
+      "had the courage to break her addiction before dying"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "Part One of the novel ends with",
+    "options": [
+      "Boo saving the children",
+      "the mad dog",
+      "the trial",
+      "Mrs. Dubose's death and the lesson on courage"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "At the start of Part Two Jem is twelve and Calpurnia begins calling him",
+    "options": [
+      "'Jem boy'",
+      "'Mister Jem'",
+      "'Master Jeremy'",
+      "'Young Finch'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 12: a sign he is growing up."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dill does not come to Maycomb that summer because he",
+    "options": [
+      "is at school",
+      "has a new father and they plan to build a fishing boat",
+      "has moved to Mobile",
+      "is ill"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus is away for two weeks because",
+    "options": [
+      "the state legislature was called into emergency session",
+      "he is visiting Uncle Jack",
+      "he is ill",
+      "he is at a trial in Mobile"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "With Atticus away, Calpurnia takes Jem and Scout to",
+    "options": [
+      "the Methodist church",
+      "Finch's Landing",
+      "First Purchase African M.E. Church",
+      "the courthouse"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Setting",
+    "question": "First Purchase church got its name because it was",
+    "options": [
+      "the first purchase of Reverend Sykes",
+      "bought by the Finches",
+      "the first church in Alabama",
+      "paid for from the first earnings of freed slaves"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Setting",
+    "question": "On weekdays the First Purchase church building is used by white men for",
+    "options": [
+      "gambling",
+      "school",
+      "storing cotton",
+      "town meetings"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The woman who objects to Calpurnia bringing white children to church is",
+    "options": [
+      "Sophy",
+      "Lula",
+      "Jessie",
+      "Helen"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Calpurnia answers Lula's objection with,",
+    "options": [
+      "'It's the same God, ain't it?'",
+      "'Go home, Lula.'",
+      "'The Reverend invited them.'",
+      "'They are Mr. Finch's children.'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Calpurnia's eldest son, the garbage collector and music superintendent, is",
+    "options": [
+      "Carlow Richardson",
+      "Alec",
+      "Zeebo",
+      "Jim Hardy"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The pastor of First Purchase is",
+    "options": [
+      "Reverend Hardy",
+      "Reverend Stone",
+      "Reverend Sykes",
+      "Reverend Moorehead"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "The collection at First Purchase is for",
+    "options": [
+      "Helen, Tom Robinson's wife",
+      "Atticus's fees",
+      "a new roof",
+      "hymn-books"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "Reverend Sykes shuts the church doors until",
+    "options": [
+      "the hymn is finished",
+      "Lula leaves",
+      "ten dollars is collected",
+      "Calpurnia speaks"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Setting",
+    "question": "The congregation sings by 'lining', because",
+    "options": [
+      "they have lost the hymn-books",
+      "most of them cannot read",
+      "it is the custom of all churches",
+      "Zeebo is blind"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 12: only about four people can read."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Calpurnia learned to read from",
+    "options": [
+      "Atticus",
+      "Reverend Sykes",
+      "a mission school",
+      "Miss Maudie's aunt, old Miss Buford"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Calpurnia taught Zeebo to read using the Bible and",
+    "options": [
+      "the newspaper",
+      "a primer",
+      "Blackstone's Commentaries",
+      "Ivanhoe"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12: given to her by Granddaddy Finch."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Calpurnia explains her 'double life' of speech by saying that talking white-folks' talk at church would seem like",
+    "options": [
+      "'puttin' on airs to beat Moses'",
+      "being rude",
+      "showing respect",
+      "lying"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Themes",
+    "question": "Calpurnia says 'It's not necessary to tell all you know', because",
+    "options": [
+      "Atticus said so",
+      "the law forbids it",
+      "folks don't like someone around who knows more than they do",
+      "it is sinful"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The church visit reveals to Scout that Calpurnia",
+    "options": [
+      "has a separate life and community of her own",
+      "dislikes the Finches",
+      "cannot read",
+      "wants to leave"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "Calpurnia tells the children that Tom Robinson was accused by",
+    "options": [
+      "Heck Tate of murder",
+      "the Cunninghams of trespass",
+      "Bob Ewell of raping his daughter",
+      "Link Deas of theft"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Themes",
+    "question": "Helen Robinson cannot find work because",
+    "options": [
+      "people won't have anything to do with Tom's family",
+      "she is ill",
+      "she is too old",
+      "she has no skills"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12: Link Deas may hire her."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chapter 12 ends with the arrival of",
+    "options": [
+      "Aunt Alexandra",
+      "Dill",
+      "Uncle Jack",
+      "Atticus"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "Aunt Alexandra says she has come to live with them so that Scout will have",
+    "options": [
+      "a teacher",
+      "some feminine influence",
+      "a nurse",
+      "a companion"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout says 'for a while' in Maycomb means anything from",
+    "options": [
+      "a week to a month",
+      "a day to a year",
+      "three days to thirty years",
+      "an hour to a day"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 13: humour."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Aunt Alexandra is obsessed with",
+    "options": [
+      "religion",
+      "heredity and family 'streaks'",
+      "money",
+      "politics"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Themes",
+    "question": "Jem jokes that by Aunt Alexandra's theory of fine folks",
+    "options": [
+      "the Finches are poor",
+      "the Cunninghams are royalty",
+      "the Radleys are best",
+      "the Ewells would be fine folks too"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 13: the Ewells have lived three generations on the same land."
+  },
+  {
+    "topic": "Setting",
+    "question": "Maycomb's site was fixed by the innkeeper Sinkfield, who",
+    "options": [
+      "got the surveyors drunk and had them move the county centre",
+      "won it in a card game",
+      "was the governor",
+      "bought the land"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Setting",
+    "question": "The sayings 'No Crawford Minds His Own Business' and 'The Truth Is Not in the Delafields' show",
+    "options": [
+      "Aunt Alexandra's humour",
+      "Maycomb's caste system of predictable family traits",
+      "the town's honesty",
+      "Atticus's views"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Aunt Alexandra shows the children a book by",
+    "options": [
+      "Cousin Joshua S. St. Clair",
+      "Cousin Ike",
+      "Uncle Jack",
+      "Simon Finch"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 13: Jem embarrasses her by recalling Joshua was locked up."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout cries when Atticus tells them to live up to their 'gentle breeding' because",
+    "options": [
+      "she is tired",
+      "Jem laughs",
+      "it does not sound like her father",
+      "Aunt Alexandra slaps her"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus finally tells the children about the family speech:",
+    "options": [
+      "'Never speak of it.'",
+      "'I don't want you to remember it. Forget it.'",
+      "'Be proud of the Finches.'",
+      "'You must obey your aunt.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Aunt Alexandra fits into Maycomb 'like a hand into a glove' but never into",
+    "options": [
+      "Atticus's house",
+      "the world of Jem and Scout",
+      "the Missionary Society",
+      "the church"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus defines rape for Scout as",
+    "options": [
+      "trespass",
+      "a fight between men",
+      "a kind of theft",
+      "carnal knowledge of a female by force and without consent"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Scout asks to visit Calpurnia's house, the answer 'You may not' comes from",
+    "options": [
+      "Calpurnia",
+      "Jem",
+      "Atticus",
+      "Aunt Alexandra"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Aunt Alexandra urges Atticus to",
+    "options": [
+      "sell the house",
+      "send Scout to boarding school",
+      "dismiss Calpurnia",
+      "drop Tom's case"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 14: he refuses."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus defends Calpurnia, saying she is",
+    "options": [
+      "a faithful member of this family",
+      "only a servant",
+      "too old to work",
+      "Jem's nurse only"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout and Jem fight in Chapter 14 because",
+    "options": [
+      "Jem told on Dill",
+      "Jem took her book",
+      "Scout insulted Atticus",
+      "Jem tells Scout not to antagonise Aunty"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout finds hiding under her bed",
+    "options": [
+      "a snake",
+      "a dog",
+      "Dill, who has run away from home",
+      "Boo Radley"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill's real reason for running away is that his mother and new father",
+    "options": [
+      "were not interested in him",
+      "beat him",
+      "chained him in a basement",
+      "sent him to school"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14: the chained-in-a-basement story was invented."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem breaks 'the remaining code of our childhood' by",
+    "options": [
+      "telling Atticus that Dill is there",
+      "fighting Scout",
+      "lying to Aunty",
+      "going to the jail"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Atticus tells Dill to 'put some of the county back where it belongs', meaning",
+    "options": [
+      "take a bath",
+      "return the money",
+      "go home",
+      "clean the yard"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Scout asks why Boo Radley has never run off, and Dill answers",
+    "options": [
+      "'He likes it there.'",
+      "'He's scared.'",
+      "'He's dead.'",
+      "'Maybe he doesn't have anywhere to run off to.'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "In Chapter 15, Heck Tate and a group of men come to Atticus's yard to warn that",
+    "options": [
+      "the court has closed",
+      "Boo has escaped",
+      "Dill is missing",
+      "there may be trouble when Tom is moved to the county jail"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Link Deas tells Atticus he is worried about",
+    "options": [
+      "the Klan",
+      "the Radleys",
+      "the Old Sarum bunch",
+      "the Ewells"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Link Deas, 'that boy might go to the chair, but he's not going till",
+    "options": [
+      "Monday'",
+      "I'm dead'",
+      "the truth's told'",
+      "the jury decides'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jem breaks up the tense meeting in the yard by shouting",
+    "options": [
+      "'Supper's ready!'",
+      "'Atticus, the telephone's ringing!'",
+      "'Mad dog!'",
+      "'Fire!'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Setting",
+    "question": "Atticus says the Klan once paraded by Mr. Sam Levy's house but went away when he told them",
+    "options": [
+      "the sheriff was coming",
+      "he had a gun",
+      "God was watching",
+      "he had sold them the very sheets on their backs"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The owner and editor of The Maycomb Tribune is",
+    "options": [
+      "Mr. Tate",
+      "Mr. Avery",
+      "Mr. Underwood",
+      "Mr. Gilmer"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "On Sunday night Atticus takes with him to the jail",
+    "options": [
+      "a long extension cord with a light bulb",
+      "food for Tom",
+      "a gun",
+      "a Bible"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem goes downtown that night because he has",
+    "options": [
+      "'just this feeling' that something is wrong",
+      "a message for Atticus",
+      "a dare from Dill",
+      "money to spend"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15: Calpurnia calls it 'the look-arounds'."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Maycomb jail is described as",
+    "options": [
+      "a wooden shack",
+      "a modern prison",
+      "the courthouse basement",
+      "a miniature Gothic joke with battlements"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "The men who come to the jail in four cars intend to",
+    "options": [
+      "free Tom",
+      "lynch Tom Robinson",
+      "arrest Atticus",
+      "talk to Atticus about fees"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "The lynch mob got the sheriff out of the way by",
+    "options": [
+      "calling his men off on a snipe hunt",
+      "bribing him",
+      "locking him up",
+      "getting him drunk"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When the children appear at the jail, Atticus's face shows",
+    "options": [
+      "indifference",
+      "joy",
+      "a flash of plain fear",
+      "anger only"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem refuses to obey Atticus's order to go home because",
+    "options": [
+      "he is lost",
+      "Scout is hurt",
+      "he will not leave his father in danger",
+      "he wants to fight"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout kicks a man in the mob because he",
+    "options": [
+      "grabbed Jem roughly by the collar",
+      "hit Tom",
+      "insulted Atticus",
+      "pushed Dill"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The man Scout recognises in the mob is",
+    "options": [
+      "Bob Ewell",
+      "Link Deas",
+      "Mr. Avery",
+      "Mr. Walter Cunningham"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout talks to Mr. Cunningham about",
+    "options": [
+      "the Klan",
+      "Tom Robinson",
+      "his entailment and his son Walter",
+      "the weather"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mr. Cunningham ends the threat by squatting and saying,",
+    "options": [
+      "'Let's get the boy.'",
+      "'Go home, child.'",
+      "'I'll tell him you said hey, little lady.'",
+      "'Shame on you, Finch.'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout's innocent conversation disperses the mob because it",
+    "options": [
+      "frightens them",
+      "reminds them of the law",
+      "makes Mr. Cunningham see Atticus as a man and a neighbour",
+      "makes them laugh"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15: she forces him to 'stand in Atticus's shoes'."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mr. Underwood reveals that during the mob scene he had Atticus covered",
+    "options": [
+      "with a double-barrelled shotgun from his window",
+      "by Link Deas",
+      "by the sheriff",
+      "with a pistol on the street"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Quotations",
+    "question": "After the mob leaves, Tom Robinson calls down,",
+    "options": [
+      "'Help me!'",
+      "'They gone?'",
+      "'Who's there?'",
+      "'Thank you, Mr. Finch.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus's one gesture of affection for Jem after the jail scene is to",
+    "options": [
+      "carry him",
+      "hug him",
+      "massage his hair",
+      "shake his hand"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Themes",
+    "question": "The jail scene shows that a mob is made up of",
+    "options": [
+      "children",
+      "ordinary individuals who can be reached as people",
+      "monsters only",
+      "strangers from another state"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Aunt Alexandra, 'Anything fit to say at the table's fit to say in front of",
+    "options": [
+      "the neighbours'",
+      "Calpurnia'",
+      "the children'",
+      "the Lord'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus says Mr. Cunningham is 'basically a good man' who",
+    "options": [
+      "is a coward",
+      "just has his blind spots along with the rest of us",
+      "hates Atticus",
+      "is a criminal"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says 'A mob's always made up of",
+    "options": [
+      "animals'",
+      "drunkards'",
+      "strangers'",
+      "people, no matter what'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus says the children made Walter Cunningham",
+    "options": [
+      "stand in his shoes for a minute",
+      "laugh",
+      "run away",
+      "apologise"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mr. Underwood, who covered Atticus with a shotgun, is said to",
+    "options": [
+      "be Atticus's cousin",
+      "hate the Cunninghams",
+      "love Tom Robinson",
+      "despise Negroes"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 16: yet he protects Tom out of decency."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mr. Dolphus Raymond appears to drink whiskey from",
+    "options": [
+      "a fruit jar",
+      "a flask",
+      "a paper sack with straws",
+      "a teacup"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem says Dolphus Raymond lives with",
+    "options": [
+      "nobody",
+      "his mother",
+      "a black woman and their mixed children",
+      "the Ewells"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Themes",
+    "question": "Jem explains that mixed children are sad because they",
+    "options": [
+      "don't belong anywhere",
+      "are sick",
+      "are poor",
+      "cannot go to school"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie refuses to attend the trial, calling it",
+    "options": [
+      "'like a Roman carnival'",
+      "'a fine show'",
+      "'God's judgement'",
+      "'a waste of time'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The foot-washers' cry 'He that cometh in vanity departeth in darkness!' is answered by Miss Maudie with",
+    "options": [
+      "'Judge not lest ye be judged!'",
+      "'A merry heart maketh a cheerful countenance!'",
+      "'Go in peace!'",
+      "'Love thy neighbour!'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Setting",
+    "question": "The children watch the trial from",
+    "options": [
+      "outside the window",
+      "the Colored balcony with Reverend Sykes",
+      "the judge's chambers",
+      "the front row downstairs"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Plot",
+    "question": "The 'Idlers' Club' reveals to Scout that Atticus",
+    "options": [
+      "was a friend of Bob Ewell",
+      "was appointed by the court but 'aims to defend' Tom",
+      "refused the case",
+      "was paid a lot"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Setting",
+    "question": "The members of the jury appear to be mostly",
+    "options": [
+      "lawyers",
+      "farmers",
+      "black men",
+      "townsfolk"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Judge Taylor is described as looking like",
+    "options": [
+      "a sleepy old shark",
+      "a tired lion",
+      "a wise owl",
+      "a stern eagle"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The prosecuting circuit solicitor is",
+    "options": [
+      "Mr. Underwood",
+      "Mr. Gilmer from Abbottsville",
+      "Mr. Whitley",
+      "Mr. Tate"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "The alleged crime took place on the night of",
+    "options": [
+      "November twenty-first",
+      "Christmas Eve",
+      "July fourth",
+      "the first of May"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus's first question to Heck Tate is whether",
+    "options": [
+      "anybody called a doctor",
+      "Tom confessed",
+      "Bob Ewell was drunk",
+      "Mayella was screaming"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17: no one did."
+  },
+  {
+    "topic": "Plot",
+    "question": "Heck Tate testifies that Mayella's injuries were mainly on",
+    "options": [
+      "the right side of her face",
+      "her back",
+      "the left side of her face",
+      "her legs"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tate also testifies that Mayella had finger marks",
+    "options": [
+      "on her back",
+      "on her ankle",
+      "all around her throat",
+      "on her wrist only"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Bob Ewell's full name is",
+    "options": [
+      "Robert Jackson Ewell",
+      "Robert E. Lee Ewell",
+      "Robert Bob Ewell",
+      "Burris Lee Ewell"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17: ironic, as he resembles nothing of his namesake."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Bob Ewell is described on the stand as",
+    "options": [
+      "a frightened mouse",
+      "a little bantam cock of a man",
+      "a gentle old man",
+      "a tall stern figure"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Ewells live",
+    "options": [
+      "at Finch's Landing",
+      "behind the town garbage dump in an old cabin",
+      "in Old Sarum",
+      "near the Radleys"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The one sign of beauty in the Ewell yard is",
+    "options": [
+      "a painted fence",
+      "six slop jars of red geraniums tended by Mayella",
+      "a rose bush",
+      "a pecan tree"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17: hinting at Mayella's longing for something better."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout observes that all Bob Ewell had that made him better than his black neighbours was that",
+    "options": [
+      "if scrubbed with lye soap his skin was white",
+      "he went to church",
+      "he owned land",
+      "he could read"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17: ironic comment on racial privilege."
+  },
+  {
+    "topic": "Plot",
+    "question": "Bob Ewell's crude outburst accusing Tom causes Judge Taylor to",
+    "options": [
+      "hammer his gavel for five minutes",
+      "arrest Ewell",
+      "end the trial",
+      "clear the court"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Judge Taylor says 'People generally see what they look for, and",
+    "options": [
+      "judge what they see'",
+      "hear what they listen for'",
+      "believe what they hear'",
+      "fear what they don't know'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Bob Ewell says he never called a doctor because it would have cost him",
+    "options": [
+      "ten dollars",
+      "a day's work",
+      "five dollars",
+      "fifty cents"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus asks Bob Ewell to write his name in order to show that he is",
+    "options": [
+      "drunk",
+      "left-handed",
+      "lying about his age",
+      "illiterate"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Ewell's being left-handed matters because",
+    "options": [
+      "Mayella's injuries on the right side suggest a left-handed attacker",
+      "it shows he was at the window",
+      "it proves he cannot read",
+      "Tom is also left-handed"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Bob Ewell claims he can use one hand 'good as the other' when asked if he is",
+    "options": [
+      "honest",
+      "ambidextrous",
+      "right-handed",
+      "literate"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Atticus breaks the lawyer's rule of never asking a question",
+    "options": [
+      "of your own witness",
+      "twice",
+      "about money",
+      "you don't already know the answer to"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 17: Scout fears he went 'frog-sticking without a light'."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem whispers 'We've got him' because he believes",
+    "options": [
+      "the evidence shows Bob Ewell beat Mayella",
+      "the jury has decided",
+      "the judge is on their side",
+      "Tom will escape"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mayella Ewell's full name is",
+    "options": [
+      "Mayella Lee Ewell",
+      "Mayella Rose Ewell",
+      "Mayella Violet Ewell",
+      "Mary Ella Ewell"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mayella is how old at the trial?",
+    "options": [
+      "Fifteen",
+      "Nineteen and a half",
+      "Twenty-five",
+      "Seventeen"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mayella says she is afraid of Atticus because",
+    "options": [
+      "he is a stranger",
+      "he shouted at her",
+      "she doesn't want him 'doin' her like he done Papa'",
+      "he threatened her"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mayella claims she asked Tom inside the fence to",
+    "options": [
+      "carry water",
+      "fix a door",
+      "fetch a box",
+      "bust up a chiffarobe for a nickel"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mayella takes offence when Atticus",
+    "options": [
+      "shouts at her",
+      "calls her 'ma'am' and 'Miss Mayella'",
+      "asks her age",
+      "points at her father"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18: she has never been treated with courtesy."
+  },
+  {
+    "topic": "Plot",
+    "question": "Through his questions, Atticus builds for the jury a picture of",
+    "options": [
+      "the Ewells' wretched home life",
+      "Mayella's education",
+      "Tom's criminal past",
+      "the town's history"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When Atticus asks Mayella who her friends are, she",
+    "options": [
+      "names several",
+      "says Tom",
+      "says her father",
+      "seems puzzled and thinks he is mocking her"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 18: her loneliness."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mayella admits her father 'does tollable' except",
+    "options": [
+      "on Sundays",
+      "when he's drinking",
+      "in winter",
+      "when the children fight"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tom Robinson cannot have beaten Mayella as described because",
+    "options": [
+      "his left arm is crippled and useless",
+      "he was in jail",
+      "he was at work",
+      "he is left-handed"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Tom's left arm was injured",
+    "options": [
+      "in the war",
+      "in Mr. Dolphus Raymond's cotton gin when he was a boy",
+      "by Bob Ewell",
+      "in a fight"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus's final questions suggest that Mayella was beaten by",
+    "options": [
+      "Tom",
+      "her father",
+      "her brother",
+      "a stranger"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18: 'didn't Bob Ewell beat you up?'"
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mayella ends her testimony by calling the court",
+    "options": [
+      "'yellow stinkin' cowards'",
+      "'fine gentlemen'",
+      "'my friends'",
+      "'liars'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus takes no pleasure in breaking Mayella because he",
+    "options": [
+      "pities her as a victim too",
+      "dislikes the judge",
+      "lost the case",
+      "fears her father"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Tom Robinson is twenty-five, married with",
+    "options": [
+      "one child",
+      "three children",
+      "seven children",
+      "no children"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Tom once served thirty days for disorderly conduct because",
+    "options": [
+      "he insulted a white man",
+      "he could not pay the fine after a fight",
+      "he was drunk",
+      "he stole"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Tom works for",
+    "options": [
+      "Mr. Dolphus Raymond",
+      "Atticus",
+      "Mr. Cunningham",
+      "Mr. Link Deas"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Tom says he helped Mayella many times without pay because",
+    "options": [
+      "she paid him later",
+      "her father ordered him",
+      "he felt sorry for her, as no one helped her",
+      "he wanted her land"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout realises that Mayella must have been",
+    "options": [
+      "the loneliest person in the world",
+      "rich",
+      "Boo's friend",
+      "the cruellest girl in Maycomb"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Themes",
+    "question": "Mayella, Scout reflects, is like a mixed child because",
+    "options": [
+      "she has a black mother",
+      "she is an orphan",
+      "she lives with the Raymonds",
+      "whites shun her as poor trash and blacks because she is white"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "On November twenty-first, Tom says, Mayella had sent the children to town",
+    "options": [
+      "to the picture show",
+      "to fetch their father",
+      "to buy ice creams with seven nickels she had saved",
+      "to school"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tom says Mayella asked him to step on a chair and",
+    "options": [
+      "fetch a lamp",
+      "get a box down from the top of the chiffarobe",
+      "close the window",
+      "fix the ceiling"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "According to Tom, Mayella",
+    "options": [
+      "attacked him with a knife",
+      "ran away",
+      "hugged him and kissed him",
+      "screamed at once"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tom says that through the window Bob Ewell shouted a threat to",
+    "options": [
+      "call the sheriff",
+      "kill Tom",
+      "burn the house",
+      "kill Mayella"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Tom says he ran because",
+    "options": [
+      "he heard a gun",
+      "he was guilty",
+      "Mayella chased him",
+      "'if you was a nigger like me, you'd be scared, too'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Themes",
+    "question": "Tom's predicament, Scout later understood, was that he",
+    "options": [
+      "had no lawyer",
+      "was a liar",
+      "was paid to run",
+      "could not strike a white woman and live, so running looked like guilt"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "Link Deas interrupts the trial to say",
+    "options": [
+      "he saw the crime",
+      "Tom must be freed",
+      "Tom had worked for him eight years without a speck of trouble",
+      "the Ewells are liars"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 19: Judge Taylor throws him out."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tom's fatal mistake under cross-examination is to say that he",
+    "options": [
+      "felt sorry for Mayella",
+      "hated Bob Ewell",
+      "had been in jail",
+      "was strong"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 19: a black man pitying a white woman offends the white audience."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mr. Gilmer repeatedly addresses Tom contemptuously as",
+    "options": [
+      "'boy'",
+      "'Mr. Robinson'",
+      "'Tom'",
+      "'sir'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Tom says he does not say Mayella is lying but that she is",
+    "options": [
+      "a cheat",
+      "forced by her father",
+      "mistaken in her mind",
+      "mad"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Tom says he was scared he would have to 'face up to what I",
+    "options": [
+      "saw'",
+      "didn't do'",
+      "said'",
+      "did'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill starts crying during the trial because",
+    "options": [
+      "he is ill from the heat",
+      "Mr. Gilmer speaks so hatefully to Tom",
+      "Jem hit him",
+      "he misses home"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Themes",
+    "question": "Dill's tears show the natural sense of justice of",
+    "options": [
+      "the Ewells",
+      "children not yet taught prejudice",
+      "Northern visitors",
+      "lawyers"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dolphus Raymond reveals that his paper sack actually contains",
+    "options": [
+      "whiskey",
+      "Coca-Cola",
+      "water",
+      "milk"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dolphus Raymond pretends to be a drunkard because",
+    "options": [
+      "the sheriff asked him",
+      "he is ashamed",
+      "it gives people a reason to explain the way he lives",
+      "he enjoys it"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dolphus Raymond tells his secret to the children because",
+    "options": [
+      "they caught him",
+      "they are children and can understand it",
+      "he wants Atticus to know",
+      "he is drunk"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Dolphus Raymond says Dill cries about 'the simple hell people give",
+    "options": [
+      "children'",
+      "the law'",
+      "other people- without even thinking'",
+      "animals'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Plot",
+    "question": "In his closing speech Atticus does something the children had never seen:",
+    "options": [
+      "he shouts",
+      "he cries",
+      "he unbuttons his vest and collar, loosens his tie and takes off his coat",
+      "he sits on the jury box"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus tells the jury that the state has not produced",
+    "options": [
+      "one iota of medical evidence",
+      "a weapon",
+      "any witnesses",
+      "a confession"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus says Mayella broke 'a rigid and time-honored code' by",
+    "options": [
+      "disobeying her father",
+      "lying in court",
+      "tempting a Negro",
+      "leaving school"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus says Mayella tried to destroy the evidence of her offence, which was",
+    "options": [
+      "her torn dress",
+      "the chiffarobe",
+      "Tom Robinson himself",
+      "a letter"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus calls 'the evil assumption' the belief that",
+    "options": [
+      "all lawyers lie",
+      "all women are weak",
+      "all Negroes lie and are not to be trusted",
+      "all poor people steal"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says that in one way all men are created equal, namely in",
+    "options": [
+      "a court",
+      "a hospital",
+      "a church",
+      "a school"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 20: 'our courts are the great levelers'."
+  },
+  {
+    "topic": "Setting",
+    "question": "Atticus says the year of the trial is",
+    "options": [
+      "1960",
+      "1935",
+      "1929",
+      "1945"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says 'a court is only as sound as",
+    "options": [
+      "its lawyers'",
+      "its laws'",
+      "its judge'",
+      "its jury'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus ends his speech with 'In the name of God, do your duty', and Jem thinks he whispered",
+    "options": [
+      "'We have lost'",
+      "'God help us'",
+      "'In the name of God, believe him'",
+      "'Free him'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Plot",
+    "question": "Calpurnia comes to the courtroom with a note from Aunt Alexandra saying",
+    "options": [
+      "the house is on fire",
+      "the children are missing",
+      "Bob Ewell is coming",
+      "Dill has run away again"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mr. Underwood tells Atticus the children have been in the balcony since",
+    "options": [
+      "nine o'clock",
+      "noon",
+      "dinner",
+      "precisely one-eighteen P.M."
+    ],
+    "correct": 3,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout feels in the courtroom while waiting for the verdict the same atmosphere as",
+    "options": [
+      "Christmas at the Landing",
+      "the morning of the mad dog",
+      "the night of the fire",
+      "the first day of school"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout knows the verdict is guilty because",
+    "options": [
+      "the judge smiled",
+      "Atticus told her",
+      "a jury never looks at a defendant it has convicted",
+      "Tom cried"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Atticus leaves the courtroom, the black people in the balcony",
+    "options": [
+      "cry out",
+      "leave first",
+      "stand up in respect",
+      "boo"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 21: 'Miss Jean Louise, stand up. Your father's passin'.'"
+  },
+  {
+    "topic": "Quotations",
+    "question": "Reverend Sykes tells Scout, 'Miss Jean Louise, stand up.",
+    "options": [
+      "Tom is guilty'",
+      "The court is closed'",
+      "Your father's passin''",
+      "It's time to pray'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Themes",
+    "question": "After the verdict Jem's tears show his",
+    "options": [
+      "tiredness",
+      "loss of innocence about Maycomb's justice",
+      "anger at Atticus",
+      "fear of Bob Ewell"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says of such verdicts: 'they'll do it again and when they do it- seems that only",
+    "options": [
+      "the guilty are free'",
+      "God knows'",
+      "the poor suffer'",
+      "children weep'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Plot",
+    "question": "The morning after the trial the black community leaves at the Finches' back door",
+    "options": [
+      "money",
+      "gifts of food",
+      "a letter of thanks",
+      "flowers"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 22: Atticus's eyes fill with tears."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie tells Jem that Atticus is one of those men 'born to do",
+    "options": [
+      "the Lord's work'",
+      "the law's bidding'",
+      "great things'",
+      "our unpleasant jobs for us'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Plot",
+    "question": "Miss Maudie points out that Judge Taylor appointed Atticus instead of",
+    "options": [
+      "Heck Tate",
+      "Maxwell Green, the newest lawyer",
+      "Mr. Gilmer",
+      "Link Deas"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 22: it was no accident."
+  },
+  {
+    "topic": "Themes",
+    "question": "Miss Maudie sees a 'baby-step' of progress in the fact that",
+    "options": [
+      "Tom was not hanged",
+      "Bob Ewell was angry",
+      "the court was full",
+      "the jury stayed out so long"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Dill says he will become a clown so that he can",
+    "options": [
+      "laugh at the folks",
+      "earn money",
+      "make children happy",
+      "hide from Aunt Rachel"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Plot",
+    "question": "The morning after the trial Bob Ewell",
+    "options": [
+      "left town",
+      "apologised",
+      "spat in Atticus's face and threatened him",
+      "beat Mayella"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus's only comment on Bob Ewell spitting at him is",
+    "options": [
+      "'He'll pay.'",
+      "'I wish Bob Ewell wouldn't chew tobacco.'",
+      "'Poor man.'",
+      "'I'll sue him.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Ewell asks 'Too proud to fight?', Atticus answers",
+    "options": [
+      "'Never.'",
+      "'No, too old.'",
+      "'Yes.'",
+      "'Not today.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus accepts Ewell's insult because it might have saved",
+    "options": [
+      "his reputation",
+      "the town's peace",
+      "Mayella one extra beating",
+      "Tom's life"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Aunt Alexandra warns that Bob Ewell may do something",
+    "options": [
+      "kind",
+      "legal",
+      "furtive",
+      "foolish"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Setting",
+    "question": "Tom Robinson is held at",
+    "options": [
+      "Montgomery",
+      "Enfield Prison Farm, seventy miles away",
+      "Abbottsville",
+      "the Maycomb jail"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says a defendant is entitled to 'the shadow of",
+    "options": [
+      "a doubt'",
+      "the law'",
+      "justice'",
+      "mercy'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus says that in courts, when it's a white man's word against a black man's,",
+    "options": [
+      "the judge decides",
+      "the truth comes out",
+      "the jury divides",
+      "the white man always wins"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says a white man who cheats a black man is",
+    "options": [
+      "trash",
+      "smart",
+      "unlucky",
+      "a criminal only"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Setting",
+    "question": "Women could not serve on Alabama juries at the time because",
+    "options": [
+      "they could not read",
+      "of the law then in force",
+      "Judge Taylor forbade it",
+      "they were not interested"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Plot",
+    "question": "The juror who at first wanted an outright acquittal was",
+    "options": [
+      "Link Deas",
+      "a Methodist preacher",
+      "a Ewell",
+      "a connection of the Cunninghams from Old Sarum"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Cunningham juror was Mr. Walter Cunningham's",
+    "options": [
+      "uncle",
+      "son",
+      "double first cousin",
+      "brother"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Aunt Alexandra forbids Scout to invite Walter Cunningham home because, she says, he is",
+    "options": [
+      "too old",
+      "dirty",
+      "a thief",
+      "trash"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Themes",
+    "question": "Jem divides Maycomb people into",
+    "options": [
+      "four kinds of folks",
+      "rich and poor only",
+      "Finches and others",
+      "two classes"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout's conclusion, 'there's just one kind of folks. Folks.', expresses",
+    "options": [
+      "Aunt Alexandra's view",
+      "Bob Ewell's belief",
+      "the novel's message of common humanity",
+      "Jem's final view"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Jem concludes that Boo Radley stays shut up in the house because",
+    "options": [
+      "he wants to stay inside",
+      "his family forces him",
+      "he is in prison",
+      "he is ill"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 23: the outside world is cruel."
+  },
+  {
+    "topic": "Setting",
+    "question": "Aunt Alexandra's Missionary Circle studies the life of",
+    "options": [
+      "the Mrunas, an African people",
+      "the Cunninghams",
+      "the Mennonites",
+      "the Ewells"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The missionary the ladies admire is",
+    "options": [
+      "Mr. Underwood",
+      "Reverend Sykes",
+      "J. Grimes Everett",
+      "Brother Hutson"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Miss Stephanie asks if Scout wants to be a lawyer, Scout answers",
+    "options": [
+      "'An aviator.'",
+      "'Nome, just a lady.'",
+      "'A nurse.'",
+      "'Yes, like Atticus.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 24: Miss Maudie squeezes her hand."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs. Grace Merriweather pities the Mrunas but complains about",
+    "options": [
+      "her black cook Sophy being sulky after the trial",
+      "the missionaries",
+      "Atticus's fees",
+      "the heat"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24: her hypocrisy."
+  },
+  {
+    "topic": "Themes",
+    "question": "The Missionary Circle scene satirises",
+    "options": [
+      "African customs",
+      "Atticus's work",
+      "the ladies' hypocrisy: charity abroad, prejudice at home",
+      "the church's poverty"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mrs. Merriweather's remark about 'good but misguided people' who 'stir 'em up' is aimed at",
+    "options": [
+      "Atticus",
+      "Miss Maudie",
+      "Mr. Underwood",
+      "Link Deas"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie silences Mrs. Merriweather by asking,",
+    "options": [
+      "'His food doesn't stick going down, does it?'",
+      "'Shame on you, Grace.'",
+      "'Who are you to judge?'",
+      "'Have more cake?'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Themes",
+    "question": "Mrs. Merriweather calls Northerners 'hypocrites' because they",
+    "options": [
+      "are rich",
+      "don't go to church",
+      "support Hitler",
+      "set slaves free but don't sit at table with them"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus interrupts the Missionary meeting to announce that",
+    "options": [
+      "Bob Ewell is dead",
+      "the appeal is lost",
+      "Tom has been freed",
+      "Tom Robinson has been shot dead"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tom Robinson was shot while",
+    "options": [
+      "fighting a guard",
+      "being moved to Montgomery",
+      "trying to escape over the prison fence",
+      "in his cell"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "Tom was hit by",
+    "options": [
+      "three bullets",
+      "ten bullets",
+      "seventeen bullets",
+      "one bullet"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus says Tom was 'tired of white men's chances and preferred to",
+    "options": [
+      "take his own'",
+      "trust God'",
+      "die'",
+      "give up'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie tells Aunt Alexandra that Maycomb pays Atticus the highest tribute: they",
+    "options": [
+      "pay him well",
+      "trust him to do right",
+      "fear him",
+      "re-elect him"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Miss Maudie says the handful of people who believe fair play is 'not marked",
+    "options": [
+      "by the law'",
+      "for the rich'",
+      "for men only'",
+      "White Only'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "After Tom's death Aunt Alexandra and Scout return to serve the ladies, and Scout reflects",
+    "options": [
+      "ladies were brave",
+      "if Aunty could be a lady at a time like this, so could she",
+      "she wanted to cry",
+      "she hated them all"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 24: Scout's growth in understanding."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Jem stops Scout from squashing a roly-poly because",
+    "options": [
+      "it is bad luck",
+      "Atticus said so",
+      "it is a mockingbird",
+      "they don't bother you"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 25: linked to the mockingbird theme of not harming the harmless."
+  },
+  {
+    "topic": "Plot",
+    "question": "When told of Tom's death, Helen Robinson",
+    "options": [
+      "fainted in the house",
+      "screamed at Atticus",
+      "ran away",
+      "fell down in the dirt as if stepped on"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 25: Dill's account."
+  },
+  {
+    "topic": "Themes",
+    "question": "Maycomb dismisses Tom's death as",
+    "options": [
+      "the guards' fault",
+      "an accident",
+      "typical of a Negro to cut and run",
+      "a tragedy"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Mr. Underwood's editorial compares Tom's death to",
+    "options": [
+      "a war",
+      "a sacrifice",
+      "the senseless slaughter of songbirds by hunters and children",
+      "an accident"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 25: the mockingbird symbol made explicit."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout realises that in 'the secret courts of men's hearts'",
+    "options": [
+      "Atticus had no case",
+      "justice won",
+      "Tom was innocent",
+      "Bob Ewell lost"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Bob Ewell is reported as saying Tom's death made",
+    "options": [
+      "one down and about two more to go",
+      "him sorry",
+      "the case closed",
+      "him rich"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "In Chapter 26 Scout feels remorse for",
+    "options": [
+      "attending the trial",
+      "having tormented Arthur Radley",
+      "disobeying Aunty",
+      "fighting Francis"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus reveals he knew about the night Jem lost his pants when he mentions",
+    "options": [
+      "the soap dolls",
+      "shadows that leave size-four bare footprints",
+      "the blanket",
+      "the knot-hole"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Plot",
+    "question": "Despite the trial, Atticus is",
+    "options": [
+      "made judge",
+      "forced to leave Maycomb",
+      "voted out of office",
+      "re-elected to the state legislature without opposition"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout's third-grade teacher is",
+    "options": [
+      "Miss Maudie",
+      "Miss Blount",
+      "Miss Caroline",
+      "Miss Gates"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Plot",
+    "question": "In class, Cecil Jacobs's current event is about",
+    "options": [
+      "the Depression",
+      "Hitler persecuting the Jews",
+      "the trial",
+      "football"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Scout defines democracy, quoting Atticus, as",
+    "options": [
+      "'Majority rule'",
+      "'Freedom of speech'",
+      "'Equal rights for all, special privileges for none'",
+      "'Government by the people'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout is troubled by Miss Gates because",
+    "options": [
+      "she condemns Hitler's persecution yet spoke against black people after the trial",
+      "she supports Hitler",
+      "she failed Jem",
+      "she is unkind to Scout"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 26: hypocrisy."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus tells Scout it is not okay to hate",
+    "options": [
+      "anyone but criminals",
+      "the Ewells only",
+      "only Hitler",
+      "anybody, not even Hitler"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jem reacts furiously when Scout mentions the courthouse because",
+    "options": [
+      "Atticus forbade it",
+      "he hates Scout",
+      "he is trying to forget what happened",
+      "he wants to be a lawyer"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 26: Atticus says he is storing it away."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Bob Ewell was the only man Scout ever heard of who was",
+    "options": [
+      "fired from the WPA for laziness",
+      "jailed for spitting",
+      "elected to the legislature",
+      "hanged in Maycomb"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Plot",
+    "question": "Someone tries to break into the house of",
+    "options": [
+      "Miss Maudie",
+      "Link Deas",
+      "Judge Taylor on a Sunday night",
+      "Atticus"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 27: Judge Taylor sits with a shotgun."
+  },
+  {
+    "topic": "Plot",
+    "question": "Link Deas protects Helen Robinson from Bob Ewell's harassment by threatening him with",
+    "options": [
+      "a beating",
+      "jail under the 'Ladies' Law'",
+      "the Klan",
+      "losing his welfare"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus explains Bob Ewell's grudge: Ewell thought he'd be a hero but",
+    "options": [
+      "Tom escaped",
+      "the judge fined him",
+      "few people believed his and Mayella's story",
+      "he lost the case"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Setting",
+    "question": "The NRA stickers disappear because, Atticus says, the National Recovery Act was killed by",
+    "options": [
+      "nine old men",
+      "Congress",
+      "the Governor",
+      "the farmers"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 27: the Supreme Court."
+  },
+  {
+    "topic": "Plot",
+    "question": "The prank on Misses Tutti and Frutti Barber involved",
+    "options": [
+      "hiding all their furniture in their cellar",
+      "stealing their car",
+      "letting out their dog",
+      "painting their house"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Halloween pageant is written by Mrs. Merriweather and titled",
+    "options": [
+      "Harvest Home",
+      "Maycomb County: Ad Astra Per Aspera",
+      "Old Alabama",
+      "The Spirit of Maycomb"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout's costume in the pageant represents",
+    "options": [
+      "a peanut",
+      "a butterbean",
+      "a cow",
+      "a ham (Pork)"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 27: made of chicken wire by Mrs. Crenshaw."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Before the pageant Aunt Alexandra feels a sudden apprehension and says",
+    "options": [
+      "'somebody just walked over my grave'",
+      "'stay home tonight'",
+      "'beware of Ewell'",
+      "'I feel ill'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 27: foreshadowing."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Chapter 27 ends ominously with: 'Thus began our",
+    "options": [
+      "walk home'",
+      "longest journey together'",
+      "Halloween adventure'",
+      "last night of fear'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "As Jem and Scout pass the Radley Place on Halloween night, they hear",
+    "options": [
+      "a gunshot",
+      "a mockingbird singing in the darkness",
+      "Boo coughing",
+      "a dog barking"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "On the way to the pageant the children are first startled by",
+    "options": [
+      "Bob Ewell",
+      "Boo Radley",
+      "Cecil Jacobs",
+      "Heck Tate"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The pageant's Latin title Ad Astra Per Aspera is translated by Mrs. Merriweather as",
+    "options": [
+      "'God bless Alabama'",
+      "'long live Maycomb'",
+      "'from the mud to the stars'",
+      "'to the stars through hardship'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout ruins the pageant because she",
+    "options": [
+      "forgets her costume",
+      "falls asleep and enters late",
+      "trips on stage",
+      "laughs loudly"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout keeps her ham costume on after the pageant to",
+    "options": [
+      "hide her embarrassment",
+      "show Atticus",
+      "keep warm",
+      "frighten Cecil"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout leaves behind at the school",
+    "options": [
+      "her costume",
+      "Jem's hat",
+      "her money",
+      "her shoes and dress"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "The attacker in the dark schoolyard is revealed to be",
+    "options": [
+      "Bob Ewell",
+      "Nathan Radley",
+      "Cecil Jacobs",
+      "Walter Cunningham"
+    ],
+    "correct": 0,
+    "explanation": "Chapters 28-29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Scout's ham costume protects her by",
+    "options": [
+      "deflecting the knife blade on its chicken wire",
+      "hiding her in the dark",
+      "frightening the attacker",
+      "making her invisible"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29: 'This thing probably saved her life.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "In the attack Jem suffers",
+    "options": [
+      "a broken leg",
+      "a stab wound",
+      "no injury",
+      "a badly broken arm at the elbow"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 28: this explains the opening line of the novel."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Jem's broken arm in Chapter 28 links back to",
+    "options": [
+      "the first sentence of the novel",
+      "the fire",
+      "Mrs. Dubose",
+      "the mad dog"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1 and 28: a circular structure."
+  },
+  {
+    "topic": "Plot",
+    "question": "The man who carries Jem home is",
+    "options": [
+      "Heck Tate",
+      "Atticus",
+      "Dr. Reynolds",
+      "Boo (Arthur) Radley"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 28-29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Heck Tate reports that Bob Ewell is lying under the tree",
+    "options": [
+      "with a gunshot wound",
+      "unconscious",
+      "drunk",
+      "with a kitchen knife stuck under his ribs"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "In her distress Aunt Alexandra brings Scout",
+    "options": [
+      "a blanket",
+      "a dress",
+      "her pyjamas",
+      "her overalls, the garments she most despised"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Aunt Alexandra blames herself because",
+    "options": [
+      "she had a feeling about that night",
+      "she let them go out",
+      "she quarrelled with Atticus",
+      "she forgot the flashlight"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Heck Tate calls Bob Ewell a man",
+    "options": [
+      "who was out of his mind",
+      "who was brave",
+      "'you have to shoot before you can say hidy to'",
+      "who loved his children"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout recognises Boo by his",
+    "options": [
+      "pale white hands and colourless eyes in the corner of Jem's room",
+      "voice",
+      "cough",
+      "hat"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Scout's greeting to Boo is",
+    "options": [
+      "'Thank you.'",
+      "'Who are you?'",
+      "'Hey, Boo.'",
+      "'Good evening, sir.'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 29: the final words of the chapter."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus gently corrects Scout: 'Mr. Arthur, honey. Jean Louise, this is",
+    "options": [
+      "our neighbour'",
+      "the hero'",
+      "Mr. Arthur Radley'",
+      "Mr. Nathan's brother'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Atticus at first believes that",
+    "options": [
+      "Jem killed Bob Ewell in self-defence",
+      "Boo killed Ewell",
+      "Heck shot Ewell",
+      "Ewell is alive"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Atticus insists the matter must come before the county court because",
+    "options": [
+      "he will not have the truth hushed up for his son",
+      "he hates Heck",
+      "the law requires a trial for all",
+      "he wants publicity"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Heck Tate insists that Bob Ewell",
+    "options": [
+      "was shot",
+      "was killed by Jem",
+      "died of drink",
+      "fell on his knife"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Heck shows a switchblade he says he took from",
+    "options": [
+      "Bob Ewell",
+      "a drunk man downtown",
+      "the schoolyard",
+      "Boo Radley"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Heck's real reason for his version is to protect",
+    "options": [
+      "Atticus's reputation",
+      "Jem from trial",
+      "the Ewell children",
+      "Boo Radley from the limelight"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Heck Tate says, 'Let the dead",
+    "options": [
+      "rest in peace'",
+      "speak'",
+      "bury the dead'",
+      "be forgotten'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Themes",
+    "question": "Heck says dragging Boo into the limelight would be",
+    "options": [
+      "a kindness",
+      "good for the town",
+      "the law",
+      "a sin"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Scout shows she understands Heck's decision by saying it would be",
+    "options": [
+      "'unfair to Jem'",
+      "'a lie'",
+      "'sort of like shootin' a mockingbird'",
+      "'against the law'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 30: the title's meaning applied to Boo."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Atticus thanks Boo with the words,",
+    "options": [
+      "'Go home now.'",
+      "'Thank you for my children, Arthur.'",
+      "'You are a hero.'",
+      "'God bless you.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Before leaving, Boo gently",
+    "options": [
+      "shakes Atticus's hand",
+      "kisses Scout",
+      "touches the sleeping Jem's hair",
+      "speaks to Heck"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Boo asks Scout in a whisper,",
+    "options": [
+      "'Will you take me home?'",
+      "'Am I in trouble?'",
+      "'Who are you?'",
+      "'Is Jem alive?'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Scout walks Boo home on his arm so that",
+    "options": [
+      "no one would see them",
+      "any watcher would see him escorting her like a gentleman",
+      "Atticus could follow",
+      "he would not fall"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Plot",
+    "question": "After Boo goes inside, Scout says she",
+    "options": [
+      "visited him every day",
+      "never saw him again",
+      "saw him at Christmas",
+      "wrote to him"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Scout reflects that Boo gave them 'two soap dolls, a broken watch and chain, a pair of good-luck pennies, and",
+    "options": [
+      "his friendship'",
+      "our lives'",
+      "his love'",
+      "a blanket'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Themes",
+    "question": "Standing on the Radley porch, Scout finally understands Atticus's lesson about",
+    "options": [
+      "the law",
+      "courage",
+      "standing in another person's shoes",
+      "the mockingbird"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the end Atticus reads to Scout from",
+    "options": [
+      "the Bible",
+      "Tom Swift",
+      "The Gray Ghost",
+      "Ivanhoe"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout's sleepy summary of The Gray Ghost, about Stoner's Boy who 'hadn't done any of those things', parallels",
+    "options": [
+      "the story of Bob Ewell",
+      "Dill's lies",
+      "the story of Boo Radley",
+      "Jem's adventure"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The novel's last spoken line, by Atticus, is",
+    "options": [
+      "'Thank you for my children, Arthur.'",
+      "'It's not time to worry yet.'",
+      "'Most people are, Scout, when you finally see them.'",
+      "'Go to bed, Scout.'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Themes",
+    "question": "Boo Radley and Tom Robinson are both 'mockingbirds' because they",
+    "options": [
+      "are innocent and harmed by society",
+      "are poor",
+      "sing",
+      "are black"
+    ],
+    "correct": 0,
+    "explanation": "Whole novel."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The novel's narrative voice combines",
+    "options": [
+      "an omniscient narrator only",
+      "several narrators",
+      "Atticus's diary",
+      "the child Scout's view with the adult Jean Louise's hindsight"
+    ],
+    "correct": 3,
+    "explanation": "Narrative technique."
+  },
+  {
+    "topic": "Setting",
+    "question": "To Kill a Mockingbird is set in the fictional town of Maycomb in",
+    "options": [
+      "Louisiana",
+      "Mississippi",
+      "Georgia",
+      "Alabama"
+    ],
+    "correct": 3,
+    "explanation": "Setting."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "To Kill a Mockingbird is a Bildungsroman because it traces",
+    "options": [
+      "Scout's growth from innocence to understanding",
+      "Boo's life",
+      "Atticus's career",
+      "the history of Alabama"
+    ],
+    "correct": 0,
+    "explanation": "Genre."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The novel is divided into",
+    "options": [
+      "one part",
+      "four books",
+      "three parts",
+      "two parts"
+    ],
+    "correct": 3,
+    "explanation": "Structure: Part One (Ch 1-11), Part Two (Ch 12-31)."
+  },
+  {
+    "topic": "Plot",
+    "question": "Part One centres mainly on",
+    "options": [
+      "the Missionary Circle",
+      "the children's fascination with Boo Radley",
+      "Aunt Alexandra",
+      "the trial"
+    ],
+    "correct": 1,
+    "explanation": "Structure."
+  },
+  {
+    "topic": "Themes",
+    "question": "A central theme of To Kill a Mockingbird is",
+    "options": [
+      "the joys of city life",
+      "racial injustice in the American South",
+      "war between nations",
+      "the search for treasure"
+    ],
+    "correct": 1,
+    "explanation": "Whole novel."
+  },
+  {
+    "topic": "Themes",
+    "question": "The trial of Tom Robinson mainly exposes",
+    "options": [
+      "the weakness of Atticus",
+      "the power of the church",
+      "how prejudice overrides evidence and reason",
+      "the honesty of the Ewells"
+    ],
+    "correct": 2,
+    "explanation": "Chapters 17-21."
+  },
+  {
+    "topic": "Themes",
+    "question": "The theme of loss of innocence is seen most clearly in",
+    "options": [
+      "Jem's disillusionment after the verdict",
+      "the snowman",
+      "Dill's tall tales",
+      "Aunt Alexandra's arrival"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Themes",
+    "question": "Atticus's defence of Tom despite certain defeat illustrates the theme of",
+    "options": [
+      "greed",
+      "revenge",
+      "ambition",
+      "moral courage"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 9, 11, 20."
+  },
+  {
+    "topic": "Themes",
+    "question": "The contrast between Atticus and Bob Ewell highlights the theme of",
+    "options": [
+      "wealth versus poverty only",
+      "true gentility versus class pride without decency",
+      "town versus country",
+      "youth versus age"
+    ],
+    "correct": 1,
+    "explanation": "Whole novel."
+  },
+  {
+    "topic": "Themes",
+    "question": "Aunt Alexandra's views and Jem's 'four kinds of folks' explore the theme of",
+    "options": [
+      "religion",
+      "war",
+      "education only",
+      "social class and caste in Maycomb"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 13 and 23."
+  },
+  {
+    "topic": "Themes",
+    "question": "The Missionary Circle and Miss Gates both illustrate the theme of",
+    "options": [
+      "friendship",
+      "courage",
+      "justice",
+      "hypocrisy"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 24 and 26."
+  },
+  {
+    "topic": "Themes",
+    "question": "Boo Radley's story develops the theme of",
+    "options": [
+      "prejudice against the unknown and the outsider",
+      "the law",
+      "racial violence",
+      "family wealth"
+    ],
+    "correct": 0,
+    "explanation": "Whole novel."
+  },
+  {
+    "topic": "Themes",
+    "question": "Calpurnia, Miss Maudie and Atticus act as",
+    "options": [
+      "villains",
+      "comic characters",
+      "minor background figures",
+      "moral teachers and guides for the children"
+    ],
+    "correct": 3,
+    "explanation": "Whole novel."
+  },
+  {
+    "topic": "Themes",
+    "question": "The theme of education in the novel suggests that",
+    "options": [
+      "school teaches everything",
+      "only books matter",
+      "children cannot learn",
+      "real learning comes from life and example more than from school"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 2, 4, 26."
+  },
+  {
+    "topic": "Themes",
+    "question": "Scout's struggle against wearing dresses relates to the theme of",
+    "options": [
+      "the law",
+      "religion",
+      "gender roles and expectations",
+      "racial injustice"
+    ],
+    "correct": 2,
+    "explanation": "Chapters 9, 13, 24."
+  },
+  {
+    "topic": "Themes",
+    "question": "Mayella Ewell is presented as both",
+    "options": [
+      "a comic figure",
+      "a heroine",
+      "a pure villain",
+      "a victim of poverty and abuse and a cause of injustice"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 18-20."
+  },
+  {
+    "topic": "Themes",
+    "question": "The novel's view of justice is that",
+    "options": [
+      "legal justice can fail when people carry prejudice into the jury box",
+      "the law is useless",
+      "only judges are just",
+      "courts are always fair"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Themes",
+    "question": "Heck Tate's decision to protect Boo shows that sometimes",
+    "options": [
+      "sheriffs lie for money",
+      "the law must always be followed",
+      "moral justice may differ from the letter of the law",
+      "the guilty go free"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Themes",
+    "question": "The theme of empathy is introduced in Chapter 3 and completed when",
+    "options": [
+      "Jem reads to Mrs. Dubose",
+      "Dill runs away",
+      "Scout stands on the Radley porch in Chapter 31",
+      "Tom is convicted"
+    ],
+    "correct": 2,
+    "explanation": "Chapters 3 and 31."
+  },
+  {
+    "topic": "Themes",
+    "question": "Mrs. Dubose and Atticus both show that courage means",
+    "options": [
+      "fighting on when you know you're licked",
+      "never being afraid",
+      "winning",
+      "using a gun"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Themes",
+    "question": "Dolphus Raymond's pretence of drunkenness shows that Maycomb society",
+    "options": [
+      "is tolerant",
+      "has no rules",
+      "loves drinkers",
+      "needs a 'reason' to accept people who break racial rules"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Themes",
+    "question": "The black community's gifts of food after the trial show",
+    "options": [
+      "anger",
+      "wealth",
+      "gratitude and dignity in the face of injustice",
+      "fear of Atticus"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Setting",
+    "question": "The setting of Maycomb in the 1930s Depression helps explain",
+    "options": [
+      "industrial growth",
+      "the Civil War",
+      "the poverty of the Cunninghams and Ewells and the town's rigid social order",
+      "the town's wealth"
+    ],
+    "correct": 2,
+    "explanation": "Setting."
+  },
+  {
+    "topic": "Setting",
+    "question": "The courthouse with its 'colored balcony' is a setting that shows",
+    "options": [
+      "racial segregation",
+      "wealth",
+      "equality",
+      "the town's history of war"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The Radley Place functions in the novel as a symbol of",
+    "options": [
+      "wealth",
+      "fear, mystery and isolation",
+      "safety",
+      "justice"
+    ],
+    "correct": 1,
+    "explanation": "Whole novel."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Miss Maudie's burnt-down house and new flowers symbolise",
+    "options": [
+      "wealth",
+      "anger",
+      "loss and despair",
+      "resilience and renewal"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The camellia Mrs. Dubose sends Jem symbolises",
+    "options": [
+      "hatred",
+      "forgiveness and understanding",
+      "wealth",
+      "death only"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Scout's ironic, humorous tone in describing serious events is an example of",
+    "options": [
+      "the adult narrator's retrospective irony",
+      "stream of consciousness",
+      "satire of Atticus",
+      "dramatic monologue"
+    ],
+    "correct": 0,
+    "explanation": "Narrative technique."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The opening chapter's use of hindsight about Jem's arm creates",
+    "options": [
+      "confusion",
+      "a false lead",
+      "suspense and a frame for the whole story",
+      "comedy only"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  }
+]

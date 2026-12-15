@@ -1,0 +1,1358 @@
+[
+  {
+    "topic": "Setting",
+    "question": "The whole of An Inspector Calls takes place in",
+    "options": [
+      "the Brumley police station",
+      "the Palace bar",
+      "the dining-room of the Birlings' house",
+      "the Infirmary"
+    ],
+    "correct": 2,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Birlings live in Brumley, which is described as",
+    "options": [
+      "a suburb of London",
+      "an industrial city in the North Midlands",
+      "a market town in Scotland",
+      "a fishing village in Cornwall"
+    ],
+    "correct": 1,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Setting",
+    "question": "The play is set on an evening in",
+    "options": [
+      "winter, 1945",
+      "autumn, 1910",
+      "spring, 1912",
+      "summer, 1914"
+    ],
+    "correct": 2,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Setting",
+    "question": "The three acts of the play are",
+    "options": [
+      "continuous, with no time passing between them",
+      "set on three different days",
+      "set in three different houses",
+      "separated by several years"
+    ],
+    "correct": 0,
+    "explanation": "Opening stage direction: all three acts are continuous."
+  },
+  {
+    "topic": "Setting",
+    "question": "The stage directions describe the general effect of the Birlings' dining-room as",
+    "options": [
+      "cold and empty",
+      "bright and cheerful",
+      "substantial and heavily comfortable, but not cosy and homelike",
+      "small and shabby"
+    ],
+    "correct": 2,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Priestley directs that the lighting should be pink and intimate until",
+    "options": [
+      "Eric returns",
+      "the Inspector arrives, when it becomes brighter and harder",
+      "Gerald leaves",
+      "the final telephone call"
+    ],
+    "correct": 1,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Plot",
+    "question": "When the play opens, the family is celebrating",
+    "options": [
+      "the engagement of Sheila and Gerald",
+      "Mr Birling's knighthood",
+      "Eric's birthday",
+      "Mrs Birling's charity award"
+    ],
+    "correct": 0,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Setting",
+    "question": "The men at the dinner are dressed in",
+    "options": [
+      "police uniforms",
+      "tails and white ties",
+      "dinner-jackets",
+      "working clothes"
+    ],
+    "correct": 1,
+    "explanation": "Opening stage direction: evening dress, not dinner-jacket."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The name of the Birlings' parlour maid is",
+    "options": [
+      "Sybil",
+      "Eva",
+      "Daisy",
+      "Edna"
+    ],
+    "correct": 3,
+    "explanation": "Character list."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald's parents are absent from the celebration because",
+    "options": [
+      "they are abroad",
+      "they disapprove of the match",
+      "they were not invited",
+      "they are ill"
+    ],
+    "correct": 0,
+    "explanation": "Act One: Sir George and Lady Croft are abroad; they sent a cable."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Arthur Birling is described in the stage directions as",
+    "options": [
+      "a quiet, shy clerk",
+      "a heavy-looking, rather portentous man in his middle fifties",
+      "a kindly old farmer",
+      "a thin, nervous young man"
+    ],
+    "correct": 1,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Birling hopes that the marriage will bring Crofts Limited and Birling and Company together to work for",
+    "options": [
+      "higher wages for workers",
+      "better schools in Brumley",
+      "peace in Europe",
+      "lower costs and higher prices"
+    ],
+    "correct": 3,
+    "explanation": "Act One toast."
+  },
+  {
+    "topic": "Quotations",
+    "question": "In his speech, Birling dismisses the idea of war as",
+    "options": [
+      "'inevitable'",
+      "'a duty'",
+      "'a tragedy'",
+      "'fiddlesticks'"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Birling describes the Titanic as",
+    "options": [
+      "'old and dangerous'",
+      "'unsinkable, absolutely unsinkable'",
+      "'a German ship'",
+      "'too small for the Atlantic'"
+    ],
+    "correct": 1,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Birling's confident predictions about the Titanic and war are an example of",
+    "options": [
+      "dramatic irony",
+      "a soliloquy",
+      "a flashback",
+      "an aside"
+    ],
+    "correct": 0,
+    "explanation": "The audience knows the Titanic sank in 1912 and that two world wars followed."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling tells the young people that by 1940 the world will have forgotten",
+    "options": [
+      "Capital versus Labour agitations and silly little war scares",
+      "the Titanic",
+      "the Royal Family",
+      "the motor car"
+    ],
+    "correct": 0,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling sneers at the writers",
+    "options": [
+      "Byron and Shelley",
+      "Dickens and Hardy",
+      "Bernard Shaw and H.G. Wells",
+      "Shakespeare and Marlowe"
+    ],
+    "correct": 2,
+    "explanation": "Act One: 'We can't let these Bernard Shaws and H.G. Wellses do all the talking.'"
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling tells Gerald in confidence that he expects",
+    "options": [
+      "to become Prime Minister",
+      "to sell his business",
+      "to move to London",
+      "a knighthood in the next Honours List"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Birling believes he may get a knighthood partly because he was",
+    "options": [
+      "a friend of the King",
+      "a soldier in the Boer War",
+      "Lord Mayor two years ago when Royalty visited",
+      "a famous writer"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling says the family must avoid a scandal and not get into",
+    "options": [
+      "the police court",
+      "the newspapers' society pages",
+      "politics",
+      "debt"
+    ],
+    "correct": 0,
+    "explanation": "Act One: 'so long as we behave ourselves, don't get into the police court or start a scandal'."
+  },
+  {
+    "topic": "Plot",
+    "question": "Just before the doorbell rings, Birling is telling the young men that",
+    "options": [
+      "everyone must look after everyone else",
+      "women should vote",
+      "workers deserve higher wages",
+      "a man has to mind his own business and look after himself and his own"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Birling compares the idea of community to people being mixed up together like",
+    "options": [
+      "sheep in a field",
+      "fish in the sea",
+      "bees in a hive",
+      "soldiers in an army"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Birling is still a magistrate, which he describes as being",
+    "options": [
+      "'on the Bench'",
+      "'in the House'",
+      "'on the Board'",
+      "'at the Bar'"
+    ],
+    "correct": 0,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling sacked Eva Smith because",
+    "options": [
+      "she was one of the ringleaders of a strike for higher wages",
+      "she was often late",
+      "she was rude to a customer",
+      "she stole money"
+    ],
+    "correct": 0,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "The girls at Birling's works wanted their wages raised from twenty-two and six to",
+    "options": [
+      "one pound a week",
+      "thirty shillings a week",
+      "fifty shillings a week",
+      "twenty-five shillings a week"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling says the wage rise would have added about what to his labour costs?",
+    "options": [
+      "two per cent",
+      "fifty per cent",
+      "one hundred per cent",
+      "twelve per cent"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling dismissed Eva Smith in",
+    "options": [
+      "January 1911",
+      "March 1911",
+      "September 1910",
+      "November 1911"
+    ],
+    "correct": 2,
+    "explanation": "Act One: 'End of September, nineteen-ten.'"
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Birling refuses responsibility, the Inspector replies that what happened to Eva may have been part of",
+    "options": [
+      "a simple accident",
+      "God's will",
+      "a chain of events",
+      "a police plot"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Birling tries to intimidate the Inspector by mentioning his friendship with",
+    "options": [
+      "the Prime Minister",
+      "Colonel Roberts, the Chief Constable",
+      "Alderman Meggarty",
+      "Sir George Croft"
+    ],
+    "correct": 1,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "At the end of the play Birling says the person he blames for everything is",
+    "options": [
+      "Gerald",
+      "Mrs Birling",
+      "Sheila",
+      "Eric"
+    ],
+    "correct": 3,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Birling reveals his main worry after the Inspector leaves when he says",
+    "options": [
+      "Gerald will leave the firm",
+      "his workers will strike again",
+      "Eva Smith's family will sue him",
+      "there will be a public scandal and he may lose his knighthood"
+    ],
+    "correct": 3,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Birling offers to give 'thousands' after the Inspector's revelations, and the Inspector replies that he is",
+    "options": [
+      "offering the money at the wrong time",
+      "too late for the inquest",
+      "making things worse for Eric",
+      "very generous"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Birling mocks the Inspector after the hoax is suspected by",
+    "options": [
+      "phoning the newspapers",
+      "imitating his final speech and laughing",
+      "writing a complaint",
+      "praying"
+    ],
+    "correct": 1,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Birling calls Sheila and Eric 'the famous younger generation who know it all' and complains that they",
+    "options": [
+      "never work",
+      "can't even take a joke",
+      "never listen to music",
+      "spend too much money"
+    ],
+    "correct": 1,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs Birling is described as a rather cold woman and",
+    "options": [
+      "her husband's social superior",
+      "younger than Sheila",
+      "a former factory worker",
+      "a police officer's daughter"
+    ],
+    "correct": 0,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs Birling is a prominent member of",
+    "options": [
+      "the Brumley Women's Charity Organization",
+      "the Labour Party",
+      "the Brumley Police Committee",
+      "Milwards' board of directors"
+    ],
+    "correct": 0,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Eva Smith appealed to Mrs Birling's committee, she called herself",
+    "options": [
+      "Miss Francis",
+      "Mrs Birling",
+      "Eva Smith",
+      "Daisy Renton"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs Birling admits that the girl's use of the name 'Mrs Birling'",
+    "options": [
+      "made her want to help",
+      "prejudiced her against the girl's case",
+      "did not matter",
+      "made her laugh"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eva Smith went to Mrs Birling's committee for help because",
+    "options": [
+      "she was pregnant",
+      "she had lost her job at Milwards",
+      "her parents had died",
+      "she wanted to study"
+    ],
+    "correct": 0,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mrs Birling used her influence on the committee to",
+    "options": [
+      "send the girl to hospital",
+      "pay the girl's rent",
+      "have the girl's appeal for help refused",
+      "give the girl a job"
+    ],
+    "correct": 2,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs Birling first blames the girl's death on",
+    "options": [
+      "Gerald",
+      "the girl herself",
+      "the Inspector",
+      "Mr Birling"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs Birling then insists that the chief culprit is",
+    "options": [
+      "the shop manager",
+      "Sheila",
+      "the young man who was the father of the child",
+      "Alderman Meggarty"
+    ],
+    "correct": 2,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Mrs Birling's demand that the father of the child be 'made an example of' is ironic because",
+    "options": [
+      "there was no child",
+      "the father is the Inspector",
+      "the father is Gerald",
+      "the father turns out to be her own son, Eric"
+    ],
+    "correct": 3,
+    "explanation": "End of Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mrs Birling claims that, unlike the other three, she did nothing she is",
+    "options": [
+      "paid for",
+      "sorry about",
+      "proud of",
+      "ashamed of"
+    ],
+    "correct": 3,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mrs Birling dismisses Sheila's interest in the case as",
+    "options": [
+      "'social duty'",
+      "'morbid curiosity'",
+      "'police work'",
+      "'great courage'"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mrs Birling refers to Eva Smith dismissively as one of the 'girls of",
+    "options": [
+      "the town'",
+      "the shop'",
+      "that class'",
+      "our works'"
+    ],
+    "correct": 2,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mrs Birling calls the Inspector's remark",
+    "options": [
+      "'rather funny'",
+      "'quite true'",
+      "'very wise'",
+      "'a trifle impertinent'"
+    ],
+    "correct": 3,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mrs Birling refuses to believe that Eric",
+    "options": [
+      "can drive",
+      "knows Gerald",
+      "works at the office",
+      "drinks too much"
+    ],
+    "correct": 3,
+    "explanation": "Act Two: she says 'He's only a boy.'"
+  },
+  {
+    "topic": "Characterisation",
+    "question": "After the hoax is suspected, Mrs Birling boasts that she was",
+    "options": [
+      "the only one who didn't give in to him",
+      "the first to confess",
+      "the kindest to the girl",
+      "always on Eva's side"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "At the start of the play Sheila is described as",
+    "options": [
+      "a pretty girl in her early twenties, very pleased with life and rather excited",
+      "a shy, plain girl",
+      "a factory worker",
+      "a bitter, cold woman"
+    ],
+    "correct": 0,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Plot",
+    "question": "Sheila caused Eva Smith to be dismissed from",
+    "options": [
+      "the Palace bar",
+      "Birling and Company",
+      "the County Hotel",
+      "Milwards, a large shop"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Sheila had Eva sacked because",
+    "options": [
+      "Eva was rude to Mrs Birling",
+      "she was in a bad temper and jealous when she saw Eva smile",
+      "Eva stole a dress",
+      "Eva was late for work"
+    ],
+    "correct": 1,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "The assistant at Milwards whom Eva was smiling at was",
+    "options": [
+      "Lady Croft",
+      "Daisy",
+      "Miss Francis",
+      "Edna"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Sheila threatened Milwards that if they did not sack the girl",
+    "options": [
+      "she and her mother would close their account",
+      "she would call the police",
+      "she would tell the newspapers",
+      "her father would buy the shop"
+    ],
+    "correct": 0,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eva was dismissed from Milwards at",
+    "options": [
+      "two weeks before her death",
+      "the end of January, last year",
+      "the first week of September",
+      "the end of September, 1910"
+    ],
+    "correct": 1,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Sheila recognises that Gerald knew the girl when",
+    "options": [
+      "he reacts with shock to the name Daisy Renton",
+      "Edna tells her",
+      "he sees the photograph",
+      "the Inspector names him"
+    ],
+    "correct": 0,
+    "explanation": "End of Act One."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Sheila warns her mother not to build up a kind of",
+    "options": [
+      "house in the country",
+      "case against the Inspector",
+      "wall between us and that girl",
+      "story for the newspapers"
+    ],
+    "correct": 2,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Birling says he will give the Inspector no more rope, Sheila replies that the Inspector",
+    "options": [
+      "is a friend of the family",
+      "is giving us the rope, so that we'll hang ourselves",
+      "should be arrested",
+      "will soon leave"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Sheila returns the engagement ring to Gerald",
+    "options": [
+      "at the dinner table",
+      "after he confesses his affair with Daisy Renton",
+      "after Eric's confession",
+      "at the very end of the play"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Sheila tells Gerald that, in an odd way, she now",
+    "options": [
+      "pities Eva",
+      "wants to marry him at once",
+      "hates him forever",
+      "respects him more than before because he has been honest"
+    ],
+    "correct": 3,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Birling says the Inspector was not a real Inspector, Sheila replies,",
+    "options": [
+      "'then nothing matters'",
+      "'call the police'",
+      "'I knew it all along'",
+      "'he inspected us all right'"
+    ],
+    "correct": 3,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the end, when Gerald offers the ring again, Sheila says",
+    "options": [
+      "'Yes, at once.'",
+      "'It's too soon. I must think.'",
+      "'Give it to Eva.'",
+      "'Never.'"
+    ],
+    "correct": 1,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Themes",
+    "question": "Sheila's development in the play shows that",
+    "options": [
+      "people never change",
+      "the young are more selfish than the old",
+      "only the rich can change",
+      "the younger generation is more willing to learn and accept responsibility"
+    ],
+    "correct": 3,
+    "explanation": "Sheila and Eric accept their guilt; their parents do not."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Gerald Croft is described as about thirty and",
+    "options": [
+      "a shy schoolboy",
+      "an easy, well-bred young man-about-town",
+      "a poor clerk",
+      "a police sergeant"
+    ],
+    "correct": 1,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald first met Daisy Renton in March last year in",
+    "options": [
+      "the Infirmary",
+      "the stalls bar at the Palace variety theatre",
+      "Milwards",
+      "the Birlings' house"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald rescued Daisy from the unwanted attentions of",
+    "options": [
+      "Charlie Brunswick",
+      "Mr Birling",
+      "Eric",
+      "Alderman Joe Meggarty"
+    ],
+    "correct": 3,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald took Daisy for a drink and food to",
+    "options": [
+      "Milwards",
+      "the Palace music hall",
+      "his father's house",
+      "the County Hotel"
+    ],
+    "correct": 3,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald installed Daisy in rooms belonging to his friend",
+    "options": [
+      "Charlie Brunswick, in Morgan Terrace",
+      "Joe Meggarty, in the Town Hall",
+      "Eric Birling",
+      "Colonel Roberts, at West Brumley"
+    ],
+    "correct": 0,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald ended the affair with Daisy in",
+    "options": [
+      "the first week of September",
+      "March",
+      "November",
+      "January"
+    ],
+    "correct": 0,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "After Gerald left her, Daisy went away for about two months to",
+    "options": [
+      "a seaside place, to be alone and remember",
+      "Canada",
+      "her parents' home",
+      "London, to find work"
+    ],
+    "correct": 0,
+    "explanation": "Act Two: she wanted to 'make it last longer'."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Sheila sarcastically describes Gerald's role in Daisy's life as that of",
+    "options": [
+      "a police officer",
+      "a kindly father",
+      "the wonderful Fairy Prince",
+      "a cruel master"
+    ],
+    "correct": 2,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald leaves the house in Act Two because he",
+    "options": [
+      "wants to be alone and walk about for a while",
+      "is angry with Mr Birling",
+      "is arrested",
+      "is going to the Infirmary"
+    ],
+    "correct": 0,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald returns in Act Three with the news that",
+    "options": [
+      "Eva Smith is alive",
+      "a police sergeant told him there is no Inspector Goole on the force",
+      "his father has died",
+      "Eric has been arrested"
+    ],
+    "correct": 1,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald argues that the Inspector may have",
+    "options": [
+      "shown each of them a different photograph",
+      "been sent by Sir George",
+      "been a relative of Eva",
+      "been an actor from the Palace"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "Gerald proves that no girl has died that day by",
+    "options": [
+      "reading the newspaper",
+      "asking Edna",
+      "visiting Eva's lodgings",
+      "telephoning the Infirmary"
+    ],
+    "correct": 3,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Inspector says that Gerald, unlike the others, at least",
+    "options": [
+      "never met her",
+      "tried to save her life",
+      "paid her a fair wage",
+      "had some affection for her and made her happy for a time"
+    ],
+    "correct": 3,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Eric is described at the start as",
+    "options": [
+      "not quite at ease, half shy, half assertive",
+      "a cheerful, sporting hero",
+      "an old, wise man",
+      "very confident and calm"
+    ],
+    "correct": 0,
+    "explanation": "Opening stage direction."
+  },
+  {
+    "topic": "Quotations",
+    "question": "In Act One, Eric shows sympathy for Eva by saying,",
+    "options": [
+      "'She deserved it.'",
+      "'I never knew her.'",
+      "'It isn't if you can't go and work somewhere else.'",
+      "'Workers are lazy.'"
+    ],
+    "correct": 2,
+    "explanation": "Act One, replying to 'It's a free country'."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eric first met Eva Smith",
+    "options": [
+      "at the County Hotel",
+      "one night last November in the Palace bar",
+      "at Milwards",
+      "at his father's works"
+    ],
+    "correct": 1,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eric admits that on their first night he forced his way into Eva's lodgings by",
+    "options": [
+      "breaking a window",
+      "paying the landlady",
+      "threatening to make a row while drunk",
+      "pretending to be Gerald"
+    ],
+    "correct": 2,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eric gave Eva about fifty pounds, which he",
+    "options": [
+      "took from his father's office by keeping money from small accounts",
+      "won at cards",
+      "borrowed from Gerald",
+      "earned from overtime"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eva refused to take any more money from Eric because",
+    "options": [
+      "she found out it was stolen",
+      "Gerald was helping her",
+      "she was angry with him",
+      "she had found a new job"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Eric says he did not go to his father for help because",
+    "options": [
+      "'you're not the kind of father a chap could go to when he's in trouble'",
+      "he wanted to marry Eva",
+      "his father was away",
+      "the Inspector told him not to"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Eric learns what his mother did, he accuses her of",
+    "options": [
+      "stealing the money",
+      "lying about Gerald",
+      "killing Eva and his own child, her grandchild",
+      "calling the police"
+    ],
+    "correct": 2,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Sheila reveals that Eric has been",
+    "options": [
+      "secretly engaged",
+      "steadily drinking too much for the last two years",
+      "working for Crofts Limited",
+      "writing to the Inspector"
+    ],
+    "correct": 1,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Plot",
+    "question": "Birling decides that until the stolen money is repaid, Eric will",
+    "options": [
+      "leave home",
+      "join the army",
+      "work for nothing",
+      "go to prison"
+    ],
+    "correct": 2,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Inspector's name is",
+    "options": [
+      "Roberts",
+      "Meggarty",
+      "Croft",
+      "Goole"
+    ],
+    "correct": 3,
+    "explanation": "Character list."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The Inspector's surname may suggest",
+    "options": [
+      "a rich banker",
+      "a farmer",
+      "a famous actor",
+      "a ghoul or ghost, hinting that he is not an ordinary man"
+    ],
+    "correct": 3,
+    "explanation": "Goole sounds like 'ghoul'; his mysterious nature is debated by the family."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Inspector is described as creating at once an impression of",
+    "options": [
+      "fear and nervousness",
+      "weakness and confusion",
+      "humour and charm",
+      "massiveness, solidity and purposefulness"
+    ],
+    "correct": 3,
+    "explanation": "Act One stage direction."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Inspector has a disconcerting habit of",
+    "options": [
+      "laughing loudly",
+      "interrupting with jokes",
+      "looking hard at the person he addresses before speaking",
+      "reading from a notebook only"
+    ],
+    "correct": 2,
+    "explanation": "Act One stage direction."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The Inspector explains that he works with",
+    "options": [
+      "letters from the Chief Constable",
+      "all suspects at once",
+      "one person and one line of inquiry at a time",
+      "the help of Edna"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Inspector refuses a drink from Birling, saying he is",
+    "options": [
+      "too young",
+      "ill",
+      "on duty",
+      "a teetotaller by religion"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Inspector tells the family that Eva Smith died after swallowing",
+    "options": [
+      "sleeping pills",
+      "rat poison",
+      "strong disinfectant",
+      "poisoned wine"
+    ],
+    "correct": 2,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Inspector found out about Eva's life from",
+    "options": [
+      "Edna",
+      "Gerald's letters",
+      "the newspapers",
+      "a letter and a sort of diary she left"
+    ],
+    "correct": 3,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Plot",
+    "question": "Eva Smith was how old when she died?",
+    "options": [
+      "eighteen",
+      "twenty-four",
+      "twenty",
+      "thirty"
+    ],
+    "correct": 1,
+    "explanation": "Act One."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The Inspector tells Birling, 'Public men, Mr Birling, have responsibilities as well as",
+    "options": [
+      "privileges'",
+      "friends'",
+      "servants'",
+      "money'"
+    ],
+    "correct": 0,
+    "explanation": "Act Two."
+  },
+  {
+    "topic": "Quotations",
+    "question": "In his final speech the Inspector warns that if men will not learn their lesson, they will be taught it in",
+    "options": [
+      "wealth and power",
+      "courts and prisons",
+      "fire and blood and anguish",
+      "school and church"
+    ],
+    "correct": 2,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The Inspector's final speech states, 'We don't live alone. We are members of",
+    "options": [
+      "one family'",
+      "one class'",
+      "one nation'",
+      "one body'"
+    ],
+    "correct": 3,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The Inspector speaks of 'millions and millions of Eva Smiths and",
+    "options": [
+      "Daisy Rentons'",
+      "Arthur Birlings'",
+      "John Smiths'",
+      "Gerald Crofts'"
+    ],
+    "correct": 2,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Themes",
+    "question": "The Inspector's final speech is often seen as expressing",
+    "options": [
+      "Edna's opinion",
+      "a police report",
+      "Priestley's own belief in social responsibility",
+      "Mr Birling's views"
+    ],
+    "correct": 2,
+    "explanation": "The Inspector acts as Priestley's mouthpiece."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Inspector tells Birling about Eva's tragedy, 'You started it', because",
+    "options": [
+      "Birling's sacking of her began the chain of events",
+      "Birling knew her mother",
+      "Birling called the police",
+      "Birling wrote the letter"
+    ],
+    "correct": 0,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Themes",
+    "question": "The main theme of An Inspector Calls is",
+    "options": [
+      "social responsibility: we are responsible for each other",
+      "the joy of wealth",
+      "the beauty of nature",
+      "the glory of war"
+    ],
+    "correct": 0,
+    "explanation": "Inspector's final speech."
+  },
+  {
+    "topic": "Themes",
+    "question": "The play criticises the attitude that",
+    "options": [
+      "the young should learn",
+      "every man should look after himself and his own",
+      "people should help each other",
+      "workers deserve fair wages"
+    ],
+    "correct": 1,
+    "explanation": "Birling's 'every man for himself' philosophy is attacked."
+  },
+  {
+    "topic": "Themes",
+    "question": "Eva Smith's treatment by each member of the family shows how",
+    "options": [
+      "the police are corrupt",
+      "women are always to blame",
+      "the poor exploit the rich",
+      "the rich and powerful abuse their power over the poor"
+    ],
+    "correct": 3,
+    "explanation": "Theme of class and power."
+  },
+  {
+    "topic": "Themes",
+    "question": "The contrasting responses of the parents and the children at the end highlight the theme of",
+    "options": [
+      "romantic love",
+      "the generation gap",
+      "religion",
+      "the countryside"
+    ],
+    "correct": 1,
+    "explanation": "Sheila and Eric learn; Mr and Mrs Birling do not."
+  },
+  {
+    "topic": "Themes",
+    "question": "Eva Smith's ordinary surname suggests that she",
+    "options": [
+      "is a foreigner",
+      "is related to the Birlings",
+      "is a famous actress",
+      "represents all the working-class people who suffer"
+    ],
+    "correct": 3,
+    "explanation": "'Millions of Eva Smiths'."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The structure of the play, in which each character is questioned in turn, is like that of",
+    "options": [
+      "an epic poem",
+      "a fairy tale",
+      "a detective story (a 'whodunit')",
+      "a comedy of manners only"
+    ],
+    "correct": 2,
+    "explanation": "One line of inquiry at a time."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Each act of the play ends with",
+    "options": [
+      "a song",
+      "a speech by Edna",
+      "a dramatic moment or cliffhanger, such as the Inspector's 'Well?' or Eric's entrance",
+      "a long silence only"
+    ],
+    "correct": 2,
+    "explanation": "Endings of Acts One and Two."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "The final telephone call announcing that a girl has died and a police inspector is on his way gives the play",
+    "options": [
+      "a cyclical, shocking twist ending",
+      "a comic ending",
+      "a happy ending",
+      "no ending"
+    ],
+    "correct": 0,
+    "explanation": "End of play."
+  },
+  {
+    "topic": "Themes",
+    "question": "The Birlings' treatment of Eva shows the theme of gender because",
+    "options": [
+      "she leads the family",
+      "she becomes a factory owner",
+      "she is exploited by men and judged harshly by women of a higher class",
+      "she marries Gerald"
+    ],
+    "correct": 2,
+    "explanation": "Gerald, Eric, Birling and Mrs Birling all use their power over her."
+  },
+  {
+    "topic": "Themes",
+    "question": "Birling's suggestion that the Inspector was 'probably a Socialist or some sort of crank' shows that he",
+    "options": [
+      "is a police officer",
+      "fears ideas of collective responsibility",
+      "is a Socialist himself",
+      "admires the Inspector"
+    ],
+    "correct": 1,
+    "explanation": "Act Three."
+  },
+  {
+    "topic": "Setting",
+    "question": "The play was written by J.B. Priestley in",
+    "options": [
+      "1990",
+      "1945, though it is set in 1912",
+      "1912, the year it is set",
+      "1850"
+    ],
+    "correct": 1,
+    "explanation": "Written at the end of the Second World War."
+  },
+  {
+    "topic": "Dramatic Techniques",
+    "question": "Setting the play in 1912 while it was written in 1945 allows the audience to",
+    "options": [
+      "understand the police force",
+      "see Birling's predictions about war and the Titanic proved wrong",
+      "learn the history of Brumley",
+      "enjoy modern music"
+    ],
+    "correct": 1,
+    "explanation": "Dramatic irony."
+  }
+]

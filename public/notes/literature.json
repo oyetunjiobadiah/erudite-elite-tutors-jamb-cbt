@@ -1,0 +1,3145 @@
+[
+ {
+  "topic": "Drama - Types & Techniques",
+  "coverage": [
+   "Meaning of drama; origins (Greek festivals, African rituals and festivals)",
+   "Types: tragedy, comedy, tragicomedy, melodrama, farce, satire, history play, closet drama",
+   "Dramatic structure: exposition, conflict, rising action, climax, falling action, denouement",
+   "Dramatic techniques: dialogue, soliloquy, aside, monologue, dramatic irony, flashback, chorus, play-within-a-play, stage directions"
+  ],
+  "intro": "Drama is literature written to be performed by actors before an audience. It tells a story through dialogue and action rather than narration. JAMB tests the types of drama, the parts of a plot and the techniques dramatists use, often by giving a short extract and asking you to identify the device.",
+  "sections": [
+   {
+    "heading": "1.1 Meaning and origins",
+    "paras": [
+     "The word drama comes from the Greek dran, 'to do' or 'to act'. Western drama began in ancient Greek festivals honouring the god Dionysus, where tragedies and comedies were performed in open-air theatres. African drama grew out of rituals, festivals, masquerades, storytelling and dance; many modern African plays use songs, drumming, storytellers and audience participation from these traditions.",
+     "A play is divided into acts and scenes. The people in it are the dramatis personae (cast). The script includes dialogue and stage directions."
+    ]
+   },
+   {
+    "heading": "1.2 Types of drama",
+    "table": {
+     "headers": [
+      "Type",
+      "Features",
+      "Typical ending"
+     ],
+     "rows": [
+      [
+       "Tragedy",
+       "a person of high status (tragic hero) falls because of a tragic flaw (hamartia); arouses pity and fear leading to catharsis (Aristotle)",
+       "death or downfall of the hero"
+      ],
+      [
+       "Comedy",
+       "light, humorous treatment of human folly; complications and misunderstandings",
+       "happy ending, often marriage or reconciliation"
+      ],
+      [
+       "Tragicomedy",
+       "mixes tragic and comic elements; serious events with a happy outcome",
+       "happy or mixed"
+      ],
+      [
+       "Melodrama",
+       "exaggerated emotions, stock characters (villain, hero, victim), sensational events",
+       "good triumphs"
+      ],
+      [
+       "Farce",
+       "extreme situations, slapstick and improbable coincidences purely for laughter",
+       "comic"
+      ],
+      [
+       "Satire",
+       "ridicules vices or institutions in order to correct them",
+       "varies"
+      ],
+      [
+       "History play",
+       "dramatises historical events and figures",
+       "varies"
+      ],
+      [
+       "Closet drama",
+       "written to be read rather than performed",
+       "varies"
+      ]
+     ],
+     "caption": "Types of drama"
+    },
+    "points": [
+     "Elements of tragedy (Aristotle's Poetics): plot, character, thought, diction, music (song), spectacle; the unities of time, place and action.",
+     "Tragic terms: hamartia (tragic flaw), hubris (excessive pride), peripeteia (reversal of fortune), anagnorisis (recognition), catharsis (purging of emotions), nemesis (retribution)."
+    ]
+   },
+   {
+    "heading": "1.3 Dramatic structure",
+    "diagrams": [
+     {
+      "type": "generic",
+      "width": 300,
+      "height": 170,
+      "shapes": [
+       {
+        "kind": "polyline",
+        "points": [
+         [
+          20,
+          140
+         ],
+         [
+          80,
+          140
+         ],
+         [
+          150,
+          40
+         ],
+         [
+          220,
+          140
+         ],
+         [
+          280,
+          140
+         ]
+        ]
+       },
+       {
+        "kind": "text",
+        "x": 30,
+        "y": 158,
+        "text": "Exposition",
+        "size": 9
+       },
+       {
+        "kind": "text",
+        "x": 70,
+        "y": 92,
+        "text": "Rising action",
+        "size": 9
+       },
+       {
+        "kind": "text",
+        "x": 150,
+        "y": 30,
+        "text": "Climax",
+        "size": 9
+       },
+       {
+        "kind": "text",
+        "x": 232,
+        "y": 92,
+        "text": "Falling action",
+        "size": 9
+       },
+       {
+        "kind": "text",
+        "x": 262,
+        "y": 158,
+        "text": "Resolution",
+        "size": 9
+       },
+       {
+        "kind": "circle",
+        "cx": 150,
+        "cy": 40,
+        "r": 3
+       }
+      ],
+      "caption": "Freytag's pyramid: the shape of a dramatic plot"
+     }
+    ],
+    "points": [
+     "Exposition: introduces characters, setting and background.",
+     "Conflict/complication: the problem that drives the action (internal or external).",
+     "Rising action: tension increases through events.",
+     "Climax: the turning point or highest point of tension.",
+     "Falling action: consequences of the climax unfold.",
+     "Denouement/resolution: conflicts are resolved; the play ends.",
+     "Plot types: linear (chronological) and episodic or non-linear (using flashbacks)."
+    ]
+   },
+   {
+    "heading": "1.4 Dramatic techniques",
+    "table": {
+     "headers": [
+      "Technique",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Dialogue",
+       "conversation between characters; the main vehicle of drama"
+      ],
+      [
+       "Soliloquy",
+       "a character alone on stage speaks his or her thoughts aloud"
+      ],
+      [
+       "Aside",
+       "a brief remark to the audience that other characters on stage are assumed not to hear"
+      ],
+      [
+       "Monologue",
+       "a long speech by one character to others on stage"
+      ],
+      [
+       "Dramatic irony",
+       "the audience knows something a character does not"
+      ],
+      [
+       "Flashback",
+       "presentation of past events"
+      ],
+      [
+       "Chorus",
+       "a group or figure that comments on the action (Greek drama; narrators in African drama)"
+      ],
+      [
+       "Play-within-a-play",
+       "a short performance inside the main play"
+      ],
+      [
+       "Stage directions",
+       "instructions in the script on movement, setting, lighting, tone"
+      ],
+      [
+       "Foreshadowing",
+       "hints of events to come"
+      ],
+      [
+       "Comic relief",
+       "a humorous scene that relieves tension in a serious play"
+      ],
+      [
+       "Deus ex machina",
+       "an unexpected power or event that suddenly resolves the plot"
+      ]
+     ],
+     "caption": "Common dramatic techniques"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Soliloquy vs aside",
+    "question": "A character alone on stage reveals his plan to the audience. This is a:",
+    "solution": "soliloquy (an aside is short and spoken while others are on stage)."
+   },
+   {
+    "title": "Catharsis",
+    "question": "The purging of pity and fear in the audience of a tragedy is called:",
+    "solution": "catharsis."
+   },
+   {
+    "title": "Hamartia",
+    "question": "The tragic flaw of a hero is known as:",
+    "solution": "hamartia."
+   },
+   {
+    "title": "Dramatic irony",
+    "question": "The audience knows the drink is poisoned but the hero does not. This is:",
+    "solution": "dramatic irony."
+   },
+   {
+    "title": "Farce",
+    "question": "A play full of slapstick and improbable situations purely for laughter is a:",
+    "solution": "farce."
+   },
+   {
+    "title": "Climax",
+    "question": "The turning point of a play is the:",
+    "solution": "climax."
+   },
+   {
+    "title": "Comic relief",
+    "question": "A funny gatekeeper scene placed after a murder provides:",
+    "solution": "comic relief."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Hubris",
+    "meaning": "Excessive pride leading to downfall."
+   },
+   {
+    "term": "Peripeteia",
+    "meaning": "Sudden reversal of fortune."
+   },
+   {
+    "term": "Anagnorisis",
+    "meaning": "Moment of recognition or discovery."
+   },
+   {
+    "term": "Denouement",
+    "meaning": "Final unravelling of the plot."
+   },
+   {
+    "term": "Dramatis personae",
+    "meaning": "List of characters in a play."
+   }
+  ],
+  "examTips": [
+   "Soliloquy = alone; aside = others present but do not hear; monologue = long speech to others.",
+   "Tragedy ends in downfall; comedy in harmony.",
+   "Read the extract carefully: stage directions often reveal mood and character."
+  ],
+  "videos": [
+   {
+    "topic": "Types of drama",
+    "search": "types of drama tragedy comedy tragicomedy farce melodrama literature",
+    "task": "Write one example of each type from plays you know."
+   },
+   {
+    "topic": "Dramatic techniques",
+    "search": "soliloquy aside monologue dramatic irony explained",
+    "task": "Find one soliloquy and one aside in a set play."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Perform techniques",
+    "steps": "In groups, act a two-minute scene that uses a soliloquy, an aside and dramatic irony; the class identifies each."
+   }
+  ]
+ },
+ {
+  "topic": "Prose - Types & Techniques",
+  "coverage": [
+   "Meaning of prose; fiction and non-fiction",
+   "Types: novel, novella, short story, fable, parable, allegory, biography, autobiography, essay, epistolary novel, picaresque novel",
+   "Elements: plot, character, setting, theme, point of view, style, language",
+   "Narrative techniques: first-person, third-person (omniscient, limited), stream of consciousness, flashback, foreshadowing, suspense, epistolary"
+  ],
+  "intro": "Prose is ordinary written language arranged in sentences and paragraphs, without the metrical patterns of verse. Prose fiction tells imagined stories through a narrator. JAMB tests the types of prose, the elements of fiction and, above all, narrative techniques such as point of view.",
+  "sections": [
+   {
+    "heading": "1.1 Meaning and kinds",
+    "paras": [
+     "Prose fiction is an imaginative story in prose (novel, short story). Non-fiction prose deals with real people and events (biography, autobiography, essays, memoirs)."
+    ],
+    "table": {
+     "headers": [
+      "Type",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Novel",
+       "long fictional narrative with complex plot and many characters"
+      ],
+      [
+       "Novella",
+       "shorter than a novel, longer than a short story"
+      ],
+      [
+       "Short story",
+       "brief fiction focused on one incident and few characters"
+      ],
+      [
+       "Fable",
+       "short tale, usually with animals, teaching a moral"
+      ],
+      [
+       "Parable",
+       "short story illustrating a moral or religious lesson"
+      ],
+      [
+       "Allegory",
+       "a story in which characters and events stand for abstract ideas"
+      ],
+      [
+       "Biography",
+       "account of a person's life written by another"
+      ],
+      [
+       "Autobiography",
+       "account of a person's life written by himself or herself"
+      ],
+      [
+       "Epistolary novel",
+       "a novel told through letters"
+      ],
+      [
+       "Picaresque novel",
+       "episodic adventures of a roguish hero (picaro)"
+      ],
+      [
+       "Bildungsroman",
+       "story of a character's growth from youth to maturity"
+      ]
+     ],
+     "caption": "Types of prose"
+    }
+   },
+   {
+    "heading": "1.2 Elements of prose fiction",
+    "points": [
+     "Plot: sequence of events linked by cause and effect.",
+     "Characterisation: how characters are presented - directly (narrator tells) or indirectly (through actions, speech, others' comments). Round characters are complex and change; flat characters are simple; protagonist and antagonist; foil.",
+     "Setting: time, place and social environment.",
+     "Theme: the central idea (e.g. corruption, love, colonialism).",
+     "Point of view: the angle from which the story is told.",
+     "Style and language: diction, imagery, dialogue, tone and mood."
+    ]
+   },
+   {
+    "heading": "1.3 Point of view",
+    "diagrams": [
+     {
+      "type": "generic",
+      "width": 300,
+      "height": 135,
+      "shapes": [
+       {
+        "kind": "rect",
+        "x": 95,
+        "y": 10,
+        "w": 110,
+        "h": 32,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 150.0,
+        "y": 26.0,
+        "text": "Point of view",
+        "size": 8
+       },
+       {
+        "kind": "line",
+        "x1": 150,
+        "y1": 42,
+        "x2": 150,
+        "y2": 60
+       },
+       {
+        "kind": "line",
+        "x1": 38.0,
+        "y1": 60,
+        "x2": 262.0,
+        "y2": 60
+       },
+       {
+        "kind": "arrow",
+        "x1": 38.0,
+        "y1": 60,
+        "x2": 38.0,
+        "y2": 78
+       },
+       {
+        "kind": "rect",
+        "x": 5.0,
+        "y": 78,
+        "w": 66,
+        "h": 44,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 38.0,
+        "y": 100.0,
+        "text": "First person ('I')",
+        "size": 7
+       },
+       {
+        "kind": "arrow",
+        "x1": 112.66666666666667,
+        "y1": 60,
+        "x2": 112.66666666666667,
+        "y2": 78
+       },
+       {
+        "kind": "rect",
+        "x": 79.66666666666667,
+        "y": 78,
+        "w": 66,
+        "h": 44,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 112.66666666666667,
+        "y": 95.5,
+        "text": "Third person",
+        "size": 7
+       },
+       {
+        "kind": "text",
+        "x": 112.66666666666667,
+        "y": 104.5,
+        "text": "omniscient",
+        "size": 7
+       },
+       {
+        "kind": "arrow",
+        "x1": 187.33333333333334,
+        "y1": 60,
+        "x2": 187.33333333333334,
+        "y2": 78
+       },
+       {
+        "kind": "rect",
+        "x": 154.33333333333334,
+        "y": 78,
+        "w": 66,
+        "h": 44,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 187.33333333333334,
+        "y": 95.5,
+        "text": "Third person",
+        "size": 7
+       },
+       {
+        "kind": "text",
+        "x": 187.33333333333334,
+        "y": 104.5,
+        "text": "limited",
+        "size": 7
+       },
+       {
+        "kind": "arrow",
+        "x1": 262.0,
+        "y1": 60,
+        "x2": 262.0,
+        "y2": 78
+       },
+       {
+        "kind": "rect",
+        "x": 229.0,
+        "y": 78,
+        "w": 66,
+        "h": 44,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 262.0,
+        "y": 95.5,
+        "text": "Second person",
+        "size": 7
+       },
+       {
+        "kind": "text",
+        "x": 262.0,
+        "y": 104.5,
+        "text": "('you')",
+        "size": 7
+       }
+      ],
+      "caption": "Points of view in prose"
+     }
+    ],
+    "table": {
+     "headers": [
+      "Point of view",
+      "Features"
+     ],
+     "rows": [
+      [
+       "First person",
+       "narrator is a character who says 'I'; personal and immediate but limited and possibly unreliable"
+      ],
+      [
+       "Third person omniscient",
+       "all-knowing narrator who knows every character's thoughts"
+      ],
+      [
+       "Third person limited",
+       "narrator follows one character's thoughts"
+      ],
+      [
+       "Objective (dramatic)",
+       "narrator reports only what can be seen and heard"
+      ],
+      [
+       "Second person",
+       "uses 'you'; rare"
+      ]
+     ],
+     "caption": "Narrative viewpoints"
+    }
+   },
+   {
+    "heading": "1.4 Narrative techniques",
+    "points": [
+     "Flashback: return to earlier events.",
+     "Foreshadowing: hints of later events.",
+     "Suspense: uncertainty that keeps the reader eager.",
+     "Stream of consciousness: the flow of a character's thoughts without logical order (Virginia Woolf, James Joyce).",
+     "Epistolary technique: letters or diary entries.",
+     "Multiple narrators: the story is told by several voices.",
+     "In medias res: the story begins in the middle of the action.",
+     "Unreliable narrator: a narrator whose account cannot be fully trusted."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Viewpoint",
+    "question": "'I walked into the room and saw my father weeping.' The point of view is:",
+    "solution": "first person."
+   },
+   {
+    "title": "Omniscient",
+    "question": "A narrator who knows the thoughts of all characters is:",
+    "solution": "omniscient (third person)."
+   },
+   {
+    "title": "Allegory",
+    "question": "A story in which animals stand for political leaders is a(n):",
+    "solution": "allegory."
+   },
+   {
+    "title": "Epistolary",
+    "question": "A novel written in the form of letters is:",
+    "solution": "an epistolary novel."
+   },
+   {
+    "title": "In medias res",
+    "question": "A story that opens in the middle of a battle uses:",
+    "solution": "in medias res."
+   },
+   {
+    "title": "Round",
+    "question": "A character who develops and changes is:",
+    "solution": "a round (dynamic) character."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Protagonist",
+    "meaning": "Main character."
+   },
+   {
+    "term": "Antagonist",
+    "meaning": "Character opposing the protagonist."
+   },
+   {
+    "term": "Foil",
+    "meaning": "Character who contrasts with another to highlight qualities."
+   },
+   {
+    "term": "Bildungsroman",
+    "meaning": "Novel of growth and education."
+   }
+  ],
+  "examTips": [
+   "Look at pronouns to identify point of view.",
+   "Biography (by another) vs autobiography (by self).",
+   "Allegory = symbolic story; fable = animal moral tale."
+  ],
+  "videos": [
+   {
+    "topic": "Prose",
+    "search": "elements of prose fiction point of view narrative techniques literature",
+    "task": "Identify the point of view of three short passages."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Rewrite",
+    "steps": "Rewrite a short first-person paragraph in third-person omniscient; discuss what changes."
+   }
+  ]
+ },
+ {
+  "topic": "Poetry - Types & Devices",
+  "coverage": [
+   "Meaning of poetry; features distinguishing it from prose",
+   "Types: lyric, ode, elegy, sonnet (Petrarchan, Shakespearean), ballad, epic, dramatic monologue, free verse, haiku, limerick, pastoral, panegyric, dirge",
+   "Sound devices: rhyme, rhythm, metre, alliteration, assonance, consonance, onomatopoeia, refrain",
+   "Structure: stanza forms (couplet, tercet, quatrain, sestet, octave), enjambment, caesura, rhyme scheme"
+  ],
+  "intro": "Poetry is literature that uses concentrated language, rhythm and imagery to express feelings and ideas. It is usually arranged in lines and stanzas. JAMB tests types of poems, sound devices, metre and rhyme scheme, and the ability to recognise them in short extracts.",
+  "sections": [
+   {
+    "heading": "1.1 Meaning and features",
+    "points": [
+     "Poetry uses lines and stanzas, compressed language, rhythm, imagery, figurative language and sound patterns.",
+     "Persona (speaker): the voice in the poem, not necessarily the poet.",
+     "Tone (attitude) and mood (feeling created)."
+    ]
+   },
+   {
+    "heading": "1.2 Types of poetry",
+    "table": {
+     "headers": [
+      "Type",
+      "Features"
+     ],
+     "rows": [
+      [
+       "Lyric",
+       "short poem expressing personal emotion"
+      ],
+      [
+       "Ode",
+       "formal, elevated poem addressed to a person or thing"
+      ],
+      [
+       "Elegy",
+       "poem of mourning for the dead"
+      ],
+      [
+       "Dirge",
+       "funeral song, often sung"
+      ],
+      [
+       "Sonnet",
+       "14 lines in iambic pentameter: Petrarchan (octave abbaabba + sestet) or Shakespearean (three quatrains + couplet, abab cdcd efef gg)"
+      ],
+      [
+       "Ballad",
+       "narrative song, often in quatrains with refrain"
+      ],
+      [
+       "Epic",
+       "long narrative poem of heroic deeds"
+      ],
+      [
+       "Dramatic monologue",
+       "a single speaker addresses a silent listener, revealing character"
+      ],
+      [
+       "Free verse",
+       "no regular metre or rhyme"
+      ],
+      [
+       "Haiku",
+       "Japanese form of three lines (5-7-5 syllables)"
+      ],
+      [
+       "Limerick",
+       "humorous five-line poem, aabba"
+      ],
+      [
+       "Pastoral",
+       "idealises rural life and shepherds"
+      ],
+      [
+       "Panegyric/praise poem",
+       "praises a person (e.g. oriki)"
+      ]
+     ],
+     "caption": "Types of poems"
+    }
+   },
+   {
+    "heading": "1.3 Sound devices and metre",
+    "points": [
+     "Rhyme: repetition of similar sounds at line ends; internal rhyme within a line.",
+     "Alliteration: repetition of initial consonant sounds ('Peter Piper picked').",
+     "Assonance: repetition of vowel sounds ('the rain in Spain').",
+     "Consonance: repetition of consonant sounds within or at the end of words.",
+     "Onomatopoeia: words that imitate sounds (buzz, hiss).",
+     "Refrain: a repeated line or group of lines.",
+     "Metre: pattern of stressed and unstressed syllables. Feet: iamb (da-DUM), trochee (DUM-da), anapaest (da-da-DUM), dactyl (DUM-da-da), spondee (DUM-DUM). Line lengths: trimeter (3 feet), tetrameter (4), pentameter (5), hexameter (6).",
+     "Blank verse: unrhymed iambic pentameter (Shakespeare, Milton)."
+    ]
+   },
+   {
+    "heading": "1.4 Structure",
+    "table": {
+     "headers": [
+      "Term",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Couplet",
+       "two rhyming lines"
+      ],
+      [
+       "Tercet",
+       "three-line stanza"
+      ],
+      [
+       "Quatrain",
+       "four-line stanza"
+      ],
+      [
+       "Sestet",
+       "six-line stanza"
+      ],
+      [
+       "Octave",
+       "eight-line stanza"
+      ],
+      [
+       "Enjambment",
+       "a sentence runs on from one line to the next without a pause"
+      ],
+      [
+       "Caesura",
+       "a pause within a line"
+      ],
+      [
+       "End-stopped line",
+       "line ending with punctuation"
+      ],
+      [
+       "Rhyme scheme",
+       "pattern of rhymes shown with letters (abab)"
+      ]
+     ],
+     "caption": "Structural terms"
+    },
+    "diagrams": [
+     {
+      "type": "generic",
+      "width": 300,
+      "height": 142,
+      "shapes": [
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 32.0,
+        "text": "Subject matter",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 110,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 32.0,
+        "text": "Theme",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 210,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 32.0,
+        "text": "Tone and mood",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 210,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 88.0,
+        "text": "Imagery & figures",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 110,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 88.0,
+        "text": "Sound devices",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 88.0,
+        "text": "Structure & form",
+        "size": 8
+       },
+       {
+        "kind": "arrow",
+        "x1": 88,
+        "y1": 32.0,
+        "x2": 110,
+        "y2": 32.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 188,
+        "y1": 32.0,
+        "x2": 210,
+        "y2": 32.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 249.0,
+        "y1": 49,
+        "x2": 249.0,
+        "y2": 71
+       },
+       {
+        "kind": "arrow",
+        "x1": 210,
+        "y1": 88.0,
+        "x2": 188,
+        "y2": 88.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 110,
+        "y1": 88.0,
+        "x2": 88,
+        "y2": 88.0
+       }
+      ],
+      "caption": "How to analyse a poem"
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Elegy",
+    "question": "A poem lamenting the death of a friend is a(n):",
+    "solution": "elegy."
+   },
+   {
+    "title": "Sonnet",
+    "question": "A Shakespearean sonnet ends with:",
+    "solution": "a rhyming couplet."
+   },
+   {
+    "title": "Alliteration",
+    "question": "'The fair breeze blew, the white foam flew' contains:",
+    "solution": "alliteration (b/f sounds) and internal rhyme."
+   },
+   {
+    "title": "Iamb",
+    "question": "A foot with an unstressed syllable followed by a stressed one is:",
+    "solution": "an iamb."
+   },
+   {
+    "title": "Blank verse",
+    "question": "Unrhymed iambic pentameter is called:",
+    "solution": "blank verse."
+   },
+   {
+    "title": "Rhyme scheme",
+    "question": "Lines ending in day, night, play, light have the rhyme scheme:",
+    "solution": "abab."
+   },
+   {
+    "title": "Enjambment",
+    "question": "When a line runs into the next without punctuation, it is:",
+    "solution": "enjambment."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Persona",
+    "meaning": "Speaker of a poem."
+   },
+   {
+    "term": "Metre",
+    "meaning": "Rhythmic pattern of stresses."
+   },
+   {
+    "term": "Foot",
+    "meaning": "Basic unit of metre."
+   },
+   {
+    "term": "Volta",
+    "meaning": "Turn in thought in a sonnet."
+   }
+  ],
+  "examTips": [
+   "Count lines: 14 = sonnet.",
+   "Alliteration = consonants at word starts; assonance = vowels.",
+   "Mark the rhyme scheme with letters before answering."
+  ],
+  "videos": [
+   {
+    "topic": "Poetry",
+    "search": "types of poetry sonnet ode elegy ballad sound devices metre explained",
+    "task": "Scan one line for metre."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Write a haiku and limerick",
+    "steps": "Each student writes a haiku and a limerick, then marks the rhyme scheme and syllables."
+   }
+  ]
+ },
+ {
+  "topic": "Figures of Speech",
+  "coverage": [
+   "Figures of comparison: simile, metaphor, personification, apostrophe",
+   "Figures of emphasis and understatement: hyperbole, litotes, meiosis, climax, anticlimax",
+   "Figures of contrast: antithesis, oxymoron, paradox, irony, sarcasm",
+   "Other figures: metonymy, synecdoche, euphemism, pun, rhetorical question, allusion, transferred epithet, zeugma, chiasmus"
+  ],
+  "intro": "Figures of speech are expressions that use words in non-literal ways to create effects. They are tested in almost every JAMB Literature paper, often by quoting a line and asking you to name the figure. The key is to know precise definitions and the differences between similar figures.",
+  "sections": [
+   {
+    "heading": "1.1 Figures of comparison",
+    "table": {
+     "headers": [
+      "Figure",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Simile",
+       "explicit comparison using like or as",
+       "She is as brave as a lion."
+      ],
+      [
+       "Metaphor",
+       "direct comparison without like or as",
+       "He is a lion in battle."
+      ],
+      [
+       "Personification",
+       "human qualities given to non-human things",
+       "The wind whispered through the trees."
+      ],
+      [
+       "Apostrophe",
+       "addressing an absent person, the dead or a thing",
+       "O Death, where is thy sting?"
+      ],
+      [
+       "Allusion",
+       "reference to a known person, event or text",
+       "He is a Judas to his friends."
+      ]
+     ],
+     "caption": "Comparison"
+    }
+   },
+   {
+    "heading": "1.2 Emphasis and understatement",
+    "table": {
+     "headers": [
+      "Figure",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Hyperbole",
+       "deliberate exaggeration",
+       "I have told you a million times."
+      ],
+      [
+       "Litotes",
+       "understatement by denying the opposite",
+       "She is not a bad singer (= she sings well)."
+      ],
+      [
+       "Meiosis",
+       "understatement making something seem less important",
+       "Calling a deep wound 'a scratch'."
+      ],
+      [
+       "Climax",
+       "ideas arranged in increasing importance",
+       "I came, I saw, I conquered."
+      ],
+      [
+       "Anticlimax (bathos)",
+       "sudden drop from serious to trivial",
+       "He lost his family, his house and his pen."
+      ],
+      [
+       "Repetition/anaphora",
+       "repeating a word at the start of lines",
+       "We shall fight... we shall fight..."
+      ]
+     ],
+     "caption": "Emphasis"
+    }
+   },
+   {
+    "heading": "1.3 Contrast",
+    "table": {
+     "headers": [
+      "Figure",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Antithesis",
+       "contrasting ideas in balanced phrases",
+       "Man proposes, God disposes."
+      ],
+      [
+       "Oxymoron",
+       "two contradictory words placed together",
+       "bitter sweet, deafening silence"
+      ],
+      [
+       "Paradox",
+       "a statement that seems self-contradictory but contains truth",
+       "The child is father of the man."
+      ],
+      [
+       "Irony",
+       "saying the opposite of what is meant, or an outcome opposite to expectation",
+       "What lovely weather! (in a storm)"
+      ],
+      [
+       "Sarcasm",
+       "bitter, mocking irony meant to hurt",
+       "Well done, genius, you broke it again."
+      ]
+     ],
+     "caption": "Contrast"
+    }
+   },
+   {
+    "heading": "1.4 Other figures",
+    "table": {
+     "headers": [
+      "Figure",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Metonymy",
+       "a thing is named by something closely associated with it",
+       "The crown (monarch); the pen is mightier than the sword."
+      ],
+      [
+       "Synecdoche",
+       "a part stands for the whole or the whole for a part",
+       "All hands on deck (hands = sailors)."
+      ],
+      [
+       "Euphemism",
+       "mild expression for something unpleasant",
+       "He passed away (died)."
+      ],
+      [
+       "Pun",
+       "play on words with two meanings",
+       "A bicycle can't stand on its own because it is two-tired."
+      ],
+      [
+       "Rhetorical question",
+       "question asked for effect, not answer",
+       "Who does not love freedom?"
+      ],
+      [
+       "Transferred epithet",
+       "adjective transferred from the person to a thing",
+       "a sleepless night"
+      ],
+      [
+       "Zeugma",
+       "one word governs two others in different senses",
+       "She lost her keys and her temper."
+      ],
+      [
+       "Chiasmus",
+       "reversal of structure in parallel phrases",
+       "Ask not what your country can do for you; ask what you can do for your country."
+      ],
+      [
+       "Onomatopoeia",
+       "sound imitation",
+       "The bees buzzed."
+      ]
+     ],
+     "caption": "Other figures"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Oxymoron vs paradox",
+    "question": "'Cruel kindness' is a(n):",
+    "solution": "oxymoron (two contradictory words together); a paradox is a whole statement."
+   },
+   {
+    "title": "Metonymy",
+    "question": "'The palace has announced new taxes' uses:",
+    "solution": "metonymy (palace = the ruler/government)."
+   },
+   {
+    "title": "Synecdoche",
+    "question": "'He has many mouths to feed' is:",
+    "solution": "synecdoche (mouths = people)."
+   },
+   {
+    "title": "Litotes",
+    "question": "'The exam was no easy task' is an example of:",
+    "solution": "litotes."
+   },
+   {
+    "title": "Transferred epithet",
+    "question": "'He spent a restless night' contains:",
+    "solution": "a transferred epithet."
+   },
+   {
+    "title": "Apostrophe",
+    "question": "'Busy old fool, unruly Sun' addresses the sun. The figure is:",
+    "solution": "apostrophe (with personification)."
+   },
+   {
+    "title": "Euphemism",
+    "question": "'She is between jobs' for 'unemployed' is:",
+    "solution": "euphemism."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Figurative language",
+    "meaning": "Words used beyond literal meaning."
+   },
+   {
+    "term": "Imagery",
+    "meaning": "Language appealing to the senses."
+   },
+   {
+    "term": "Antithesis",
+    "meaning": "Balanced contrast of ideas."
+   },
+   {
+    "term": "Bathos",
+    "meaning": "Ludicrous anticlimax."
+   }
+  ],
+  "examTips": [
+   "Simile has like/as; metaphor does not.",
+   "Metonymy = association; synecdoche = part/whole.",
+   "Oxymoron = two words; paradox = statement."
+  ],
+  "videos": [
+   {
+    "topic": "Figures of speech",
+    "search": "figures of speech with examples metonymy synecdoche litotes oxymoron paradox",
+    "task": "Make flashcards of 20 figures with your own examples."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Figure hunt",
+    "steps": "Give groups song lyrics or newspaper headlines; they find and name as many figures of speech as possible in 10 minutes."
+   }
+  ]
+ },
+ {
+  "topic": "Literary Appreciation - Unseen Prose",
+  "coverage": [
+   "Approach to an unseen prose passage: reading for subject matter, theme, setting",
+   "Narrative voice, characterisation, tone and mood",
+   "Language and style: diction, imagery, figures of speech, sentence structure",
+   "Answering JAMB unseen prose questions"
+  ],
+  "intro": "In unseen prose questions, JAMB gives a passage you have not studied and asks about its subject matter, narrative technique, tone, mood, characters and language. Success depends on a systematic reading method and accurate literary terms.",
+  "sections": [
+   {
+    "heading": "1.1 Reading method",
+    "diagrams": [
+     {
+      "type": "generic",
+      "width": 300,
+      "height": 142,
+      "shapes": [
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 32.0,
+        "text": "Read whole passage",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 110,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 32.0,
+        "text": "Identify subject",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 210,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 27.0,
+        "text": "Note narrator &",
+        "size": 8
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 37.0,
+        "text": "POV",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 210,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 88.0,
+        "text": "Tone and mood",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 110,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 88.0,
+        "text": "Language & devices",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 88.0,
+        "text": "Check each option",
+        "size": 8
+       },
+       {
+        "kind": "arrow",
+        "x1": 88,
+        "y1": 32.0,
+        "x2": 110,
+        "y2": 32.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 188,
+        "y1": 32.0,
+        "x2": 210,
+        "y2": 32.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 249.0,
+        "y1": 49,
+        "x2": 249.0,
+        "y2": 71
+       },
+       {
+        "kind": "arrow",
+        "x1": 210,
+        "y1": 88.0,
+        "x2": 188,
+        "y2": 88.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 110,
+        "y1": 88.0,
+        "x2": 88,
+        "y2": 88.0
+       }
+      ],
+      "caption": "Steps for unseen prose"
+     }
+    ],
+    "points": [
+     "First reading: get the general sense - what happens, to whom, where.",
+     "Second reading: underline key words, images, figures of speech and shifts in tone.",
+     "Then read the questions and return to the relevant lines."
+    ]
+   },
+   {
+    "heading": "1.2 Content: subject, theme, setting",
+    "points": [
+     "Subject matter: what the passage is literally about (a village market, a quarrel).",
+     "Theme: the underlying idea (greed, loneliness, change).",
+     "Setting: time and place, revealed through details (lanterns suggest pre-electric times; harmattan suggests the dry season in West Africa)."
+    ]
+   },
+   {
+    "heading": "1.3 Narrative voice, character, tone and mood",
+    "points": [
+     "Narrative voice: first person ('I') or third person; reliable or not.",
+     "Characterisation: what a character says and does, and what others say about them.",
+     "Tone: the writer's or narrator's attitude - nostalgic, sarcastic, sympathetic, humorous, bitter, detached.",
+     "Mood: the atmosphere or feeling created in the reader - gloomy, tense, joyful, eerie.",
+     "Words such as 'gloom', 'shadows', 'silence' suggest a sombre mood; exclamations and short sentences suggest excitement or tension."
+    ]
+   },
+   {
+    "heading": "1.4 Language and style",
+    "points": [
+     "Diction: choice of words - formal, colloquial, archaic, technical.",
+     "Imagery: visual, auditory, tactile, olfactory, gustatory.",
+     "Figures of speech: identify precisely (see Figures of Speech).",
+     "Sentence structure: long flowing sentences slow the pace; short sentences increase tension.",
+     "Dialogue: reveals character and adds realism."
+    ],
+    "examples": [
+     {
+      "question": "Passage: 'The rain had not stopped for three days. In the low hut, the old woman counted her last yams and listened to the river rising.' What is the mood?",
+      "solution": "Gloomy and anxious: endless rain, poverty (last yams) and the threat of flood."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Tone",
+    "question": "'Our great leader, who has never read a book, lectured us on education.' The tone is:",
+    "solution": "sarcastic/ironic."
+   },
+   {
+    "title": "POV",
+    "question": "'She did not know that her brother had already left the town.' The narrator is:",
+    "solution": "third-person omniscient (knows what she does not know)."
+   },
+   {
+    "title": "Setting",
+    "question": "'Smoke rose from the cooking fires as the cocks crowed' suggests the time is:",
+    "solution": "early morning."
+   },
+   {
+    "title": "Imagery",
+    "question": "'The smell of roasting corn filled the air' is:",
+    "solution": "olfactory imagery."
+   },
+   {
+    "title": "Theme",
+    "question": "A passage about a man who loses everything chasing quick wealth has the theme of:",
+    "solution": "greed/materialism."
+   },
+   {
+    "title": "Style",
+    "question": "A series of very short sentences in a chase scene creates:",
+    "solution": "tension and a fast pace."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Tone",
+    "meaning": "Writer's attitude."
+   },
+   {
+    "term": "Mood",
+    "meaning": "Atmosphere felt by the reader."
+   },
+   {
+    "term": "Diction",
+    "meaning": "Choice of words."
+   },
+   {
+    "term": "Subject matter",
+    "meaning": "What the passage is about."
+   }
+  ],
+  "examTips": [
+   "Do not confuse tone (attitude) with mood (atmosphere).",
+   "Support each answer with words from the passage.",
+   "Eliminate options that are true in general but not in the passage."
+  ],
+  "videos": [
+   {
+    "topic": "Unseen prose",
+    "search": "how to analyse unseen prose passage literature tone mood narrative voice",
+    "task": "Analyse one newspaper feature story for tone and mood."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Annotate",
+    "steps": "Each student annotates a short passage for subject, POV, tone, mood and three devices; compare annotations in pairs."
+   }
+  ]
+ },
+ {
+  "topic": "Literary Appreciation - Unseen Poetry",
+  "coverage": [
+   "Approach to an unseen poem: subject matter, theme, persona, addressee",
+   "Tone, mood and attitude of the poet",
+   "Imagery, figures of speech, sound devices",
+   "Structure: stanza form, rhyme scheme, metre, line arrangement"
+  ],
+  "intro": "Unseen poetry questions present a poem you have not studied. You must identify what it is about, who is speaking, the tone and mood, and the devices and structure used. A clear step-by-step approach makes these questions straightforward.",
+  "sections": [
+   {
+    "heading": "1.1 Approach",
+    "diagrams": [
+     {
+      "type": "generic",
+      "width": 300,
+      "height": 142,
+      "shapes": [
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 27.0,
+        "text": "Read title & poem",
+        "size": 8
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 37.0,
+        "text": "twice",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 110,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 27.0,
+        "text": "Who speaks to",
+        "size": 8
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 37.0,
+        "text": "whom?",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 210,
+        "y": 15,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 32.0,
+        "text": "Subject & theme",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 210,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 249.0,
+        "y": 88.0,
+        "text": "Tone and mood",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 110,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 149.0,
+        "y": 88.0,
+        "text": "Imagery & devices",
+        "size": 8
+       },
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 71,
+        "w": 78,
+        "h": 34,
+        "rx": 4
+       },
+       {
+        "kind": "text",
+        "x": 49.0,
+        "y": 88.0,
+        "text": "Form & structure",
+        "size": 8
+       },
+       {
+        "kind": "arrow",
+        "x1": 88,
+        "y1": 32.0,
+        "x2": 110,
+        "y2": 32.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 188,
+        "y1": 32.0,
+        "x2": 210,
+        "y2": 32.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 249.0,
+        "y1": 49,
+        "x2": 249.0,
+        "y2": 71
+       },
+       {
+        "kind": "arrow",
+        "x1": 210,
+        "y1": 88.0,
+        "x2": 188,
+        "y2": 88.0
+       },
+       {
+        "kind": "arrow",
+        "x1": 110,
+        "y1": 88.0,
+        "x2": 88,
+        "y2": 88.0
+       }
+      ],
+      "caption": "Steps for unseen poetry"
+     }
+    ],
+    "points": [
+     "The title often gives the subject or a clue to theme.",
+     "Paraphrase each stanza in one sentence.",
+     "Notice changes (volta) between stanzas."
+    ]
+   },
+   {
+    "heading": "1.2 Persona, subject and theme",
+    "points": [
+     "Persona: the speaking voice ('I', 'we', or an unidentified voice).",
+     "Addressee: the person or thing spoken to (if apostrophe is used).",
+     "Subject matter: what the poem describes (a mother, a storm).",
+     "Theme: the deeper message (sacrifice, the power of nature)."
+    ]
+   },
+   {
+    "heading": "1.3 Tone, mood, imagery and devices",
+    "points": [
+     "Tone examples: celebratory, mournful, satirical, reflective, nostalgic, defiant.",
+     "Mood: sombre, joyful, peaceful, tense.",
+     "Imagery: identify the sense appealed to; images of darkness, decay or light often carry symbolic meanings.",
+     "Figures and sound devices: simile, metaphor, personification, alliteration, onomatopoeia, repetition."
+    ],
+    "examples": [
+     {
+      "question": "Lines: 'Mother, your hands were rivers / that watered our dry mornings.' Identify the figure and the tone.",
+      "solution": "Metaphor (hands = rivers; mornings = dry); tone of tender gratitude."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Structure and form",
+    "points": [
+     "Count stanzas and lines; identify couplets, quatrains, sonnet form.",
+     "Mark the rhyme scheme (abab, aabb) or note free verse.",
+     "Note refrains and repetition, enjambment and caesura.",
+     "Consider how structure supports meaning (e.g. short lines for abrupt emotion)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Persona",
+    "question": "'We, the forgotten, sweep your streets at dawn.' The persona is:",
+    "solution": "a group of poor workers (collective 'we')."
+   },
+   {
+    "title": "Device",
+    "question": "'The drums talked through the night' is an example of:",
+    "solution": "personification."
+   },
+   {
+    "title": "Tone",
+    "question": "A poem praising a dead hero's courage has a tone of:",
+    "solution": "admiration/mourning (elegiac)."
+   },
+   {
+    "title": "Form",
+    "question": "A 14-line poem with a final rhyming couplet is a:",
+    "solution": "Shakespearean sonnet."
+   },
+   {
+    "title": "Sound",
+    "question": "'Hiss of the hot iron' contains:",
+    "solution": "onomatopoeia and alliteration."
+   },
+   {
+    "title": "Theme",
+    "question": "A poem contrasting a busy city with a quiet village explores the theme of:",
+    "solution": "urban versus rural life."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Persona",
+    "meaning": "Speaking voice of a poem."
+   },
+   {
+    "term": "Volta",
+    "meaning": "Turn in thought."
+   },
+   {
+    "term": "Free verse",
+    "meaning": "Poetry without regular metre or rhyme."
+   },
+   {
+    "term": "Refrain",
+    "meaning": "Repeated line."
+   }
+  ],
+  "examTips": [
+   "Answer from the poem, not from your opinion.",
+   "Read the title: it often states the subject.",
+   "Identify the device precisely before choosing."
+  ],
+  "videos": [
+   {
+    "topic": "Unseen poetry",
+    "search": "how to analyse unseen poetry persona tone imagery structure",
+    "task": "Analyse a short African poem using the six steps."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Poem relay",
+    "steps": "Each group analyses one stanza of a poem and reports; the class combines them into a full appreciation."
+   }
+  ]
+ },
+ {
+  "topic": "General Literary Terms",
+  "coverage": [
+   "Literary terms named in the syllabus: foreshadowing, suspense, theatre, monologue, dialogue, soliloquy, symbolism, protagonist, antagonist, figures of speech, satire, stream of consciousness, synecdoche, metonymy",
+   "Terms specific to drama, prose and poetry, and terms common to all genres",
+   "Areas of overlap among the genres: verse in drama and poetry, narration in all genres, dialogue in prose and poetry",
+   "Elements of literature: plot, setting, theme, characterisation, conflict, point of view, tone, mood, diction, imagery"
+  ],
+  "intro": "Every literature examination expects you to recognise and explain literary terms: the names critics use for the techniques writers use to create meaning and effect. Under 'General Literary Terms and Principles', the UTME syllabus asks candidates to identify terms specific to drama, prose and poetry, and to notice areas of overlap among the genres. JAMB usually tests these terms in two ways: a direct definition ('A soliloquy is ...') or an extract in which you must name the device used. This lesson groups the terms logically, explains each with a short original illustration, and shows how the same device can appear in more than one genre.",
+  "sections": [
+   {
+    "heading": "1.1 The three genres and their overlap",
+    "paras": [
+     "Literature is traditionally divided into drama (written to be performed by actors before an audience), prose (narrative writing in ordinary sentences, such as novels and short stories) and poetry (writing in lines, with special attention to rhythm, sound and compressed language).",
+     "The genres share many features. Drama may be written in verse (Shakespeare's plays), so verse is not limited to poetry. Narration, the telling of a story, appears in prose fiction, in narrative poems such as ballads and epics, and in drama through a narrator, chorus or messenger's report. Dialogue, the life-blood of drama, also fills novels and some poems. Theme, setting, imagery, symbolism, irony and tone apply to all three genres."
+    ],
+    "table": {
+     "headers": [
+      "Feature",
+      "Drama",
+      "Prose",
+      "Poetry"
+     ],
+     "rows": [
+      [
+       "Verse",
+       "Verse drama (e.g. Shakespeare)",
+       "Rare (prose poems)",
+       "Main form"
+      ],
+      [
+       "Narration",
+       "Narrator, chorus, messenger",
+       "Main method",
+       "Narrative poems, ballads, epics"
+      ],
+      [
+       "Dialogue",
+       "Main method",
+       "Direct speech of characters",
+       "Dramatic monologues, ballads"
+      ],
+      [
+       "Characters",
+       "Yes",
+       "Yes",
+       "Persona and characters in narrative poems"
+      ]
+     ],
+     "caption": "Areas of overlap among the genres"
+    }
+   },
+   {
+    "heading": "1.2 Terms connected with the plot",
+    "table": {
+     "headers": [
+      "Term",
+      "Meaning",
+      "Illustration"
+     ],
+     "rows": [
+      [
+       "Plot",
+       "The arrangement of events in a work and the causal links between them",
+       "Exposition, rising action, climax, falling action, resolution"
+      ],
+      [
+       "Exposition",
+       "Opening that introduces characters, setting and background",
+       "First scene showing the family and their quarrel over land"
+      ],
+      [
+       "Conflict",
+       "Struggle between opposing forces that drives the plot",
+       "Man against man, nature, society or himself"
+      ],
+      [
+       "Climax",
+       "Point of highest tension; the turning point",
+       "The hero finally confronts the chief"
+      ],
+      [
+       "Denouement / resolution",
+       "Unravelling of the complications after the climax",
+       "The truth is revealed and the guilty punished"
+      ],
+      [
+       "Foreshadowing",
+       "Hints or clues about what will happen later",
+       "A black cat crosses the hero's path before his disastrous journey"
+      ],
+      [
+       "Suspense",
+       "Anxious uncertainty about what will happen next",
+       "Each chapter ends with the kidnapped child still missing"
+      ],
+      [
+       "Flashback",
+       "Presentation of events that happened earlier",
+       "The heroine recalls her childhood in the village"
+      ],
+      [
+       "In medias res",
+       "Beginning a story in the middle of the action",
+       "The novel opens with a man fleeing a burning house"
+      ],
+      [
+       "Deus ex machina",
+       "Sudden, contrived event that solves a hopeless situation",
+       "A rich uncle appears in the last act to pay all debts"
+      ],
+      [
+       "Poetic justice",
+       "Virtue rewarded and vice punished",
+       "The wicked chief is exiled; the honest farmer becomes king"
+      ]
+     ],
+     "caption": "Plot terms"
+    }
+   },
+   {
+    "heading": "1.3 Terms connected with characters",
+    "table": {
+     "headers": [
+      "Term",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Protagonist",
+       "The main character, around whom the action revolves"
+      ],
+      [
+       "Antagonist",
+       "The character or force (nature, society, the hero's own flaw) opposing the protagonist"
+      ],
+      [
+       "Round character",
+       "Complex character who develops during the work"
+      ],
+      [
+       "Flat character",
+       "One- or two-dimensional character who does not change"
+      ],
+      [
+       "Foil",
+       "Character who contrasts with another, highlighting his or her qualities"
+      ],
+      [
+       "Characterisation",
+       "The methods by which a writer creates and reveals characters (description, speech, actions, others' comments)"
+      ],
+      [
+       "Hamartia (tragic flaw)",
+       "Weakness or error that brings about a tragic hero's downfall"
+      ],
+      [
+       "Hubris",
+       "Excessive pride that leads a character to defy limits"
+      ],
+      [
+       "Caricature",
+       "Exaggeration of certain features of a person for comic effect"
+      ]
+     ],
+     "caption": "Character terms"
+    },
+    "examples": [
+     {
+      "question": "In a play about a farmer whose crops are destroyed by drought, what is the drought?",
+      "solution": "The antagonist: a natural force opposing the protagonist."
+     },
+     {
+      "question": "Chike is greedy and dishonest; his brother Obi is generous and truthful. What is Obi to Chike?",
+      "solution": "A foil."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Speech in drama: dialogue, monologue, soliloquy and aside",
+    "paras": [
+     "A dialogue is a conversation between two or more characters. A monologue is a long speech by one character addressed to others (or to the audience) who are present and listening. A soliloquy is a speech by a character who is alone on stage (or believes himself alone), speaking his private thoughts aloud so the audience learns his inner feelings and intentions. An aside is a short remark to the audience that other characters on stage are supposed not to hear."
+    ],
+    "table": {
+     "headers": [
+      "Device",
+      "Who is present?",
+      "Purpose",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Dialogue",
+       "Two or more speakers",
+       "Advance action, reveal relationships",
+       "A quarrel between husband and wife"
+      ],
+      [
+       "Monologue",
+       "Speaker with listeners",
+       "Persuade, explain, reveal character",
+       "A chief addressing the assembled villagers"
+      ],
+      [
+       "Soliloquy",
+       "Speaker alone",
+       "Reveal private thoughts and motives",
+       "'Shall I confess, or live with this shame?'"
+      ],
+      [
+       "Aside",
+       "Others present but 'cannot hear'",
+       "Share secrets with the audience; create dramatic irony",
+       "'If only they knew what poison is in this cup!'"
+      ]
+     ],
+     "caption": "Kinds of speech in drama"
+    },
+    "note": "Soliloquy = alone; monologue = with listeners. This is the commonest trap in JAMB questions on these terms."
+   },
+   {
+    "heading": "1.5 Theatre and other dramatic terms",
+    "points": [
+     "Theatre: the art of performing plays before an audience; also the building where plays are staged.",
+     "Stage directions: instructions in a script about movement, setting, lighting and manner of speaking, usually in brackets or italics.",
+     "Prologue / epilogue: introductory / concluding speech or section.",
+     "Chorus: group (in Greek drama) commenting on the action.",
+     "Comic relief: a humorous scene in a serious play to ease tension.",
+     "Dramatic irony: the audience knows something a character does not.",
+     "Catharsis: the purging of pity and fear felt by the audience of a tragedy (Aristotle).",
+     "Types of drama: tragedy, comedy, tragicomedy, farce (exaggerated situations and horseplay), melodrama (exaggerated emotions, clear heroes and villains)."
+    ]
+   },
+   {
+    "heading": "1.6 Narrative terms",
+    "table": {
+     "headers": [
+      "Term",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Point of view",
+       "Perspective from which a story is told"
+      ],
+      [
+       "First-person narrator",
+       "Tells the story as 'I', taking part in or witnessing events"
+      ],
+      [
+       "Third-person omniscient narrator",
+       "All-knowing; reveals the thoughts of all characters"
+      ],
+      [
+       "Third-person limited",
+       "Follows the thoughts of one character only"
+      ],
+      [
+       "Unreliable narrator",
+       "Narrator whose account cannot be fully trusted"
+      ],
+      [
+       "Stream of consciousness",
+       "Presenting the continuous, unordered flow of a character's thoughts and feelings (James Joyce, Virginia Woolf)"
+      ],
+      [
+       "Epistolary novel",
+       "Story told through letters"
+      ],
+      [
+       "Verisimilitude",
+       "The appearance of being true or real"
+      ],
+      [
+       "Setting",
+       "The time and place of the action"
+      ]
+     ],
+     "caption": "Narrative terms"
+    },
+    "example": {
+     "question": "Identify the technique: 'She thought of the rain, the rain on her mother's roof, the roof she had left, left like a coward, yes, and Lagos screaming outside...'",
+     "solution": "Stream of consciousness: thoughts flow by association, without logical order."
+    }
+   },
+   {
+    "heading": "1.7 Symbolism, imagery, motif and allusion",
+    "paras": [
+     "Symbolism is the use of an object, person, colour or action to stand for an idea beyond its literal meaning: a dove for peace, a broken calabash for a broken marriage, darkness for ignorance or evil. A motif is a recurring image or idea (a hawk that appears whenever danger threatens). Imagery is language that appeals to the senses to create mental pictures. An allusion is a brief reference to a well-known person, event or text ('Like Samson, he pulled down the house on his enemies')."
+    ]
+   },
+   {
+    "heading": "1.8 Figures of speech: synecdoche and metonymy",
+    "paras": [
+     "Figures of speech are expressions that use words in non-literal ways for special effect. Two that the syllabus names specifically are synecdoche and metonymy, which are often confused.",
+     "Synecdoche uses a PART to stand for the WHOLE, or the whole for a part: 'All hands on deck' (hands = sailors); 'He has many mouths to feed' (mouths = people); 'Nigeria won the match' (the country = its team).",
+     "Metonymy uses the name of something closely ASSOCIATED with a thing to stand for it: 'The pen is mightier than the sword' (pen = writing, sword = force); 'The crown will not tolerate rebellion' (crown = monarch); 'Aso Rock has announced new policies' (Aso Rock = the Presidency)."
+    ],
+    "table": {
+     "headers": [
+      "Figure",
+      "Basis",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Synecdoche",
+       "Part for whole / whole for part",
+       "hands (workers), wheels (car), roof (house), Nigeria (the team)"
+      ],
+      [
+       "Metonymy",
+       "Close association",
+       "pen (writing), crown (monarch), the bench (judges), the press (journalists)"
+      ],
+      [
+       "Metaphor",
+       "Direct comparison",
+       "He was a lion in battle"
+      ],
+      [
+       "Simile",
+       "Comparison with like/as",
+       "As brave as a lion"
+      ],
+      [
+       "Personification",
+       "Human qualities to non-human things",
+       "The wind wept"
+      ],
+      [
+       "Hyperbole",
+       "Deliberate exaggeration",
+       "I have told you a million times"
+      ],
+      [
+       "Irony",
+       "Contrast between what is said/expected and what is meant/happens",
+       "A fire officer's house burns down"
+      ],
+      [
+       "Oxymoron",
+       "Contradictory words together",
+       "Bitter-sweet, deafening silence"
+      ]
+     ],
+     "caption": "Important figures of speech"
+    }
+   },
+   {
+    "heading": "1.9 Satire and related modes",
+    "paras": [
+     "Satire uses humour, irony, exaggeration or ridicule to expose and criticise the follies and vices of individuals, groups or society, with the aim of correcting them. Satire may be gentle (Horatian) or bitter (Juvenalian). A lampoon ridicules a particular person; parody imitates a style for comic or critical effect; burlesque and mock-heroic treat trivial subjects in a grand style; caricature exaggerates features. Allegory and fable often carry satirical messages: George Orwell's Animal Farm is both an allegory and a satire of political leadership."
+    ]
+   },
+   {
+    "heading": "1.10 Tone, mood, diction, pathos and bathos",
+    "points": [
+     "Tone: the writer's attitude to the subject or reader (bitter, ironic, nostalgic, celebratory).",
+     "Mood (atmosphere): the feeling the work creates in the reader (gloomy, tense, joyful).",
+     "Diction: the writer's choice of words.",
+     "Pathos: the quality that arouses pity or sorrow.",
+     "Bathos: a sudden, often ridiculous drop from the grand to the trivial ('...his medals shining, his sword raised high, and then he fell off his horse into the gutter').",
+     "Persona: the speaker or voice adopted in a poem, who may differ from the poet."
+    ]
+   },
+   {
+    "heading": "1.11 How to answer literary-terms questions",
+    "points": [
+     "Read the extract and ask: what is the writer DOING with the words? Comparing, exaggerating, substituting, hinting, mocking?",
+     "Check who is speaking and to whom (soliloquy, monologue, aside, dialogue).",
+     "Check whether a part stands for a whole (synecdoche) or an associated thing replaces the real one (metonymy).",
+     "Check the time order of events (flashback, foreshadowing, in medias res).",
+     "Eliminate options that are genre-specific when the extract is from another genre, but remember the overlaps."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Synecdoche",
+    "question": "'All hands on deck!' shouted the captain. Name the figure of speech.",
+    "solution": "Synecdoche: 'hands' (part) stands for the sailors (whole)."
+   },
+   {
+    "title": "Metonymy",
+    "question": "'Aso Rock has announced new policies.' Name the figure of speech.",
+    "solution": "Metonymy: the Presidency is named by a place associated with it."
+   },
+   {
+    "title": "Soliloquy",
+    "question": "A character alone on stage says, 'Shall I confess, or keep silent and live with this shame?' Name the device.",
+    "solution": "Soliloquy."
+   },
+   {
+    "title": "Aside",
+    "question": "During a feast a character whispers to the audience, 'If only they knew what is in this cup!' while others carry on. Name the device.",
+    "solution": "Aside (it also creates dramatic irony)."
+   },
+   {
+    "title": "Foreshadowing",
+    "question": "A black cat crosses the hero's path the morning before his disastrous journey. What is the function of the cat?",
+    "solution": "Foreshadowing."
+   },
+   {
+    "title": "Satire",
+    "question": "'I went to the market, and the market went to my head; prices like tall iroko trees...' What mode is this?",
+    "solution": "Satire: ridiculing the high cost of living."
+   },
+   {
+    "title": "Symbol",
+    "question": "A broken calabash appears whenever a marriage fails in a novel. What is it?",
+    "solution": "A symbol (and a recurring motif) of broken marriage."
+   },
+   {
+    "title": "Overlap",
+    "question": "Name a technique typical of prose that is also used in drama and poetry.",
+    "solution": "Narration: through narrators, messengers and choruses in drama, and in narrative poems such as ballads."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Foreshadowing",
+    "meaning": "Hints of future events."
+   },
+   {
+    "term": "Suspense",
+    "meaning": "Anxious uncertainty about what will happen."
+   },
+   {
+    "term": "Theatre",
+    "meaning": "The art of performing plays; also the building."
+   },
+   {
+    "term": "Monologue",
+    "meaning": "Long speech by one character to listeners."
+   },
+   {
+    "term": "Dialogue",
+    "meaning": "Conversation between characters."
+   },
+   {
+    "term": "Soliloquy",
+    "meaning": "Speech of a character alone, revealing private thoughts."
+   },
+   {
+    "term": "Symbolism",
+    "meaning": "Use of objects or actions to represent ideas."
+   },
+   {
+    "term": "Protagonist",
+    "meaning": "Main character."
+   },
+   {
+    "term": "Antagonist",
+    "meaning": "Opposing character or force."
+   },
+   {
+    "term": "Satire",
+    "meaning": "Ridicule to expose and correct vice or folly."
+   },
+   {
+    "term": "Stream of consciousness",
+    "meaning": "Flow of a character's thoughts as they occur."
+   },
+   {
+    "term": "Synecdoche",
+    "meaning": "Part for whole or whole for part."
+   },
+   {
+    "term": "Metonymy",
+    "meaning": "Substitution of an associated term."
+   }
+  ],
+  "examTips": [
+   "Soliloquy: alone. Monologue: with listeners. Aside: brief, unheard by others on stage.",
+   "Synecdoche: part/whole. Metonymy: association.",
+   "The antagonist can be a force, not only a villain.",
+   "Satire aims to correct; it is more than mere humour.",
+   "Remember the overlaps: verse drama, narrative poetry, dialogue in novels.",
+   "In extract questions, read twice and identify exactly which words create the effect."
+  ],
+  "videos": [
+   {
+    "topic": "Soliloquy, monologue and aside",
+    "search": "difference between soliloquy monologue and aside examples",
+    "task": "Write a short example of each set in a Nigerian village."
+   },
+   {
+    "topic": "Synecdoche and metonymy",
+    "search": "synecdoche vs metonymy examples explained",
+    "task": "Collect five examples of each from newspapers."
+   },
+   {
+    "topic": "Stream of consciousness",
+    "search": "stream of consciousness narrative technique explained",
+    "task": "Write a short paragraph in this style about exam morning."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Device detectives",
+    "steps": [
+     "The teacher reads short extracts.",
+     "Groups race to name the device and justify their answer.",
+     "Points for correct name plus explanation."
+    ]
+   },
+   {
+    "title": "Perform the speeches",
+    "steps": [
+     "Students write and perform a soliloquy, a monologue and an aside on the same situation.",
+     "The class identifies which is which."
+    ]
+   },
+   {
+    "title": "Genre overlap chart",
+    "steps": [
+     "Using set texts, find one example of narration in a play, dialogue in a novel and storytelling in a poem.",
+     "Present on a chart."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Drama Texts - African",
+  "intro": "The JAMB 2026-2030 African drama texts are The Marriage of Anansewa (Efua Sutherland) and Once Upon an Elephant (Bosede Ademilua-Afolayan). The notes on The Marriage of Anansewa were prepared from the text; notes on Once Upon an Elephant will be added when it is uploaded. Meanwhile, use the study guide below for it.",
+  "sections": [
+   {
+    "heading": "The Marriage of Anansewa: Form and Setting",
+    "points": [
+     "A Ghanaian comedy (first published 1975) built on Anansesem, the Akan art of telling Ananse stories. Sutherland calls her new dramatic form Anansegoro.",
+     "The Storyteller carries a staff like an Okyeame (a chief's spokesman), comments on the action and even says 'I was present when all this happened'. The Players act as performers and audience, singing Mboguo (musical interludes) that break up the story. The Property Man handles props, sets scenes and acts as prompter.",
+     "Setting: Ananse's house (AW/6615 Lagoon Street) in a modern Ghanaian town; references to Sapaase, Akate, the Mines, Tarkwa (the Institute For Prospective Brides) and the family home town of Nanka. The play has four Acts."
+    ]
+   },
+   {
+    "heading": "The Marriage of Anansewa: Plot",
+    "points": [
+     "Act One: George Kweku Ananse, poor and in debt, cannot pay the fees of his daughter Anansewa at E.P.'s Secretarial School. He writes to four chiefs, flattering each with his appellation, about 'the object of your interest': the Chief of Sapaase, Togbe Klu IV of Akate, the chief from the Mines and Chief-Who-Is-Chief. Anansewa protests: 'My father is selling me'. The Akwasi and Akosua playlet shows that a woman is not a wife until the head-drink is presented.",
+     "Act Two: gifts pour in (money from Sapaase, thirteen cheques from the Mines). Ananse repairs his house and enjoys being called Sir. Panic follows when Chief-Who-Is-Chief and then Chief Sapa both announce they will present the head-drink in two weeks.",
+     "Act Three: Anansewa's outdooring ceremony with Aya (Ananse's mother), Ekuwa (his aunt) and Christie (Christina Yamoah), who loves Ananse. Togbe Klu and the Mines chief also announce head-drinks. Ananse persuades Anansewa to pretend to be dead and sends his mother and aunt away with a false story of a fire at the Nanka cocoa farm.",
+     "Act Four: the 'funeral'. Messengers from each chief arrive; since 'head-drink is paid for the living', the chiefs have no claim. Each embassy reveals its chief's real motive. Chief-Who-Is-Chief proves true love by sending a ring, gifts and a glass coffin and calling Ananse his father-in-law. Ananse 'calls' Anansewa back to life by the 'power of love', and she will marry Chief-Who-Is-Chief."
+    ],
+    "example": {
+     "question": "Why does Ananse stage Anansewa's death?",
+     "solution": "Four chiefs are coming to present the head-drink, and he cannot give her to all of them. A pretended death cancels every claim (head-drink is paid only for the living), lets him keep the gifts and reveals which suitor truly loves her."
+    }
+   },
+   {
+    "heading": "The Marriage of Anansewa: Characters and Themes",
+    "points": [
+     "Ananse: the Akan trickster in a modern setting; cunning, greedy, funny and in the end a loving father. Refrain: 'The world is hard, is hard, the world is really hard.' Anansewa: twenty, at first protests ('like some parcel to a customer'), then cooperates for the man she loves. Christie: Ananse's loyal helper and admirer ('Georgie'). Aya and Ekuwa: guardians of Nsona clan custom. Chief-Who-Is-Chief: the true lover.",
+     "The other suitors' motives: the Mines chief wanted a teacher for his wives' children; Sapaase hoped Anansewa would drive out a quarrelsome rival wife; Togbe Klu wanted a secretary for his trucking and fishing business.",
+     "Themes: greed and materialism; the commercialisation of marriage; poverty and the hard life; deceit and cunning; true love versus self-interest; tradition (outdooring, head-drink, libation) in modern life.",
+     "Techniques: storytelling frame, songs and dance (Mboguo), direct address to the audience, dramatic irony (Anansewa's 'Over my dead body'), satire, comic ending."
+    ]
+   },
+   {
+    "heading": "How to Study a Set Play",
+    "points": [
+     "Read the whole play at least twice; then summarise each act or scene in a few lines.",
+     "Make a list of characters with their relationships and key actions.",
+     "Note the setting (time, place, social background)."
+    ]
+   },
+   {
+    "heading": "What JAMB Asks",
+    "points": [
+     "Plot sequence and key events.",
+     "Characterisation: who does or says what, and why.",
+     "Themes, setting and dramatic techniques (songs, storytelling, chorus, satire).",
+     "Quotations: identify the speaker and the situation."
+    ]
+   },
+   {
+    "heading": "African Dramatic Features",
+    "points": [
+     "Use of oral tradition, folktales, songs, dance and proverbs.",
+     "Storyteller or narrator figures; audience participation.",
+     "Satire of social problems such as greed, corruption and gender roles."
+    ]
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Anansegoro",
+    "meaning": "A dramatic form developed by Efua Sutherland from Ghanaian Ananse storytelling."
+   },
+   {
+    "term": "Satire",
+    "meaning": "Use of humour or ridicule to criticise vice or folly."
+   },
+   {
+    "term": "Oral tradition",
+    "meaning": "Stories and songs passed down by word of mouth."
+   },
+   {
+    "term": "Anansegoro",
+    "meaning": "Sutherland's name for drama developed from Akan Ananse storytelling."
+   },
+   {
+    "term": "Mboguo",
+    "meaning": "Musical interludes performed during an Ananse story."
+   },
+   {
+    "term": "Head-drink",
+    "meaning": "The customary gift of money and drinks that legally seals a marriage."
+   },
+   {
+    "term": "Outdooring",
+    "meaning": "The ceremony presenting Anansewa formally as a woman."
+   }
+  ],
+  "examTips": [
+   "Read the texts themselves; summaries are not enough.",
+   "Learn the names of all major characters.",
+   "Note songs and proverbs and their purpose.",
+   "Use the Literature Library Read button when the texts are uploaded.",
+   "The Marriage of Anansewa: know the four chiefs, their appellations and their real reasons for wanting Anansewa.",
+   "Know the roles of the Storyteller, the Players and the Property Man, and the meaning of head-drink."
+  ],
+  "coverage": [
+   "The Marriage of Anansewa: Form and Setting",
+   "The Marriage of Anansewa: Plot",
+   "The Marriage of Anansewa: Characters and Themes",
+   "How to Study a Set Play",
+   "What JAMB Asks",
+   "African Dramatic Features"
+  ],
+  "workedExamples": [
+   {
+    "title": "The Marriage of Anansewa: Plot",
+    "question": "Why does Ananse stage Anansewa's death?",
+    "solution": "Four chiefs are coming to present the head-drink, and he cannot give her to all of them. A pretended death cancels every claim (head-drink is paid only for the living), lets him keep the gifts and reveals which suitor truly loves her."
+   }
+  ],
+  "videos": [
+   {
+    "topic": "Drama Texts - African",
+    "search": "JAMB literature in English drama texts - african 2026 to 2030 set text summary analysis",
+    "task": "Compare what you watch with the text itself; the text is the final authority."
+   },
+   {
+    "topic": "Reading the text",
+    "search": "how to study a literature set text plot characters themes",
+    "task": "Make a one-page summary sheet for each play."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Character map",
+    "steps": "Draw a map of the main characters of each play with arrows showing relationships; add one quotation per character."
+   },
+   {
+    "title": "Theme hunt",
+    "steps": "In groups, find three passages that show each major theme and present them to the class."
+   }
+  ]
+ },
+ {
+  "topic": "Drama Texts - Non-African",
+  "intro": "The JAMB 2026-2030 non-African drama texts are A Man for All Seasons (Robert Bolt), An Inspector Calls (J.B. Priestley) and Antony and Cleopatra (William Shakespeare). These notes on all three plays were prepared from the texts.",
+  "sections": [
+   {
+    "heading": "An Inspector Calls: Setting and Plot",
+    "points": [
+     "Set in the dining-room of the Birlings' house in Brumley, an industrial city in the North Midlands, on an evening in spring, 1912. The three acts are continuous.",
+     "The Birlings celebrate Sheila's engagement to Gerald Croft when Inspector Goole arrives to investigate the death of a young woman, Eva Smith, who died in the Infirmary after swallowing strong disinfectant.",
+     "Arthur Birling sacked her from his works for leading a strike for 25 shillings a week instead of 22 and sixpence; Sheila had her dismissed from Milwards; Gerald kept her as his mistress when she called herself Daisy Renton; Mrs Birling refused her help from the Brumley Women's Charity Organisation; Eric had made her pregnant.",
+     "After the Inspector leaves, the family suspect he was not a real inspector. A telephone call then announces that a girl has just died on her way to the Infirmary and a police inspector is on his way to ask questions."
+    ]
+   },
+   {
+    "heading": "An Inspector Calls: Characters and Themes",
+    "points": [
+     "Arthur Birling: a self-satisfied businessman who hopes for a knighthood and dismisses ideas of community responsibility.",
+     "Sybil Birling: cold and class-conscious; Sheila: changes and accepts responsibility; Eric: drinks, becomes remorseful; Gerald: charming but evasive.",
+     "Inspector Goole: a moral voice who says, 'We are members of one body. We are responsible for each other.'",
+     "Themes: social responsibility, class, generation gap, guilt and the position of women. Dramatic irony: Birling calls the Titanic unsinkable and predicts no war."
+    ]
+   },
+   {
+    "heading": "Antony and Cleopatra: Setting and Plot",
+    "points": [
+     "Set mainly in Alexandria (Egypt) and Rome, with scenes in Messina, Misenum, Athens, Syria and near Actium.",
+     "Antony, one of the three triumvirs with Octavius Caesar and Lepidus, neglects his duties for love of Cleopatra. After Fulvia's death he returns to Rome and marries Octavia, Caesar's sister, to secure peace, but goes back to Egypt.",
+     "At the sea battle of Actium, Cleopatra's ships flee and Antony follows. Enobarbus deserts to Caesar and dies of remorse after Antony sends his treasure after him.",
+     "When Antony's fleet yields to Caesar, Cleopatra sends word that she is dead; Antony falls on his sword and dies in her monument. Cleopatra kills herself with asps brought in a basket of figs rather than be led in Caesar's triumph; Iras and Charmian die with her."
+    ]
+   },
+   {
+    "heading": "Antony and Cleopatra: Characters and Themes",
+    "points": [
+     "Antony: a great soldier torn between Roman duty and Egyptian love; Cleopatra: changeable, theatrical and passionate ('Age cannot wither her, nor custom stale her infinite variety').",
+     "Octavius Caesar: cold and calculating; Enobarbus: blunt commentator; Octavia: gentle wife torn between husband and brother; Lepidus: weak triumvir.",
+     "Themes: love versus duty, Rome versus Egypt, loyalty and betrayal, honour and the fall of a great man."
+    ],
+    "example": {
+     "question": "In An Inspector Calls, what dramatic irony does Birling's view of the Titanic create?",
+     "solution": "Birling calls the Titanic 'absolutely unsinkable', but the audience knows it sank in 1912, so his confident predictions are shown to be foolish."
+    }
+   },
+   {
+    "heading": "A Man for All Seasons: Setting and Plot",
+    "points": [
+     "A historical play about Sir Thomas More, set in Tudor England from about 1529 to 1535 (Chelsea, Hampton Court, the Thames, the Tower, Westminster Hall). First staged at the Globe Theatre, London, 1 July 1960.",
+     "Act One: Cardinal Wolsey wants More's help with Henry VIII's divorce from Catherine of Aragon. Wolsey dies (1530) and More becomes Lord Chancellor. Henry visits Chelsea and demands support; More refuses. Cromwell recruits Richard Rich, who has been refused a post by More.",
+     "Act Two: Convocation submits to the King and More resigns his chain of office. Cromwell tries to trap him (the bribery cup, the Holy Maid of Kent, the King's book). The Act of Succession oath is introduced; More refuses to swear and is imprisoned in the Tower.",
+     "At his trial in Westminster Hall, Rich commits perjury, claiming More said Parliament could not make the King Head of the Church. Rich is rewarded with the post of Attorney-General for Wales. More is condemned and beheaded; the Common Man is the headsman."
+    ],
+    "example": {
+     "question": "Why does More refuse to take the oath to the Act of Succession?",
+     "solution": "An oath is a promise made to God; More believes the Act is against the law of God, so swearing would be perjury and would destroy his self ('a man's soul is his self')."
+    }
+   },
+   {
+    "heading": "A Man for All Seasons: Characters and Themes",
+    "points": [
+     "Thomas More: witty, gentle, devout lawyer who relies on the law and on silence to protect himself; he stands firm only on the 'little area' of conscience. Alice (his wife), Margaret (his scholarly daughter) and William Roper (her husband, who keeps changing his principles) are his family.",
+     "Thomas Cromwell: the King's ruthless secretary, 'an intellectual bully' who will find or make the right law. Richard Rich: weak, ambitious scholar who sells his soul for office ('every man has his price'). Norfolk: loyal, blunt friend; Chapuys: the Spanish ambassador; Cranmer: Archbishop of Canterbury.",
+     "The Common Man plays Matthew the Steward, the Boatman, the Publican, the Jailer, the Foreman of the Jury and the Headsman. He speaks to the audience and stands for self-preservation (Brechtian alienation device).",
+     "Themes: conscience versus the power of the State; integrity and selfhood; the law as protection ('a causeway'); corruption and ambition; friendship and family; silence. Imagery: water and the sea for the dangerous cosmos, dry land for society."
+    ]
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Dramatic irony",
+    "meaning": "When the audience knows more than the characters, e.g. Birling on the Titanic."
+   },
+   {
+    "term": "Triumvir",
+    "meaning": "One of the three rulers of the Roman world (Antony, Caesar, Lepidus)."
+   },
+   {
+    "term": "Social responsibility",
+    "meaning": "The central theme of An Inspector Calls."
+   },
+   {
+    "term": "Tragic hero",
+    "meaning": "Antony, a noble figure ruined by his passion."
+   },
+   {
+    "term": "The Common Man",
+    "meaning": "Bolt's narrator-character who changes costume and addresses the audience."
+   },
+   {
+    "term": "Act of Succession",
+    "meaning": "The Act whose oath More refuses to swear, recognising Anne Boleyn's children and rejecting the Pope's authority."
+   },
+   {
+    "term": "Perjury",
+    "meaning": "Lying on oath, as Rich does at More's trial."
+   }
+  ],
+  "examTips": [
+   "Know which character's action affected Eva Smith at each stage.",
+   "Remember the final telephone call that ends An Inspector Calls.",
+   "Know the role of Enobarbus as commentator in Antony and Cleopatra.",
+   "Practise the questions under Literature > Practice for each text.",
+   "A Man for All Seasons: know who says 'every man has his price' (Rich) and 'I'd give the Devil benefit of law' (More).",
+   "Remember the roles of the Common Man and the meaning of the water imagery.",
+   "Know the order of events: Wolsey's death, More as Chancellor, his resignation, the oath, the Tower, Rich's perjury, the execution."
+  ],
+  "coverage": [
+   "An Inspector Calls: Setting and Plot",
+   "An Inspector Calls: Characters and Themes",
+   "Antony and Cleopatra: Setting and Plot",
+   "Antony and Cleopatra: Characters and Themes",
+   "A Man for All Seasons: Setting and Plot",
+   "A Man for All Seasons: Characters and Themes"
+  ],
+  "workedExamples": [
+   {
+    "title": "Antony and Cleopatra: Characters and Themes",
+    "question": "In An Inspector Calls, what dramatic irony does Birling's view of the Titanic create?",
+    "solution": "Birling calls the Titanic 'absolutely unsinkable', but the audience knows it sank in 1912, so his confident predictions are shown to be foolish."
+   },
+   {
+    "title": "A Man for All Seasons: Setting and Plot",
+    "question": "Why does More refuse to take the oath to the Act of Succession?",
+    "solution": "An oath is a promise made to God; More believes the Act is against the law of God, so swearing would be perjury and would destroy his self ('a man's soul is his self')."
+   }
+  ],
+  "videos": [
+   {
+    "topic": "Drama Texts - Non-African",
+    "search": "JAMB literature in English drama texts - non-african 2026 to 2030 set text summary analysis",
+    "task": "Compare what you watch with the text itself; the text is the final authority."
+   },
+   {
+    "topic": "Reading the text",
+    "search": "how to study a literature set text plot characters themes",
+    "task": "Make a one-page summary sheet for each play."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Character map",
+    "steps": "Draw a map of the main characters of each play with arrows showing relationships; add one quotation per character."
+   },
+   {
+    "title": "Theme hunt",
+    "steps": "In groups, find three passages that show each major theme and present them to the class."
+   }
+  ]
+ },
+ {
+  "topic": "Prose Texts - African",
+  "intro": "The JAMB 2026-2030 African prose texts are So the Path Does Not Die (Pede Hollist) and Redemption Road (Elma Shaw). The notes on both novels were prepared from the texts.",
+  "sections": [
+   {
+    "heading": "So the Path Does Not Die: Setting and Plot",
+    "points": [
+     "Set in Sierra Leone (the village of Talaba near Falaba, Freetown, Crowther College, diamond-rich Koidu) and the United States (New York, Maryland), with a final visit to Lagos. The Prologue tells the legend of Musudugu, a village of women destroyed by Kumba Kargbo.",
+     "Finaba Marah's grandmother Baramusu takes her for initiation, but her father Amadu snatches her from the fafei; the family flees to Freetown. Amadu dies of tetanus, and Fina grows up as a foster child in the Heddle household, where she is beaten by Pa Heddle.",
+     "At Crowther College she faces ethnic prejudice against Fulas and is assaulted by the lab technician Kizzy; she works at a mission clinic in Koidu, refuses the diamond dealer Sidibe Kakay, and travels to America on a visa obtained through his diamonds.",
+     "In America she survives racism, a green-card marriage to the abusive Jemal and a ruined wedding to the Trinidadian surgeon Cammy. She returns home, cannot find Baramusu or Talaba, adopts the former child soldier Mawaf, cares for the blinded Mama Yegbe, and works at a centre for war children. Cammy finally joins her."
+    ],
+    "example": {
+     "question": "What is the meaning of the title?",
+     "solution": "It comes from Baramusu's proverb, 'So the path does not die, do not follow footprints in the sand': keep the tested ways of the community. The novel ends with the path being renewed, not abandoned."
+    }
+   },
+   {
+    "heading": "So the Path Does Not Die: Characters and Themes",
+    "points": [
+     "Fina (Finaba, 'the storyteller'): resilient heroine searching for home and belonging. Baramusu: guardian of tradition ('never cut the rope'). Nabou and Amadu: parents who reject cutting after Dimusu's death. Edna: her loyal foster sister. Aman: African American friend searching for African roots. Cammy: proud, scientific surgeon who learns humility. Mawaf: traumatised former girl soldier.",
+     "Themes: home, belonging and identity; tradition versus change (female initiation, the bird-scaring rope); migration and the immigrant experience; violence against women; corruption and 'trade for gain' (Sidibe Kakay, Meredith and Chip); the civil war and child soldiers; community and sacrifice.",
+     "Techniques: frame narrative (the Musudugu tale in the Prologue and Dimusu-Celeste's new ending in the Epilogue); recurring flashback of the initiation night; proverbs; Krio, Fula and Trinidadian dialogue; symbols such as the rope, footprints in the sand, the baobab and the Atlantic."
+    ]
+   },
+   {
+    "heading": "Redemption Road: Setting and Plot",
+    "points": [
+     "Set in Monrovia, Liberia, in 2001-2002 under President Charles Taylor, as rebels fight in the interior, with flashbacks to the 1980 coup and to the Duluma rebel camp in the early 1990s. The novel has three Parts (Part Two: Truth Lights the Way; Part Three: Peace is a Reward). The Foreword is by Ellen Johnson Sirleaf.",
+     "Bendu Lewis co-directs Peace in Practice (PIP), a centre for traumatised girls (Tenneh, Rosetta, Josephine), with Agnes Jallah. She sees Commander Cobra, the warlord who held her at Duluma and gave her to his fighter Samson, now a civilian named Moses Varney, and resolves to prosecute him for war crimes.",
+     "Police (Lieutenant Tarpeh) and courts will not help; Varney bribes Judge Dagoseh and trades diamonds for weapons with Barry Diallo. Varney abducts Bendu to the beach behind Sophie's and threatens to reveal her secret; she escapes. Calvin Daniels's lawyer, Counselor Gray, charges Varney with assault.",
+     "In hospital Bendu confesses that at Duluma she bore Samson's child and abandoned the baby girl. Varney is later found shot dead in the St. John River; Bendu is wrongly arrested and released. Siatta learns that her husband Terrance prompted the arrest. Eva reveals that Benji died saving his sisters in 1980. Through the ICRC the girl, May Davies, is traced to Buduburam camp in Ghana and comes home."
+    ],
+    "example": {
+     "question": "Why does Bendu decide to tell her family her secret?",
+     "solution": "Varney threatens to reveal that she abandoned her baby at Duluma. She would rather tell the truth herself, and confessing frees her: 'a big burden has been lifted off my shoulders'."
+    }
+   },
+   {
+    "heading": "Redemption Road: Characters and Themes",
+    "points": [
+     "Bendu: survivor and counsellor who seeks justice, then healing and forgiveness. Moses Varney (Commander Cobra): a complex villain haunted by guilt, once a poor boy who wanted to be a labour lawyer. Calvin Daniels: World Journal writer, guilt-ridden because Benji was taken in his place. Agnes: ex-fighter ('Mama Don't Care') who creates the Truth Project. Siatta: Bendu's sister, returned from America. Tenneh: HIV-positive girl who chooses to speak out.",
+     "Themes: justice versus revenge; forgiveness and reconciliation; truth-telling and the burden of secrets; trauma and healing; corruption and impunity; women's solidarity; class divisions between Americo-Liberians ('Congo' people) and indigenous Liberians.",
+     "Techniques: flashbacks and recurring dreams (the Duluma nightmare becomes a 'freedom dream'), alternating viewpoints (chapters from Varney's side), letters (Tenneh's letter, Bendu's final letter dated September 2002), Liberian English ('nothing's spoiled', 'chechepolay'), symbolism of the mirror and the road.",
+     "Title: Varney sees the 1980 'road to redemption' leading to betrayal; Bendu ends: 'The road to redemption is a long one... Peace will be my reward.'"
+    ]
+   },
+   {
+    "heading": "How to Study a Set Novel",
+    "points": [
+     "Read the novel fully and keep chapter summaries.",
+     "Draw a character map showing relationships.",
+     "Note the setting, narrator and point of view."
+    ]
+   },
+   {
+    "heading": "What JAMB Asks",
+    "points": [
+     "Events and their order; causes and consequences.",
+     "Characters' traits shown by their actions and words.",
+     "Themes, setting, narrative techniques and symbols."
+    ]
+   },
+   {
+    "heading": "Common Themes in African Prose",
+    "points": [
+     "Identity and culture, migration and return, war and its aftermath, family, tradition versus modernity, gender and social change."
+    ]
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Point of view",
+    "meaning": "The perspective from which a story is told."
+   },
+   {
+    "term": "Character map",
+    "meaning": "A diagram of characters and their relationships."
+   },
+   {
+    "term": "Theme",
+    "meaning": "The central idea of a work."
+   },
+   {
+    "term": "Fafei",
+    "meaning": "The initiation house in the forest."
+   },
+   {
+    "term": "Denkileni",
+    "meaning": "Children who come in pairs to show the path (Pa Yatta's word for Dimusu and Finaba)."
+   },
+   {
+    "term": "Bird-scaring rope",
+    "meaning": "Baramusu's symbol of community: life is when people work together."
+   },
+   {
+    "term": "Peace in Practice (PIP)",
+    "meaning": "Bendu and Agnes's peace education and counselling centre."
+   },
+   {
+    "term": "Truth Project",
+    "meaning": "Agnes's programme where victims and perpetrators tell their stories to begin healing."
+   },
+   {
+    "term": "Duluma",
+    "meaning": "The rebel camp where Bendu was held during the war."
+   }
+  ],
+  "examTips": [
+   "Read the novels in full.",
+   "Keep a list of important quotations with speakers.",
+   "Learn the setting of each novel.",
+   "Practise questions once the text banks are available.",
+   "So the Path Does Not Die: link each place Fina lives in to a lesson about belonging.",
+   "Know the minor characters (Pa Yatta, Kizzy, Sidibe Kakay, Svetlana, Mama Yegbe) and who says 'everything in life is a trade' (Sidibe Kakay).",
+   "Redemption Road: know the order of revelations (Bendu's baby, Varney's death, Terrance's betrayal, how Benji died, May's return).",
+   "Know who says 'No justice, no peace' (Bendu) and 'Welcome to war. War makes us all crazy' (Varney)."
+  ],
+  "coverage": [
+   "So the Path Does Not Die: Setting and Plot",
+   "So the Path Does Not Die: Characters and Themes",
+   "Redemption Road: Setting and Plot",
+   "Redemption Road: Characters and Themes",
+   "How to Study a Set Novel",
+   "What JAMB Asks",
+   "Common Themes in African Prose"
+  ],
+  "workedExamples": [
+   {
+    "title": "So the Path Does Not Die: Setting and Plot",
+    "question": "What is the meaning of the title?",
+    "solution": "It comes from Baramusu's proverb, 'So the path does not die, do not follow footprints in the sand': keep the tested ways of the community. The novel ends with the path being renewed, not abandoned."
+   },
+   {
+    "title": "Redemption Road: Setting and Plot",
+    "question": "Why does Bendu decide to tell her family her secret?",
+    "solution": "Varney threatens to reveal that she abandoned her baby at Duluma. She would rather tell the truth herself, and confessing frees her: 'a big burden has been lifted off my shoulders'."
+   }
+  ],
+  "videos": [
+   {
+    "topic": "Prose Texts - African",
+    "search": "JAMB literature in English prose texts - african 2026 to 2030 set text summary analysis",
+    "task": "Compare what you watch with the text itself; the text is the final authority."
+   },
+   {
+    "topic": "Reading the text",
+    "search": "how to study a literature set text plot characters themes",
+    "task": "Make a one-page summary sheet for each novel."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Character map",
+    "steps": "Draw a map of the main characters of each novel with arrows showing relationships; add one quotation per character."
+   },
+   {
+    "title": "Theme hunt",
+    "steps": "In groups, find three passages that show each major theme and present them to the class."
+   }
+  ]
+ },
+ {
+  "topic": "Prose Texts - Non-African",
+  "intro": "The JAMB 2026-2030 non-African prose texts are Path of Lucas: The Journey He Endured (Susanne Bellefeuille) and To Kill a Mockingbird (Harper Lee). The notes on both novels were prepared from the texts.",
+  "sections": [
+   {
+    "heading": "Path of Lucas: Setting and Plot",
+    "points": [
+     "Set in rural Ontario, Canada (Alexandria, Loch Garry, Cornwall, Uxbridge, Kemptville, Ottawa) from 1956 to the present. It is based on the true story of the author's father, Roger Bellefeuille.",
+     "Frame: Lucy is in a coma after a hit-and-run crash, and her father Lucas tells her his life story in the third person at her bedside.",
+     "Lucas, a farmer's son with a red Studebaker, falls in love with the shy French-speaking Isabelle Bourgeois, who was abused by her parents. They marry in November 1958 and have five children (Richard, Johnny, Steve, Lucy, Thomas). Lucas trains as a mechanic in Uxbridge but returns to save his father's farm.",
+     "Trials follow: Steve's death in a plane crash, Richard's meningitis, Isabelle's psychotic depression (Lucas refuses to let her be institutionalised and helps her memory return through Christmas shopping), Richard's death from cancer, and Isabelle's death in 1993. Lucy wakes from her coma, and Lucas dies of a heart attack in the hospital corridor, reunited in spirit with Isabelle."
+    ],
+    "example": {
+     "question": "Why does Lucas give up his dream of becoming a Class A Mechanic?",
+     "solution": "His father John is ill and close to bankruptcy, so Lucas returns to the farm. He puts family needs before his own ambition."
+    }
+   },
+   {
+    "heading": "Path of Lucas: Characters and Themes",
+    "points": [
+     "Lucas Clarkson: gentle, loyal, self-sacrificing husband and father who never gives up. Isabelle: shy, loving, scarred by childhood abuse and grief, a fighter. John and Elizabeth: Lucas's supportive parents. Steve Lewis: his adventurous best friend, an Air Force pilot. France: Isabelle's protective older sister. Julia: Isabelle's loyal friend. Dr Jones: the psychiatrist who nearly gives up on Isabelle.",
+     "Themes: enduring love and marriage; family loyalty and self-sacrifice; suffering, loss and resilience; mental illness and recovery; the effects of child abuse; faith, hope and life after death.",
+     "Techniques: frame narrative with a long flashback; simple present-tense narration; foreshadowing (Lucas's chest pains, his gut feeling on leaving Uxbridge); symbols such as the monarch butterfly and the rose-breasted grosbeak; the epigraph 'Cry when you're happy. When you're sad, fight it.'"
+    ]
+   },
+   {
+    "heading": "To Kill a Mockingbird: Setting and Plot",
+    "points": [
+     "Set in Maycomb, Alabama, in the Depression years (the trial is in 1935). Narrated by Scout (Jean Louise Finch), looking back on events between the ages of about six and nine. Part One: Chapters 1-11; Part Two: Chapters 12-31.",
+     "Part One: Scout, Jem and Dill try to make the recluse Boo (Arthur) Radley come out. Gifts appear in the knot-hole of a Radley oak, Jem's torn trousers are mended, and a blanket is put on Scout during Miss Maudie's fire. Atticus shoots the mad dog Tim Johnson, and Jem reads to the dying morphine addict Mrs. Dubose.",
+     "Part Two: Atticus defends Tom Robinson, a black man falsely accused by Bob Ewell of raping his daughter Mayella. The children's presence breaks up a lynch mob at the jail. At the trial Atticus shows that Mayella was beaten by a left-handed man (Bob Ewell) and that Tom's left arm is crippled, but the all-white jury convicts him. Tom is shot trying to escape from prison.",
+     "Bob Ewell attacks Jem and Scout on Halloween night; Boo Radley saves them and Ewell dies with a knife under his ribs. Sheriff Heck Tate says Ewell 'fell on his knife' to protect Boo. Scout walks Boo home and finally sees the street from his porch."
+    ],
+    "example": {
+     "question": "What does Scout mean when she says hushing up Boo's part would be 'sort of like shootin' a mockingbird'?",
+     "solution": "Boo, like the mockingbird, has done nothing but good. Exposing a shy, harmless man to public attention would hurt an innocent, which Atticus taught is a sin."
+    }
+   },
+   {
+    "heading": "To Kill a Mockingbird: Characters and Themes",
+    "points": [
+     "Atticus Finch: lawyer and widowed father; calm, fair and morally brave ('the same in his house as he is on the public streets'). Jem: Scout's brother, who grows up and is shattered by the verdict. Calpurnia: the Finches' black cook and a second mother. Miss Maudie: wise neighbour. Aunt Alexandra: Atticus's class-proud sister. Dill: imaginative summer friend.",
+     "Tom Robinson: honest, crippled black worker. Bob Ewell: drunken, vengeful father. Mayella: lonely, abused victim of poverty who accuses Tom. Boo Radley: the shy recluse who protects the children. Others: Heck Tate, Judge Taylor, Mr. Gilmer, Dolphus Raymond, Mr. Cunningham, Reverend Sykes, Link Deas.",
+     "Themes: racial injustice; empathy ('climb into his skin and walk around in it'); moral courage ('you know you're licked before you begin but you begin anyway'); loss of innocence; class and prejudice; hypocrisy (the Missionary Circle, Miss Gates); the mockingbird as the symbol of harmless innocents (Tom, Boo).",
+     "Techniques: first-person retrospective narration by a child with an adult's hindsight; Bildungsroman; Southern Gothic mystery around Boo; circular structure (the opening reference to Jem's broken arm); symbolism (mockingbird, mad dog, camellia, knot-hole)."
+    ]
+   },
+   {
+    "heading": "How to Study a Set Novel",
+    "points": [
+     "Read the novel fully; summarise each chapter.",
+     "Track how the main character changes.",
+     "Note the historical and social background."
+    ]
+   },
+   {
+    "heading": "What JAMB Asks",
+    "points": [
+     "Plot details, character relationships, narrator, themes, setting and quotations."
+    ]
+   },
+   {
+    "heading": "Reading Background",
+    "points": [
+     "Research the historical context of each novel (for example, life in the southern United States in the 1930s for To Kill a Mockingbird) from reliable sources or your teacher."
+    ]
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Narrator",
+    "meaning": "The voice telling the story."
+   },
+   {
+    "term": "Setting",
+    "meaning": "Time and place of the story."
+   },
+   {
+    "term": "Bildungsroman",
+    "meaning": "A novel of growth from youth to maturity."
+   },
+   {
+    "term": "Frame narrative",
+    "meaning": "A story within a story: Lucas's life told inside the account of Lucy's coma."
+   },
+   {
+    "term": "Psychotic depression",
+    "meaning": "Severe depression with loss of touch with reality, as Isabelle suffers."
+   },
+   {
+    "term": "Foreshadowing",
+    "meaning": "Hints of later events, e.g. Lucas's chest pains before his death."
+   },
+   {
+    "term": "Mockingbird",
+    "meaning": "Bird that only sings for us; killing one is a sin. Symbol of innocents such as Tom and Boo."
+   },
+   {
+    "term": "Entailment",
+    "meaning": "Mr. Cunningham's legal problem; Scout's talk about it breaks up the lynch mob."
+   },
+   {
+    "term": "Bildungsroman",
+    "meaning": "A novel of growing up, like Scout's journey from innocence to understanding."
+   }
+  ],
+  "examTips": [
+   "Know the narrator of each novel.",
+   "Learn key events in order.",
+   "Connect themes to the historical setting.",
+   "Read, do not rely on film versions.",
+   "Path of Lucas: learn the children's names and order, the key dates (1956 meeting, 1958 wedding, 1993 Isabelle's death) and the doctors' names.",
+   "Explain the symbolism of the butterfly and the grosbeak at the end.",
+   "To Kill a Mockingbird: know the evidence at the trial (no doctor, right-side injuries, Ewell left-handed, Tom's crippled left arm).",
+   "Know who says the key lines: Atticus (empathy, courage, 'sin to kill a mockingbird'), Miss Maudie (why mockingbirds are innocent), Heck Tate ('Let the dead bury the dead')."
+  ],
+  "coverage": [
+   "Path of Lucas: Setting and Plot",
+   "Path of Lucas: Characters and Themes",
+   "To Kill a Mockingbird: Setting and Plot",
+   "To Kill a Mockingbird: Characters and Themes",
+   "How to Study a Set Novel",
+   "What JAMB Asks",
+   "Reading Background"
+  ],
+  "workedExamples": [
+   {
+    "title": "Path of Lucas: Setting and Plot",
+    "question": "Why does Lucas give up his dream of becoming a Class A Mechanic?",
+    "solution": "His father John is ill and close to bankruptcy, so Lucas returns to the farm. He puts family needs before his own ambition."
+   },
+   {
+    "title": "To Kill a Mockingbird: Setting and Plot",
+    "question": "What does Scout mean when she says hushing up Boo's part would be 'sort of like shootin' a mockingbird'?",
+    "solution": "Boo, like the mockingbird, has done nothing but good. Exposing a shy, harmless man to public attention would hurt an innocent, which Atticus taught is a sin."
+   }
+  ],
+  "videos": [
+   {
+    "topic": "Prose Texts - Non-African",
+    "search": "JAMB literature in English prose texts - non-african 2026 to 2030 set text summary analysis",
+    "task": "Compare what you watch with the text itself; the text is the final authority."
+   },
+   {
+    "topic": "Reading the text",
+    "search": "how to study a literature set text plot characters themes",
+    "task": "Make a one-page summary sheet for each novel."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Character map",
+    "steps": "Draw a map of the main characters of each novel with arrows showing relationships; add one quotation per character."
+   },
+   {
+    "title": "Theme hunt",
+    "steps": "In groups, find three passages that show each major theme and present them to the class."
+   }
+  ]
+ },
+ {
+  "topic": "Poetry Texts - African",
+  "intro": "The JAMB 2026-2030 African poems are Once Upon a Time (Gabriel Okara), New Tongue (Elizabeth L.A. Kamara), Night (Wole Soyinka), Not My Business (Niyi Osundare), Hearty Garlands (S.O.H. Afriyie-Vidza) and The Breast of the Sea (Syl Cheney-Coker). Detailed notes will be added when the poems are uploaded; use this method to study each one.",
+  "sections": [
+   {
+    "heading": "Method for Each Poem",
+    "points": [
+     "Read the poem aloud several times.",
+     "Identify the persona, the addressee and the situation.",
+     "Summarise each stanza in one sentence.",
+     "List the main images and figures of speech."
+    ]
+   },
+   {
+    "heading": "What JAMB Asks",
+    "points": [
+     "Subject matter and theme, tone and mood, imagery, figures of speech, structure (stanzas, rhyme, repetition) and the meaning of particular lines."
+    ]
+   },
+   {
+    "heading": "Common Concerns of African Poets",
+    "points": [
+     "Loss of innocence and cultural identity, political oppression and silence, nature, love and social justice."
+    ]
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Persona",
+    "meaning": "The speaker in a poem."
+   },
+   {
+    "term": "Imagery",
+    "meaning": "Language appealing to the senses."
+   },
+   {
+    "term": "Refrain",
+    "meaning": "A repeated line or phrase."
+   }
+  ],
+  "examTips": [
+   "Learn each poem's poet and title.",
+   "Identify the tone of each poem.",
+   "Note repeated lines and why they are repeated.",
+   "Use the Read button when the poems are uploaded."
+  ],
+  "coverage": [
+   "Method for Each Poem",
+   "What JAMB Asks",
+   "Common Concerns of African Poets"
+  ],
+  "videos": [
+   {
+    "topic": "Poetry Texts - African",
+    "search": "JAMB literature in English poetry texts - african 2026 to 2030 set text summary analysis",
+    "task": "Compare what you watch with the text itself; the text is the final authority."
+   },
+   {
+    "topic": "Reading the text",
+    "search": "how to study a literature set text plot characters themes",
+    "task": "Make a one-page summary sheet for each poem."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Character map",
+    "steps": "Draw a map of the main characters of each poem with arrows showing relationships; add one quotation per character."
+   },
+   {
+    "title": "Theme hunt",
+    "steps": "In groups, find three passages that show each major theme and present them to the class."
+   }
+  ]
+ },
+ {
+  "topic": "Poetry Texts - Non-African",
+  "intro": "The JAMB 2026-2030 non-African poems are She Walks in Beauty (Lord Byron), The Nun's Priest's Tale (shortened) (Geoffrey Chaucer), The Telephone Call (Fleur Adcock), The Stone (Wilfred Wilson Gibson), Digging (Seamus Heaney) and Still I Rise (Maya Angelou). Notes on She Walks in Beauty and The Nun's Priest's Tale were prepared from the texts; notes on the other poems will be added when they are uploaded. Use the method below for each poem.",
+  "sections": [
+   {
+    "heading": "She Walks in Beauty (Byron)",
+    "points": [
+     "Subject: the speaker admires a woman whose beauty, like a cloudless starry night, unites the best of dark and bright; her outward grace reflects a pure mind and an innocent heart.",
+     "Structure: 18 lines in three six-line stanzas (sestets), rhyme scheme ABABAB, mainly iambic tetrameter. The regular form mirrors the harmony it describes. The stanzas move from outward appearance (stanza 1) to the balance of features and pure thoughts (stanza 2) to goodness, peace and innocence (stanza 3).",
+     "Devices: simile ('like the night'), antithesis ('dark and bright', 'shade/ray'), alliteration ('cloudless climes', 'starry skies'), imagery of light and darkness, 'raven tress', personification of 'eloquent' cheek and brow, repetition ('How pure, how dear').",
+     "Themes: the harmony of inner and outer beauty; balance; innocence and goodness; quiet, natural beauty preferred to 'gaudy day'."
+    ],
+    "example": {
+     "question": "Explain 'One shade the more, one ray the less, / Had half impaired the nameless grace'.",
+     "solution": "Her beauty is a perfect balance of dark and light; any small change, one more shadow or one ray less, would spoil a grace too fine to be named."
+    }
+   },
+   {
+    "heading": "The Nun's Priest's Tale (Chaucer): Story",
+    "points": [
+     "Part of The Canterbury Tales (Middle English, late fourteenth century). In the Prologue the Knight stops the Monk's gloomy tragedies and the Host asks the Nun's Priest, 'sir John', for a merry tale.",
+     "A poor widow keeps a yard with the splendid cock Chauntecleer and his seven hens; the fairest is Pertelote. Chauntecleer dreams of a reddish hound-like beast; Pertelote calls him a coward, blames his humours and prescribes laxatives, quoting Cato. He answers with exempla (the murdered pilgrim and the dung-cart, 'Mordre wol out'; the drowned sailor; Saint Kenelm; Macrobius; Daniel, Joseph, Pharaoh, Croesus, Andromache), then ignores his own dream.",
+     "On 3 May, a Friday, the col-fox daun Russell, hiding among the cabbages, flatters Chauntecleer into crowing with his eyes shut and seizes him by the throat. The hens lament, and the widow, her daughters, the dogs (Colle, Talbot, Gerland), Malkyn and all the animals chase the fox.",
+     "Chauntecleer persuades the fox to boast to his pursuers; when the fox opens his mouth, the cock flies into a tree. Morals: do not wink when you should see; do not chatter when you should keep quiet; beware of flattery. 'Taketh the fruyt, and lat the chaf be stille.'"
+    ],
+    "example": {
+     "question": "How does Chauntecleer escape from the fox?",
+     "solution": "He uses the fox's own trick of flattery: he urges the fox to turn and taunt his pursuers, and as soon as the fox opens his mouth to speak, the cock breaks free and flies up into a tree."
+    }
+   },
+   {
+    "heading": "The Nun's Priest's Tale (Chaucer): Genre, Devices and Themes",
+    "points": [
+     "Genre: a beast-fable (animals act as humans to teach a moral) told in mock-heroic style (grand epic language for a farmyard event), mixed with exempla and learned debate.",
+     "Devices: apostrophe ('O false mordrour', 'O destinee', 'O Venus'), epic similes comparing the hens' cries to the fall of Troy, Carthage and Rome, allusion (Judas, Ganelon, Sinon; Jack Straw and the Peasants' Revolt), irony (the mistranslation of 'Mulier est hominis confusio' as 'Womman is mannes joye'), humour, catalogue (the chase).",
+     "Themes: the truth of dreams; pride and the danger of flattery; free will and predestination (Augustine, Boethius, Bradwardine); fortune ('Lo, how Fortune turneth sodeynly'); marriage and the advice of women (treated with irony: 'Thise been the cokkes wordes, and nat myne'); simple virtue (the widow) against pride.",
+     "Sources named by the editors: a fable by Marie de France and the Roman de Renart."
+    ]
+   },
+   {
+    "heading": "Method for Each Poem",
+    "points": [
+     "Read the poem several times and look up difficult words.",
+     "Identify the speaker, the situation and the theme.",
+     "Note the form (stanza pattern, rhyme scheme, metre)."
+    ]
+   },
+   {
+    "heading": "What JAMB Asks",
+    "points": [
+     "Theme and subject matter, tone, imagery, figures of speech, form and the meaning of key lines."
+    ]
+   },
+   {
+    "heading": "Reading Older English",
+    "points": [
+     "Chaucer wrote in Middle English; study a modern version alongside the original and note the moral of the tale.",
+     "Byron's lyric uses regular metre and rhyme; Angelou's poem uses repetition and a defiant refrain."
+    ]
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Lyric",
+    "meaning": "A short poem expressing personal feeling."
+   },
+   {
+    "term": "Narrative poem",
+    "meaning": "A poem that tells a story."
+   },
+   {
+    "term": "Refrain",
+    "meaning": "A repeated line, such as Still I rise."
+   },
+   {
+    "term": "Mock-heroic",
+    "meaning": "Grand, epic style used for a trivial subject to create humour."
+   },
+   {
+    "term": "Beast-fable",
+    "meaning": "A short story with animal characters that teaches a moral."
+   },
+   {
+    "term": "Apostrophe",
+    "meaning": "Addressing an absent person, thing or idea, e.g. 'O destinee'."
+   },
+   {
+    "term": "Sestet",
+    "meaning": "A six-line stanza, as in She Walks in Beauty."
+   }
+  ],
+  "examTips": [
+   "Match each poem with its poet.",
+   "Learn the rhyme scheme of each poem.",
+   "Note the tone: admiring, defiant, reflective or humorous.",
+   "Learn the moral of the Nun's Priest's Tale.",
+   "She Walks in Beauty: know the rhyme scheme (ABABAB), the light/dark imagery and the final emphasis on innocence.",
+   "The Nun's Priest's Tale: know the names (Chauntecleer, Pertelote, daun Russell, Malle, Colle, Talbot, Gerland, Malkyn) and the twin morals."
+  ],
+  "coverage": [
+   "She Walks in Beauty (Byron)",
+   "The Nun's Priest's Tale (Chaucer): Story",
+   "The Nun's Priest's Tale (Chaucer): Genre, Devices and Themes",
+   "Method for Each Poem",
+   "What JAMB Asks",
+   "Reading Older English"
+  ],
+  "workedExamples": [
+   {
+    "title": "She Walks in Beauty (Byron)",
+    "question": "Explain 'One shade the more, one ray the less, / Had half impaired the nameless grace'.",
+    "solution": "Her beauty is a perfect balance of dark and light; any small change, one more shadow or one ray less, would spoil a grace too fine to be named."
+   },
+   {
+    "title": "The Nun's Priest's Tale (Chaucer): Story",
+    "question": "How does Chauntecleer escape from the fox?",
+    "solution": "He uses the fox's own trick of flattery: he urges the fox to turn and taunt his pursuers, and as soon as the fox opens his mouth to speak, the cock breaks free and flies up into a tree."
+   }
+  ],
+  "videos": [
+   {
+    "topic": "Poetry Texts - Non-African",
+    "search": "JAMB literature in English poetry texts - non-african 2026 to 2030 set text summary analysis",
+    "task": "Compare what you watch with the text itself; the text is the final authority."
+   },
+   {
+    "topic": "Reading the text",
+    "search": "how to study a literature set text plot characters themes",
+    "task": "Make a one-page summary sheet for each poem."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Character map",
+    "steps": "Draw a map of the main characters of each poem with arrows showing relationships; add one quotation per character."
+   },
+   {
+    "title": "Theme hunt",
+    "steps": "In groups, find three passages that show each major theme and present them to the class."
+   }
+  ]
+ }
+]

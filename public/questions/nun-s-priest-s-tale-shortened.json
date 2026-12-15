@@ -1,0 +1,1382 @@
+[
+  {
+    "topic": "Setting",
+    "question": "The Nun's Priest's Tale forms part of Chaucer's",
+    "options": [
+      "Canterbury Tales",
+      "Troilus and Criseyde",
+      "Parliament of Fowls",
+      "Book of the Duchess"
+    ],
+    "correct": 0,
+    "explanation": "Introduction: a collection of tales told by pilgrims travelling to Canterbury."
+  },
+  {
+    "topic": "Setting",
+    "question": "The pilgrims in The Canterbury Tales first meet at",
+    "options": [
+      "Canterbury Cathedral",
+      "the Tabard inn in Southwark",
+      "the Monk's abbey",
+      "the widow's cottage"
+    ],
+    "correct": 1,
+    "explanation": "Notes, introduction."
+  },
+  {
+    "topic": "Setting",
+    "question": "The prize in the pilgrims' story-telling competition is",
+    "options": [
+      "a horse",
+      "a free meal at a grand supper",
+      "a sum of gold",
+      "a pardon"
+    ],
+    "correct": 1,
+    "explanation": "Notes: best sentence (instruction) and solas (enjoyment) wins."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The judge and leader of the story-telling game is",
+    "options": [
+      "the Knight",
+      "the Prioress",
+      "the Host",
+      "the Monk"
+    ],
+    "correct": 2,
+    "explanation": "Notes and Prologue."
+  },
+  {
+    "topic": "Plot",
+    "question": "In the Prologue the Knight interrupts the Monk because",
+    "options": [
+      "he is too loud",
+      "he is telling lies",
+      "his tale is too funny",
+      "his tragic tales of great men's falls are too gloomy"
+    ],
+    "correct": 3,
+    "explanation": "Prologue, lines 1-25."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Knight prefers stories in which a man",
+    "options": [
+      "dies nobly",
+      "goes on pilgrimage",
+      "rises from poverty to prosperity",
+      "falls from greatness"
+    ],
+    "correct": 2,
+    "explanation": "Prologue, lines 9-13."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The Host says the Monk's tale 'anoyeth al this compaignye' and is 'nat worth",
+    "options": [
+      "a straw'",
+      "a grote'",
+      "a bene'",
+      "a boterflye'"
+    ],
+    "correct": 3,
+    "explanation": "Prologue, line 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Host says that but for the clinking of the bells on the Monk's bridle he would have",
+    "options": [
+      "laughed aloud",
+      "fallen down asleep",
+      "ridden ahead",
+      "left the company"
+    ],
+    "correct": 1,
+    "explanation": "Prologue, lines 28-31."
+  },
+  {
+    "topic": "Plot",
+    "question": "When asked to tell a hunting tale, the Monk",
+    "options": [
+      "falls asleep",
+      "agrees at once",
+      "refuses, saying he has no desire to play",
+      "tells a fable"
+    ],
+    "correct": 2,
+    "explanation": "Prologue, lines 39-40."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Host calls the Nun's Priest 'sir John' and teases him about",
+    "options": [
+      "his singing",
+      "his learning",
+      "his poor, lean horse (a jade)",
+      "his fat belly"
+    ],
+    "correct": 2,
+    "explanation": "Prologue, lines 43-47."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The Nun's Priest is described at the end of the Prologue as",
+    "options": [
+      "'a worthy knyght'",
+      "'This sweete preest, this goodly man sir John'",
+      "'a proude cherl'",
+      "'a sly fox'"
+    ],
+    "correct": 1,
+    "explanation": "Prologue, line 54."
+  },
+  {
+    "topic": "Plot",
+    "question": "The tale opens with a description of",
+    "options": [
+      "a rich farmer's castle",
+      "a royal court",
+      "a poor widow living in a small cottage",
+      "a fox's den"
+    ],
+    "correct": 2,
+    "explanation": "Lines 55-57."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The widow lives with",
+    "options": [
+      "a servant girl",
+      "her son",
+      "her husband",
+      "her two daughters"
+    ],
+    "correct": 3,
+    "explanation": "Line 63."
+  },
+  {
+    "topic": "Setting",
+    "question": "The widow's livestock includes three sows, three cows and a sheep named",
+    "options": [
+      "Gerland",
+      "Malle",
+      "Colle",
+      "Talbot"
+    ],
+    "correct": 1,
+    "explanation": "Lines 64-65."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The widow stays healthy because her medicine is",
+    "options": [
+      "a moderate diet, exercise and contentment of heart",
+      "laxatives",
+      "strong wine",
+      "herbs from the apothecary"
+    ],
+    "correct": 0,
+    "explanation": "Lines 71-72: 'Attempree diete was al hir phisik'."
+  },
+  {
+    "topic": "Setting",
+    "question": "The widow's table is served mostly with 'whit and blak', meaning",
+    "options": [
+      "wine and meat",
+      "eggs and coal",
+      "salt and pepper",
+      "milk and brown bread"
+    ],
+    "correct": 3,
+    "explanation": "Lines 77-78."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The simple life of the widow contrasts with",
+    "options": [
+      "the fox's poverty",
+      "the grand, courtly style of Chauntecleer's world",
+      "Pertelote's illness",
+      "the Monk's tragedy"
+    ],
+    "correct": 1,
+    "explanation": "Lines 55-98: low style versus high style."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The cock in the widow's yard is named",
+    "options": [
+      "Chauntecleer",
+      "Russell",
+      "Burnel",
+      "Pertelote"
+    ],
+    "correct": 0,
+    "explanation": "Line 82."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer's voice is said to be merrier than",
+    "options": [
+      "the mermaids",
+      "the Monk's bells",
+      "the church organ on mass-days",
+      "a nightingale"
+    ],
+    "correct": 2,
+    "explanation": "Lines 84-85."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer's crowing is more reliable than",
+    "options": [
+      "the church bells",
+      "a clock or an abbey timepiece",
+      "the sun",
+      "the widow"
+    ],
+    "correct": 1,
+    "explanation": "Lines 86-87."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer's comb is described as",
+    "options": [
+      "white as lily",
+      "redder than fine coral and battlemented like a castle wall",
+      "golden like the sun",
+      "black as jet"
+    ],
+    "correct": 1,
+    "explanation": "Lines 93-94."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer's bill was black, his legs like azure, his nails whiter than the lily and his colour like",
+    "options": [
+      "burnished gold",
+      "jet",
+      "red coral",
+      "silver"
+    ],
+    "correct": 0,
+    "explanation": "Lines 95-98."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The lavish description of the cock in the language of courtly beauty is an example of",
+    "options": [
+      "allegory of the Church",
+      "plain realism",
+      "mock-heroic style",
+      "satire of the widow"
+    ],
+    "correct": 2,
+    "explanation": "Approaches: the heroic style applied to a farmyard bird."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer has in his governance",
+    "options": [
+      "one hen",
+      "twelve hens",
+      "seven hens",
+      "three hens"
+    ],
+    "correct": 2,
+    "explanation": "Line 100."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The fairest of Chauntecleer's hens is",
+    "options": [
+      "Andromache",
+      "Malkyn",
+      "Malle",
+      "Pertelote"
+    ],
+    "correct": 3,
+    "explanation": "Line 104."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Pertelote is described as courteous, discreet, gracious and",
+    "options": [
+      "proud",
+      "companionable",
+      "shy",
+      "foolish"
+    ],
+    "correct": 1,
+    "explanation": "Lines 105-106."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Chauntecleer and Pertelote sing together the song",
+    "options": [
+      "'Harrow and weylaway'",
+      "'My lief is faren in londe'",
+      "'In principio'",
+      "'Sumer is icumen in'"
+    ],
+    "correct": 1,
+    "explanation": "Line 112."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The narrator explains the talking animals by saying that at that time",
+    "options": [
+      "they were enchanted",
+      "beasts and birds could speak and sing",
+      "it was all a dream",
+      "God had cursed them"
+    ],
+    "correct": 1,
+    "explanation": "Lines 114-115."
+  },
+  {
+    "topic": "Plot",
+    "question": "One dawn Chauntecleer groans in his sleep because",
+    "options": [
+      "he hears the fox",
+      "Pertelote pecked him",
+      "he is ill",
+      "he dreams a hound-like beast seizes him"
+    ],
+    "correct": 3,
+    "explanation": "Lines 116-135."
+  },
+  {
+    "topic": "Plot",
+    "question": "The beast in Chauntecleer's dream has a colour 'bitwixe yelow and reed' with tail and ears tipped with",
+    "options": [
+      "white",
+      "black",
+      "gold",
+      "grey"
+    ],
+    "correct": 1,
+    "explanation": "Lines 136-138: an exact picture of a fox."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Pertelote's response to Chauntecleer's fear is to call him",
+    "options": [
+      "'wise'",
+      "'a prophet'",
+      "'my lord'",
+      "'hertelees' (coward)"
+    ],
+    "correct": 3,
+    "explanation": "Lines 142-145."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Pertelote says all women desire husbands who are",
+    "options": [
+      "hardy, wise, generous and discreet",
+      "tall and strong",
+      "rich and handsome",
+      "learned and holy"
+    ],
+    "correct": 0,
+    "explanation": "Lines 148-150."
+  },
+  {
+    "topic": "Themes",
+    "question": "Pertelote argues that dreams are caused by",
+    "options": [
+      "the stars",
+      "the fox",
+      "an excess of humours, such as red choler",
+      "God"
+    ],
+    "correct": 2,
+    "explanation": "Lines 156-163."
+  },
+  {
+    "topic": "Plot",
+    "question": "Pertelote says too much 'rede colera' makes people dream of arrows, fire and red beasts, while melancholy causes dreams of",
+    "options": [
+      "black bears, bulls and devils",
+      "white doves",
+      "angels",
+      "the sea"
+    ],
+    "correct": 0,
+    "explanation": "Lines 162-170."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Pertelote quotes the authority of",
+    "options": [
+      "Cato: 'Ne do no fors of dremes'",
+      "Saint Paul",
+      "Daniel",
+      "Macrobius"
+    ],
+    "correct": 0,
+    "explanation": "Lines 174-175."
+  },
+  {
+    "topic": "Plot",
+    "question": "Pertelote's remedy for Chauntecleer is",
+    "options": [
+      "to fly away",
+      "to take laxatives made from herbs in the yard",
+      "to stay on the perch",
+      "to pray"
+    ],
+    "correct": 1,
+    "explanation": "Lines 177-201."
+  },
+  {
+    "topic": "Plot",
+    "question": "Pertelote warns that without purging Chauntecleer may suffer",
+    "options": [
+      "madness",
+      "a tertian fever or an ague",
+      "blindness",
+      "the plague"
+    ],
+    "correct": 1,
+    "explanation": "Lines 192-193."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Pertelote's final words in her speech are",
+    "options": [
+      "'Taketh the fruyt.'",
+      "'Be myrie, sire.'",
+      "'Mordre wol out.'",
+      "'Dredeth no dreem; I kan sey yow namoore.'"
+    ],
+    "correct": 3,
+    "explanation": "Line 203."
+  },
+  {
+    "topic": "Themes",
+    "question": "Chauntecleer replies that many authorities greater than Cato",
+    "options": [
+      "agree with Pertelote",
+      "say dreams come from the stomach",
+      "say that dreams are signs of joy and trouble to come",
+      "never wrote of dreams"
+    ],
+    "correct": 2,
+    "explanation": "Lines 204-216."
+  },
+  {
+    "topic": "Plot",
+    "question": "In Chauntecleer's first story, two pilgrims must lodge apart because",
+    "options": [
+      "one is ill",
+      "the town is so full there is no room for both",
+      "the innkeeper is greedy",
+      "they quarrel"
+    ],
+    "correct": 1,
+    "explanation": "Lines 218-229."
+  },
+  {
+    "topic": "Plot",
+    "question": "In the first story, one pilgrim lodges in",
+    "options": [
+      "an ox's stall far in a yard",
+      "a fine inn",
+      "a church",
+      "a castle"
+    ],
+    "correct": 0,
+    "explanation": "Lines 230-231."
+  },
+  {
+    "topic": "Plot",
+    "question": "The murdered man in the dream tells his friend his body is hidden in",
+    "options": [
+      "the river",
+      "a church tomb",
+      "a cart of dung at the west gate",
+      "the ox stall"
+    ],
+    "correct": 2,
+    "explanation": "Lines 250-253."
+  },
+  {
+    "topic": "Plot",
+    "question": "The murdered man says his murder was caused by",
+    "options": [
+      "his gold",
+      "jealousy",
+      "a quarrel",
+      "his religion"
+    ],
+    "correct": 0,
+    "explanation": "Line 255."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The narrator's exclamation after the first story is",
+    "options": [
+      "'Mordre wol out; that se we day by day.'",
+      "'Allas, the fox!'",
+      "'Dredeth no dreem.'",
+      "'Taketh the moralite.'"
+    ],
+    "correct": 0,
+    "explanation": "Line 286."
+  },
+  {
+    "topic": "Plot",
+    "question": "In the first story, the carter and the innkeeper are",
+    "options": [
+      "tortured until they confess and are hanged",
+      "never found",
+      "set free",
+      "forgiven"
+    ],
+    "correct": 0,
+    "explanation": "Lines 292-296."
+  },
+  {
+    "topic": "Plot",
+    "question": "In Chauntecleer's second story, a man dreams that if he sails the next day he will",
+    "options": [
+      "be murdered",
+      "be married",
+      "be drowned",
+      "find gold"
+    ],
+    "correct": 2,
+    "explanation": "Lines 314-316."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The second traveller scorns the dream, saying 'swevenes been but",
+    "options": [
+      "goddes sendes'",
+      "vanytees and japes'",
+      "warnynges'",
+      "trewe'"
+    ],
+    "correct": 1,
+    "explanation": "Line 325."
+  },
+  {
+    "topic": "Plot",
+    "question": "The scornful traveller in the second story",
+    "options": [
+      "turns back",
+      "is murdered",
+      "drowns when the ship's bottom splits",
+      "arrives safely"
+    ],
+    "correct": 2,
+    "explanation": "Lines 333-337."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer cites Saint Kenelm, who as a child of seven",
+    "options": [
+      "dreamed of his own murder",
+      "dreamed of becoming king",
+      "was saved by a dream",
+      "dreamed of a fox"
+    ],
+    "correct": 0,
+    "explanation": "Lines 344-354."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer cites Macrobius, who wrote of the dream of",
+    "options": [
+      "Croesus",
+      "Scipio in Africa",
+      "Hector",
+      "Daniel"
+    ],
+    "correct": 1,
+    "explanation": "Lines 356-359."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer's Old Testament examples of dreamers include",
+    "options": [
+      "Daniel, Joseph and Pharaoh",
+      "David and Saul",
+      "Adam and Eve",
+      "Moses and Aaron"
+    ],
+    "correct": 0,
+    "explanation": "Lines 361-368."
+  },
+  {
+    "topic": "Plot",
+    "question": "Croesus, king of Lydia, dreamed he sat upon a tree, which signified",
+    "options": [
+      "he would be rich",
+      "he would be crowned",
+      "he would be hanged",
+      "he would fly"
+    ],
+    "correct": 2,
+    "explanation": "Lines 371-373."
+  },
+  {
+    "topic": "Plot",
+    "question": "Andromache dreamed that Hector would die if he went to battle, and he was slain by",
+    "options": [
+      "Priam",
+      "Achilles",
+      "Paris",
+      "Ulysses"
+    ],
+    "correct": 1,
+    "explanation": "Lines 374-381."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer concludes his argument by saying he",
+    "options": [
+      "will tell the widow",
+      "will have adversity from this dream and refuses laxatives",
+      "will leave the yard",
+      "will take the laxatives"
+    ],
+    "correct": 1,
+    "explanation": "Lines 385-390."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer says he defies laxatives because",
+    "options": [
+      "they are poisons",
+      "they are costly",
+      "they taste bad",
+      "the widow forbids them"
+    ],
+    "correct": 0,
+    "explanation": "Lines 388-390."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Chauntecleer quotes 'Mulier est hominis confusio' and translates it as",
+    "options": [
+      "'Woman is weak'",
+      "'Woman is man's ruin'",
+      "'Womman is mannes joye and al his blis'",
+      "'Woman is wise'"
+    ],
+    "correct": 2,
+    "explanation": "Lines 398-400: a deliberate mistranslation (it means 'woman is man's confusion')."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The mistranslation of 'Mulier est hominis confusio' is an example of",
+    "options": [
+      "plain praise of women",
+      "irony at the expense of both Chauntecleer and Pertelote",
+      "a printer's error",
+      "a prayer"
+    ],
+    "correct": 1,
+    "explanation": "Lines 398-400."
+  },
+  {
+    "topic": "Plot",
+    "question": "Despite his long argument, Chauntecleer",
+    "options": [
+      "hides from the fox",
+      "takes the laxatives",
+      "stays on the perch all day",
+      "flies down from the beam and ignores the dream"
+    ],
+    "correct": 3,
+    "explanation": "Lines 406-411."
+  },
+  {
+    "topic": "Quotations",
+    "question": "After flying down, Chauntecleer looks 'as it were a grym",
+    "options": [
+      "leoun'",
+      "hound'",
+      "kyng'",
+      "fox'"
+    ],
+    "correct": 0,
+    "explanation": "Line 413."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Chauntecleer is left 'Thus roial, as a prince is in his",
+    "options": [
+      "court'",
+      "castel'",
+      "halle'",
+      "chirche'"
+    ],
+    "correct": 2,
+    "explanation": "Line 418."
+  },
+  {
+    "topic": "Setting",
+    "question": "The day of Chauntecleer's misfortune is in",
+    "options": [
+      "midwinter",
+      "late October",
+      "3 May (thirty-two days after March ended)",
+      "Easter week"
+    ],
+    "correct": 2,
+    "explanation": "Lines 421-424: the editors note this is a grand way of saying 3 May."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer knows the hour 'by kynde', which means",
+    "options": [
+      "by the stars he studied",
+      "by the widow's clock",
+      "by the church bell",
+      "by nature, not by learning"
+    ],
+    "correct": 3,
+    "explanation": "Lines 430-431."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The narrator comments, 'For evere the latter ende of joye is",
+    "options": [
+      "pees'",
+      "deeth'",
+      "blis'",
+      "wo'"
+    ],
+    "correct": 3,
+    "explanation": "Line 439."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The narrator jokes that the story is as true as",
+    "options": [
+      "Aesop's fables",
+      "the Bible",
+      "the Aeneid",
+      "the book of Launcelot de Lake"
+    ],
+    "correct": 3,
+    "explanation": "Lines 445-447: a playful irony, since romances are fiction."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The fox is described as a 'col-fox', which suggests",
+    "options": [
+      "a cold fox",
+      "a coal-miner",
+      "a young fox",
+      "a fox with black markings, full of sly wickedness"
+    ],
+    "correct": 3,
+    "explanation": "Line 449."
+  },
+  {
+    "topic": "Setting",
+    "question": "The fox had lived in the grove for",
+    "options": [
+      "three years",
+      "one year",
+      "seven years",
+      "a month"
+    ],
+    "correct": 0,
+    "explanation": "Line 450."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fox hides waiting for Chauntecleer in",
+    "options": [
+      "the hen-house",
+      "the widow's cottage",
+      "a tree",
+      "a bed of cabbages (wortes)"
+    ],
+    "correct": 3,
+    "explanation": "Line 455."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The narrator compares the fox to Judas Iscariot, Ganelon and",
+    "options": [
+      "Nero",
+      "Achilles",
+      "Sinon the Greek who betrayed Troy",
+      "Pyrrhus"
+    ],
+    "correct": 2,
+    "explanation": "Lines 461-463."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The outburst 'O false mordrour, lurkynge in thy den!' is an example of",
+    "options": [
+      "onomatopoeia",
+      "litotes",
+      "apostrophe",
+      "simile"
+    ],
+    "correct": 2,
+    "explanation": "Line 460: addressing an absent or imagined listener."
+  },
+  {
+    "topic": "Themes",
+    "question": "The digression on whether God's foreknowledge forces us to act concerns the theme of",
+    "options": [
+      "love and marriage",
+      "pilgrimage",
+      "free will and predestination",
+      "poverty"
+    ],
+    "correct": 2,
+    "explanation": "Lines 464-484."
+  },
+  {
+    "topic": "Plot",
+    "question": "The authorities named on predestination are Augustine, Boethius and",
+    "options": [
+      "Physiologus",
+      "Cato",
+      "Bishop Bradwardine",
+      "Macrobius"
+    ],
+    "correct": 2,
+    "explanation": "Lines 475-476."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The narrator refuses to settle the question of predestination, saying",
+    "options": [
+      "'My tale is of a cok, as ye may heere'",
+      "'Taketh the fruyt'",
+      "'God woot al'",
+      "'Mordre wol out'"
+    ],
+    "correct": 0,
+    "explanation": "Lines 485-486."
+  },
+  {
+    "topic": "Themes",
+    "question": "The narrator blames Chauntecleer's fate on women's counsel, recalling that woman's counsel",
+    "options": [
+      "helped Noah",
+      "saved Troy",
+      "made Adam leave Paradise",
+      "built Rome"
+    ],
+    "correct": 2,
+    "explanation": "Lines 490-492."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The narrator then retracts his attack on women, saying",
+    "options": [
+      "'Thise been the cokkes wordes, and nat myne'",
+      "'I hate all women'",
+      "'Ask the Prioress'",
+      "'All women are wise'"
+    ],
+    "correct": 0,
+    "explanation": "Line 499: a comic, ironic disclaimer."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Nun's Priest's caution about women may be explained by the fact that he",
+    "options": [
+      "is a monk",
+      "hates the Host",
+      "is married",
+      "serves the Prioress, a woman"
+    ],
+    "correct": 3,
+    "explanation": "Notes: the narrator's position in the Prioress's company."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer first notices the fox while looking at",
+    "options": [
+      "a butterfly among the cabbages",
+      "the sun",
+      "the widow",
+      "Pertelote"
+    ],
+    "correct": 0,
+    "explanation": "Lines 507-509."
+  },
+  {
+    "topic": "Plot",
+    "question": "When he sees the fox, Chauntecleer instinctively",
+    "options": [
+      "cries 'Cok! cok!' and starts up to flee",
+      "hides",
+      "attacks it",
+      "sings"
+    ],
+    "correct": 0,
+    "explanation": "Lines 510-512."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fox calms Chauntecleer by claiming he came only to",
+    "options": [
+      "eat corn",
+      "visit the widow",
+      "hear him sing",
+      "warn him"
+    ],
+    "correct": 2,
+    "explanation": "Lines 523-524."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fox claims Chauntecleer has more feeling in music than",
+    "options": [
+      "the mermaid",
+      "Boethius or any singer",
+      "the angels",
+      "the Monk"
+    ],
+    "correct": 1,
+    "explanation": "Lines 527-528."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fox says Chauntecleer's father used to sing with",
+    "options": [
+      "his head under his wing",
+      "a loud cluck",
+      "his wings spread",
+      "both eyes shut, on tiptoe, neck stretched out"
+    ],
+    "correct": 3,
+    "explanation": "Lines 539-542."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fox refers to the story of a cock in 'Daun Burnel the Asse' who took revenge on",
+    "options": [
+      "a fox",
+      "a farmer",
+      "a hen",
+      "a priest's son who had hit his leg"
+    ],
+    "correct": 3,
+    "explanation": "Lines 546-550."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer is 'ravysshed with his flaterie' and so",
+    "options": [
+      "flies away",
+      "attacks the fox",
+      "calls Pertelote",
+      "closes his eyes and crows, and the fox seizes him"
+    ],
+    "correct": 3,
+    "explanation": "Lines 557-569."
+  },
+  {
+    "topic": "Themes",
+    "question": "The narrator warns 'ye lordes' to beware of",
+    "options": [
+      "flatterers in their courts",
+      "dreams",
+      "foxes",
+      "women"
+    ],
+    "correct": 0,
+    "explanation": "Lines 559-564."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The fox is finally named as",
+    "options": [
+      "Reynard",
+      "Talbot",
+      "Burnel",
+      "daun Russell"
+    ],
+    "correct": 3,
+    "explanation": "Line 568: Russell means 'little red'."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fox seizes Chauntecleer by",
+    "options": [
+      "the wing",
+      "the leg",
+      "the tail",
+      "the throat (gargat)"
+    ],
+    "correct": 3,
+    "explanation": "Line 569."
+  },
+  {
+    "topic": "Setting",
+    "question": "The narrator laments that the disaster happened on",
+    "options": [
+      "a Sunday",
+      "Easter Day",
+      "May Day",
+      "a Friday"
+    ],
+    "correct": 3,
+    "explanation": "Line 575: Venus's day."
+  },
+  {
+    "topic": "Plot",
+    "question": "The narrator wishes he had the skill of Geoffrey (Gaufred), who lamented the death of",
+    "options": [
+      "Hector",
+      "King Arthur",
+      "King Richard",
+      "Priam"
+    ],
+    "correct": 2,
+    "explanation": "Lines 581-586."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The hens' lamentation is compared to that of the ladies of Troy when",
+    "options": [
+      "Paris stole Helen",
+      "Troy was founded",
+      "Hector died",
+      "Pyrrhus slew King Priam"
+    ],
+    "correct": 3,
+    "explanation": "Lines 589-595."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "Pertelote shrieks louder than the wife of Hasdrubal, who",
+    "options": [
+      "drowned",
+      "fled to Rome",
+      "killed Nero",
+      "burned herself when the Romans burned Carthage"
+    ],
+    "correct": 3,
+    "explanation": "Lines 596-602."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The comparison of the hens' cries to great classical tragedies is",
+    "options": [
+      "mock-heroic exaggeration",
+      "a biblical allusion",
+      "a simile from nature",
+      "a serious tragic comment"
+    ],
+    "correct": 0,
+    "explanation": "Lines 589-608."
+  },
+  {
+    "topic": "Plot",
+    "question": "Among those who chase the fox are Colle the dog, Talbot, Gerland and",
+    "options": [
+      "Malle the sheep",
+      "Russell",
+      "Pertelote",
+      "Malkyn with a distaff"
+    ],
+    "correct": 3,
+    "explanation": "Lines 616-617."
+  },
+  {
+    "topic": "Setting",
+    "question": "The chase is so noisy that it is compared to the shouts of",
+    "options": [
+      "Jack Straw and his followers",
+      "the Trojans",
+      "the angels",
+      "the Romans"
+    ],
+    "correct": 0,
+    "explanation": "Lines 627-631: an allusion to the Peasants' Revolt of 1381."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The listing of the widow, dogs, cows, hogs, ducks, geese and bees in the chase creates",
+    "options": [
+      "a comic, chaotic climax",
+      "a sad mood",
+      "suspense about the widow",
+      "a peaceful scene"
+    ],
+    "correct": 0,
+    "explanation": "Lines 609-635."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chauntecleer escapes by persuading the fox to",
+    "options": [
+      "eat him later",
+      "run faster",
+      "turn and shout at his pursuers",
+      "let him sing again"
+    ],
+    "correct": 2,
+    "explanation": "Lines 640-646."
+  },
+  {
+    "topic": "Plot",
+    "question": "When the fox opens his mouth to speak, Chauntecleer",
+    "options": [
+      "falls to the ground",
+      "runs home",
+      "is eaten",
+      "breaks free and flies into a tree"
+    ],
+    "correct": 3,
+    "explanation": "Lines 649-651."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Chauntecleer's lesson, after escaping, is that God should never prosper one who",
+    "options": [
+      "winks when he should see",
+      "fears dreams",
+      "trusts his wife",
+      "sings too loudly"
+    ],
+    "correct": 0,
+    "explanation": "Lines 665-666."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The fox's lesson is that misfortune comes to one who",
+    "options": [
+      "eats too much",
+      "flatters others",
+      "chatters when he should hold his peace",
+      "hides in cabbages"
+    ],
+    "correct": 2,
+    "explanation": "Lines 667-669."
+  },
+  {
+    "topic": "Themes",
+    "question": "The tale's twin morals warn against",
+    "options": [
+      "trusting flattery and speaking carelessly",
+      "marrying",
+      "eating meat",
+      "going on pilgrimage"
+    ],
+    "correct": 0,
+    "explanation": "Lines 663-671."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The narrator invites the audience: 'Taketh the fruyt, and lat the",
+    "options": [
+      "corn be lost'",
+      "cok crowe'",
+      "fox go free'",
+      "chaf be stille'"
+    ],
+    "correct": 3,
+    "explanation": "Line 677: take the moral, leave the husk."
+  },
+  {
+    "topic": "Themes",
+    "question": "The Nun's Priest supports his call to find the moral by citing",
+    "options": [
+      "Cato",
+      "Macrobius",
+      "Physiologus",
+      "Saint Paul: all that is written is for our doctrine"
+    ],
+    "correct": 3,
+    "explanation": "Lines 675-676."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "In the Epilogue, the Host praises the Nun's Priest's",
+    "options": [
+      "singing",
+      "strength and physique, saying he would make a fine 'trede-foul'",
+      "learning",
+      "holiness"
+    ],
+    "correct": 1,
+    "explanation": "Epilogue, lines 681-694."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The Host says the Nun's Priest looks like",
+    "options": [
+      "a lion",
+      "a sparrowhawk",
+      "a peacock",
+      "a fox"
+    ],
+    "correct": 1,
+    "explanation": "Epilogue, line 691."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The Nun's Priest's Tale belongs mainly to the genre of",
+    "options": [
+      "the tragedy",
+      "the beast-fable, told in mock-heroic style",
+      "the fabliau only",
+      "the romance"
+    ],
+    "correct": 1,
+    "explanation": "Approaches: beast-fable plus mock-heroic plus exemplum."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "A beast-fable is",
+    "options": [
+      "a story of knights",
+      "a short story with animals acting as humans to teach a moral",
+      "a saint's life",
+      "a sermon"
+    ],
+    "correct": 1,
+    "explanation": "Approaches, The Beast-fable."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The mock-heroic is a style that",
+    "options": [
+      "mocks religion",
+      "tells sad stories",
+      "uses grand epic style for a trivial subject to create humour",
+      "praises real heroes"
+    ],
+    "correct": 2,
+    "explanation": "Approaches, The Heroic and the Mock-heroic."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "A later famous mock-heroic poem named by the editors is",
+    "options": [
+      "Milton's Paradise Lost",
+      "Virgil's Aeneid",
+      "Homer's Iliad",
+      "Pope's The Rape of the Lock"
+    ],
+    "correct": 3,
+    "explanation": "Approaches."
+  },
+  {
+    "topic": "Poetic Devices",
+    "question": "The stories Chauntecleer tells to prove dreams are true are examples of",
+    "options": [
+      "sonnets",
+      "fabliaux",
+      "exempla (exemplary stories)",
+      "riddles"
+    ],
+    "correct": 2,
+    "explanation": "Notes: the exemplum genre."
+  },
+  {
+    "topic": "Setting",
+    "question": "One of Chaucer's main sources for the cock-and-fox story is",
+    "options": [
+      "the Roman de Renart",
+      "the Bible",
+      "Boccaccio",
+      "Homer"
+    ],
+    "correct": 0,
+    "explanation": "Notes: also a fable by Marie de France."
+  },
+  {
+    "topic": "Themes",
+    "question": "Much of the humour of the tale comes from the contrast between",
+    "options": [
+      "learned debate and the farmyard reality that foxes eat hens",
+      "the Monk and the Knight",
+      "the widow and her daughters",
+      "summer and winter"
+    ],
+    "correct": 0,
+    "explanation": "Approaches."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Chauntecleer's main weakness, exploited by the fox, is",
+    "options": [
+      "laziness",
+      "pride and vanity",
+      "cowardice only",
+      "greed for corn"
+    ],
+    "correct": 1,
+    "explanation": "Lines 516-569."
+  },
+  {
+    "topic": "Themes",
+    "question": "The relationship between Chauntecleer and Pertelote is a comic portrait of",
+    "options": [
+      "two enemies",
+      "a learned husband and a practical wife in marriage",
+      "a king and his servant",
+      "a mother and son"
+    ],
+    "correct": 1,
+    "explanation": "Lines 116-405."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The theme of fortune appears in the narrator's line",
+    "options": [
+      "'My lief is faren in londe'",
+      "'Lo, how Fortune turneth sodeynly'",
+      "'Mordre wol out'",
+      "'Dredeth no dreem'"
+    ],
+    "correct": 1,
+    "explanation": "Line 636."
+  },
+  {
+    "topic": "Themes",
+    "question": "The tale ironically answers the Knight's request by telling a story of",
+    "options": [
+      "a hunting trip",
+      "a fall from prosperity followed by a happy escape",
+      "a pure tragedy",
+      "a love affair"
+    ],
+    "correct": 1,
+    "explanation": "Prologue and Tale."
+  },
+  {
+    "topic": "Setting",
+    "question": "The setting of the tale moves between",
+    "options": [
+      "Troy and Rome",
+      "London and Canterbury",
+      "a humble widow's yard and the grand world of learned allusion",
+      "a castle and a church"
+    ],
+    "correct": 2,
+    "explanation": "Setting."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Nun's Priest's Tale is written in",
+    "options": [
+      "Middle English",
+      "French",
+      "Latin",
+      "Old English"
+    ],
+    "correct": 0,
+    "explanation": "Text: Chaucer wrote in the late fourteenth century."
+  }
+]

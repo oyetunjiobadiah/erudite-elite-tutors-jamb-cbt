@@ -1,0 +1,5019 @@
+[
+ {
+  "topic": "Comprehension",
+  "coverage": [
+   "Reading passages from various disciplines (about 200 words each)",
+   "Understanding the whole or part of a passage; main idea and supporting details",
+   "Meanings of words and expressions in context; figurative expressions",
+   "Inference: writer's intentions, mood, attitude, opinion; tone",
+   "Grammatical functions of words, phrases and clauses in the passage"
+  ],
+  "intro": "Comprehension carries a large share of the UTME Use of English paper. Candidates read passages drawn from different fields (science, economics, health, culture, current affairs) and answer questions that test understanding of facts, meanings of words in context, inference, the writer's purpose and tone, and grammatical functions. Success depends less on prior knowledge than on careful, active reading and disciplined elimination of wrong options.",
+  "sections": [
+   {
+    "heading": "1.1 Types of comprehension questions",
+    "table": {
+     "headers": [
+      "Question type",
+      "What it tests",
+      "Typical wording"
+     ],
+     "rows": [
+      [
+       "Factual (literal)",
+       "Information stated directly",
+       "According to the passage, ..."
+      ],
+      [
+       "Main idea",
+       "Central point of the passage or paragraph",
+       "The passage is mainly about ...; a suitable title is ..."
+      ],
+      [
+       "Vocabulary in context",
+       "Meaning of a word as used in the passage",
+       "The word X as used in the passage means ..."
+      ],
+      [
+       "Inference",
+       "Conclusions not stated but implied",
+       "It can be inferred that ...; the writer suggests ..."
+      ],
+      [
+       "Writer's purpose, tone and attitude",
+       "Why and how the writer writes",
+       "The writer's tone is ...; the writer's attitude to X is ..."
+      ],
+      [
+       "Figurative expressions",
+       "Non-literal meaning",
+       "The expression 'a drop in the ocean' means ..."
+      ],
+      [
+       "Grammatical function",
+       "Role of a word, phrase or clause",
+       "The clause '...' functions as ..."
+      ]
+     ],
+     "caption": "Kinds of comprehension questions"
+    }
+   },
+   {
+    "heading": "1.2 A method for reading passages",
+    "points": [
+     "Skim the passage first to get its topic and overall idea (about one minute).",
+     "Read the questions so you know what to look for.",
+     "Read the passage carefully, paragraph by paragraph, noting the topic sentence of each.",
+     "Locate the part of the passage that answers each question; do not rely on memory or outside knowledge.",
+     "Eliminate options that are too broad, too narrow, contradicted by the passage, or true but not stated.",
+     "For vocabulary questions, substitute each option into the sentence and choose the one that keeps the meaning."
+    ]
+   },
+   {
+    "heading": "1.3 Main idea and supporting details",
+    "paras": [
+     "The main idea is the central message the writer wants to convey. It is often (but not always) stated in a topic sentence, usually the first or last sentence of a paragraph. Supporting details are examples, facts, reasons and explanations that develop the main idea. A good title captures the main idea of the whole passage, not just one paragraph."
+    ],
+    "example": {
+     "question": "A passage describes how traffic jams waste fuel, cause stress, delay workers and increase pollution in Lagos, and ends by calling for better public transport. What is a suitable title?",
+     "solution": "'The Costs of Traffic Congestion' (it covers all the effects); 'Pollution in Lagos' is too narrow."
+    }
+   },
+   {
+    "heading": "1.4 Inference",
+    "paras": [
+     "An inference is a reasonable conclusion drawn from evidence in the passage. It must be supported by the text, not by your opinion. Ask: what must be true, given what the writer says? Avoid options that go beyond the evidence (over-generalisations with words like 'always', 'all', 'never')."
+    ]
+   },
+   {
+    "heading": "1.5 Tone, mood and attitude",
+    "table": {
+     "headers": [
+      "Tone word",
+      "Meaning",
+      "Clues"
+     ],
+     "rows": [
+      [
+       "Objective / neutral",
+       "Factual, without personal feeling",
+       "Statistics, balanced views"
+      ],
+      [
+       "Critical",
+       "Pointing out faults",
+       "Negative words, complaints"
+      ],
+      [
+       "Sarcastic / ironic",
+       "Saying the opposite of what is meant to mock",
+       "Praise that is clearly not sincere"
+      ],
+      [
+       "Optimistic",
+       "Hopeful",
+       "Positive predictions"
+      ],
+      [
+       "Pessimistic",
+       "Expecting the worst",
+       "Gloomy predictions"
+      ],
+      [
+       "Nostalgic",
+       "Longing for the past",
+       "Fond memories"
+      ],
+      [
+       "Didactic",
+       "Teaching a lesson",
+       "Advice, morals"
+      ],
+      [
+       "Humorous",
+       "Amusing",
+       "Jokes, exaggeration"
+      ]
+     ],
+     "caption": "Common tone words"
+    },
+    "paras": [
+     "Tone is the writer's attitude shown through word choice; mood is the feeling the passage creates in the reader."
+    ]
+   },
+   {
+    "heading": "1.6 Grammatical function questions",
+    "paras": [
+     "JAMB may quote a phrase or clause from the passage and ask its grammatical name or function: e.g. 'which had been abandoned' (adjectival clause qualifying a noun), 'that the project would fail' (noun clause, object of a verb), 'when the rain stopped' (adverbial clause of time). See also Grammar - Clauses & Phrases."
+    ]
+   },
+   {
+    "heading": "1.7 Sample short passage and questions",
+    "paras": [
+     "Passage: 'Many farmers in the savannah now plant drought-tolerant maize. In the past, a late start to the rains often meant a failed harvest and hunger. Today, although rainfall remains unreliable, yields have become more stable, and fewer families need to sell their livestock to buy food during the lean season.'"
+    ],
+    "examples": [
+     {
+      "question": "What has changed for the farmers?",
+      "solution": "Their yields have become more stable because of drought-tolerant maize."
+     },
+     {
+      "question": "What does 'lean season' mean as used in the passage?",
+      "solution": "The period when food is scarce before the next harvest."
+     },
+     {
+      "question": "What can be inferred about families in the past?",
+      "solution": "They often sold livestock to buy food when harvests failed."
+     },
+     {
+      "question": "What is the writer's tone?",
+      "solution": "Objective and mildly optimistic."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Vocabulary in context",
+    "question": "'The minister's speech was received with lukewarm applause.' Lukewarm means ...",
+    "solution": "Unenthusiastic (not 'slightly warm' literally)."
+   },
+   {
+    "title": "Figurative expression",
+    "question": "'The aid was only a drop in the ocean.' This means ...",
+    "solution": "The aid was very small compared with the need."
+   },
+   {
+    "title": "Inference",
+    "question": "'Despite repeated warnings, the residents continued to build on the flood plain.' What can be inferred?",
+    "solution": "The residents ignored the danger of flooding."
+   },
+   {
+    "title": "Main idea",
+    "question": "A paragraph lists four health benefits of regular exercise. Its main idea is ...",
+    "solution": "Regular exercise improves health."
+   },
+   {
+    "title": "Tone",
+    "question": "'Our roads are so smooth that one could break an axle in comfort.' The tone is ...",
+    "solution": "Sarcastic."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Topic sentence",
+    "meaning": "Sentence stating the main idea of a paragraph."
+   },
+   {
+    "term": "Inference",
+    "meaning": "Conclusion drawn from evidence in the text."
+   },
+   {
+    "term": "Tone",
+    "meaning": "Writer's attitude shown through language."
+   },
+   {
+    "term": "Context",
+    "meaning": "The surrounding words that determine meaning."
+   }
+  ],
+  "examTips": [
+   "Answer from the passage, not from general knowledge.",
+   "Substitute vocabulary options into the sentence.",
+   "Beware of options that are true in general but not stated in the passage.",
+   "Manage time: about 7-8 minutes per passage."
+  ],
+  "videos": [
+   {
+    "topic": "Reading comprehension strategies",
+    "search": "reading comprehension strategies for exams main idea inference",
+    "task": "Practise skimming and scanning on a newspaper article."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Newspaper comprehension",
+    "steps": [
+     "Each student brings a 200-word news article.",
+     "Write five questions of different types on it.",
+     "Exchange and answer."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cloze Test",
+  "coverage": [
+   "Passage with numbered gaps; choosing the word that best completes each gap",
+   "Lexical items (vocabulary) and structural items (grammar) in context",
+   "Collocation, register and coherence",
+   "Use of context clues before and after each gap"
+  ],
+  "intro": "In a cloze test, a passage of about 200 words has numbered gaps, and you choose the option that best fills each one. Cloze tests both vocabulary (the right word for the meaning) and grammar (the right form for the structure), all within the logic of the passage. One of the three comprehension-type passages in the UTME is usually a cloze test.",
+  "sections": [
+   {
+    "heading": "1.1 What a cloze test measures",
+    "points": [
+     "Lexical knowledge: the word whose meaning fits the context and register (e.g. medical, legal, agricultural vocabulary).",
+     "Grammatical knowledge: tense, concord, prepositions, articles, pronouns, conjunctions.",
+     "Collocation: words that naturally go together (heavy rain, commit a crime, make a decision).",
+     "Coherence: the word that keeps the passage logical (contrast: however, although; addition: moreover; cause: because)."
+    ]
+   },
+   {
+    "heading": "1.2 Step-by-step method",
+    "points": [
+     "Read the whole passage first, ignoring the gaps, to understand the topic and tone.",
+     "For each gap, read the full sentence and the sentences before and after it.",
+     "Decide what part of speech and form is needed (noun, verb in past tense, preposition...).",
+     "Predict a suitable word before looking at the options.",
+     "Eliminate options that are grammatically wrong, then those that do not fit the meaning or register.",
+     "Reread the completed sentence to check it sounds natural."
+    ]
+   },
+   {
+    "heading": "1.3 Context clues",
+    "table": {
+     "headers": [
+      "Clue type",
+      "Signal words",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Contrast",
+       "but, however, although, whereas",
+       "The drug was effective, but its side effects were ...... (severe)"
+      ],
+      [
+       "Cause and effect",
+       "because, so, therefore, as a result",
+       "Because the harvest failed, food prices ...... (rose)"
+      ],
+      [
+       "Addition",
+       "and, moreover, also, furthermore",
+       "The project was costly and ...... (time-consuming)"
+      ],
+      [
+       "Definition / restatement",
+       "that is, in other words, or",
+       "The patient was anaemic, that is, his blood lacked ...... (iron)"
+      ],
+      [
+       "Example",
+       "such as, for instance",
+       "...... crops such as cocoa and rubber (cash)"
+      ]
+     ],
+     "caption": "Using context clues"
+    }
+   },
+   {
+    "heading": "1.4 Register",
+    "paras": [
+     "Register is vocabulary associated with a field. Cloze passages often belong to a field, and the correct option is the word from that field: in a passage on health, 'diagnosis', 'symptoms', 'prescription'; on law, 'plaintiff', 'verdict', 'adjourned'; on agriculture, 'harvest', 'fertiliser', 'irrigation'; on banking, 'deposit', 'interest', 'loan'."
+    ]
+   },
+   {
+    "heading": "1.5 Sample cloze passage",
+    "paras": [
+     "'Malaria remains one of the leading ...1... of death among children in Nigeria. The disease is ...2... by the bite of an infected female Anopheles mosquito. Sleeping under treated nets has ...3... the number of cases in many communities, ...4... the disease is far from defeated.'"
+    ],
+    "examples": [
+     {
+      "question": "Gap 1: (A) causes (B) reasons (C) sources (D) effects",
+      "solution": "(A) causes: 'leading causes of death' is the natural collocation."
+     },
+     {
+      "question": "Gap 2: (A) transferred (B) transmitted (C) carried (D) given",
+      "solution": "(B) transmitted: medical register."
+     },
+     {
+      "question": "Gap 3: (A) reduced (B) reducing (C) reduce (D) reduces",
+      "solution": "(A) reduced: present perfect 'has reduced'."
+     },
+     {
+      "question": "Gap 4: (A) because (B) so (C) but (D) and",
+      "solution": "(C) but: contrast between progress and the disease not defeated."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Collocation",
+    "question": "The judge ...... the case till next week. (A) postponed (B) adjourned (C) delayed (D) suspended",
+    "solution": "(B) adjourned: legal register."
+   },
+   {
+    "title": "Preposition",
+    "question": "She was accused ...... stealing. (A) for (B) of (C) with (D) on",
+    "solution": "(B) of."
+   },
+   {
+    "title": "Concord",
+    "question": "Neither the teacher nor the students ...... present. (A) was (B) were",
+    "solution": "(B) were (nearer subject 'students' is plural)."
+   },
+   {
+    "title": "Linker",
+    "question": "The road was bad; ......, the driver arrived on time. (A) therefore (B) nevertheless (C) because (D) moreover",
+    "solution": "(B) nevertheless (contrast)."
+   },
+   {
+    "title": "Register",
+    "question": "The farmer applied ...... to improve his yield. (A) fertiliser (B) detergent (C) lubricant (D) antibiotic",
+    "solution": "(A) fertiliser."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Cloze",
+    "meaning": "Passage with gaps to be filled."
+   },
+   {
+    "term": "Collocation",
+    "meaning": "Words that habitually go together."
+   },
+   {
+    "term": "Register",
+    "meaning": "Vocabulary of a particular field."
+   },
+   {
+    "term": "Coherence",
+    "meaning": "Logical connection of ideas."
+   }
+  ],
+  "examTips": [
+   "Read the whole passage before filling gaps.",
+   "Check both meaning and grammar.",
+   "Look at linking words to decide contrast, cause or addition."
+  ],
+  "videos": [
+   {
+    "topic": "Cloze test strategies",
+    "search": "cloze test strategies English exam tips",
+    "task": "Complete a practice cloze passage."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Make a cloze",
+    "steps": [
+     "Take a paragraph from a textbook and blank every seventh word.",
+     "Exchange and complete; discuss which clues helped."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Summary",
+  "coverage": [
+   "Identifying the main points of a passage",
+   "Distinguishing main ideas from examples, illustrations and repetitions",
+   "Choosing the sentence or option that best summarises a paragraph or passage",
+   "Expressing ideas concisely in one's own words"
+  ],
+  "intro": "Summary means stating the essential points of a passage briefly. In the UTME, summary is tested by asking which option best summarises a paragraph or the whole passage, or what the main point of a section is. The skill is to separate the main idea from supporting examples, figures and repetitions.",
+  "sections": [
+   {
+    "heading": "1.1 What a good summary contains",
+    "points": [
+     "Only the main ideas, in logical order.",
+     "No examples, illustrations, statistics, quotations or repetitions unless essential.",
+     "No personal opinions or additional information.",
+     "Clear, concise language, preferably in one's own words.",
+     "Accuracy: nothing that contradicts the passage."
+    ]
+   },
+   {
+    "heading": "1.2 Steps in summarising",
+    "points": [
+     "Read the passage to understand its overall theme.",
+     "Identify the topic sentence of each paragraph.",
+     "Underline key ideas; cross out examples and repetition.",
+     "Combine related ideas into general statements (e.g. 'mangoes, oranges and pawpaw' becomes 'fruits').",
+     "Check the summary against the passage."
+    ]
+   },
+   {
+    "heading": "1.3 Choosing the best summary option",
+    "table": {
+     "headers": [
+      "Option type",
+      "Why it is wrong or right"
+     ],
+     "rows": [
+      [
+       "Too narrow",
+       "Covers only one example or one part of the paragraph"
+      ],
+      [
+       "Too broad",
+       "Goes beyond the paragraph to general statements"
+      ],
+      [
+       "Distorted",
+       "Changes the writer's meaning or adds opinion"
+      ],
+      [
+       "Detail only",
+       "States a fact from the passage but not the main point"
+      ],
+      [
+       "Correct",
+       "States the main idea completely and accurately"
+      ]
+     ],
+     "caption": "Evaluating summary options"
+    },
+    "example": {
+     "question": "Paragraph: 'Plastic bags clog drains, causing floods; they kill animals that swallow them; and they take hundreds of years to decompose.' Best summary?",
+     "solution": "'Plastic bags harm the environment in several ways.' ('Plastic bags cause floods' is too narrow.)"
+    }
+   },
+   {
+    "heading": "1.4 Generalising",
+    "paras": [
+     "Summaries replace lists with general words: 'He bought rice, beans, yam and garri' becomes 'He bought foodstuffs'; 'teachers, doctors and engineers' becomes 'professionals'; 'cars, buses and lorries' becomes 'vehicles'. This keeps the summary short without losing meaning."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Main point",
+    "question": "'Education empowers women: it improves their income, health and the welfare of their children.' Main point?",
+    "solution": "Education benefits women and their families."
+   },
+   {
+    "title": "Generalise",
+    "question": "Reduce: 'The market sells tomatoes, peppers, onions and okra.'",
+    "solution": "The market sells vegetables."
+   },
+   {
+    "title": "Too narrow",
+    "question": "Paragraph on causes of unemployment: population growth, poor education, lack of industries. Why is 'Population growth causes unemployment' a weak summary?",
+    "solution": "It mentions only one cause; the paragraph gives several."
+   },
+   {
+    "title": "Distortion",
+    "question": "Passage says some herbal remedies may help but need testing. Why is 'Herbal remedies cure all diseases' wrong?",
+    "solution": "It exaggerates and contradicts the passage."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Summary",
+    "meaning": "Brief statement of main points."
+   },
+   {
+    "term": "Topic sentence",
+    "meaning": "Sentence carrying a paragraph's main idea."
+   },
+   {
+    "term": "Generalisation",
+    "meaning": "Replacing specific items with a general term."
+   }
+  ],
+  "examTips": [
+   "Choose the option that covers the whole paragraph, not one detail.",
+   "Reject options with opinions or exaggerations.",
+   "Look for the topic sentence first."
+  ],
+  "videos": [
+   {
+    "topic": "How to summarise",
+    "search": "how to write a summary main points English",
+    "task": "Summarise a 150-word article in 40 words."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Headline game",
+    "steps": [
+     "Give each group a news story without its headline.",
+     "Groups write a one-sentence summary and compare with the real headline."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Synonyms",
+  "coverage": [
+   "Words and expressions nearest in meaning to a word in capital letters, in context",
+   "Contextual meaning versus dictionary meaning",
+   "Synonyms of words, phrasal verbs and idiomatic expressions",
+   "Building vocabulary: roots, prefixes, suffixes and word families"
+  ],
+  "intro": "In synonym questions, a sentence contains a word or expression in CAPITAL LETTERS and you choose the option nearest in meaning to it AS USED IN THE SENTENCE. The same word can have different meanings in different contexts, so the sentence is essential. These questions reward a wide vocabulary and the habit of substituting each option into the sentence.",
+  "sections": [
+   {
+    "heading": "1.1 What synonyms are",
+    "paras": [
+     "Synonyms are words with the same or nearly the same meaning, e.g. big/large, begin/commence, brave/courageous. Few synonyms are perfect: they differ in shades of meaning, formality or collocation. JAMB asks for the NEAREST meaning in the given context."
+    ]
+   },
+   {
+    "heading": "1.2 Context decides meaning",
+    "table": {
+     "headers": [
+      "Sentence",
+      "Tested word",
+      "Nearest meaning"
+     ],
+     "rows": [
+      [
+       "The boxer was KNOCKED OUT in the second round.",
+       "knocked out",
+       "defeated"
+      ],
+      [
+       "The noise KNOCKED him OUT of his sleep.",
+       "knocked out",
+       "woke abruptly (context dependent)"
+      ],
+      [
+       "Her APPROACH to the problem was scientific.",
+       "approach",
+       "method"
+      ],
+      [
+       "The plane began its APPROACH to Lagos.",
+       "approach",
+       "coming near"
+      ],
+      [
+       "He is a SOUND sleeper.",
+       "sound",
+       "deep"
+      ],
+      [
+       "The building is structurally SOUND.",
+       "sound",
+       "strong / in good condition"
+      ]
+     ],
+     "caption": "One word, several meanings"
+    }
+   },
+   {
+    "heading": "1.3 Method",
+    "points": [
+     "Read the whole sentence and understand its meaning.",
+     "Think of your own synonym before looking at the options.",
+     "Substitute each option into the sentence; the correct one keeps the meaning unchanged.",
+     "Eliminate antonyms (common distractors) and words related but not equivalent.",
+     "Watch the part of speech: a verb should be replaced by a verb, an adjective by an adjective."
+    ]
+   },
+   {
+    "heading": "1.4 Using word parts",
+    "table": {
+     "headers": [
+      "Part",
+      "Meaning",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "bene-",
+       "good",
+       "benefactor, benevolent"
+      ],
+      [
+       "mal-",
+       "bad",
+       "malpractice, malnutrition"
+      ],
+      [
+       "-cide",
+       "killing",
+       "pesticide, homicide"
+      ],
+      [
+       "omni-",
+       "all",
+       "omnipotent, omniscient"
+      ],
+      [
+       "ante- / pre-",
+       "before",
+       "antenatal, precede"
+      ],
+      [
+       "post-",
+       "after",
+       "postpone, posthumous"
+      ],
+      [
+       "-phobia",
+       "fear",
+       "claustrophobia"
+      ],
+      [
+       "chron-",
+       "time",
+       "chronic, chronology"
+      ]
+     ],
+     "caption": "Common roots and affixes"
+    }
+   },
+   {
+    "heading": "1.5 Useful synonym pairs",
+    "table": {
+     "headers": [
+      "Word",
+      "Synonym",
+      "Word",
+      "Synonym"
+     ],
+     "rows": [
+      [
+       "abandon",
+       "desert",
+       "meticulous",
+       "very careful"
+      ],
+      [
+       "abundant",
+       "plentiful",
+       "obsolete",
+       "outdated"
+      ],
+      [
+       "candid",
+       "frank",
+       "ostentatious",
+       "showy"
+      ],
+      [
+       "diligent",
+       "hardworking",
+       "pragmatic",
+       "practical"
+      ],
+      [
+       "eminent",
+       "distinguished",
+       "reticent",
+       "reserved"
+      ],
+      [
+       "frugal",
+       "thrifty",
+       "scrutinise",
+       "examine closely"
+      ],
+      [
+       "impeccable",
+       "faultless",
+       "tenacious",
+       "persistent"
+      ],
+      [
+       "jeopardise",
+       "endanger",
+       "vindicate",
+       "clear of blame"
+      ]
+     ],
+     "caption": "Vocabulary for revision"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Context",
+    "question": "The manager's REMARKS were rather CURT. CURT means: (A) brief and rude (B) long (C) polite (D) humorous",
+    "solution": "(A) brief and rude."
+   },
+   {
+    "title": "Phrasal verb",
+    "question": "The meeting was CALLED OFF. (A) cancelled (B) postponed (C) started (D) announced",
+    "solution": "(A) cancelled."
+   },
+   {
+    "title": "Idiom",
+    "question": "He has a CHIP ON HIS SHOULDER. (A) is resentful (B) is injured (C) is proud (D) is hardworking",
+    "solution": "(A) is resentful about something."
+   },
+   {
+    "title": "Adjective",
+    "question": "The ARDUOUS journey took three days. (A) difficult (B) pleasant (C) short (D) dangerous",
+    "solution": "(A) difficult."
+   },
+   {
+    "title": "Verb",
+    "question": "The police tried to PACIFY the angry crowd. (A) disperse (B) calm (C) arrest (D) address",
+    "solution": "(B) calm."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Synonym",
+    "meaning": "Word with the same or similar meaning."
+   },
+   {
+    "term": "Context",
+    "meaning": "Words around a word that fix its meaning."
+   },
+   {
+    "term": "Connotation",
+    "meaning": "Associated feelings of a word."
+   }
+  ],
+  "examTips": [
+   "Always substitute the option into the sentence.",
+   "Distractors often include the antonym.",
+   "Keep the same part of speech."
+  ],
+  "videos": [
+   {
+    "topic": "Vocabulary building",
+    "search": "English vocabulary synonyms for exams with examples",
+    "task": "Learn 20 new synonym pairs."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Synonym chain",
+    "steps": [
+     "One student says a word; the next gives a synonym used in a sentence.",
+     "Continue round the class."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Antonyms",
+  "coverage": [
+   "Words and expressions most nearly opposite in meaning to a word in capital letters, in context",
+   "Types of antonyms (gradable, complementary, relational)",
+   "Forming antonyms with prefixes (un-, in-, dis-, im-, ir-, il-, mis-, non-)",
+   "Antonyms of idioms and phrasal verbs"
+  ],
+  "intro": "Antonym questions ask for the option OPPOSITE in meaning to the word or expression in capital letters, as used in the sentence. The most common error is choosing a synonym by mistake, so read the instruction carefully. As with synonyms, the context decides the meaning to be opposed.",
+  "sections": [
+   {
+    "heading": "1.1 Types of antonyms",
+    "table": {
+     "headers": [
+      "Type",
+      "Explanation",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Gradable",
+       "Opposites on a scale with degrees between",
+       "hot/cold, rich/poor, tall/short"
+      ],
+      [
+       "Complementary",
+       "Either one or the other; no middle",
+       "dead/alive, true/false, present/absent"
+      ],
+      [
+       "Relational (converse)",
+       "Two sides of a relationship",
+       "buy/sell, teacher/student, give/receive"
+      ]
+     ],
+     "caption": "Types of antonyms"
+    }
+   },
+   {
+    "heading": "1.2 Antonyms by prefixes",
+    "table": {
+     "headers": [
+      "Prefix",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "un-",
+       "happy/unhappy, able/unable"
+      ],
+      [
+       "in-",
+       "complete/incomplete, visible/invisible"
+      ],
+      [
+       "im-",
+       "possible/impossible, mature/immature"
+      ],
+      [
+       "ir-",
+       "regular/irregular, relevant/irrelevant"
+      ],
+      [
+       "il-",
+       "legal/illegal, literate/illiterate"
+      ],
+      [
+       "dis-",
+       "honest/dishonest, agree/disagree"
+      ],
+      [
+       "mis-",
+       "understand/misunderstand"
+      ],
+      [
+       "non-",
+       "violent/non-violent"
+      ]
+     ],
+     "caption": "Negative prefixes"
+    },
+    "note": "Not every prefixed form is a true opposite: 'inflammable' means the same as 'flammable' (easily set on fire)."
+   },
+   {
+    "heading": "1.3 Context matters",
+    "paras": [
+     "The opposite of 'light' depends on meaning: a light box (heavy), a light room (dark), a light meal (heavy/substantial). The opposite of 'hard' may be soft (texture) or easy (difficulty). Read the sentence to decide which meaning is used."
+    ],
+    "examples": [
+     {
+      "question": "The test was HARD. Opposite?",
+      "solution": "easy."
+     },
+     {
+      "question": "The mattress is HARD. Opposite?",
+      "solution": "soft."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Method",
+    "points": [
+     "Identify the meaning of the tested word in the sentence.",
+     "Think of its opposite in that context.",
+     "Eliminate synonyms and unrelated words among the options.",
+     "Check that your choice is the same part of speech and fits the sentence."
+    ]
+   },
+   {
+    "heading": "1.5 Useful antonym pairs",
+    "table": {
+     "headers": [
+      "Word",
+      "Antonym",
+      "Word",
+      "Antonym"
+     ],
+     "rows": [
+      [
+       "affluent",
+       "poor",
+       "lenient",
+       "strict"
+      ],
+      [
+       "ambiguous",
+       "clear",
+       "loquacious",
+       "taciturn"
+      ],
+      [
+       "benevolent",
+       "malevolent",
+       "optimistic",
+       "pessimistic"
+      ],
+      [
+       "conceal",
+       "reveal",
+       "prodigal",
+       "thrifty"
+      ],
+      [
+       "deteriorate",
+       "improve",
+       "scarce",
+       "abundant"
+      ],
+      [
+       "extravagant",
+       "frugal",
+       "temporary",
+       "permanent"
+      ],
+      [
+       "hostile",
+       "friendly",
+       "transparent",
+       "opaque"
+      ],
+      [
+       "humble",
+       "arrogant",
+       "zealous",
+       "apathetic"
+      ]
+     ],
+     "caption": "Vocabulary for revision"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Adjective",
+    "question": "The chairman was VERBOSE. Opposite: (A) concise (B) noisy (C) wordy (D) rude",
+    "solution": "(A) concise."
+   },
+   {
+    "title": "Verb",
+    "question": "The government decided to RELAX the rules. Opposite: (A) tighten (B) remove (C) explain (D) ease",
+    "solution": "(A) tighten."
+   },
+   {
+    "title": "Idiom",
+    "question": "The new manager is a BREATH OF FRESH AIR. Opposite: (A) a refreshing change (B) a stale, dull presence (C) a source of fresh ideas (D) a pleasant person",
+    "solution": "(B)."
+   },
+   {
+    "title": "Context",
+    "question": "The patient's condition is STABLE. Opposite: (A) steady (B) critical (C) improving (D) normal",
+    "solution": "(B) critical (unstable)."
+   },
+   {
+    "title": "Phrasal verb",
+    "question": "Prices have GONE UP. Opposite: (A) risen (B) fallen (C) doubled (D) stabilised",
+    "solution": "(B) fallen."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Antonym",
+    "meaning": "Word opposite in meaning."
+   },
+   {
+    "term": "Gradable antonym",
+    "meaning": "Opposite on a scale."
+   },
+   {
+    "term": "Complementary antonym",
+    "meaning": "Absolute opposite with no middle."
+   }
+  ],
+  "examTips": [
+   "Read the instruction: OPPOSITE, not nearest.",
+   "Synonyms are planted as distractors.",
+   "Decide the meaning in context first."
+  ],
+  "videos": [
+   {
+    "topic": "Antonyms",
+    "search": "antonyms English vocabulary prefixes un in im dis",
+    "task": "Form antonyms of 20 words using prefixes."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Opposites quiz",
+    "steps": [
+     "Teams take turns giving antonyms for words read aloud in sentences.",
+     "Points for correct context-based answers."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sentence Completion",
+  "coverage": [
+   "Choosing the word or phrase that best completes a sentence",
+   "Grammatical correctness: tense, concord, prepositions, pronouns, articles, verb forms",
+   "Lexical appropriateness: meaning, collocation, idiom",
+   "Logical connectors and sentence structure"
+  ],
+  "intro": "Sentence completion questions present a sentence with a gap (written ......) and four options. The correct option must be both grammatically correct and appropriate in meaning. This section covers a wide range of structures, and many items overlap with tenses, concord, prepositions and vocabulary.",
+  "sections": [
+   {
+    "heading": "1.1 What is tested",
+    "table": {
+     "headers": [
+      "Area",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Tense and sequence",
+       "If he had come, we ...... him. (would have seen)"
+      ],
+      [
+       "Concord",
+       "The news ...... good. (is)"
+      ],
+      [
+       "Prepositions",
+       "She is good ...... mathematics. (at)"
+      ],
+      [
+       "Pronouns",
+       "Between you and ......, the plan will fail. (me)"
+      ],
+      [
+       "Articles",
+       "He is ...... honest man. (an)"
+      ],
+      [
+       "Gerund / infinitive",
+       "I look forward to ...... you. (seeing)"
+      ],
+      [
+       "Collocation",
+       "...... a decision (make)"
+      ],
+      [
+       "Connectors",
+       "...... it rained, the match continued. (Although)"
+      ],
+      [
+       "Question tags",
+       "You are coming, ......? (aren't you)"
+      ]
+     ],
+     "caption": "Common sentence-completion areas"
+    }
+   },
+   {
+    "heading": "1.2 Method",
+    "points": [
+     "Read the whole sentence, not just the words near the gap.",
+     "Identify what the gap needs (part of speech, tense, number).",
+     "Look for clue words: time expressions (yesterday, since, by next year), conditional 'if', plural/singular subjects.",
+     "Eliminate grammatically wrong options first, then choose the most natural.",
+     "Read the completed sentence silently to check."
+    ]
+   },
+   {
+    "heading": "1.3 Common traps",
+    "points": [
+     "'Look forward to', 'object to', 'used to (be accustomed)' are followed by -ing: 'I am used to waking early.'",
+     "'Each', 'every', 'either', 'neither', 'everyone' take singular verbs.",
+     "'Between you and me' (object case after a preposition).",
+     "'Hardly ... when'; 'no sooner ... than'; 'scarcely ... when'.",
+     "'Unless' already means 'if not': 'Unless you work hard, you will fail' (not 'unless you do not')."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Tense",
+    "question": "By this time next year, I ...... my degree. (A) will complete (B) will have completed (C) completed (D) have completed",
+    "solution": "(B) future perfect with 'by this time next year'."
+   },
+   {
+    "title": "Gerund",
+    "question": "She objected to ...... at the meeting. (A) be insulted (B) being insulted (C) insult (D) have insulted",
+    "solution": "(B)."
+   },
+   {
+    "title": "Preposition",
+    "question": "He was charged ...... murder. (A) for (B) with (C) of (D) on",
+    "solution": "(B) with."
+   },
+   {
+    "title": "No sooner",
+    "question": "No sooner had he arrived ...... the rain started. (A) when (B) than (C) then (D) as",
+    "solution": "(B) than."
+   },
+   {
+    "title": "Pronoun",
+    "question": "It was ...... who broke the glass. (A) him (B) he (C) his (D) himself",
+    "solution": "(B) he (formal: 'It was he')."
+   },
+   {
+    "title": "Collocation",
+    "question": "The suspect ...... the crime. (A) did (B) made (C) committed (D) performed",
+    "solution": "(C) committed."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Collocation",
+    "meaning": "Natural word partnerships."
+   },
+   {
+    "term": "Gerund",
+    "meaning": "-ing form used as a noun."
+   },
+   {
+    "term": "Connector",
+    "meaning": "Word linking clauses or ideas."
+   }
+  ],
+  "examTips": [
+   "Find the time clue to choose the tense.",
+   "Check subject-verb agreement.",
+   "Learn fixed patterns: no sooner ... than; hardly ... when."
+  ],
+  "videos": [
+   {
+    "topic": "Sentence completion",
+    "search": "English sentence completion grammar practice",
+    "task": "Complete 20 practice items and review errors."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Gap-fill relay",
+    "steps": [
+     "The teacher reads sentences with gaps; teams race to give the correct option with a reason."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Sentence Interpretation",
+  "coverage": [
+   "Choosing the option that best explains the meaning of a sentence",
+   "Literal and figurative meanings; idioms and proverbs in sentences",
+   "Implied meanings, tone and attitude",
+   "Effect of conditionals, modals, negatives and emphasis on meaning"
+  ],
+  "intro": "Sentence interpretation questions give a sentence and ask which option best explains its meaning. They test understanding of idioms, figurative language, implication and the precise meaning of structures such as conditionals, modals and negatives.",
+  "sections": [
+   {
+    "heading": "1.1 What is tested",
+    "points": [
+     "Idioms and figurative expressions: 'He let the cat out of the bag' means he revealed a secret.",
+     "Implications: 'Had I known, I would have come' implies I did not know and did not come.",
+     "Modals: 'You need not come' means it is not necessary to come; 'You must not come' means you are forbidden to come.",
+     "Degree and emphasis: 'He is hardly ever late' means he is almost never late.",
+     "Tone and attitude: 'Some help you were!' (sarcasm: you were no help)."
+    ]
+   },
+   {
+    "heading": "1.2 Conditionals and their meanings",
+    "table": {
+     "headers": [
+      "Sentence",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "If it rains, we shall stay at home.",
+       "Real possibility in the future"
+      ],
+      [
+       "If I were rich, I would build a school.",
+       "I am not rich (unreal present)"
+      ],
+      [
+       "If she had studied, she would have passed.",
+       "She did not study and did not pass"
+      ],
+      [
+       "Had it not been for your help, I would have failed.",
+       "Your help prevented my failure"
+      ]
+     ],
+     "caption": "Interpreting conditionals"
+    }
+   },
+   {
+    "heading": "1.3 Modals",
+    "table": {
+     "headers": [
+      "Sentence",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "He may come.",
+       "It is possible he will come"
+      ],
+      [
+       "He might have come.",
+       "Possibly he came (uncertain)"
+      ],
+      [
+       "He should have come.",
+       "He ought to have come but did not"
+      ],
+      [
+       "He must have come.",
+       "It is almost certain he came"
+      ],
+      [
+       "He need not have come.",
+       "He came, but it was unnecessary"
+      ],
+      [
+       "He could have come.",
+       "He was able to come but did not"
+      ]
+     ],
+     "caption": "Interpreting modals"
+    }
+   },
+   {
+    "heading": "1.4 Method",
+    "points": [
+     "Paraphrase the sentence in your own words first.",
+     "Pay attention to small words: hardly, only, even, not, never, until, unless.",
+     "Decide if the sentence is literal or figurative.",
+     "Choose the option that matches the full meaning, not just part of it."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Idiom",
+    "question": "'The exam was a piece of cake.' Meaning?",
+    "solution": "The exam was very easy."
+   },
+   {
+    "title": "Modal",
+    "question": "'You should have told me.' Meaning?",
+    "solution": "You did not tell me, but it was the right thing to do."
+   },
+   {
+    "title": "Conditional",
+    "question": "'If only he had listened to his father!' Meaning?",
+    "solution": "He did not listen, and the speaker regrets it."
+   },
+   {
+    "title": "Hardly",
+    "question": "'She hardly speaks in class.' Meaning?",
+    "solution": "She seldom speaks in class."
+   },
+   {
+    "title": "Sarcasm",
+    "question": "'What a lovely way to welcome visitors!' said after guests were insulted. Meaning?",
+    "solution": "The speaker disapproves of the rude welcome (sarcasm)."
+   },
+   {
+    "title": "Need not",
+    "question": "'You need not have bought a new phone.' Meaning?",
+    "solution": "You bought one, but it was unnecessary."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Paraphrase",
+    "meaning": "Restating meaning in other words."
+   },
+   {
+    "term": "Implication",
+    "meaning": "Meaning suggested but not stated."
+   },
+   {
+    "term": "Figurative",
+    "meaning": "Non-literal use of language."
+   }
+  ],
+  "examTips": [
+   "Third conditional means the opposite of what the if-clause states actually happened.",
+   "'Need not have' = done but unnecessary; 'should have' = not done but advisable.",
+   "Watch negatives and adverbs like hardly, only, even."
+  ],
+  "videos": [
+   {
+    "topic": "Interpreting modals and conditionals",
+    "search": "modal verbs should have must have need not have meaning",
+    "task": "Write sentences for each modal pattern."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Meaning match",
+    "steps": [
+     "Cards with sentences and cards with meanings.",
+     "Students match them in pairs."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Vocabulary",
+  "coverage": [
+   "Vocabulary of specific fields (registers): law, medicine, religion, politics, sports, agriculture, banking, journalism, the arts, science and technology",
+   "Word meanings in context; words often confused",
+   "Word formation: prefixes, suffixes, compounding, conversion",
+   "Collocations and the choice of the most appropriate word"
+  ],
+  "intro": "JAMB tests vocabulary through synonyms, antonyms, sentence completion and register questions. A register is the special vocabulary of a field of life, such as law (plaintiff, verdict, adjourn) or medicine (diagnosis, prescription, surgeon). This topic builds field vocabulary, explains commonly confused words and shows how words are formed so that you can work out unfamiliar words.",
+  "sections": [
+   {
+    "heading": "1.1 What a register is",
+    "paras": [
+     "Every profession or area of life uses words that are frequently associated with it. When a passage or sentence contains such words, the reader can tell the field being described. JAMB may ask, for example, 'The words verdict, plaintiff and adjournment are associated with ......' (answer: law/the court).",
+     "Many register words also have general meanings, so the context is important: 'a charge' in law is an accusation; in banking it is a fee; in physics it is electric charge."
+    ]
+   },
+   {
+    "heading": "1.2 Registers of common fields",
+    "table": {
+     "headers": [
+      "Field",
+      "Key vocabulary"
+     ],
+     "rows": [
+      [
+       "Law / court",
+       "plaintiff, defendant, accused, counsel, verdict, judgment, adjournment, bail, affidavit, acquittal, prosecution, witness, exhibit, litigation, injunction"
+      ],
+      [
+       "Medicine / health",
+       "diagnosis, prognosis, symptom, prescription, surgeon, theatre, ward, outpatient, anaesthesia, vaccine, epidemic, pandemic, therapy, dosage"
+      ],
+      [
+       "Religion",
+       "congregation, sermon, clergy, laity, pulpit, altar, pilgrimage, liturgy, worship, prophet, crusade, sacrament, mosque, imam"
+      ],
+      [
+       "Politics / government",
+       "constituency, electorate, manifesto, ballot, franchise, legislature, executive, impeachment, coalition, referendum, bill, assent, opposition"
+      ],
+      [
+       "Sports",
+       "referee, umpire, spectators, penalty, tournament, fixture, league, trophy, foul, offside, relay, sprint, tackle, half-time, extra time"
+      ],
+      [
+       "Agriculture",
+       "harvest, irrigation, fertiliser, tillage, crop rotation, livestock, poultry, mechanised farming, yield, pest, herbicide, granary"
+      ],
+      [
+       "Banking / finance",
+       "deposit, withdrawal, overdraft, loan, collateral, interest, cheque, teller, current account, savings account, mortgage, dividend"
+      ],
+      [
+       "Journalism / media",
+       "editor, reporter, headline, editorial, columnist, correspondent, press release, circulation, broadcast, bulletin, scoop"
+      ],
+      [
+       "Theatre / arts",
+       "playwright, cast, rehearsal, audience, stage, curtain, costume, director, script, act, scene, applause"
+      ],
+      [
+       "Science / technology",
+       "experiment, hypothesis, apparatus, laboratory, data, software, hardware, network, browser, download, upload, innovation"
+      ]
+     ],
+     "caption": "Field (register) vocabulary"
+    }
+   },
+   {
+    "heading": "1.3 Words often confused",
+    "table": {
+     "headers": [
+      "Pair",
+      "Meaning and example"
+     ],
+     "rows": [
+      [
+       "affect / effect",
+       "affect (verb): influence. effect (noun): result. The drug affected him; its effect was fast."
+      ],
+      [
+       "accept / except",
+       "accept: receive. except: excluding."
+      ],
+      [
+       "advice / advise",
+       "advice (noun), advise (verb)."
+      ],
+      [
+       "principal / principle",
+       "principal: head or main. principle: a rule or belief."
+      ],
+      [
+       "stationary / stationery",
+       "stationary: not moving. stationery: writing materials."
+      ],
+      [
+       "council / counsel",
+       "council: governing body. counsel: advice or lawyer."
+      ],
+      [
+       "lose / loose",
+       "lose: fail to keep. loose: not tight."
+      ],
+      [
+       "eligible / illegible",
+       "eligible: qualified. illegible: cannot be read."
+      ],
+      [
+       "economic / economical",
+       "economic: of the economy. economical: not wasteful."
+      ],
+      [
+       "continual / continuous",
+       "continual: repeated with breaks. continuous: without a break."
+      ],
+      [
+       "imply / infer",
+       "imply: suggest. infer: conclude from evidence."
+      ],
+      [
+       "compliment / complement",
+       "compliment: praise. complement: something that completes."
+      ]
+     ],
+     "caption": "Commonly confused words"
+    }
+   },
+   {
+    "heading": "1.4 Word formation",
+    "paras": [
+     "Knowing how words are built helps you guess the meaning of new words."
+    ],
+    "table": {
+     "headers": [
+      "Process",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Prefixation",
+       "un + happy = unhappy; re + write = rewrite; mis + lead = mislead"
+      ],
+      [
+       "Suffixation",
+       "kind + ness = kindness; nation + al = national; modern + ise = modernise"
+      ],
+      [
+       "Compounding",
+       "black + board = blackboard; mother-in-law; bus stop"
+      ],
+      [
+       "Conversion (zero derivation)",
+       "a book (noun) / to book a seat (verb); a run / to run"
+      ],
+      [
+       "Blending",
+       "smoke + fog = smog; breakfast + lunch = brunch"
+      ],
+      [
+       "Clipping",
+       "examination = exam; telephone = phone; laboratory = lab"
+      ],
+      [
+       "Acronyms",
+       "JAMB, NAFDAC, UNESCO (pronounced as words or letters)"
+      ]
+     ],
+     "caption": "Ways English forms new words"
+    }
+   },
+   {
+    "heading": "1.5 Collocation",
+    "paras": [
+     "Collocations are word partnerships that native users regard as natural. We say 'make a mistake', not 'do a mistake'; 'heavy rain', not 'strong rain'; 'commit a crime', 'pay attention', 'take a decision' (British) or 'make a decision'."
+    ],
+    "table": {
+     "headers": [
+      "Verb",
+      "Typical partners"
+     ],
+     "rows": [
+      [
+       "make",
+       "a mistake, a decision, progress, an effort, a promise, money, a noise"
+      ],
+      [
+       "do",
+       "homework, business, your best, a favour, damage, research"
+      ],
+      [
+       "take",
+       "a bath, a photograph, a seat, an examination, notice, part"
+      ],
+      [
+       "pay",
+       "attention, a visit, a compliment, tribute"
+      ],
+      [
+       "keep",
+       "a secret, a promise, calm, quiet"
+      ]
+     ],
+     "caption": "Common collocations"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Register",
+    "question": "The words 'ward, theatre, outpatient' are associated with: (A) school (B) hospital (C) court (D) church",
+    "solution": "(B) hospital."
+   },
+   {
+    "title": "Register",
+    "question": "Choose the word that best completes: The ...... ruled that the accused had no case to answer. (A) referee (B) judge (C) editor (D) surgeon",
+    "solution": "(B) judge."
+   },
+   {
+    "title": "Confused words",
+    "question": "The shop sells ...... such as envelopes and pens. (A) stationary (B) stationery",
+    "solution": "(B) stationery."
+   },
+   {
+    "title": "Collocation",
+    "question": "Please ...... attention to the instructions. (A) give (B) do (C) pay (D) make",
+    "solution": "(C) pay."
+   },
+   {
+    "title": "Word formation",
+    "question": "'Smog' is formed by: (A) clipping (B) blending (C) compounding (D) conversion",
+    "solution": "(B) blending of smoke and fog."
+   },
+   {
+    "title": "Register",
+    "question": "In football, the official who controls the match is the: (A) umpire (B) referee (C) judge (D) steward",
+    "solution": "(B) referee (umpire is for cricket and tennis)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Register",
+    "meaning": "Vocabulary peculiar to a field or occupation."
+   },
+   {
+    "term": "Collocation",
+    "meaning": "Words that habitually go together."
+   },
+   {
+    "term": "Affix",
+    "meaning": "Prefix or suffix added to a root."
+   },
+   {
+    "term": "Conversion",
+    "meaning": "Using a word in a new word class without changing its form."
+   }
+  ],
+  "examTips": [
+   "Group register words by field and revise them as lists.",
+   "Learn the commonly confused pairs; JAMB uses them as distractors.",
+   "Collocation decides between options with similar meanings."
+  ],
+  "videos": [
+   {
+    "topic": "Registers",
+    "search": "English registers vocabulary law medicine sports for exams",
+    "task": "Build a 20-word list for each of five fields."
+   },
+   {
+    "topic": "Word formation",
+    "search": "word formation processes English blending clipping compounding",
+    "task": "Give two examples of each process."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Register detectives",
+    "steps": [
+     "Each group receives a newspaper report.",
+     "Underline words belonging to a field and name the field.",
+     "Present findings to the class."
+    ]
+   },
+   {
+    "title": "Confused-word cards",
+    "steps": [
+     "Students write sentences correctly using each word of five confused pairs."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Idioms & Phrasal Verbs",
+  "coverage": [
+   "Meanings of common idiomatic expressions in context",
+   "Phrasal verbs (verb + particle) and how particles change meaning",
+   "Proverbs and fixed expressions",
+   "Interpreting idioms in synonyms, antonyms and sentence interpretation questions"
+  ],
+  "intro": "An idiom is a group of words whose meaning cannot be worked out from the meanings of the individual words: 'to kick the bucket' means to die. A phrasal verb is a verb combined with an adverb or preposition (particle) to form a new meaning, such as 'give up' (stop) or 'put off' (postpone). Both appear frequently in JAMB synonym, antonym and interpretation items.",
+  "sections": [
+   {
+    "heading": "1.1 Idioms",
+    "paras": [
+     "Idioms are fixed: you cannot change their words freely ('kick the pail' is not an idiom). Their meaning is figurative. Some come from history, farming, sea travel or sport."
+    ],
+    "table": {
+     "headers": [
+      "Idiom",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "a bone of contention",
+       "a cause of dispute"
+      ],
+      [
+       "a wet blanket",
+       "a person who spoils others' fun"
+      ],
+      [
+       "at loggerheads",
+       "in strong disagreement"
+      ],
+      [
+       "bury the hatchet",
+       "make peace"
+      ],
+      [
+       "burn the midnight oil",
+       "work or study late into the night"
+      ],
+      [
+       "by the skin of one's teeth",
+       "narrowly"
+      ],
+      [
+       "call a spade a spade",
+       "speak plainly"
+      ],
+      [
+       "cry wolf",
+       "raise a false alarm"
+      ],
+      [
+       "face the music",
+       "accept the consequences"
+      ],
+      [
+       "go Dutch",
+       "share the cost"
+      ],
+      [
+       "hit the nail on the head",
+       "say exactly the right thing"
+      ],
+      [
+       "in the nick of time",
+       "just in time"
+      ],
+      [
+       "let the cat out of the bag",
+       "reveal a secret"
+      ],
+      [
+       "once in a blue moon",
+       "very rarely"
+      ],
+      [
+       "take the bull by the horns",
+       "face a difficulty boldly"
+      ],
+      [
+       "a storm in a teacup",
+       "great fuss over a small matter"
+      ],
+      [
+       "throw in the towel",
+       "give up"
+      ],
+      [
+       "the lion's share",
+       "the largest part"
+      ],
+      [
+       "a white elephant",
+       "a costly but useless possession or project"
+      ],
+      [
+       "to be on the fence",
+       "to be undecided"
+      ]
+     ],
+     "caption": "Common idioms"
+    }
+   },
+   {
+    "heading": "1.2 Phrasal verbs",
+    "paras": [
+     "The particle can change the meaning completely: 'look after' (care for), 'look into' (investigate), 'look up to' (respect), 'look down on' (despise). Some phrasal verbs are separable ('turn the radio off' / 'turn off the radio'); others are not ('look after the baby')."
+    ],
+    "table": {
+     "headers": [
+      "Phrasal verb",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "bring up",
+       "raise a child; mention"
+      ],
+      [
+       "call off",
+       "cancel"
+      ],
+      [
+       "carry out",
+       "perform, execute"
+      ],
+      [
+       "come across",
+       "find by chance"
+      ],
+      [
+       "do away with",
+       "abolish"
+      ],
+      [
+       "give in",
+       "surrender"
+      ],
+      [
+       "go through",
+       "experience; examine"
+      ],
+      [
+       "look forward to",
+       "anticipate with pleasure"
+      ],
+      [
+       "make up for",
+       "compensate"
+      ],
+      [
+       "put off",
+       "postpone"
+      ],
+      [
+       "put up with",
+       "tolerate"
+      ],
+      [
+       "run out of",
+       "exhaust a supply"
+      ],
+      [
+       "set in",
+       "begin and continue (e.g. rain)"
+      ],
+      [
+       "take after",
+       "resemble a parent"
+      ],
+      [
+       "turn down",
+       "reject; reduce volume"
+      ],
+      [
+       "wear out",
+       "become useless through use; exhaust"
+      ]
+     ],
+     "caption": "Common phrasal verbs"
+    }
+   },
+   {
+    "heading": "1.3 Proverbs",
+    "table": {
+     "headers": [
+      "Proverb",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "A stitch in time saves nine.",
+       "Prompt action prevents bigger problems."
+      ],
+      [
+       "Too many cooks spoil the broth.",
+       "Too many people managing a task ruin it."
+      ],
+      [
+       "Birds of a feather flock together.",
+       "People of similar character associate."
+      ],
+      [
+       "Don't count your chickens before they are hatched.",
+       "Do not rely on uncertain future gains."
+      ],
+      [
+       "Empty barrels make the most noise.",
+       "Those who know least talk most."
+      ]
+     ],
+     "caption": "Proverbs"
+    }
+   },
+   {
+    "heading": "1.4 Method for idiom questions",
+    "points": [
+     "Do not interpret literally; ask what the whole expression means.",
+     "Use the sentence context to confirm the meaning.",
+     "For antonym questions, first find the idiom's meaning, then its opposite.",
+     "Phrasal verbs: focus on the particle; it changes the meaning."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Idiom",
+    "question": "The new stadium has become a WHITE ELEPHANT. (A) a beautiful building (B) a costly, useless project (C) a sports centre (D) a tourist attraction",
+    "solution": "(B)."
+   },
+   {
+    "title": "Phrasal verb",
+    "question": "The workers refused to PUT UP WITH the poor conditions. (A) improve (B) report (C) tolerate (D) notice",
+    "solution": "(C) tolerate."
+   },
+   {
+    "title": "Antonym of idiom",
+    "question": "Opposite of 'He is ON THE FENCE about the issue': (A) undecided (B) firmly decided (C) worried (D) uninformed",
+    "solution": "(B)."
+   },
+   {
+    "title": "Interpretation",
+    "question": "'Tunde passed by the skin of his teeth.' means:",
+    "solution": "Tunde only just passed."
+   },
+   {
+    "title": "Particle",
+    "question": "Kemi takes ...... her mother; she has the same smile. (A) after (B) over (C) up (D) in",
+    "solution": "(A) after."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Idiom",
+    "meaning": "Fixed expression with a figurative meaning."
+   },
+   {
+    "term": "Phrasal verb",
+    "meaning": "Verb + particle with a new meaning."
+   },
+   {
+    "term": "Proverb",
+    "meaning": "Short traditional saying expressing a truth."
+   }
+  ],
+  "examTips": [
+   "Never interpret an idiom word for word.",
+   "Particles matter: look into / look after / look up to differ.",
+   "Learn idioms in sentences, not as isolated lists."
+  ],
+  "videos": [
+   {
+    "topic": "Idioms",
+    "search": "common English idioms meanings examples for students",
+    "task": "Write sentences using ten idioms."
+   },
+   {
+    "topic": "Phrasal verbs",
+    "search": "phrasal verbs with look put take give explained",
+    "task": "Group phrasal verbs by their main verb."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Idiom charades",
+    "steps": [
+     "A student acts out an idiom silently.",
+     "The class guesses the idiom and explains its meaning."
+    ]
+   },
+   {
+    "title": "Phrasal verb story",
+    "steps": [
+     "Groups write a short story using at least eight phrasal verbs from the table."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar - Tenses",
+  "coverage": [
+   "Present, past and future tenses in simple, continuous, perfect and perfect continuous aspects",
+   "Sequence of tenses in reported speech and complex sentences",
+   "Time markers and the choice of tense",
+   "Regular and irregular verb forms; stative verbs"
+  ],
+  "intro": "Tense shows the time of an action (present, past, future); aspect shows whether the action is complete, in progress or habitual. English combines them into twelve forms. JAMB tests tense through sentence completion, error-identification and reported speech, often using time markers such as since, for, already, by the time and yesterday.",
+  "sections": [
+   {
+    "heading": "1.1 The twelve tense forms (verb 'write')",
+    "table": {
+     "headers": [
+      "",
+      "Simple",
+      "Continuous",
+      "Perfect",
+      "Perfect continuous"
+     ],
+     "rows": [
+      [
+       "Present",
+       "write(s)",
+       "am/is/are writing",
+       "has/have written",
+       "has/have been writing"
+      ],
+      [
+       "Past",
+       "wrote",
+       "was/were writing",
+       "had written",
+       "had been writing"
+      ],
+      [
+       "Future",
+       "will write",
+       "will be writing",
+       "will have written",
+       "will have been writing"
+      ]
+     ],
+     "caption": "Tense and aspect"
+    }
+   },
+   {
+    "heading": "1.2 Uses of the present tenses",
+    "points": [
+     "Simple present: habits and general truths. 'The sun rises in the east.' 'She goes to church on Sundays.' Also timetabled future: 'The bus leaves at 6.'",
+     "Present continuous: action happening now or a temporary situation; planned future. 'They are building a new hall.'",
+     "Present perfect: past action with present relevance; with since/for, already, yet, just, ever, never. 'I have lost my key.' 'She has lived here since 2015.' Never with a finished past time (not 'I have seen him yesterday').",
+     "Present perfect continuous: action that began in the past and is still going on. 'He has been waiting for two hours.'"
+    ]
+   },
+   {
+    "heading": "1.3 Uses of the past tenses",
+    "points": [
+     "Simple past: completed action at a stated past time. 'We travelled to Abuja last week.'",
+     "Past continuous: action in progress at a past moment, often interrupted. 'I was reading when the light went off.'",
+     "Past perfect: the earlier of two past actions. 'By the time the police arrived, the thieves had escaped.'",
+     "Past perfect continuous: duration before a past point. 'She had been working for hours before she rested.'"
+    ]
+   },
+   {
+    "heading": "1.4 The future",
+    "points": [
+     "will / shall + verb: predictions, decisions, promises.",
+     "going to: plans and evidence-based predictions. 'Look at those clouds; it is going to rain.'",
+     "Future continuous: action in progress at a future time. 'This time tomorrow, I will be writing JAMB.'",
+     "Future perfect: action complete before a future time. 'By December, she will have graduated.'",
+     "In time clauses (when, before, after, as soon as, until, if) use the present, not will: 'I will call you when I arrive' (not 'when I will arrive')."
+    ]
+   },
+   {
+    "heading": "1.5 Time markers",
+    "table": {
+     "headers": [
+      "Marker",
+      "Usual tense"
+     ],
+     "rows": [
+      [
+       "yesterday, ago, last week, in 2010",
+       "simple past"
+      ],
+      [
+       "since, for, already, yet, just, ever, never, so far",
+       "present perfect"
+      ],
+      [
+       "by the time (+ past), before (+ past)",
+       "past perfect in the main clause"
+      ],
+      [
+       "by next year, by the time (+ present)",
+       "future perfect"
+      ],
+      [
+       "now, at the moment, currently",
+       "present continuous"
+      ],
+      [
+       "every day, usually, often",
+       "simple present"
+      ]
+     ],
+     "caption": "Clue words"
+    }
+   },
+   {
+    "heading": "1.6 Sequence of tenses and reported speech",
+    "paras": [
+     "When the reporting verb is past (said, told), the reported verb usually moves one step back."
+    ],
+    "table": {
+     "headers": [
+      "Direct",
+      "Reported"
+     ],
+     "rows": [
+      [
+       "'I am tired,' he said.",
+       "He said that he was tired."
+      ],
+      [
+       "'I have finished,' she said.",
+       "She said that she had finished."
+      ],
+      [
+       "'We will come,' they said.",
+       "They said that they would come."
+      ],
+      [
+       "'I saw him,' she said.",
+       "She said that she had seen him."
+      ],
+      [
+       "'Water boils at 100 degrees Celsius,' the teacher said.",
+       "The teacher said that water boils at 100 degrees Celsius (general truth unchanged)."
+      ]
+     ],
+     "caption": "Backshift"
+    }
+   },
+   {
+    "heading": "1.7 Stative verbs and irregular forms",
+    "points": [
+     "Stative verbs (know, believe, love, own, belong, seem, understand, contain) are not normally used in continuous forms: 'I know him' (not 'I am knowing him').",
+     "Irregular verbs: go/went/gone; see/saw/seen; write/wrote/written; lie (recline)/lay/lain; lay (put)/laid/laid; hang (execute) hanged, hang (suspend) hung; arise/arose/arisen; forbid/forbade/forbidden; swim/swam/swum."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Since",
+    "question": "We ...... in this town since 2018. (A) live (B) lived (C) have lived (D) are living",
+    "solution": "(C) present perfect with since."
+   },
+   {
+    "title": "By the time",
+    "question": "By the time we got to the stadium, the match ...... (A) started (B) has started (C) had started (D) was starting",
+    "solution": "(C) past perfect."
+   },
+   {
+    "title": "Time clause",
+    "question": "I will phone you as soon as I ...... (A) will arrive (B) arrive (C) arrived (D) am arriving",
+    "solution": "(B) present in a time clause."
+   },
+   {
+    "title": "Stative",
+    "question": "This book ...... to my brother. (A) is belonging (B) belongs (C) belong (D) has belonging",
+    "solution": "(B)."
+   },
+   {
+    "title": "Irregular",
+    "question": "The murderer was ...... at dawn. (A) hung (B) hanged (C) hang (D) hunged",
+    "solution": "(B) hanged (execution)."
+   },
+   {
+    "title": "Reported",
+    "question": "'I am writing a letter,' Ada said. Reported?",
+    "solution": "Ada said that she was writing a letter."
+   },
+   {
+    "title": "Future perfect",
+    "question": "By next June, he ...... his course. (A) completes (B) will complete (C) will have completed (D) had completed",
+    "solution": "(C)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Tense",
+    "meaning": "Grammatical expression of time."
+   },
+   {
+    "term": "Aspect",
+    "meaning": "Whether an action is complete, ongoing or habitual."
+   },
+   {
+    "term": "Backshift",
+    "meaning": "Moving a tense back in reported speech."
+   },
+   {
+    "term": "Stative verb",
+    "meaning": "Verb describing a state, not an action."
+   }
+  ],
+  "examTips": [
+   "Look for time markers before choosing.",
+   "Never use present perfect with a finished past time.",
+   "Use the present (not will) after when, if, as soon as, until."
+  ],
+  "videos": [
+   {
+    "topic": "English tenses",
+    "search": "12 English tenses explained with timeline",
+    "task": "Draw a timeline for each tense with an example."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Timeline game",
+    "steps": [
+     "Draw a long timeline on the board.",
+     "Students place sentences on it and name the tense."
+    ]
+   },
+   {
+    "title": "Irregular verb bee",
+    "steps": [
+     "Teacher calls a verb; students give past and past participle forms."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar - Concord",
+  "coverage": [
+   "Subject-verb agreement (grammatical concord)",
+   "Notional concord and the principle of proximity",
+   "Concord with collective nouns, indefinite pronouns, 'either/neither', 'one of', 'as well as', 'the number / a number'",
+   "Pronoun-antecedent agreement"
+  ],
+  "intro": "Concord means agreement between parts of a sentence, mainly between a subject and its verb in number (singular or plural), and between a pronoun and the noun it replaces. JAMB tests concord heavily because many sentences have long subjects, tricky nouns (news, scissors, police) or connectors (as well as, together with) that mislead candidates.",
+  "sections": [
+   {
+    "heading": "1.1 Grammatical concord (basic rule)",
+    "paras": [
+     "A singular subject takes a singular verb; a plural subject takes a plural verb. In the simple present, a singular third-person verb ends in -s: 'The boy plays'; 'The boys play'."
+    ],
+    "points": [
+     "Find the head of the subject, ignoring phrases after it: 'The quality of the mangoes IS poor.' 'The leader, with his supporters, WAS arrested.'",
+     "Phrases such as as well as, together with, along with, in addition to, including do not make the subject plural: 'The principal as well as the teachers IS here.'"
+    ]
+   },
+   {
+    "heading": "1.2 Compound subjects",
+    "points": [
+     "Two subjects joined by 'and' take a plural verb: 'Bola and Ada ARE here.'",
+     "If both refer to one person or idea, use singular: 'The secretary and treasurer IS absent' (one person). 'Bread and butter IS my breakfast.'",
+     "Each/every before nouns joined by and takes singular: 'Every boy and girl HAS a book.'"
+    ]
+   },
+   {
+    "heading": "1.3 Proximity (either/neither ... or/nor; not only ... but also)",
+    "paras": [
+     "With either ... or, neither ... nor, not only ... but also, and 'or', the verb agrees with the nearer subject: 'Neither the teacher nor the students WERE present.' 'Neither the students nor the teacher WAS present.'",
+     "Either or neither alone takes a singular verb: 'Neither of the answers IS correct.'"
+    ]
+   },
+   {
+    "heading": "1.4 Nouns that cause difficulty",
+    "table": {
+     "headers": [
+      "Group",
+      "Examples",
+      "Concord"
+     ],
+     "rows": [
+      [
+       "Uncountable / singular in -s",
+       "news, mathematics, physics, economics (subject), measles, innings",
+       "singular: The news IS good."
+      ],
+      [
+       "Always plural",
+       "scissors, trousers, spectacles, cattle, police, people, clergy, premises",
+       "plural: The police ARE investigating. (A pair of scissors IS ...)"
+      ],
+      [
+       "Uncountable",
+       "furniture, equipment, information, advice, luggage, baggage, machinery, stationery",
+       "singular, no plural -s: The furniture IS new."
+      ],
+      [
+       "Collective",
+       "team, committee, jury, family, government, audience",
+       "singular when acting as one unit; plural when members act individually"
+      ],
+      [
+       "Amounts",
+       "Ten kilometres, five years, N500",
+       "singular as one amount: Ten years IS a long time."
+      ]
+     ],
+     "caption": "Tricky nouns"
+    },
+    "examples": [
+     {
+      "question": "The committee ...... (has/have) submitted its report.",
+      "solution": "has (acting as one unit, 'its')."
+     },
+     {
+      "question": "The committee ...... (is/are) divided in their opinions.",
+      "solution": "are (individual members)."
+     }
+    ]
+   },
+   {
+    "heading": "1.5 Indefinite pronouns and quantifiers",
+    "points": [
+     "Singular: everyone, everybody, someone, anybody, nobody, each, either, neither, one: 'Everybody KNOWS the answer.'",
+     "Plural: both, few, many, several: 'Many WERE called.'",
+     "Depend on the noun: all, some, most, none, half: 'Some of the rice IS spoilt'; 'Some of the boys ARE late.'",
+     "'One of the + plural noun' takes a singular verb: 'One of the boys IS absent.' But 'one of those who/that ...' uses a plural verb in the relative clause: 'He is one of those students who ALWAYS COME early.'",
+     "'The number of' (singular): 'The number of students IS large.' 'A number of' (= many, plural): 'A number of students ARE absent.'",
+     "'Many a' takes singular: 'Many a man HAS tried.'"
+    ]
+   },
+   {
+    "heading": "1.6 Other concord rules",
+    "points": [
+     "There is / there are agrees with the noun after it: 'There ARE many reasons.' 'There IS a book and two pens' (proximity in informal use).",
+     "Titles of books and names of countries: 'Things Fall Apart IS a novel.' 'The United States IS ...'",
+     "Pronoun-antecedent: 'Each student must bring HIS or HER book' (singular). 'The jury gave ITS verdict.'",
+     "Subject after 'who' in a relative clause takes the verb of its antecedent: 'It is I who AM to blame.'"
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "As well as",
+    "question": "The governor, as well as his aides, ...... arrived. (A) have (B) has (C) are (D) were",
+    "solution": "(B) has; the head subject is 'governor'."
+   },
+   {
+    "title": "Neither ... nor",
+    "question": "Neither the captain nor the players ...... ready. (A) is (B) was (C) were (D) has been",
+    "solution": "(C) were; nearer subject 'players'."
+   },
+   {
+    "title": "Uncountable",
+    "question": "The information you gave ...... very useful. (A) were (B) are (C) was (D) have been",
+    "solution": "(C) was."
+   },
+   {
+    "title": "The number",
+    "question": "The number of accidents ...... increased. (A) has (B) have (C) are (D) were",
+    "solution": "(A) has."
+   },
+   {
+    "title": "One of",
+    "question": "One of my friends ...... in Kano. (A) live (B) lives (C) are living (D) have lived",
+    "solution": "(B) lives."
+   },
+   {
+    "title": "Police",
+    "question": "The police ...... arrested the suspect. (A) has (B) have (C) is (D) was",
+    "solution": "(B) have."
+   },
+   {
+    "title": "Amount",
+    "question": "Two hundred naira ...... too much for this. (A) are (B) were (C) is (D) have been",
+    "solution": "(C) is."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Concord",
+    "meaning": "Agreement in number and person."
+   },
+   {
+    "term": "Proximity",
+    "meaning": "Verb agrees with the nearer subject."
+   },
+   {
+    "term": "Notional concord",
+    "meaning": "Agreement by meaning rather than form."
+   },
+   {
+    "term": "Antecedent",
+    "meaning": "Noun a pronoun refers to."
+   }
+  ],
+  "examTips": [
+   "Find the head noun; ignore 'of' phrases and 'as well as' phrases.",
+   "Either/neither with or/nor: use proximity.",
+   "news, mathematics: singular; police, cattle, people: plural."
+  ],
+  "videos": [
+   {
+    "topic": "Subject-verb agreement",
+    "search": "subject verb agreement rules either neither as well as",
+    "task": "Write one sentence for each rule."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Concord court",
+    "steps": [
+     "Teacher reads sentences; the class votes correct or incorrect.",
+     "A student 'judge' gives the rule that decides."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar - Mood, Degree & Question Tags",
+  "coverage": [
+   "Mood: indicative, imperative and subjunctive; conditional sentences; wishes and unreal situations",
+   "Degree of comparison: positive, comparative and superlative of adjectives and adverbs; regular and irregular forms; absolute adjectives",
+   "Special comparative patterns: than any other, the more ... the more, as ... as, not so ... as, senior to, prefer ... to",
+   "Question tags: formation, polarity, special cases (I am, let's, imperatives, negative words, indefinite pronouns)"
+  ],
+  "intro": "The UTME Use of English syllabus lists mood, degree (positive, comparative and superlative) and question tags among the grammatical patterns tested under Lexis and Structure. These items usually appear as sentence-completion questions ('Choose the option that best completes the sentence') or as 'identify the correct sentence' questions. Each of the three areas follows a small set of rules plus a few well-known exceptions, and JAMB loves the exceptions. This lesson explains the rules, shows the traps, and gives many solved examples.",
+  "sections": [
+   {
+    "heading": "1.1 What is mood?",
+    "paras": [
+     "Mood is the form of a verb that shows the speaker's attitude to what he is saying: whether he is stating a fact or asking a question, giving a command, or expressing something that is wished, demanded or imagined rather than real.",
+     "English has three main moods: the indicative, the imperative and the subjunctive. Modal verbs (can, may, would, should, might) are also used to express possibility, condition and obligation, and some grammars call these uses the conditional or potential mood."
+    ],
+    "table": {
+     "headers": [
+      "Mood",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Indicative",
+       "States facts, opinions and asks questions",
+       "The sun RISES in the east. Did you see him?"
+      ],
+      [
+       "Imperative",
+       "Gives commands, instructions, requests, advice, invitations",
+       "CLOSE the door. Please SIT down. Don't SHOUT."
+      ],
+      [
+       "Subjunctive",
+       "Expresses wishes, unreal conditions, demands, suggestions, formal proposals",
+       "If I WERE you ... The doctor insisted that he REST."
+      ]
+     ],
+     "caption": "The three moods"
+    }
+   },
+   {
+    "heading": "1.2 The indicative mood",
+    "paras": [
+     "Most sentences we speak and write are in the indicative mood. It is used for statements of fact (Water boils at 100 degrees Celsius), statements of opinion (I think the plan will work), and questions (Has the bus arrived?). The verb takes its normal tense forms."
+    ]
+   },
+   {
+    "heading": "1.3 The imperative mood",
+    "paras": [
+     "The imperative uses the base form of the verb, usually without a stated subject: the subject 'you' is understood. 'Go home' means 'You go home.' Negative imperatives use do not or don't: 'Do not touch the wire.'",
+     "First-person suggestions use let: 'Let us pray', 'Let's go'. The emphatic imperative adds do: 'Do come in.'"
+    ],
+    "points": [
+     "Command: Stand up!",
+     "Request: Please pass the salt.",
+     "Advice: Take your medicine on time.",
+     "Instruction: Mix the flour with water.",
+     "Invitation: Come and eat with us."
+    ]
+   },
+   {
+    "heading": "1.4 The subjunctive mood",
+    "paras": [
+     "The subjunctive is used for situations that are not facts: things wished for, imagined, demanded or proposed. In modern English it shows itself in two forms: the past subjunctive WERE (used for all persons) and the present (mandative) subjunctive, which is the BASE FORM of the verb with no -s even after he, she or it."
+    ],
+    "table": {
+     "headers": [
+      "Use",
+      "Pattern",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Unreal present condition",
+       "If + subject + were ...",
+       "If I WERE the President, I would build more roads."
+      ],
+      [
+       "Wish about the present",
+       "wish + were / past form",
+       "I wish I WERE taller. I wish I KNEW the answer."
+      ],
+      [
+       "Wish about the past",
+       "wish + had + past participle",
+       "I wish you HAD COME yesterday."
+      ],
+      [
+       "As if / as though",
+       "as if + were",
+       "She talks as if she WERE the owner."
+      ],
+      [
+       "Demand, suggestion, recommendation",
+       "insist / demand / suggest / recommend / it is essential that + base verb",
+       "The doctor recommended that the patient DRINK more water."
+      ],
+      [
+       "Formal proposal",
+       "move / propose that + be",
+       "I move that the motion BE adopted."
+      ],
+      [
+       "Formulaic expressions",
+       "fixed phrases",
+       "God SAVE the President. Long LIVE Nigeria."
+      ],
+      [
+       "It is (high) time",
+       "it is time + past form",
+       "It is high time we LEFT."
+      ],
+      [
+       "Would rather (another subject)",
+       "would rather + past form",
+       "I would rather you TOLD me the truth."
+      ],
+      [
+       "Lest",
+       "lest + should + base verb",
+       "He walked quietly lest he SHOULD WAKE the baby."
+      ]
+     ],
+     "caption": "Common subjunctive patterns tested by JAMB"
+    },
+    "note": "In formal and examination English use 'If I were', not 'If I was', for unreal situations; and use the base form after verbs of demanding: 'that he BE', 'that she SUBMIT', not 'that he is / submits'."
+   },
+   {
+    "heading": "1.5 Conditional sentences",
+    "paras": [
+     "Conditional sentences have an if-clause and a main clause. JAMB tests the agreement of tenses between the two clauses."
+    ],
+    "table": {
+     "headers": [
+      "Type",
+      "Meaning",
+      "If-clause",
+      "Main clause",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Zero",
+       "General truth",
+       "present",
+       "present",
+       "If you heat ice, it melts."
+      ],
+      [
+       "First",
+       "Real possibility (future)",
+       "present",
+       "will + base",
+       "If he works hard, he will pass."
+      ],
+      [
+       "Second",
+       "Unreal or unlikely present/future",
+       "past / were",
+       "would + base",
+       "If I were rich, I would build a school."
+      ],
+      [
+       "Third",
+       "Unreal past (regret)",
+       "had + past participle",
+       "would have + past participle",
+       "If she had studied, she would have passed."
+      ]
+     ],
+     "caption": "The four types of conditional"
+    },
+    "points": [
+     "Inversion: 'Were I in your position, I would accept' = 'If I were in your position'. 'Had the driver been careful, the accident would not have happened' = 'If the driver had been careful'.",
+     "'Unless' means 'if not': 'Unless he works harder, he will fail.'",
+     "'Suppose / supposing' + were to: 'Suppose the rain were to stop, would you travel?'"
+    ]
+   },
+   {
+    "heading": "1.6 Degrees of comparison",
+    "paras": [
+     "Adjectives and many adverbs have three degrees. The positive is the basic form (tall, good). The comparative compares TWO persons or things (taller, better). The superlative compares THREE OR MORE (tallest, best)."
+    ],
+    "table": {
+     "headers": [
+      "Rule",
+      "Positive",
+      "Comparative",
+      "Superlative"
+     ],
+     "rows": [
+      [
+       "One syllable: add -er, -est",
+       "tall",
+       "taller",
+       "tallest"
+      ],
+      [
+       "Short vowel + one consonant: double it",
+       "thin, big",
+       "thinner, bigger",
+       "thinnest, biggest"
+      ],
+      [
+       "Ending in -e: add -r, -st",
+       "large",
+       "larger",
+       "largest"
+      ],
+      [
+       "Two syllables ending in -y: change y to i",
+       "happy",
+       "happier",
+       "happiest"
+      ],
+      [
+       "Long adjectives: more, most",
+       "beautiful",
+       "more beautiful",
+       "most beautiful"
+      ],
+      [
+       "Adverbs in -ly: more, most",
+       "quickly",
+       "more quickly",
+       "most quickly"
+      ]
+     ],
+     "caption": "Regular comparison"
+    }
+   },
+   {
+    "heading": "1.7 Irregular comparison and confusing pairs",
+    "table": {
+     "headers": [
+      "Positive",
+      "Comparative",
+      "Superlative",
+      "Note"
+     ],
+     "rows": [
+      [
+       "good / well",
+       "better",
+       "best",
+       "never 'more better' or 'gooder'"
+      ],
+      [
+       "bad / badly",
+       "worse",
+       "worst",
+       "never 'baddest' in standard English"
+      ],
+      [
+       "little (amount)",
+       "less",
+       "least",
+       "less sugar (uncountable)"
+      ],
+      [
+       "many / much",
+       "more",
+       "most",
+       ""
+      ],
+      [
+       "few",
+       "fewer",
+       "fewest",
+       "fewer people (countable)"
+      ],
+      [
+       "far",
+       "farther / further",
+       "farthest / furthest",
+       "farther = distance; further = additional"
+      ],
+      [
+       "old",
+       "older / elder",
+       "oldest / eldest",
+       "elder only before a noun for family: my elder sister; never 'elder than'"
+      ],
+      [
+       "late",
+       "later / latter",
+       "latest / last",
+       "latter = second of two; latest = most recent; last = final"
+      ]
+     ],
+     "caption": "Irregular forms tested in the UTME"
+    },
+    "examples": [
+     {
+      "question": "Musa is two years ...... than his cousin. (A) older (B) elder (C) eldest (D) oldest",
+      "solution": "(A) older. 'Elder' cannot be followed by 'than'."
+     },
+     {
+      "question": "There were ...... people at the rally this year. (A) fewer (B) less",
+      "solution": "(A) fewer, because 'people' is countable."
+     },
+     {
+      "question": "For ...... information, contact the registrar. (A) farther (B) further",
+      "solution": "(B) further, meaning additional."
+     }
+    ]
+   },
+   {
+    "heading": "1.8 Comparing two and comparing three or more",
+    "paras": [
+     "With exactly two persons or things, use the comparative even with 'the': 'Of the two brothers, Emeka is the TALLER.' With three or more, use the superlative: 'Of all the girls, Kemi is the BRIGHTEST.' JAMB frequently sets 'of the two' to catch candidates who choose the superlative."
+    ]
+   },
+   {
+    "heading": "1.9 Special patterns of comparison",
+    "points": [
+     "Equality: as tall AS; negative: not so (as) expensive AS mine.",
+     "Than any other: 'Lagos is bigger than any OTHER city in Nigeria' (the city compared must be excluded).",
+     "Parallel increase: 'The more you practise, the BETTER you become.'",
+     "Latin comparatives take TO, not than: senior to, junior to, superior to, inferior to, prior to, anterior to, posterior to.",
+     "Prefer ... TO: 'I prefer tea to coffee.'",
+     "No double comparatives or superlatives: not 'more better', 'most cleverest'."
+    ]
+   },
+   {
+    "heading": "1.10 Absolute adjectives",
+    "paras": [
+     "Some adjectives describe a quality that cannot exist in degrees: unique, perfect, complete, round, square, dead, empty, universal, infinite. In formal English these are not compared or intensified: 'The design is unique', not 'very unique' or 'most unique'. 'More nearly perfect' is the formal way to compare closeness to an absolute."
+    ]
+   },
+   {
+    "heading": "1.11 Question tags: the basic rule",
+    "paras": [
+     "A question tag is a short question added to the end of a statement to confirm it or ask the listener to agree: 'It is hot, ISN'T IT?' The tag is formed from the auxiliary (or modal) of the statement and a pronoun for the subject.",
+     "The basic rule is reversed polarity: a POSITIVE statement takes a NEGATIVE tag, and a NEGATIVE statement takes a POSITIVE tag. If the statement has no auxiliary (simple present or past of a main verb), use do, does or did."
+    ],
+    "table": {
+     "headers": [
+      "Statement",
+      "Tag",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "You are a student,",
+       "aren't you?",
+       "repeat 'are', negative"
+      ],
+      [
+       "She can swim,",
+       "can't she?",
+       "repeat the modal"
+      ],
+      [
+       "They didn't come,",
+       "did they?",
+       "negative statement, positive tag"
+      ],
+      [
+       "He knows the answer,",
+       "doesn't he?",
+       "no auxiliary: use does"
+      ],
+      [
+       "She has finished,",
+       "hasn't she?",
+       "repeat 'has'"
+      ],
+      [
+       "They will arrive,",
+       "won't they?",
+       "will becomes won't"
+      ]
+     ],
+     "caption": "Forming question tags"
+    }
+   },
+   {
+    "heading": "1.12 Question tags: special cases",
+    "table": {
+     "headers": [
+      "Statement",
+      "Correct tag",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "I am late,",
+       "aren't I?",
+       "standard tag for 'I am'"
+      ],
+      [
+       "Let's go,",
+       "shall we?",
+       "suggestion with let's"
+      ],
+      [
+       "Close the door,",
+       "will you? / would you?",
+       "imperative"
+      ],
+      [
+       "Don't make noise,",
+       "will you?",
+       "negative imperative"
+      ],
+      [
+       "Nobody called,",
+       "did they?",
+       "nobody/no one is negative; pronoun 'they'"
+      ],
+      [
+       "Everybody is here,",
+       "aren't they?",
+       "indefinite pronouns take 'they'"
+      ],
+      [
+       "Nothing happened,",
+       "did it?",
+       "nothing is negative; pronoun 'it'"
+      ],
+      [
+       "He hardly ever comes,",
+       "does he?",
+       "hardly, seldom, never, scarcely, barely are negative"
+      ],
+      [
+       "Few students passed,",
+       "did they?",
+       "few is negative; 'a few' is positive"
+      ],
+      [
+       "There is a meeting,",
+       "isn't there?",
+       "repeat 'there'"
+      ],
+      [
+       "This is your bag,",
+       "isn't it?",
+       "this/that become it"
+      ],
+      [
+       "These are your books,",
+       "aren't they?",
+       "these/those become they"
+      ],
+      [
+       "You had better go,",
+       "hadn't you?",
+       "had better"
+      ],
+      [
+       "He used to live here,",
+       "didn't he?",
+       "used to"
+      ],
+      [
+       "One should be careful,",
+       "shouldn't one?",
+       "formal 'one' is repeated"
+      ],
+      [
+       "I think he is right,",
+       "isn't he?",
+       "tag follows the main point, not 'I think'"
+      ]
+     ],
+     "caption": "Special question tags"
+    },
+    "note": "'Isn't it?' is NOT an all-purpose tag in standard English. 'You are coming, isn't it?' is wrong; say 'aren't you?'."
+   },
+   {
+    "heading": "1.13 Intonation of question tags",
+    "paras": [
+     "A falling tone on the tag means the speaker is sure and expects agreement ('It's a lovely day, ISN'T it?' with a fall). A rising tone means the speaker is genuinely unsure and is asking for information. This point is also tested under Oral English (intonation)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Unreal condition",
+    "question": "If I ...... you, I would apologise. (A) was (B) were (C) am (D) had",
+    "solution": "(B) were: past subjunctive in an unreal present condition."
+   },
+   {
+    "title": "Mandative subjunctive",
+    "question": "The committee insisted that the chairman ...... immediately. (A) resign (B) resigns (C) resigned (D) had resigned",
+    "solution": "(A) resign: base form after 'insisted that'."
+   },
+   {
+    "title": "It is high time",
+    "question": "It is high time we ...... for the airport. (A) leave (B) left (C) have left (D) are leaving",
+    "solution": "(B) left: past form after 'it is high time'."
+   },
+   {
+    "title": "Third conditional",
+    "question": "If she had studied harder, she ...... the examination. (A) will pass (B) would pass (C) would have passed (D) passed",
+    "solution": "(C) would have passed: had + past participle / would have + past participle."
+   },
+   {
+    "title": "Comparison of two",
+    "question": "Of the two routes, the coastal road is the ...... . (A) safer (B) safest (C) most safe (D) more safer",
+    "solution": "(A) safer: two items take the comparative."
+   },
+   {
+    "title": "Latin comparative",
+    "question": "Chika is senior ...... me. (A) than (B) to (C) from (D) over",
+    "solution": "(B) to."
+   },
+   {
+    "title": "Absolute adjective",
+    "question": "Which is correct? (A) The design is unique. (B) The design is very unique. (C) The design is most unique.",
+    "solution": "(A): 'unique' is absolute."
+   },
+   {
+    "title": "Tag after negative adverb",
+    "question": "She seldom tells lies, ...... ? (A) doesn't she (B) does she (C) isn't she (D) didn't she",
+    "solution": "(B) does she: 'seldom' makes the statement negative."
+   },
+   {
+    "title": "Tag with let's",
+    "question": "Let's go to the market, ...... ? (A) will we (B) shall we (C) don't we (D) let we",
+    "solution": "(B) shall we."
+   },
+   {
+    "title": "Tag with I am",
+    "question": "I am late, ...... ? (A) amn't I (B) aren't I (C) isn't it (D) am I",
+    "solution": "(B) aren't I."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Mood",
+    "meaning": "Verb form showing the speaker's attitude: fact, command or non-fact."
+   },
+   {
+    "term": "Indicative",
+    "meaning": "Mood of statements and questions."
+   },
+   {
+    "term": "Imperative",
+    "meaning": "Mood of commands, requests and instructions; subject 'you' understood."
+   },
+   {
+    "term": "Subjunctive",
+    "meaning": "Mood of wishes, unreal conditions, demands and proposals (were; base form)."
+   },
+   {
+    "term": "Positive degree",
+    "meaning": "The basic form of an adjective or adverb."
+   },
+   {
+    "term": "Comparative degree",
+    "meaning": "Form used to compare two (-er / more)."
+   },
+   {
+    "term": "Superlative degree",
+    "meaning": "Form used to compare three or more (-est / most)."
+   },
+   {
+    "term": "Absolute adjective",
+    "meaning": "Adjective that cannot be compared, e.g. unique, perfect."
+   },
+   {
+    "term": "Question tag",
+    "meaning": "Short question added to a statement, usually with reversed polarity."
+   }
+  ],
+  "examTips": [
+   "Look for the signal words: if (unreal), wish, as if, insist/demand/suggest/recommend that, it is high time, would rather, lest.",
+   "After 'demand that', 'suggest that', 'it is essential that', choose the base form (be, go, submit), never the -s form.",
+   "'Of the two' always takes the comparative.",
+   "Elder/eldest are used only for family members and never with 'than'.",
+   "Fewer with countable nouns, less with uncountable nouns.",
+   "Never choose double comparatives (more better) or 'very unique'.",
+   "In tags, reverse the polarity, repeat the auxiliary, and replace the subject with a pronoun; remember the special cases (aren't I, shall we, will you, did they after nobody)."
+  ],
+  "videos": [
+   {
+    "topic": "Subjunctive mood",
+    "search": "subjunctive mood if I were I wish English grammar lesson",
+    "task": "Write five sentences of your own using the subjunctive patterns in the table."
+   },
+   {
+    "topic": "Conditional sentences",
+    "search": "zero first second third conditional English grammar",
+    "task": "Make one sentence for each type about your school."
+   },
+   {
+    "topic": "Degrees of comparison",
+    "search": "comparative and superlative adjectives irregular forms lesson",
+    "task": "List ten irregular comparatives and use each in a sentence."
+   },
+   {
+    "topic": "Question tags",
+    "search": "question tags rules exceptions aren't I let's shall we",
+    "task": "Write ten statements and add the correct tag; swap with a partner to mark."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Mood hunt",
+    "steps": [
+     "Each student brings a newspaper article.",
+     "Underline one example each of the indicative, imperative and subjunctive.",
+     "Share and discuss the clues that identify each mood."
+    ]
+   },
+   {
+    "title": "Comparison relay",
+    "steps": [
+     "Divide the class into teams.",
+     "The teacher calls out an adjective; the first student gives the comparative, the next the superlative.",
+     "A wrong form (e.g. 'gooder') loses the point."
+    ]
+   },
+   {
+    "title": "Tag ping-pong",
+    "steps": [
+     "Pairs take turns: one says a statement, the other adds the tag with the correct intonation.",
+     "Include special cases: I am, let's, nobody, hardly, there is."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar - Parts of Speech",
+  "coverage": [
+   "The eight parts of speech (word classes): nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions, interjections; also determiners/articles",
+   "Identifying the function of a word in a sentence",
+   "Kinds of nouns, pronouns, verbs, adjectives and adverbs",
+   "Order of adjectives; comparison; correct use of articles and prepositions"
+  ],
+  "intro": "Words are grouped into parts of speech according to the job they do in a sentence. The same word can belong to different classes: 'round' is a noun (a round of golf), adjective (a round table), verb (to round off), adverb (turn round) and preposition (round the corner). JAMB asks you to identify word classes, use them correctly and spot errors in pronouns, prepositions and adjective order.",
+  "sections": [
+   {
+    "heading": "1.1 Overview of word classes",
+    "table": {
+     "headers": [
+      "Class",
+      "Function",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Noun",
+       "names a person, place, thing or idea",
+       "Ada, Lagos, table, honesty"
+      ],
+      [
+       "Pronoun",
+       "replaces a noun",
+       "he, them, which, myself, everyone"
+      ],
+      [
+       "Verb",
+       "shows action or state",
+       "run, is, seem, have"
+      ],
+      [
+       "Adjective",
+       "describes a noun",
+       "tall, beautiful, three, Nigerian"
+      ],
+      [
+       "Adverb",
+       "modifies a verb, adjective or adverb",
+       "quickly, very, often, here"
+      ],
+      [
+       "Preposition",
+       "shows relation of a noun to other words",
+       "in, on, at, between, beside"
+      ],
+      [
+       "Conjunction",
+       "joins words or clauses",
+       "and, but, because, although"
+      ],
+      [
+       "Interjection",
+       "expresses sudden feeling",
+       "Oh! Alas! Wow!"
+      ],
+      [
+       "Determiner / article",
+       "introduces a noun",
+       "a, an, the, this, some, my"
+      ]
+     ],
+     "caption": "Parts of speech"
+    }
+   },
+   {
+    "heading": "1.2 Nouns",
+    "points": [
+     "Proper (Kaduna, Monday) and common (city, day).",
+     "Concrete (stone) and abstract (courage, freedom).",
+     "Countable (book/books) and uncountable (advice, furniture, equipment, information: no plural -s).",
+     "Collective (team, flock, jury).",
+     "Irregular plurals: child/children, ox/oxen, criterion/criteria, phenomenon/phenomena, datum/data, crisis/crises, analysis/analyses, mother-in-law/mothers-in-law, passer-by/passers-by."
+    ]
+   },
+   {
+    "heading": "1.3 Pronouns",
+    "table": {
+     "headers": [
+      "Kind",
+      "Examples",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Personal (subject)",
+       "I, you, he, she, it, we, they",
+       "used as subject: 'He and I went.'"
+      ],
+      [
+       "Personal (object)",
+       "me, you, him, her, it, us, them",
+       "after verbs and prepositions: 'between you and me'"
+      ],
+      [
+       "Possessive",
+       "mine, yours, his, hers, ours, theirs",
+       "no apostrophe: 'The book is hers.'"
+      ],
+      [
+       "Reflexive / emphatic",
+       "myself, yourself, themselves",
+       "not 'theirselves' or 'hisself'"
+      ],
+      [
+       "Relative",
+       "who, whom, whose, which, that",
+       "who (subject), whom (object): 'the man whom we met'"
+      ],
+      [
+       "Demonstrative",
+       "this, that, these, those",
+       ""
+      ],
+      [
+       "Interrogative",
+       "who, what, which, whose",
+       ""
+      ],
+      [
+       "Indefinite",
+       "someone, anybody, everyone, none",
+       "usually singular"
+      ],
+      [
+       "Reciprocal",
+       "each other (two), one another (more than two)",
+       ""
+      ]
+     ],
+     "caption": "Kinds of pronouns"
+    },
+    "note": "After 'than' and 'as' in formal English, use the case the verb would need: 'She is taller than I (am).'"
+   },
+   {
+    "heading": "1.4 Verbs",
+    "points": [
+     "Main (lexical) verbs carry meaning: eat, write.",
+     "Auxiliary verbs help: be, have, do; modal auxiliaries: can, could, may, might, shall, should, will, would, must, ought to.",
+     "Transitive verbs take an object (She bought a car); intransitive verbs do not (He slept).",
+     "Linking (copular) verbs join subject and complement: be, seem, become, appear, look, sound: 'The soup tastes delicious' (adjective, not adverb).",
+     "Finite verbs show tense and agree with the subject; non-finite forms are infinitives (to go), gerunds and present participles (going), past participles (gone)."
+    ]
+   },
+   {
+    "heading": "1.5 Adjectives",
+    "paras": [
+     "Adjectives can be attributive (a tall man) or predicative (the man is tall). Comparison: tall, taller, tallest; beautiful, more beautiful, most beautiful; irregular good/better/best, bad/worse/worst, little/less/least, far/farther (further)/farthest (furthest). Use the comparative for two and the superlative for three or more: 'the taller of the two girls'.",
+     "Absolute adjectives such as unique, perfect, supreme, dead are not normally compared: not 'more unique'."
+    ],
+    "formula": "Order of adjectives: Opinion - Size - Age - Shape - Colour - Origin - Material - Purpose + Noun. Example: a lovely small old round brown Nigerian wooden dining table."
+   },
+   {
+    "heading": "1.6 Adverbs",
+    "points": [
+     "Manner (carefully), time (now, yesterday), place (here), frequency (always, seldom), degree (very, quite, too).",
+     "Many end in -ly, but not all (fast, hard, well); and some -ly words are adjectives (friendly, lovely, costly).",
+     "hard (diligently) versus hardly (scarcely): 'He works hard'; 'He hardly works.'",
+     "Use 'well' (adverb) after action verbs: 'She sings well.' Use 'good' (adjective) after linking verbs: 'The food smells good.'"
+    ]
+   },
+   {
+    "heading": "1.7 Prepositions, conjunctions and articles",
+    "points": [
+     "Prepositions of time: at (6 o'clock), on (Monday, 1st October), in (May, 2025, the morning).",
+     "Fixed prepositions: congratulate ON, interested IN, accused OF, charged WITH, different FROM, comply WITH, abide BY, prefer A TO B, insist ON, superior TO.",
+     "Between (two), among (more than two).",
+     "Coordinating conjunctions: for, and, nor, but, or, yet, so (FANBOYS). Subordinating: because, although, if, when, unless, since. Correlative pairs: either ... or, neither ... nor, both ... and, not only ... but also.",
+     "Articles: 'a' before consonant sounds (a university, a European), 'an' before vowel sounds (an hour, an honest man, an MP); 'the' for specific or unique things (the sun, the Niger)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Word class",
+    "question": "In 'He ran FAST', the word fast is: (A) adjective (B) adverb (C) noun (D) verb",
+    "solution": "(B) adverb (modifies ran)."
+   },
+   {
+    "title": "Word class",
+    "question": "In 'The Muslims observe the FAST', fast is: (A) verb (B) noun (C) adverb (D) adjective",
+    "solution": "(B) noun."
+   },
+   {
+    "title": "Pronoun",
+    "question": "The secret is between you and ...... (A) I (B) me (C) myself (D) mine",
+    "solution": "(B) me."
+   },
+   {
+    "title": "Adjective order",
+    "question": "Choose: (A) a wooden big old box (B) a big old wooden box (C) an old wooden big box (D) a wooden old big box",
+    "solution": "(B) size-age-material."
+   },
+   {
+    "title": "Article",
+    "question": "She waited for ...... hour. (A) a (B) an (C) the (D) no article",
+    "solution": "(B) an (silent h)."
+   },
+   {
+    "title": "Preposition",
+    "question": "The new phone is superior ...... the old one. (A) than (B) from (C) to (D) over",
+    "solution": "(C) to."
+   },
+   {
+    "title": "Linking verb",
+    "question": "The flowers smell ...... (A) sweetly (B) sweet (C) sweetness (D) sweeter than",
+    "solution": "(B) sweet (adjective after linking verb)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Word class",
+    "meaning": "Grammatical category of a word."
+   },
+   {
+    "term": "Determiner",
+    "meaning": "Word that introduces a noun."
+   },
+   {
+    "term": "Transitive verb",
+    "meaning": "Verb that takes an object."
+   },
+   {
+    "term": "Linking verb",
+    "meaning": "Verb joining subject to complement."
+   }
+  ],
+  "examTips": [
+   "Decide word class by function in the sentence, not by form.",
+   "Object pronouns follow prepositions.",
+   "Remember OSASCOMP for adjective order."
+  ],
+  "videos": [
+   {
+    "topic": "Parts of speech",
+    "search": "eight parts of speech explained with examples",
+    "task": "Label every word in five sentences."
+   }
+  ],
+  "activities": [
+   {
+    "title": "One word, many classes",
+    "steps": [
+     "Give words like round, light, fast, well.",
+     "Groups write sentences using each as different parts of speech."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar - Clauses & Phrases",
+  "coverage": [
+   "Phrases: noun, verb, adjectival, adverbial, prepositional, participial, infinitive and gerund phrases",
+   "Clauses: main (independent) and subordinate (dependent) clauses",
+   "Kinds of subordinate clauses: noun, adjectival (relative), adverbial (time, place, reason, condition, concession, purpose, result, manner, comparison)",
+   "Sentence types by structure (simple, compound, complex, compound-complex) and by function"
+  ],
+  "intro": "A phrase is a group of words without a finite verb and subject; a clause contains a subject and a finite verb. JAMB asks candidates to identify the grammatical name and function of underlined groups of words, for example 'noun clause, object of the verb' or 'adverbial clause of reason, modifying the verb'.",
+  "sections": [
+   {
+    "heading": "1.1 Phrases",
+    "table": {
+     "headers": [
+      "Phrase",
+      "Head / form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Noun phrase",
+       "noun as head",
+       "THE TALL MAN IN BLACK is my uncle."
+      ],
+      [
+       "Verb phrase",
+       "main verb with auxiliaries",
+       "She MUST HAVE BEEN SLEEPING."
+      ],
+      [
+       "Adjectival phrase",
+       "describes a noun",
+       "The girl, VERY HAPPY WITH HER RESULT, smiled."
+      ],
+      [
+       "Adverbial phrase",
+       "modifies a verb",
+       "He spoke IN A LOUD VOICE."
+      ],
+      [
+       "Prepositional phrase",
+       "preposition + noun phrase",
+       "The book ON THE TABLE is mine."
+      ],
+      [
+       "Participial phrase",
+       "-ing / -ed participle",
+       "RUNNING TO SCHOOL, he fell."
+      ],
+      [
+       "Infinitive phrase",
+       "to + verb",
+       "TO SUCCEED IN JAMB requires effort."
+      ],
+      [
+       "Gerund phrase",
+       "-ing as noun",
+       "SWIMMING IN THE RIVER is dangerous."
+      ]
+     ],
+     "caption": "Types of phrases"
+    }
+   },
+   {
+    "heading": "1.2 Main and subordinate clauses",
+    "paras": [
+     "A main clause can stand alone as a sentence: 'The students passed.' A subordinate clause depends on a main clause and usually begins with a subordinator (that, who, which, when, because, if, although): 'because they studied hard'.",
+     "To analyse a clause, give (a) its grammatical name and (b) its function."
+    ]
+   },
+   {
+    "heading": "1.3 Noun clauses",
+    "paras": [
+     "A noun clause does the work of a noun. It often begins with that, what, whether, if, who, how, why, where, when."
+    ],
+    "table": {
+     "headers": [
+      "Function",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Subject of a verb",
+       "WHAT HE SAID surprised everyone."
+      ],
+      [
+       "Object of a verb",
+       "I know THAT YOU ARE HONEST."
+      ],
+      [
+       "Complement of a verb",
+       "The problem is THAT WE HAVE NO MONEY."
+      ],
+      [
+       "Object of a preposition",
+       "Pay attention to WHAT THE TEACHER SAYS."
+      ],
+      [
+       "In apposition to a noun",
+       "The news THAT HE HAD WON delighted us."
+      ]
+     ],
+     "caption": "Functions of noun clauses"
+    }
+   },
+   {
+    "heading": "1.4 Adjectival (relative) clauses",
+    "paras": [
+     "An adjectival clause qualifies a noun or pronoun. It begins with who, whom, whose, which, that, where, when: 'The man WHO CAME YESTERDAY is my uncle.' 'This is the house WHERE I WAS BORN.'",
+     "Defining (restrictive) relative clauses identify the noun and take no commas: 'Students who cheat will be punished.' Non-defining clauses add extra information and are set off by commas: 'My father, who is a doctor, lives in Ibadan.' 'That' is not used in non-defining clauses."
+    ]
+   },
+   {
+    "heading": "1.5 Adverbial clauses",
+    "table": {
+     "headers": [
+      "Kind",
+      "Typical subordinators",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Time",
+       "when, while, before, after, as soon as, until",
+       "WHEN THE BELL RANG, we left."
+      ],
+      [
+       "Place",
+       "where, wherever",
+       "Sit WHERE YOU CAN SEE."
+      ],
+      [
+       "Reason (cause)",
+       "because, since, as",
+       "He was absent BECAUSE HE WAS ILL."
+      ],
+      [
+       "Condition",
+       "if, unless, provided that",
+       "IF YOU STUDY, you will pass."
+      ],
+      [
+       "Concession (contrast)",
+       "although, though, even if, whereas",
+       "ALTHOUGH IT RAINED, the match went on."
+      ],
+      [
+       "Purpose",
+       "so that, in order that, lest",
+       "He saved SO THAT HE COULD BUY A CAR."
+      ],
+      [
+       "Result",
+       "so ... that, such ... that",
+       "He was so tired THAT HE SLEPT AT ONCE."
+      ],
+      [
+       "Manner",
+       "as, as if, as though",
+       "She behaved AS IF SHE OWNED THE PLACE."
+      ],
+      [
+       "Comparison",
+       "than, as ... as",
+       "He is taller THAN I AM."
+      ]
+     ],
+     "caption": "Adverbial clauses"
+    },
+    "note": "Function of an adverbial clause: usually 'modifying the verb' of the main clause (or modifying an adjective/adverb in comparison and result clauses)."
+   },
+   {
+    "heading": "1.6 Sentence structures",
+    "table": {
+     "headers": [
+      "Type",
+      "Make-up",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Simple",
+       "one main clause",
+       "The boy laughed."
+      ],
+      [
+       "Compound",
+       "two or more main clauses joined by a coordinator",
+       "The boy laughed, but the girl cried."
+      ],
+      [
+       "Complex",
+       "one main clause + one or more subordinate clauses",
+       "The boy laughed when he saw the clown."
+      ],
+      [
+       "Compound-complex",
+       "two or more main clauses + at least one subordinate clause",
+       "The boy laughed and the girl cried when the clown fell."
+      ]
+     ],
+     "caption": "Sentence types by structure"
+    },
+    "points": [
+     "By function: declarative (statement), interrogative (question), imperative (command), exclamatory (exclamation)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Noun clause",
+    "question": "Identify: 'I wonder WHETHER HE WILL COME.'",
+    "solution": "Noun clause, object of the verb 'wonder'."
+   },
+   {
+    "title": "Adjectival",
+    "question": "'The car THAT WAS STOLEN has been found.'",
+    "solution": "Adjectival (relative) clause qualifying 'car'."
+   },
+   {
+    "title": "Adverbial",
+    "question": "'UNLESS YOU HURRY, you will miss the bus.'",
+    "solution": "Adverbial clause of condition modifying 'will miss'."
+   },
+   {
+    "title": "Concession",
+    "question": "'Though he is rich, he is humble.' Kind of clause?",
+    "solution": "Adverbial clause of concession."
+   },
+   {
+    "title": "Phrase",
+    "question": "'IN THE MORNING, we jog.' The capitalised words form: (A) noun clause (B) adverbial phrase (C) adjectival clause (D) noun phrase",
+    "solution": "(B) adverbial (prepositional) phrase of time."
+   },
+   {
+    "title": "Sentence type",
+    "question": "'She sang while he danced, and the crowd cheered.' Type?",
+    "solution": "Compound-complex."
+   },
+   {
+    "title": "Apposition",
+    "question": "'The fact THAT HE LIED is clear.'",
+    "solution": "Noun clause in apposition to 'fact'."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Phrase",
+    "meaning": "Group of words without a subject-finite verb unit."
+   },
+   {
+    "term": "Clause",
+    "meaning": "Group of words with a subject and a finite verb."
+   },
+   {
+    "term": "Subordinator",
+    "meaning": "Word introducing a dependent clause."
+   },
+   {
+    "term": "Apposition",
+    "meaning": "Placing a phrase/clause beside a noun to explain it."
+   }
+  ],
+  "examTips": [
+   "Give both the name and the function of a clause.",
+   "If you can replace it with 'it/something', it is a noun clause.",
+   "Clauses beginning with 'who/which' after a noun are adjectival."
+  ],
+  "videos": [
+   {
+    "topic": "Clauses",
+    "search": "noun clause adjective clause adverb clause explained examples",
+    "task": "Write two examples of each clause type."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Clause sorting",
+    "steps": [
+     "Cards with sentences; students highlight the subordinate clause.",
+     "Sort cards into noun, adjectival and adverbial piles with functions."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Grammar - Punctuation & Spelling",
+  "coverage": [
+   "Uses of the full stop, comma, semicolon, colon, question mark, exclamation mark, apostrophe, quotation marks, hyphen, dash, brackets and capital letters",
+   "Correctly spelt words; British spelling conventions",
+   "Spelling rules: ie/ei, doubling consonants, dropping silent e, changing y to i, plurals",
+   "Commonly misspelt words"
+  ],
+  "intro": "Punctuation marks guide the reader and can change meaning: 'Let's eat, Grandma!' versus 'Let's eat Grandma!'. JAMB asks candidates to choose the correctly punctuated sentence or the correctly spelt word. JAMB follows British spelling (colour, centre, programme, travelled).",
+  "sections": [
+   {
+    "heading": "1.1 End marks and capital letters",
+    "points": [
+     "Full stop: ends statements and commands; used in some abbreviations.",
+     "Question mark: ends direct questions only. Indirect questions take a full stop: 'He asked where I lived.'",
+     "Exclamation mark: shows strong feeling: 'What a goal!'",
+     "Capitals: first word of a sentence, proper nouns (Lagos, Tuesday, March, Christianity, Yoruba), titles before names (Dr Musa), the pronoun I, main words of titles (Things Fall Apart). Seasons and directions used generally take lower case (in the south)."
+    ]
+   },
+   {
+    "heading": "1.2 The comma",
+    "points": [
+     "Separating items in a list: 'books, pens, rulers and bags'.",
+     "After introductory words, phrases or clauses: 'However, ...'; 'When he arrived, we left.'",
+     "Around non-defining clauses and parenthetical expressions: 'My brother, who lives in Jos, is a lawyer.'",
+     "Before a coordinating conjunction joining two main clauses: 'I called, but he did not answer.'",
+     "Before or after direct speech: He said, 'Come in.'",
+     "With question tags and vocatives: 'You are tired, aren't you?' 'Ada, come here.'",
+     "Do not join two main clauses with only a comma (comma splice): 'It was late, we went home' is wrong."
+    ]
+   },
+   {
+    "heading": "1.3 Semicolon, colon, dash and brackets",
+    "table": {
+     "headers": [
+      "Mark",
+      "Main uses",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Semicolon ;",
+       "joins closely related main clauses; separates list items that contain commas; before conjunctive adverbs (however, therefore)",
+       "He was ill; therefore, he stayed at home."
+      ],
+      [
+       "Colon :",
+       "introduces a list, explanation or quotation",
+       "You need three things: a pen, a ruler and a pencil."
+      ],
+      [
+       "Dash",
+       "marks an interruption or emphasis",
+       "The result - surprisingly - was a draw."
+      ],
+      [
+       "Brackets ( )",
+       "enclose extra information",
+       "Nigeria (Africa's most populous country) ..."
+      ],
+      [
+       "Hyphen -",
+       "joins compound words and prefixes",
+       "mother-in-law, well-known writer, re-enter, twenty-one"
+      ]
+     ],
+     "caption": "Other punctuation marks"
+    }
+   },
+   {
+    "heading": "1.4 The apostrophe",
+    "points": [
+     "Possession: singular noun + 's (the boy's bag); plural ending in s + ' (the boys' bags); plural not ending in s + 's (the children's toys, men's wear).",
+     "Contractions: don't, it's (it is), they're, won't.",
+     "No apostrophe in possessive pronouns: its, hers, ours, yours, theirs. 'The dog wagged its tail.'",
+     "No apostrophe in ordinary plurals: 'mangoes for sale' (not mango's)."
+    ]
+   },
+   {
+    "heading": "1.5 Quotation marks",
+    "paras": [
+     "Use quotation marks for direct speech and titles of short works. Punctuation belonging to the speech goes inside the marks: 'Are you ready?' she asked. Reported speech has no quotation marks: She asked whether I was ready."
+    ]
+   },
+   {
+    "heading": "1.6 Spelling rules",
+    "table": {
+     "headers": [
+      "Rule",
+      "Examples",
+      "Exceptions"
+     ],
+     "rows": [
+      [
+       "i before e except after c (ee sound)",
+       "believe, achieve, field; receive, ceiling, deceive",
+       "seize, weird, protein, either"
+      ],
+      [
+       "Doubling final consonant (one vowel + one consonant, stressed last syllable)",
+       "begin - beginning, occur - occurred, refer - referred",
+       "benefit - benefited (stress not last)"
+      ],
+      [
+       "British: double l after short vowel",
+       "travel - travelled, cancel - cancelled, label - labelled",
+       "US spellings use one l"
+      ],
+      [
+       "Drop silent e before a vowel suffix",
+       "hope - hoping, write - writing, desire - desirable",
+       "keep e: noticeable, manageable, courageous"
+      ],
+      [
+       "Keep e before a consonant suffix",
+       "hope - hopeful, care - careful",
+       "argue - argument, true - truly, judge - judgment/judgement"
+      ],
+      [
+       "y to i after a consonant",
+       "carry - carried, happy - happiness, city - cities",
+       "keep y before -ing: carrying; after a vowel: play - played"
+      ],
+      [
+       "Plural -es after s, x, z, ch, sh",
+       "boxes, churches, buses",
+       "-o: potatoes, tomatoes, heroes but photos, pianos, radios"
+      ]
+     ],
+     "caption": "Spelling rules"
+    }
+   },
+   {
+    "heading": "1.7 Commonly misspelt words",
+    "table": {
+     "headers": [
+      "Correct spellings",
+      "",
+      ""
+     ],
+     "rows": [
+      [
+       "accommodation",
+       "embarrass",
+       "occasion"
+      ],
+      [
+       "achievement",
+       "exaggerate",
+       "occurrence"
+      ],
+      [
+       "acquaintance",
+       "fulfil (British)",
+       "parallel"
+      ],
+      [
+       "committee",
+       "government",
+       "privilege"
+      ],
+      [
+       "conscientious",
+       "harass",
+       "pronunciation"
+      ],
+      [
+       "definitely",
+       "independent",
+       "recommend"
+      ],
+      [
+       "discipline",
+       "maintenance",
+       "separate"
+      ],
+      [
+       "dilemma",
+       "millennium",
+       "unnecessary"
+      ],
+      [
+       "programme (British)",
+       "colour, honour (British)",
+       "centre, theatre (British)"
+      ]
+     ],
+     "caption": "Words JAMB often tests"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Apostrophe",
+    "question": "Choose the correct: (A) The childrens' toys (B) The children's toys (C) The childrens toys' (D) The children toy's",
+    "solution": "(B)."
+   },
+   {
+    "title": "Its / it's",
+    "question": "The company increased ...... prices. (A) it's (B) its (C) its' (D) it is",
+    "solution": "(B) its."
+   },
+   {
+    "title": "Spelling",
+    "question": "Choose the correctly spelt: (A) accomodation (B) acommodation (C) accommodation (D) accommodasion",
+    "solution": "(C)."
+   },
+   {
+    "title": "Indirect question",
+    "question": "Which is correctly punctuated? (A) She asked if I was hungry? (B) She asked if I was hungry.",
+    "solution": "(B) indirect question takes a full stop."
+   },
+   {
+    "title": "Comma splice",
+    "question": "Correct 'He was tired, he went to bed.'",
+    "solution": "He was tired, so he went to bed. / He was tired; he went to bed."
+   },
+   {
+    "title": "Doubling",
+    "question": "Choose: (A) occured (B) ocurred (C) occurred (D) occurrd",
+    "solution": "(C)."
+   },
+   {
+    "title": "Colon",
+    "question": "Punctuate: You need the following pen pencil and eraser",
+    "solution": "You need the following: pen, pencil and eraser."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Comma splice",
+    "meaning": "Two main clauses joined only by a comma."
+   },
+   {
+    "term": "Apostrophe",
+    "meaning": "Mark showing possession or omission."
+   },
+   {
+    "term": "British spelling",
+    "meaning": "Spelling standard JAMB follows."
+   }
+  ],
+  "examTips": [
+   "Indirect questions end with a full stop.",
+   "its = possessive; it's = it is.",
+   "Watch double letters: accommodation, committee, embarrass, occurrence."
+  ],
+  "videos": [
+   {
+    "topic": "Punctuation",
+    "search": "English punctuation rules comma semicolon colon apostrophe",
+    "task": "Punctuate a paragraph provided by the teacher."
+   },
+   {
+    "topic": "Spelling",
+    "search": "commonly misspelled English words and spelling rules",
+    "task": "Learn 20 words and test a partner."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Spelling bee",
+    "steps": [
+     "Class spelling bee using the misspelt-word list.",
+     "Each speller states the rule that helps."
+    ]
+   },
+   {
+    "title": "Repunctuate",
+    "steps": [
+     "Give an unpunctuated passage.",
+     "Pairs punctuate it and compare versions."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oral English - Vowels",
+  "coverage": [
+   "The 20 vowel sounds of RP English: 12 pure vowels (monophthongs) and 8 diphthongs",
+   "Long and short vowels; contrast of vowel sounds in minimal pairs",
+   "Spellings that represent each vowel sound",
+   "Identifying words with the same vowel sound as a given letter in capitals"
+  ],
+  "intro": "English has only five vowel letters (a, e, i, o, u) but twenty vowel SOUNDS in Received Pronunciation (RP), the accent JAMB uses. Many Nigerian languages have fewer vowels, so candidates often merge sounds such as /ɪ/ and /iː/ or /ɔː/ and /ɒ/. JAMB asks which option has the same vowel sound as the letter(s) in capitals, or which word has a different vowel.",
+  "sections": [
+   {
+    "heading": "1.1 What a vowel is",
+    "paras": [
+     "A vowel is a speech sound produced without any obstruction of the air stream in the mouth. Vowels are described by tongue height (high/close, mid, low/open), tongue position (front, central, back) and lip shape (rounded or spread). Pure vowels keep one quality; diphthongs glide from one vowel to another."
+    ]
+   },
+   {
+    "heading": "1.2 The 12 pure vowels",
+    "table": {
+     "headers": [
+      "Symbol",
+      "Length",
+      "Example words",
+      "Common spellings"
+     ],
+     "rows": [
+      [
+       "/iː/",
+       "long",
+       "seat, key, people, receive, machine",
+       "ee, ea, ie, ei, i, e"
+      ],
+      [
+       "/ɪ/",
+       "short",
+       "sit, busy, women, build, village",
+       "i, y, u, o, a (in -age)"
+      ],
+      [
+       "/e/",
+       "short",
+       "bed, head, any, said, friend",
+       "e, ea, a, ai, ie"
+      ],
+      [
+       "/æ/",
+       "short",
+       "cat, plaid, have, bad",
+       "a"
+      ],
+      [
+       "/ɑː/",
+       "long",
+       "car, heart, father, clerk, laugh",
+       "ar, a, ear, er, au"
+      ],
+      [
+       "/ɒ/",
+       "short",
+       "pot, want, cough, knowledge, sausage",
+       "o, a (after w), ou, au"
+      ],
+      [
+       "/ɔː/",
+       "long",
+       "law, board, caught, door, water, four",
+       "aw, oa, au, oo, a, our"
+      ],
+      [
+       "/ʊ/",
+       "short",
+       "put, book, could, woman, wolf",
+       "u, oo, ou, o"
+      ],
+      [
+       "/uː/",
+       "long",
+       "food, blue, shoe, move, juice, through",
+       "oo, ue, oe, o, ui, ough"
+      ],
+      [
+       "/ʌ/",
+       "short",
+       "cup, love, blood, country, does",
+       "u, o, oo, ou, oe"
+      ],
+      [
+       "/ɜː/",
+       "long",
+       "bird, word, learn, turn, journey, her",
+       "ir, or, ear, ur, our, er"
+      ],
+      [
+       "/ə/",
+       "short (weak)",
+       "about, sofa, teacher, the (weak form)",
+       "any vowel in unstressed syllables"
+      ]
+     ],
+     "caption": "Monophthongs of RP"
+    }
+   },
+   {
+    "heading": "1.3 The 8 diphthongs",
+    "table": {
+     "headers": [
+      "Symbol",
+      "Example words",
+      "Common spellings"
+     ],
+     "rows": [
+      [
+       "/eɪ/",
+       "day, rain, great, eight, they",
+       "ay, ai, ea, eigh, ey, a-e"
+      ],
+      [
+       "/aɪ/",
+       "my, high, buy, eye, island",
+       "y, igh, uy, i-e, ei"
+      ],
+      [
+       "/ɔɪ/",
+       "boy, coin, buoy",
+       "oy, oi"
+      ],
+      [
+       "/əʊ/",
+       "go, boat, though, sew, soul",
+       "o, oa, ough, ew, ou, ow"
+      ],
+      [
+       "/aʊ/",
+       "now, house, bough, drought",
+       "ow, ou, ough"
+      ],
+      [
+       "/ɪə/",
+       "here, near, deer, pier, theatre",
+       "ere, ear, eer, ier, ea"
+      ],
+      [
+       "/eə/",
+       "hair, care, there, their, bear, mayor",
+       "air, are, ere, eir, ear, ayor"
+      ],
+      [
+       "/ʊə/",
+       "poor, tour, sure, cure",
+       "oor, our, ure"
+      ]
+     ],
+     "caption": "Diphthongs of RP"
+    }
+   },
+   {
+    "heading": "1.4 Minimal pairs",
+    "paras": [
+     "Minimal pairs are words differing in only one sound. They show that two sounds are distinct in English."
+    ],
+    "table": {
+     "headers": [
+      "Contrast",
+      "Pairs"
+     ],
+     "rows": [
+      [
+       "/iː/ - /ɪ/",
+       "seat/sit, leave/live, sheep/ship, feel/fill"
+      ],
+      [
+       "/æ/ - /ʌ/",
+       "cat/cut, bag/bug, match/much"
+      ],
+      [
+       "/ɒ/ - /ɔː/",
+       "cot/caught, pot/port, shot/short"
+      ],
+      [
+       "/ʊ/ - /uː/",
+       "full/fool, pull/pool, look/Luke"
+      ],
+      [
+       "/ɜː/ - /ɑː/",
+       "fur/far, heard/hard, firm/farm"
+      ],
+      [
+       "/e/ - /eɪ/",
+       "let/late, wet/wait, pepper/paper"
+      ],
+      [
+       "/əʊ/ - /ɔː/",
+       "coat/caught, so/saw, low/law"
+      ]
+     ],
+     "caption": "Common vowel contrasts"
+    }
+   },
+   {
+    "heading": "1.5 Spelling traps",
+    "points": [
+     "Same letters, different sounds: 'ea' in seat /iː/, head /e/, great /eɪ/, heart /ɑː/, learn /ɜː/.",
+     "'oo' in food /uː/, book /ʊ/, blood /ʌ/, door /ɔː/.",
+     "'ou' in soup /uː/, house /aʊ/, country /ʌ/, could /ʊ/, soul /əʊ/, journey /ɜː/.",
+     "Different letters, same sound: /iː/ in key, quay, people, ski, receive.",
+     "Words to memorise: women /ɪ/ (first syllable), busy /ɪ/, bury /e/, quay /iː/, colonel /ɜː/, says /e/, pint /aɪ/ (but mint /ɪ/)."
+    ]
+   },
+   {
+    "heading": "1.6 Method for vowel questions",
+    "points": [
+     "Say the given word aloud (silently in the exam) in careful RP.",
+     "Identify the vowel sound of the capitalised letters, not the spelling.",
+     "Say each option and compare only that sound.",
+     "Beware of options with the same spelling but a different sound."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Same sound",
+    "question": "Which word has the same vowel as the capitals in 'sEAt'? (A) sweat (B) key (C) great (D) bread",
+    "solution": "(B) key /iː/."
+   },
+   {
+    "title": "Same sound",
+    "question": "'blOOd': (A) mood (B) good (C) love (D) door",
+    "solution": "(C) love /ʌ/."
+   },
+   {
+    "title": "Odd one out",
+    "question": "Which word has a different vowel? (A) word (B) bird (C) heard (D) ward",
+    "solution": "(D) ward /ɔː/; the rest /ɜː/."
+   },
+   {
+    "title": "Diphthong",
+    "question": "Which contains /eə/? (A) hear (B) hair (C) her (D) hire",
+    "solution": "(B) hair."
+   },
+   {
+    "title": "Minimal pair",
+    "question": "Which pair contrasts /ɪ/ and /iː/? (A) sit/set (B) bit/beat (C) cat/cut (D) pool/pull",
+    "solution": "(B)."
+   },
+   {
+    "title": "Trap",
+    "question": "'wOmen' (first syllable) has the vowel: (A) /ʊ/ (B) /ɒ/ (C) /ɪ/ (D) /ʌ/",
+    "solution": "(C) /ɪ/."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Monophthong",
+    "meaning": "Pure vowel of one quality."
+   },
+   {
+    "term": "Diphthong",
+    "meaning": "Vowel gliding from one quality to another."
+   },
+   {
+    "term": "Minimal pair",
+    "meaning": "Two words differing in one sound."
+   },
+   {
+    "term": "Schwa /ə/",
+    "meaning": "Weak central vowel in unstressed syllables."
+   }
+  ],
+  "examTips": [
+   "Focus on sound, not spelling.",
+   "Learn the 'ea', 'oo' and 'ou' families.",
+   "Memorise irregular words: women, busy, bury, colonel, quay."
+  ],
+  "videos": [
+   {
+    "topic": "RP vowels",
+    "search": "British English vowel sounds IPA chart pronunciation",
+    "task": "Repeat each vowel with three example words."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Vowel sorting",
+    "steps": [
+     "Give 40 word cards.",
+     "Groups sort them under the 20 vowel symbols.",
+     "Check by reading aloud."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oral English - Consonants",
+  "coverage": [
+   "The 24 consonant sounds of RP English",
+   "Description by voicing, place and manner of articulation",
+   "Consonant contrasts difficult for Nigerian speakers (/θ/-/t/, /ð/-/d/, /ʃ/-/tʃ/, /v/-/f/, /l/-/r/, /p/-/f/, /z/-/s/, /ʒ/-/ʃ/)",
+   "Silent letters, consonant clusters and the pronunciation of -s and -ed endings"
+  ],
+  "intro": "A consonant is produced with some obstruction of the air stream. RP English has 24 consonant sounds. JAMB asks which word contains the same consonant sound as the letters in capitals, which word has a different consonant, and questions on silent letters and endings such as -ed and -s.",
+  "sections": [
+   {
+    "heading": "1.1 Describing consonants",
+    "points": [
+     "Voicing: voiced (vocal cords vibrate: /b, d, g, v, z/) or voiceless (/p, t, k, f, s/).",
+     "Place: bilabial (both lips), labiodental (lip and teeth), dental (tongue and teeth), alveolar (tongue ridge), post-alveolar/palato-alveolar, palatal, velar (soft palate), glottal.",
+     "Manner: plosive (stop), fricative (friction), affricate (stop + fricative), nasal, lateral, approximant."
+    ]
+   },
+   {
+    "heading": "1.2 The 24 consonants",
+    "table": {
+     "headers": [
+      "Symbol",
+      "Description",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "/p/ /b/",
+       "bilabial plosives (voiceless/voiced)",
+       "pen, happy / bat, rubber"
+      ],
+      [
+       "/t/ /d/",
+       "alveolar plosives",
+       "top, Thomas / dog, ladder"
+      ],
+      [
+       "/k/ /g/",
+       "velar plosives",
+       "cat, chemistry, queue / go, ghost"
+      ],
+      [
+       "/f/ /v/",
+       "labiodental fricatives",
+       "fan, phone, laugh / van, of"
+      ],
+      [
+       "/θ/ /ð/",
+       "dental fricatives",
+       "think, both / this, mother"
+      ],
+      [
+       "/s/ /z/",
+       "alveolar fricatives",
+       "sun, city, science / zoo, rose, xylophone"
+      ],
+      [
+       "/ʃ/ /ʒ/",
+       "palato-alveolar fricatives",
+       "shoe, sugar, nation, machine / measure, vision, garage"
+      ],
+      [
+       "/h/",
+       "glottal fricative",
+       "house, who"
+      ],
+      [
+       "/tʃ/ /dʒ/",
+       "palato-alveolar affricates",
+       "church, nature, question / judge, gem, soldier"
+      ],
+      [
+       "/m/ /n/ /ŋ/",
+       "nasals (bilabial, alveolar, velar)",
+       "man / no, know / sing, think"
+      ],
+      [
+       "/l/",
+       "alveolar lateral",
+       "leg, ball"
+      ],
+      [
+       "/r/",
+       "post-alveolar approximant",
+       "red, write"
+      ],
+      [
+       "/j/",
+       "palatal approximant",
+       "yes, use, new"
+      ],
+      [
+       "/w/",
+       "labio-velar approximant",
+       "wet, one, quick"
+      ]
+     ],
+     "caption": "RP consonants"
+    }
+   },
+   {
+    "heading": "1.3 Difficult contrasts",
+    "table": {
+     "headers": [
+      "Contrast",
+      "Minimal pairs"
+     ],
+     "rows": [
+      [
+       "/θ/ - /t/",
+       "thin/tin, three/tree, thank/tank"
+      ],
+      [
+       "/ð/ - /d/",
+       "then/den, they/day, though/dough"
+      ],
+      [
+       "/ʃ/ - /tʃ/",
+       "share/chair, shop/chop, wash/watch"
+      ],
+      [
+       "/f/ - /v/",
+       "fan/van, ferry/very, safe/save"
+      ],
+      [
+       "/l/ - /r/",
+       "light/right, lead/read, collect/correct"
+      ],
+      [
+       "/p/ - /f/",
+       "pan/fan, pool/fool"
+      ],
+      [
+       "/s/ - /z/",
+       "sip/zip, rice/rise, price/prize"
+      ],
+      [
+       "/s/ - /ʃ/",
+       "sip/ship, sea/she"
+      ]
+     ],
+     "caption": "Consonant contrasts"
+    }
+   },
+   {
+    "heading": "1.4 One letter, many sounds",
+    "points": [
+     "'ch': /tʃ/ church; /k/ chemistry, character, choir; /ʃ/ machine, chef, chalet.",
+     "'th': /θ/ thin; /ð/ this; /t/ Thomas, Thames, thyme.",
+     "'s': /s/ sun; /z/ rose, busy; /ʃ/ sugar, sure; /ʒ/ measure, pleasure.",
+     "'g': /g/ go; /dʒ/ gem, giant; /ʒ/ garage, beige.",
+     "'c': /k/ cat; /s/ city; /ʃ/ ocean, special.",
+     "'-tion' /ʃən/ nation; '-sion' /ʒən/ vision or /ʃən/ tension; '-ture' /tʃə/ nature."
+    ]
+   },
+   {
+    "heading": "1.5 Silent letters",
+    "table": {
+     "headers": [
+      "Silent letter",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "b",
+       "comb, debt, doubt, plumber, thumb, subtle"
+      ],
+      [
+       "k",
+       "knee, knife, know, knock"
+      ],
+      [
+       "g",
+       "gnaw, sign, foreign, design"
+      ],
+      [
+       "h",
+       "honest, hour, heir, ghost, exhaust"
+      ],
+      [
+       "l",
+       "calm, half, talk, salmon, could"
+      ],
+      [
+       "n",
+       "autumn, column, condemn, hymn"
+      ],
+      [
+       "p",
+       "psychology, pneumonia, receipt, cupboard"
+      ],
+      [
+       "t",
+       "castle, listen, fasten, often (usually), mortgage"
+      ],
+      [
+       "w",
+       "write, wrong, sword, answer, two"
+      ],
+      [
+       "s",
+       "island, aisle, debris"
+      ]
+     ],
+     "caption": "Silent letters"
+    }
+   },
+   {
+    "heading": "1.6 Pronouncing -ed and -s endings",
+    "table": {
+     "headers": [
+      "Ending",
+      "Rule",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "-ed = /ɪd/",
+       "after /t/ or /d/",
+       "wanted, needed, waited"
+      ],
+      [
+       "-ed = /t/",
+       "after voiceless sounds (/p, k, f, s, ʃ, tʃ, θ/)",
+       "stopped, looked, laughed, washed, watched"
+      ],
+      [
+       "-ed = /d/",
+       "after voiced sounds",
+       "played, begged, lived, cleaned"
+      ],
+      [
+       "-s = /ɪz/",
+       "after /s, z, ʃ, ʒ, tʃ, dʒ/",
+       "buses, roses, wishes, judges"
+      ],
+      [
+       "-s = /s/",
+       "after other voiceless sounds",
+       "cats, books, laughs"
+      ],
+      [
+       "-s = /z/",
+       "after other voiced sounds and vowels",
+       "dogs, pens, days"
+      ]
+     ],
+     "caption": "Inflection pronunciation"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Same consonant",
+    "question": "Which has the same sound as the capitals in 'CHemistry'? (A) church (B) machine (C) choir (D) chop",
+    "solution": "(C) choir /k/."
+   },
+   {
+    "title": "Same consonant",
+    "question": "'meaSure': (A) pressure (B) vision (C) mission (D) sugar",
+    "solution": "(B) vision /ʒ/."
+   },
+   {
+    "title": "Silent letter",
+    "question": "Which word has a silent b? (A) bubble (B) doubt (C) robber (D) rebel",
+    "solution": "(B) doubt."
+   },
+   {
+    "title": "-ed",
+    "question": "Which -ed ending is pronounced /t/? (A) played (B) needed (C) watched (D) called",
+    "solution": "(C) watched."
+   },
+   {
+    "title": "Odd one",
+    "question": "Which has a different th sound? (A) think (B) thick (C) those (D) thumb",
+    "solution": "(C) those /ð/; others /θ/."
+   },
+   {
+    "title": "-s",
+    "question": "Which plural ending is /ɪz/? (A) books (B) bags (C) bridges (D) pens",
+    "solution": "(C) bridges."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Voiced",
+    "meaning": "Produced with vocal cord vibration."
+   },
+   {
+    "term": "Plosive",
+    "meaning": "Consonant made by stopping then releasing air."
+   },
+   {
+    "term": "Fricative",
+    "meaning": "Consonant with continuous friction."
+   },
+   {
+    "term": "Affricate",
+    "meaning": "Stop followed by a fricative: /tʃ/, /dʒ/."
+   }
+  ],
+  "examTips": [
+   "Sounds, not letters: ch, th, s and g each have several sounds.",
+   "Learn the -ed and -s rules; they appear often.",
+   "Memorise silent-letter lists."
+  ],
+  "videos": [
+   {
+    "topic": "Consonants",
+    "search": "English consonant sounds IPA place manner voicing",
+    "task": "Group the 24 consonants by manner."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Feel the voice",
+    "steps": [
+     "Students touch their throats saying /s/ then /z/, /f/ then /v/.",
+     "Classify sounds as voiced or voiceless."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oral English - Word Stress",
+  "coverage": [
+   "Meaning of syllable and stress; stressed and unstressed syllables",
+   "Stress patterns in two-, three- and four-syllable words",
+   "Stress shift in noun/verb pairs and with suffixes",
+   "Stress in compound words"
+  ],
+  "intro": "In English words of more than one syllable, one syllable is pronounced more prominently (louder, longer and higher in pitch) than the others. This is word stress. Wrong stress can change meaning (a PREsent / to preSENT) or make speech hard to understand. JAMB asks candidates to identify the stressed syllable or choose the word with a different stress pattern. Stressed syllables are written in CAPITALS.",
+  "sections": [
+   {
+    "heading": "1.1 Syllables",
+    "paras": [
+     "A syllable is a unit of sound with one vowel sound at its centre: 'book' (1), 'TEA-cher' (2), 'BEAU-ti-ful' (3), 'ed-u-CA-tion' (4). Unstressed syllables often contain the weak vowel /ə/."
+    ]
+   },
+   {
+    "heading": "1.2 Two-syllable words",
+    "points": [
+     "Most two-syllable nouns and adjectives are stressed on the first syllable: TAble, HAPpy, MOther, DOCtor, PREtty.",
+     "Most two-syllable verbs are stressed on the second syllable: beGIN, deCIDE, reLAX, arRIVE, preFER.",
+     "Exceptions exist: hoTEL, poLICE, aBOVE, maCHINE (nouns stressed on the second); ANswer, VIsit, OFfer, HAPpen (verbs on the first)."
+    ]
+   },
+   {
+    "heading": "1.3 Noun/verb pairs (stress shift)",
+    "table": {
+     "headers": [
+      "Word",
+      "Noun / adjective",
+      "Verb"
+     ],
+     "rows": [
+      [
+       "present",
+       "PREsent",
+       "preSENT"
+      ],
+      [
+       "record",
+       "REcord",
+       "reCORD"
+      ],
+      [
+       "object",
+       "OBject",
+       "obJECT"
+      ],
+      [
+       "conduct",
+       "CONduct",
+       "conDUCT"
+      ],
+      [
+       "contract",
+       "CONtract",
+       "conTRACT"
+      ],
+      [
+       "permit",
+       "PERmit",
+       "perMIT"
+      ],
+      [
+       "export",
+       "EXport",
+       "exPORT"
+      ],
+      [
+       "rebel",
+       "REbel",
+       "reBEL"
+      ],
+      [
+       "protest",
+       "PROtest",
+       "proTEST"
+      ],
+      [
+       "increase",
+       "INcrease",
+       "inCREASE"
+      ]
+     ],
+     "caption": "Stress shift"
+    }
+   },
+   {
+    "heading": "1.4 Suffixes and stress",
+    "table": {
+     "headers": [
+      "Suffix",
+      "Stress rule",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "-tion, -sion, -ic, -ical, -ity, -ian, -ious",
+       "stress the syllable just before the suffix",
+       "eduCAtion, deCIsion, eCONomic, poLItical, abiLIty, muSIcian, deLIcious"
+      ],
+      [
+       "-ee, -eer, -ese, -ette, -oon, -ique",
+       "stress the suffix itself",
+       "employEE, engiNEER, JapanESE, cigaRETTE, balLOON, uNIQUE"
+      ],
+      [
+       "-y, -al, -ate, -ise (in 3+ syllables)",
+       "often stress the third syllable from the end",
+       "phoTOgraphy, deMOcracy, CElebrate, CIvilise"
+      ],
+      [
+       "-ment, -ness, -ful, -less, -er, -ly",
+       "do not change stress",
+       "aGREEment, HAPpiness, BEAUtiful, CAREless"
+      ]
+     ],
+     "caption": "Suffix patterns"
+    },
+    "note": "Word families shift stress: PHOtograph, phoTOgrapher, photoGRAphic; ECOnomy (eCONomy), ecoNOmic; POlitics, poLItical, poliTIcian."
+   },
+   {
+    "heading": "1.5 Compound words",
+    "points": [
+     "Compound nouns are usually stressed on the first part: BLACKboard, GREENhouse, BOOKshop, FOOTball, AIRport.",
+     "Compare: a BLACKbird (the species) and a black BIRD (any bird that is black); a GREENhouse and a green HOUSE.",
+     "Compound adjectives and phrasal verbs usually stress the second part: well-KNOWN, bad-TEMPered; give UP, look AFTer."
+    ]
+   },
+   {
+    "heading": "1.6 Commonly mis-stressed words (RP)",
+    "table": {
+     "headers": [
+      "Word",
+      "RP stress"
+     ],
+     "rows": [
+      [
+       "comfortable",
+       "COMfortable"
+      ],
+      [
+       "interesting",
+       "INteresting"
+      ],
+      [
+       "vegetable",
+       "VEGetable"
+      ],
+      [
+       "hotel",
+       "hoTEL"
+      ],
+      [
+       "photographer",
+       "phoTOgrapher"
+      ],
+      [
+       "committee",
+       "comMITtee"
+      ],
+      [
+       "character",
+       "CHAracter"
+      ],
+      [
+       "development",
+       "deVElopment"
+      ],
+      [
+       "necessary",
+       "NEcessary"
+      ],
+      [
+       "examination",
+       "examiNAtion"
+      ],
+      [
+       "madam",
+       "MAdam"
+      ],
+      [
+       "career",
+       "caREER"
+      ]
+     ],
+     "caption": "Stress list"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Stress shift",
+    "question": "In 'The workers will proTEST', protest is a: (A) noun (B) verb",
+    "solution": "(B) verb (second-syllable stress)."
+   },
+   {
+    "title": "Suffix",
+    "question": "Which is correctly stressed? (A) EDucation (B) eDUcation (C) eduCAtion (D) educaTION",
+    "solution": "(C)."
+   },
+   {
+    "title": "Odd one",
+    "question": "Which has a different stress pattern? (A) TAble (B) DOCtor (C) hoTEL (D) MOther",
+    "solution": "(C) hotel."
+   },
+   {
+    "title": "Family",
+    "question": "Which is stressed on the second syllable? (A) photograph (B) photographer (C) photographic",
+    "solution": "(B) phoTOgrapher."
+   },
+   {
+    "title": "Compound",
+    "question": "In 'a GREENhouse', stress on the first part shows: (A) any green house (B) a glass building for plants",
+    "solution": "(B)."
+   },
+   {
+    "title": "Suffix -ee",
+    "question": "Which is right? (A) EMployee (B) emPLOYee (C) employEE",
+    "solution": "(C)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Syllable",
+    "meaning": "Unit of speech with one vowel sound."
+   },
+   {
+    "term": "Stress",
+    "meaning": "Prominence given to a syllable."
+   },
+   {
+    "term": "Stress shift",
+    "meaning": "Change of stress with word class or suffix."
+   }
+  ],
+  "examTips": [
+   "Two-syllable nouns: first; verbs: second (usually).",
+   "-tion, -ic, -ity: stress the syllable before.",
+   "-ee, -eer, -ese, -ique: stress the suffix."
+  ],
+  "videos": [
+   {
+    "topic": "Word stress",
+    "search": "English word stress rules noun verb pairs suffixes",
+    "task": "Mark stress on 30 words and check with a dictionary."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Clap the stress",
+    "steps": [
+     "Students clap loudly on the stressed syllable and softly on others.",
+     "Contrast REcord and reCORD in sentences."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oral English - Emphatic Stress & Intonation",
+  "coverage": [
+   "Sentence stress: content words and function words; strong and weak forms",
+   "Emphatic (contrastive) stress and the question it answers",
+   "Intonation: falling and rising tunes and their uses",
+   "Intonation in statements, questions, commands, question tags and lists"
+  ],
+  "intro": "In connected speech, some words are stressed more than others. The speaker can also place special (emphatic) stress on any word to highlight it or contrast it. JAMB prints a sentence with one word in capitals and asks which question the sentence answers. Intonation, the rise and fall of the voice, signals meaning and attitude.",
+  "sections": [
+   {
+    "heading": "1.1 Sentence stress",
+    "paras": [
+     "In normal speech, content words (nouns, main verbs, adjectives, adverbs, question words, demonstratives) are stressed; function words (articles, auxiliaries, prepositions, pronouns, conjunctions) are usually unstressed and often take weak forms: 'and' /ən/, 'to' /tə/, 'can' /kən/, 'was' /wəz/, 'of' /əv/."
+    ],
+    "examples": [
+     {
+      "question": "Mark the stressed words in 'The BOY BOUGHT a NEW BOOK.'",
+      "solution": "boy, bought, new, book (content words)."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Emphatic (contrastive) stress",
+    "paras": [
+     "Emphatic stress puts the main prominence on a particular word to show that it is the new or contrasting information. Whatever word is stressed is the word that answers the question or corrects a wrong idea."
+    ],
+    "table": {
+     "headers": [
+      "Sentence",
+      "Question it answers"
+     ],
+     "rows": [
+      [
+       "AMINA bought a red car yesterday.",
+       "Who bought a red car yesterday? / Did Tola buy a red car?"
+      ],
+      [
+       "Amina BOUGHT a red car yesterday.",
+       "Did Amina borrow (rent/steal) a red car?"
+      ],
+      [
+       "Amina bought a RED car yesterday.",
+       "Did Amina buy a blue car? / What colour of car did Amina buy?"
+      ],
+      [
+       "Amina bought a red CAR yesterday.",
+       "Did Amina buy a red bus?"
+      ],
+      [
+       "Amina bought a red car YESTERDAY.",
+       "When did Amina buy a red car? / Did Amina buy it today?"
+      ]
+     ],
+     "caption": "Emphatic stress and its question"
+    },
+    "note": "The correct option keeps every other part of the sentence the same and questions only the stressed word."
+   },
+   {
+    "heading": "1.3 Intonation tunes",
+    "table": {
+     "headers": [
+      "Tune",
+      "Used for",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Falling (Tune 1)",
+       "statements; commands; WH-questions (who, what, where, when, why, how); exclamations; question tags expecting agreement",
+       "I live in Abuja. / Close the door. / Where do you live? / You are coming, AREN'T you? (sure)"
+      ],
+      [
+       "Rising (Tune 2)",
+       "yes/no questions; uncertain question tags; requests; incomplete thoughts; items in a list (except the last); greetings with warmth; echo questions",
+       "Are you ready? / You are coming, aren't YOU? (unsure) / Could you help me?"
+      ]
+     ],
+     "caption": "Falling and rising tunes"
+    }
+   },
+   {
+    "heading": "1.4 Lists, choices and tags",
+    "points": [
+     "Lists: rising on each item, falling on the last: 'I bought rice (rise), beans (rise) and yams (fall).'",
+     "Alternative questions: rise on the first option, fall on the last: 'Would you like tea (rise) or coffee (fall)?'",
+     "Question tags: falling when the speaker is sure and expects agreement; rising when the speaker is unsure and really asks.",
+     "Conditional/subordinate clause first: rise at the end of the first clause, fall at the end of the sentence: 'If it rains (rise), we will stay at home (fall).'"
+    ]
+   },
+   {
+    "heading": "1.5 Method for emphatic-stress questions",
+    "points": [
+     "Find the word in capitals.",
+     "Ask: what is being contrasted or asked about?",
+     "Choose the question that focuses on that word and matches the rest of the sentence exactly.",
+     "Reject options that question a different word."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Emphatic stress",
+    "question": "My SISTER teaches in Kano. Which question? (A) Does your sister teach in Jos? (B) Does your brother teach in Kano? (C) Does your sister study in Kano? (D) Where does your sister teach?",
+    "solution": "(B)."
+   },
+   {
+    "title": "Emphatic stress",
+    "question": "The match starts at FOUR. (A) Does the match end at four? (B) Does the meeting start at four? (C) Does the match start at three? (D) Who starts the match?",
+    "solution": "(C)."
+   },
+   {
+    "title": "Intonation",
+    "question": "Which normally takes a falling tune? (A) Is she here? (B) Where is she? (C) Can you hear me? (D) Did you call?",
+    "solution": "(B) WH-question."
+   },
+   {
+    "title": "Tag",
+    "question": "'It's hot today, isn't it?' said by someone sure of agreement takes a: (A) rising tag (B) falling tag",
+    "solution": "(B)."
+   },
+   {
+    "title": "List",
+    "question": "In 'one, two, three and four', which item takes the fall?",
+    "solution": "four (the last item)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Emphatic stress",
+    "meaning": "Extra prominence to highlight or contrast a word."
+   },
+   {
+    "term": "Intonation",
+    "meaning": "Rise and fall of pitch in speech."
+   },
+   {
+    "term": "Weak form",
+    "meaning": "Unstressed pronunciation of a function word."
+   },
+   {
+    "term": "Content word",
+    "meaning": "Word carrying main meaning."
+   }
+  ],
+  "examTips": [
+   "The question must change only the stressed word.",
+   "WH-questions fall; yes/no questions rise.",
+   "Sure tags fall; unsure tags rise."
+  ],
+  "videos": [
+   {
+    "topic": "Emphatic stress",
+    "search": "contrastive stress English sentence meaning changes",
+    "task": "Read one sentence five ways, stressing a different word each time."
+   },
+   {
+    "topic": "Intonation",
+    "search": "English intonation rising falling question tags",
+    "task": "Practise tags with rising and falling tunes."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Stress shift drama",
+    "steps": [
+     "Pairs: one says a sentence with emphatic stress; the partner gives the question it answers.",
+     "Swap roles."
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Oral English - Rhymes",
+  "coverage": [
+   "Meaning of rhyme: identical sounds from the last stressed vowel to the end of words",
+   "Choosing the word that rhymes with a given word",
+   "Rhymes with different spellings; eye rhymes that do not rhyme",
+   "Rhyme in poetry: end rhyme, internal rhyme, rhyme scheme"
+  ],
+  "intro": "Two words rhyme when their final stressed vowel and all sounds after it are the same: 'cat' and 'mat'; 'nation' and 'station'. Rhyme depends on sound, not spelling: 'blue' rhymes with 'shoe' and 'through', but 'cough' does not rhyme with 'though'. JAMB asks which option rhymes with a given word.",
+  "sections": [
+   {
+    "heading": "1.1 What makes a rhyme",
+    "paras": [
+     "For a perfect rhyme, (a) the vowel of the last stressed syllable must be the same, and (b) every sound after it must be the same, while (c) the sound before the vowel is usually different.",
+     "Examples: 'light' /laɪt/ - 'bite' /baɪt/ - 'height' /haɪt/ - 'site' /saɪt/. Multi-syllable: 'nation' /ˈneɪʃən/ - 'station' /ˈsteɪʃən/; 'mountain' - 'fountain'."
+    ]
+   },
+   {
+    "heading": "1.2 Same sound, different spellings",
+    "table": {
+     "headers": [
+      "Sound",
+      "Rhyming words"
+     ],
+     "rows": [
+      [
+       "/uː/",
+       "blue, shoe, through, crew, too, flew"
+      ],
+      [
+       "/eɪt/",
+       "eight, late, wait, great, straight, freight"
+      ],
+      [
+       "/ɔː/",
+       "saw, door, more, four, war, roar"
+      ],
+      [
+       "/ɜːd/",
+       "word, bird, heard, herd, third, curd"
+      ],
+      [
+       "/ʌf/",
+       "rough, stuff, tough, enough, cuff"
+      ],
+      [
+       "/əʊ/",
+       "though, sew, so, toe, slow, dough"
+      ],
+      [
+       "/aɪ/",
+       "buy, die, eye, my, high, sigh"
+      ],
+      [
+       "/ɛə/",
+       "hair, there, wear, bear, pair, prayer"
+      ]
+     ],
+     "caption": "Rhymes with varied spellings"
+    },
+    "note": "Strictly, 'few' (/fjuː/) rhymes with 'new', 'view' and 'due' (/djuː/ in RP); it also rhymes with 'blue' because the final /uː/ is the same."
+   },
+   {
+    "heading": "1.3 Eye rhymes (look alike, do not rhyme)",
+    "table": {
+     "headers": [
+      "Words",
+      "Pronunciation"
+     ],
+     "rows": [
+      [
+       "cough / though / through / rough / bough",
+       "/kɒf/ /ðəʊ/ /θruː/ /rʌf/ /baʊ/"
+      ],
+      [
+       "love / move / grove",
+       "/lʌv/ /muːv/ /grəʊv/"
+      ],
+      [
+       "home / come / tomb / womb",
+       "/həʊm/ /kʌm/ /tuːm/ /wuːm/"
+      ],
+      [
+       "heard / beard",
+       "/hɜːd/ /bɪəd/"
+      ],
+      [
+       "break / speak",
+       "/breɪk/ /spiːk/"
+      ],
+      [
+       "food / good / blood",
+       "/fuːd/ /gʊd/ /blʌd/"
+      ],
+      [
+       "warm / farm",
+       "/wɔːm/ /fɑːm/"
+      ],
+      [
+       "word / sword",
+       "/wɜːd/ /sɔːd/"
+      ]
+     ],
+     "caption": "Eye rhymes"
+    }
+   },
+   {
+    "heading": "1.4 Rhyme in poetry",
+    "points": [
+     "End rhyme: rhyme at the ends of lines.",
+     "Internal rhyme: rhyme within a line: 'Once upon a midnight dreary, while I pondered weak and weary'.",
+     "Rhyme scheme: pattern of end rhymes marked with letters, e.g. ABAB, AABB (couplets).",
+     "Half (slant) rhyme: similar but not identical sounds: 'worm/swarm'.",
+     "Masculine rhyme: on a final stressed syllable (cat/hat); feminine rhyme: stressed then unstressed syllable (ending/sending)."
+    ]
+   },
+   {
+    "heading": "1.5 Method",
+    "points": [
+     "Say the given word and isolate the final stressed vowel and what follows.",
+     "Say each option; ignore spelling.",
+     "For multi-syllable words, check that stress falls on the matching syllable.",
+     "Eliminate eye rhymes."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Rhyme",
+    "question": "Which rhymes with 'weight'? (A) height (B) straight (C) wit (D) white",
+    "solution": "(B) straight /eɪt/."
+   },
+   {
+    "title": "Rhyme",
+    "question": "Which rhymes with 'blood'? (A) food (B) good (C) mud (D) wood",
+    "solution": "(C) mud /ʌd/."
+   },
+   {
+    "title": "Rhyme",
+    "question": "Which rhymes with 'heard'? (A) beard (B) bird (C) hard (D) here",
+    "solution": "(B) bird /ɜːd/."
+   },
+   {
+    "title": "Rhyme",
+    "question": "Which rhymes with 'tough'? (A) though (B) through (C) cuff (D) cough",
+    "solution": "(C) cuff /ʌf/."
+   },
+   {
+    "title": "Rhyme",
+    "question": "Which rhymes with 'pair'? (A) peer (B) pure (C) prayer (D) power",
+    "solution": "(C) prayer /eə/."
+   },
+   {
+    "title": "Scheme",
+    "question": "Lines ending in day, night, play, light have the rhyme scheme:",
+    "solution": "ABAB."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Rhyme",
+    "meaning": "Identical final sounds from the last stressed vowel."
+   },
+   {
+    "term": "Eye rhyme",
+    "meaning": "Words spelt alike but pronounced differently."
+   },
+   {
+    "term": "Rhyme scheme",
+    "meaning": "Pattern of end rhymes in a poem."
+   }
+  ],
+  "examTips": [
+   "Rhyme is about sound only.",
+   "Learn the eye-rhyme families (ough, ove, ome, oo).",
+   "Check the vowel and every sound after it."
+  ],
+  "videos": [
+   {
+    "topic": "Rhymes",
+    "search": "English rhyming words same sound different spelling eye rhyme",
+    "task": "List five rhyming words for each of ten vowel sounds."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Rhyme chain",
+    "steps": [
+     "A student says a word; the next must give a rhyme with a different spelling.",
+     "Out if they give an eye rhyme."
+    ]
+   }
+  ]
+ }
+]

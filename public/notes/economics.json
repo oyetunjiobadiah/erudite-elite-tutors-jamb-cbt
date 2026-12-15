@@ -1,0 +1,4722 @@
+[
+ {
+  "topic": "Economics as a Science",
+  "coverage": [
+   "Definitions of economics (Adam Smith, Alfred Marshall, Lionel Robbins)",
+   "Basic concepts: wants, scarcity, choice, scale of preference, opportunity cost",
+   "Economics as a science: positive and normative economics; microeconomics and macroeconomics",
+   "Basic economic problems of society: what, how, for whom to produce, and efficiency of resource use"
+  ],
+  "intro": "Economics studies how people use scarce resources to satisfy unlimited wants. Because resources are limited, individuals, firms and governments must make choices, and every choice has an opportunity cost. JAMB tests definitions, scarcity, choice, scale of preference, opportunity cost and the basic economic problems.",
+  "sections": [
+   {
+    "heading": "1.1 Definitions",
+    "table": {
+     "headers": [
+      "Economist",
+      "Definition"
+     ],
+     "rows": [
+      [
+       "Adam Smith (1776)",
+       "an enquiry into the nature and causes of the wealth of nations (science of wealth)"
+      ],
+      [
+       "Alfred Marshall",
+       "a study of mankind in the ordinary business of life (welfare)"
+      ],
+      [
+       "Lionel Robbins (1932)",
+       "the science which studies human behaviour as a relationship between ends and scarce means which have alternative uses (most widely accepted)"
+      ]
+     ],
+     "caption": "Definitions of economics"
+    }
+   },
+   {
+    "heading": "1.2 Wants, scarcity and choice",
+    "points": [
+     "Human wants are unlimited, recurrent and competitive; means (resources) are limited.",
+     "Scarcity: the limited supply of resources relative to wants. It is the central economic problem.",
+     "Choice: because of scarcity we must choose which wants to satisfy.",
+     "Scale of preference: a list of wants arranged in order of importance, most pressing first.",
+     "Opportunity cost (real cost): the alternative forgone when a choice is made - the next best alternative on the scale of preference."
+    ],
+    "examples": [
+     {
+      "question": "Ada has N5,000 and wants a textbook (first choice), a shirt (second) and shoes (third), each costing N5,000. She buys the textbook. Opportunity cost?",
+      "solution": "The shirt (the next best alternative forgone)."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Economics as a science",
+    "paras": [
+     "Economics is a social science because it uses scientific methods: observation, formulation of hypotheses, collection of data, testing and generalisation into laws (e.g. law of demand). However, its laws are less exact than those of natural sciences because human behaviour is unpredictable and controlled experiments are difficult; laws hold 'ceteris paribus' (other things being equal)."
+    ],
+    "table": {
+     "headers": [
+      "Positive economics",
+      "Normative economics"
+     ],
+     "rows": [
+      [
+       "deals with what is",
+       "deals with what ought to be"
+      ],
+      [
+       "statements can be tested with facts",
+       "involves value judgements"
+      ],
+      [
+       "'Inflation rose to 20% last year'",
+       "'Government should reduce inflation'"
+      ]
+     ],
+     "caption": "Positive and normative economics"
+    },
+    "points": [
+     "Microeconomics studies individual units: a consumer, firm, price of a commodity.",
+     "Macroeconomics studies the economy as a whole: national income, inflation, unemployment, balance of payments."
+    ]
+   },
+   {
+    "heading": "1.4 Basic economic problems",
+    "points": [
+     "What to produce and in what quantities.",
+     "How to produce (choice of technique: labour-intensive or capital-intensive).",
+     "For whom to produce (distribution of output).",
+     "How efficiently resources are used and whether the economy is growing."
+    ],
+    "diagrams": [
+     {
+      "type": "ppc",
+      "points": [
+       {
+        "x": 6,
+        "y": 8,
+        "label": "A"
+       },
+       {
+        "x": 4,
+        "y": 4,
+        "label": "B"
+       }
+      ],
+      "caption": "A production possibility curve illustrates scarcity, choice and opportunity cost; B is inefficient (unemployed resources)."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Definition",
+    "question": "Who defined economics in terms of scarce means with alternative uses?",
+    "solution": "Lionel Robbins."
+   },
+   {
+    "title": "Opportunity cost",
+    "question": "Opportunity cost is best described as:",
+    "solution": "the next best alternative forgone."
+   },
+   {
+    "title": "Positive",
+    "question": "Which is a positive statement: 'Unemployment is 33%' or 'Unemployment should be reduced'?",
+    "solution": "'Unemployment is 33%'."
+   },
+   {
+    "title": "Macro",
+    "question": "Which is a macroeconomic issue: price of rice or inflation?",
+    "solution": "Inflation."
+   },
+   {
+    "title": "Scarcity",
+    "question": "The fundamental economic problem is:",
+    "solution": "scarcity."
+   },
+   {
+    "title": "Scale",
+    "question": "A scale of preference helps a consumer to:",
+    "solution": "rank wants in order of importance and make choices."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Scarcity",
+    "meaning": "Limited resources relative to wants."
+   },
+   {
+    "term": "Opportunity cost",
+    "meaning": "Next best alternative forgone."
+   },
+   {
+    "term": "Scale of preference",
+    "meaning": "Wants ranked in order of importance."
+   },
+   {
+    "term": "Ceteris paribus",
+    "meaning": "Other things being equal."
+   }
+  ],
+  "examTips": [
+   "Opportunity cost is the second item on the scale, not the money spent.",
+   "Robbins' definition stresses scarcity and choice.",
+   "Normative = value judgement ('should')."
+  ],
+  "videos": [
+   {
+    "topic": "Introduction to economics",
+    "search": "scarcity choice opportunity cost scale of preference economics",
+    "task": "Write your own scale of preference for N10,000."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Budget exercise",
+    "steps": "Give each student an imaginary N10,000 and a list of wants; let them rank wants, choose, and state their opportunity cost."
+   }
+  ]
+ },
+ {
+  "topic": "Economic Systems",
+  "coverage": [
+   "Types: capitalism (free market), socialism (command/planned), mixed economy, traditional/subsistence economy",
+   "Features, merits and demerits of each system",
+   "How each system solves the basic economic problems",
+   "The Nigerian economy as a mixed economy; privatisation and commercialisation"
+  ],
+  "intro": "An economic system is the way a society organises the ownership of resources and the production and distribution of goods. Capitalism relies on markets and private ownership; socialism on state ownership and planning; most countries, including Nigeria, have mixed economies. JAMB tests features, merits and demerits of each system and how they solve the basic economic problems.",
+  "sections": [
+   {
+    "heading": "1.1 Capitalism (free market economy)",
+    "points": [
+     "Features: private ownership of the means of production; profit motive; price mechanism allocates resources; consumer sovereignty; competition; freedom of enterprise; minimal government role (laissez-faire).",
+     "Merits: efficiency, variety of goods, innovation, freedom of choice, rapid growth.",
+     "Demerits: inequality of income, exploitation of workers, monopoly, neglect of public goods, business cycles, waste through competitive advertising.",
+     "Examples: USA (largely), historically Britain."
+    ]
+   },
+   {
+    "heading": "1.2 Socialism (command economy)",
+    "points": [
+     "Features: state (collective) ownership of resources; central planning by government; production for welfare not profit; prices fixed by the state; more equal distribution.",
+     "Merits: equitable distribution, provision of essential and social goods, full employment, planned growth.",
+     "Demerits: bureaucracy, inefficiency, lack of incentive, limited choice, shortages and black markets, loss of freedom.",
+     "Examples: former USSR, Cuba, North Korea; communism is the extreme form."
+    ]
+   },
+   {
+    "heading": "1.3 Mixed economy",
+    "paras": [
+     "A mixed economy combines private and public sectors. The government owns strategic industries and regulates the private sector, which operates through the price mechanism. Nigeria is a mixed economy: government owns NNPC Ltd (now partly commercialised) and some utilities, while most trade, agriculture and manufacturing are private."
+    ],
+    "points": [
+     "Merits: combines efficiency of markets with government provision of public goods and welfare; checks monopolies.",
+     "Demerits: conflict between sectors, inefficiency of public enterprises, corruption.",
+     "Privatisation: sale of government enterprises to private owners (e.g. power distribution companies, 2013); commercialisation: public enterprises run on a profit basis. Bureau of Public Enterprises (BPE) handles privatisation."
+    ]
+   },
+   {
+    "heading": "1.4 Traditional economy and comparison",
+    "table": {
+     "headers": [
+      "Problem",
+      "Capitalism",
+      "Socialism"
+     ],
+     "rows": [
+      [
+       "What to produce",
+       "consumers' demand and profit (price mechanism)",
+       "central planning authority"
+      ],
+      [
+       "How to produce",
+       "cheapest technique to maximise profit",
+       "techniques chosen by planners"
+      ],
+      [
+       "For whom",
+       "those who can pay (income)",
+       "according to need / state allocation"
+      ]
+     ],
+     "caption": "Solving basic problems"
+    },
+    "paras": [
+     "In a traditional (subsistence) economy, decisions follow custom and tradition; production is mainly for family use with simple tools and barter exchange."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Feature",
+    "question": "Consumer sovereignty is a feature of:",
+    "solution": "capitalism."
+   },
+   {
+    "title": "Socialism",
+    "question": "In a command economy, prices are determined by:",
+    "solution": "the government (central planning)."
+   },
+   {
+    "title": "Nigeria",
+    "question": "Nigeria's economic system is best described as:",
+    "solution": "a mixed economy."
+   },
+   {
+    "title": "Privatisation",
+    "question": "Sale of government-owned enterprises to private individuals is:",
+    "solution": "privatisation."
+   },
+   {
+    "title": "Demerit",
+    "question": "A major demerit of capitalism?",
+    "solution": "Unequal distribution of income."
+   },
+   {
+    "title": "Agency",
+    "question": "Agency responsible for privatisation in Nigeria?",
+    "solution": "Bureau of Public Enterprises (BPE)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Price mechanism",
+    "meaning": "Allocation of resources by forces of demand and supply."
+   },
+   {
+    "term": "Laissez-faire",
+    "meaning": "Minimal government interference."
+   },
+   {
+    "term": "Mixed economy",
+    "meaning": "Combination of public and private sectors."
+   },
+   {
+    "term": "Privatisation",
+    "meaning": "Transfer of public enterprises to private ownership."
+   }
+  ],
+  "examTips": [
+   "Capitalism = price mechanism; socialism = central planning.",
+   "Nigeria is a mixed economy.",
+   "Commercialisation is not the same as privatisation."
+  ],
+  "videos": [
+   {
+    "topic": "Economic systems",
+    "search": "capitalism socialism mixed economy features merits demerits economics",
+    "task": "Compare the systems in a table."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Class debate",
+    "steps": "Debate: 'Nigeria should privatise all public enterprises'. Teams use merits and demerits of each system."
+   }
+  ]
+ },
+ {
+  "topic": "Tools of Economic Analysis",
+  "coverage": [
+   "Tables, charts and graphs: line graphs, bar charts, histograms, pie charts",
+   "Measures of central tendency: mean, median, mode; their merits and demerits",
+   "Measures of dispersion: range, variance, standard deviation (simple)",
+   "Index numbers (simple); functions, equations and slope of a line"
+  ],
+  "intro": "Economists use mathematical and statistical tools to present and analyse data. Tables, graphs and charts make data easy to read; averages summarise them; dispersion shows how spread out they are. JAMB tests calculation of mean, median and mode, reading and drawing charts, slope and simple index numbers.",
+  "sections": [
+   {
+    "heading": "1.1 Presenting data",
+    "points": [
+     "Table: data arranged in rows and columns.",
+     "Line graph: shows trends over time.",
+     "Bar chart: bars of equal width whose heights represent values (discrete data).",
+     "Histogram: adjacent bars for grouped continuous data; area represents frequency.",
+     "Pie chart: circle divided into sectors; angle = (value / total) x 360 degrees."
+    ],
+    "examples": [
+     {
+      "question": "A state budget: education N40m, health N30m, roads N50m, others N60m. Angle for education in a pie chart?",
+      "solution": "Total N180m; 40/180 x 360 = 80 degrees."
+     }
+    ],
+    "diagrams": [
+     {
+      "type": "pie-chart",
+      "data": [
+       {
+        "label": "Education",
+        "value": 40
+       },
+       {
+        "label": "Health",
+        "value": 30
+       },
+       {
+        "label": "Roads",
+        "value": 50
+       },
+       {
+        "label": "Others",
+        "value": 60
+       }
+      ],
+      "caption": "Pie chart of the budget."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Measures of central tendency",
+    "paras": [
+     "Mean = sum of values / number of values. Median = middle value when data are arranged in order. Mode = most frequent value."
+    ],
+    "examples": [
+     {
+      "question": "Prices (N) of a commodity over 7 days: 20, 25, 25, 30, 35, 25, 40. Find mean, median and mode.",
+      "solution": "Sum 200, mean = 28.57. Ordered: 20, 25, 25, 25, 30, 35, 40; median = 25; mode = 25."
+     },
+     {
+      "question": "Find the mean of x: 2, 4, 6 with frequencies 3, 5, 2.",
+      "solution": "Sum fx = 6 + 20 + 12 = 38; sum f = 10; mean = 3.8."
+     }
+    ],
+    "table": {
+     "headers": [
+      "Measure",
+      "Merit",
+      "Demerit"
+     ],
+     "rows": [
+      [
+       "Mean",
+       "uses all values; easy to calculate",
+       "affected by extreme values"
+      ],
+      [
+       "Median",
+       "not affected by extremes",
+       "ignores most values"
+      ],
+      [
+       "Mode",
+       "easy to identify; useful for popular sizes",
+       "may not exist or may be more than one"
+      ]
+     ],
+     "caption": "Merits and demerits"
+    }
+   },
+   {
+    "heading": "1.3 Measures of dispersion",
+    "points": [
+     "Range = highest value - lowest value.",
+     "Mean deviation: average of absolute deviations from the mean.",
+     "Variance: average of squared deviations; standard deviation = square root of variance."
+    ],
+    "examples": [
+     {
+      "question": "Find the range and standard deviation of 2, 4, 6, 8.",
+      "solution": "Range 6. Mean 5; squared deviations 9, 1, 1, 9 = 20; variance 5; SD = 2.24."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Functions, slopes and index numbers",
+    "paras": [
+     "A function shows the relationship between variables, e.g. demand function Qd = 100 - 2P. The slope of a straight line = change in y / change in x; a negative slope (demand curve) shows an inverse relationship.",
+     "Simple price index = (price in current year / price in base year) x 100."
+    ],
+    "examples": [
+     {
+      "question": "Qd = 100 - 2P. Quantity demanded at P = N20?",
+      "solution": "60 units."
+     },
+     {
+      "question": "Price of rice rose from N40,000 (base year) to N60,000. Price index?",
+      "solution": "150 (prices rose by 50%)."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Mode",
+    "question": "Mode of 3, 5, 5, 7, 9, 5, 3?",
+    "solution": "5."
+   },
+   {
+    "title": "Median",
+    "question": "Median of 12, 7, 9, 15, 10, 8?",
+    "solution": "Ordered 7, 8, 9, 10, 12, 15: median (9 + 10)/2 = 9.5."
+   },
+   {
+    "title": "Pie",
+    "question": "An item is 25% of a total. Its pie-chart angle?",
+    "solution": "90 degrees."
+   },
+   {
+    "title": "Extreme values",
+    "question": "Which average is most affected by extreme values?",
+    "solution": "Mean."
+   },
+   {
+    "title": "Slope",
+    "question": "Slope of the line through (2, 10) and (6, 2)?",
+    "solution": "(2 - 10)/(6 - 2) = -2."
+   },
+   {
+    "title": "Range",
+    "question": "Range of 15, 22, 8, 30?",
+    "solution": "22."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Mean",
+    "meaning": "Arithmetic average."
+   },
+   {
+    "term": "Median",
+    "meaning": "Middle value of ordered data."
+   },
+   {
+    "term": "Mode",
+    "meaning": "Most frequent value."
+   },
+   {
+    "term": "Index number",
+    "meaning": "Measure of change relative to a base year (=100)."
+   }
+  ],
+  "examTips": [
+   "Arrange data before finding the median.",
+   "Pie angle = value/total x 360.",
+   "Base year index is always 100."
+  ],
+  "videos": [
+   {
+    "topic": "Statistics for economics",
+    "search": "mean median mode pie chart index numbers economics",
+    "task": "Draw a bar chart and pie chart of class data."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Market survey",
+    "steps": "Record prices of garri from five market stalls for a week; compute mean, median and mode and draw a line graph."
+   }
+  ]
+ },
+ {
+  "topic": "Theory of Demand",
+  "coverage": [
+   "Meaning of demand; effective demand; demand schedule and curve; law of demand",
+   "Determinants of demand: price, income, prices of related goods (substitutes and complements), tastes, population, expectations",
+   "Change in quantity demanded (movement) versus change in demand (shift)",
+   "Types of demand: joint (complementary), competitive, derived, composite",
+   "Exceptions to the law of demand: Giffen goods, goods of ostentation (Veblen), expectations of price rise, necessities"
+  ],
+  "intro": "Demand is the quantity of a good consumers are willing and able to buy at various prices in a given period. The law of demand states that, other things being equal, more is bought at a lower price. JAMB tests the law of demand, determinants, the difference between movement along and shift of the demand curve, types of demand and exceptions.",
+  "sections": [
+   {
+    "heading": "1.1 Demand and the law of demand",
+    "paras": [
+     "Effective demand is a desire backed by the ability and willingness to pay. The law of demand: the higher the price, the lower the quantity demanded, and the lower the price, the higher the quantity demanded, ceteris paribus. The demand curve slopes downward from left to right."
+    ],
+    "table": {
+     "headers": [
+      "Price (N)",
+      "Quantity demanded"
+     ],
+     "rows": [
+      [
+       "50",
+       "10"
+      ],
+      [
+       "40",
+       "20"
+      ],
+      [
+       "30",
+       "30"
+      ],
+      [
+       "20",
+       "40"
+      ],
+      [
+       "10",
+       "50"
+      ]
+     ],
+     "caption": "A demand schedule"
+    },
+    "diagrams": [
+     {
+      "type": "demand-supply",
+      "showSupply": false,
+      "showEquilibrium": false,
+      "caption": "Demand curve: downward sloping."
+     }
+    ],
+    "points": [
+     "Reasons for the downward slope: income effect (a fall in price raises real income), substitution effect (the good becomes cheaper than substitutes), diminishing marginal utility, new buyers enter the market."
+    ]
+   },
+   {
+    "heading": "1.2 Determinants of demand",
+    "points": [
+     "Price of the commodity itself.",
+     "Income of consumers: for normal goods demand rises with income; for inferior goods it falls.",
+     "Prices of related goods: a rise in the price of a substitute (e.g. beef) raises demand for the other (fish); a rise in the price of a complement (e.g. car) lowers demand for the other (petrol).",
+     "Tastes, fashion and advertising.",
+     "Size and structure of population.",
+     "Expectations of future price changes.",
+     "Government policy (taxes, subsidies), season and weather, credit facilities."
+    ]
+   },
+   {
+    "heading": "1.3 Movement along versus shift",
+    "table": {
+     "headers": [
+      "Change in quantity demanded",
+      "Change in demand"
+     ],
+     "rows": [
+      [
+       "caused by a change in the price of the good itself",
+       "caused by other determinants (income, tastes, prices of related goods)"
+      ],
+      [
+       "movement along the same curve (extension or contraction)",
+       "shift of the whole curve (right = increase, left = decrease)"
+      ]
+     ],
+     "caption": "Movement vs shift"
+    },
+    "diagrams": [
+     {
+      "type": "demand-supply",
+      "showSupply": false,
+      "showEquilibrium": false,
+      "shift": "demand-right",
+      "caption": "Increase in demand: the curve shifts right from D to D1 (e.g. rise in income for a normal good)."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Types of demand",
+    "table": {
+     "headers": [
+      "Type",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Joint / complementary",
+       "goods demanded together",
+       "car and petrol; bread and butter"
+      ],
+      [
+       "Competitive",
+       "goods that are substitutes",
+       "tea and coffee; Coca-Cola and Pepsi"
+      ],
+      [
+       "Derived",
+       "demand for a factor or input arising from demand for the final product",
+       "demand for bricklayers derived from demand for houses"
+      ],
+      [
+       "Composite",
+       "good demanded for several different uses",
+       "sugar for tea, sweets and soft drinks; crude oil"
+      ]
+     ],
+     "caption": "Types of demand"
+    }
+   },
+   {
+    "heading": "1.5 Exceptions to the law of demand",
+    "points": [
+     "Giffen goods: inferior staples where a price rise lowers real income so much that more is bought (Robert Giffen's bread in 19th-century Britain).",
+     "Goods of ostentation / prestige (Veblen goods): expensive jewellery, luxury cars bought more at higher prices for status.",
+     "Expectation of further price increases (panic buying) or of shortages.",
+     "Necessities such as salt and essential drugs (quantity changes little).",
+     "Ignorance: consumers judging quality by price.",
+     "Such cases give an upward-sloping (abnormal) demand curve."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Law",
+    "question": "The law of demand states that:",
+    "solution": "quantity demanded rises as price falls, ceteris paribus."
+   },
+   {
+    "title": "Shift",
+    "question": "A rise in consumers' income (normal good) causes:",
+    "solution": "the demand curve to shift to the right."
+   },
+   {
+    "title": "Complement",
+    "question": "A rise in the price of cars will reduce demand for:",
+    "solution": "petrol (a complement)."
+   },
+   {
+    "title": "Derived",
+    "question": "Demand for labour is:",
+    "solution": "derived demand."
+   },
+   {
+    "title": "Exception",
+    "question": "An example of a good with an abnormal demand curve?",
+    "solution": "A Giffen good or a Veblen (prestige) good."
+   },
+   {
+    "title": "Movement",
+    "question": "A fall in the price of a good leads to:",
+    "solution": "an extension (movement down along the curve)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Effective demand",
+    "meaning": "Desire backed by ability to pay."
+   },
+   {
+    "term": "Normal good",
+    "meaning": "Demand rises as income rises."
+   },
+   {
+    "term": "Inferior good",
+    "meaning": "Demand falls as income rises."
+   },
+   {
+    "term": "Giffen good",
+    "meaning": "Inferior staple whose demand rises with price."
+   }
+  ],
+  "examTips": [
+   "Own price change = movement; other factors = shift.",
+   "Substitutes: price of one up, demand for other up.",
+   "Complements: price of one up, demand for other down."
+  ],
+  "videos": [
+   {
+    "topic": "Demand",
+    "search": "law of demand determinants shift movement demand curve economics",
+    "task": "Draw shifts for five changes in determinants."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Class demand schedule",
+    "steps": "Ask classmates how many sachets of pure water they would buy daily at N10, N20, N30, N50; draw the class demand curve."
+   }
+  ]
+ },
+ {
+  "topic": "Theory of Consumer Behaviour",
+  "coverage": [
+   "Utility: total, average and marginal utility; cardinal and ordinal approaches",
+   "Law of diminishing marginal utility",
+   "Consumer equilibrium: equi-marginal principle (MUx/Px = MUy/Py)",
+   "Indifference curves and budget line (simple); consumer surplus",
+   "Derivation of the demand curve from marginal utility"
+  ],
+  "intro": "Consumer behaviour explains how consumers spend their limited income to obtain maximum satisfaction (utility). As more units of a good are consumed, the additional satisfaction falls. JAMB tests calculations of total and marginal utility, the law of diminishing marginal utility, consumer equilibrium and consumer surplus.",
+  "sections": [
+   {
+    "heading": "1.1 Utility",
+    "paras": [
+     "Utility is the satisfaction derived from consuming a good or service. Total utility (TU) is the total satisfaction from all units consumed; marginal utility (MU) is the additional satisfaction from one more unit: MU = change in TU / change in quantity. Average utility = TU / Q."
+    ],
+    "table": {
+     "headers": [
+      "Units of orange",
+      "Total utility",
+      "Marginal utility"
+     ],
+     "rows": [
+      [
+       "1",
+       "10",
+       "10"
+      ],
+      [
+       "2",
+       "18",
+       "8"
+      ],
+      [
+       "3",
+       "24",
+       "6"
+      ],
+      [
+       "4",
+       "28",
+       "4"
+      ],
+      [
+       "5",
+       "30",
+       "2"
+      ],
+      [
+       "6",
+       "30",
+       "0"
+      ],
+      [
+       "7",
+       "28",
+       "-2"
+      ]
+     ],
+     "caption": "TU is maximum when MU = 0"
+    },
+    "diagrams": [
+     {
+      "type": "graph",
+      "xRange": [
+       0,
+       7
+      ],
+      "yRange": [
+       -3,
+       32
+      ],
+      "xLabel": "units",
+      "yLabel": "utility",
+      "curves": [
+       {
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          10
+         ],
+         [
+          2,
+          18
+         ],
+         [
+          3,
+          24
+         ],
+         [
+          4,
+          28
+         ],
+         [
+          5,
+          30
+         ],
+         [
+          6,
+          30
+         ],
+         [
+          7,
+          28
+         ]
+        ],
+        "label": "TU"
+       },
+       {
+        "points": [
+         [
+          1,
+          10
+         ],
+         [
+          2,
+          8
+         ],
+         [
+          3,
+          6
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          5,
+          2
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          7,
+          -2
+         ]
+        ],
+        "label": "MU",
+        "dashed": true
+       }
+      ],
+      "caption": "Total and marginal utility: TU peaks where MU is zero."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Law of diminishing marginal utility",
+    "paras": [
+     "As a consumer consumes more and more units of a commodity in a given period, the additional satisfaction (marginal utility) from each successive unit diminishes, ceteris paribus. Assumptions: units are identical, consumed in quick succession, tastes and income constant, consumer is rational. Exceptions: hobbies (stamp collecting), money, addictive goods."
+    ]
+   },
+   {
+    "heading": "1.3 Consumer equilibrium",
+    "paras": [
+     "A consumer with a fixed income is in equilibrium (maximum total utility) when the marginal utility per naira spent is equal for all goods (equi-marginal principle)."
+    ],
+    "formula": "MUx / Px = MUy / Py = MUz / Pz",
+    "examples": [
+     {
+      "question": "MU of bread is 40 and its price N20; MU of milk is 60 and its price N30. Is the consumer in equilibrium?",
+      "solution": "40/20 = 2 and 60/30 = 2: yes."
+     },
+     {
+      "question": "If MUx/Px > MUy/Py, what should the consumer do?",
+      "solution": "Buy more of X and less of Y until the ratios are equal."
+     }
+    ],
+    "points": [
+     "Derivation of demand: if Px falls, MUx/Px rises, so the consumer buys more X until equality is restored - showing the downward-sloping demand curve.",
+     "Paradox of value (water-diamond): water has high total utility but low marginal utility (abundant), so a low price; diamonds are scarce with high marginal utility."
+    ]
+   },
+   {
+    "heading": "1.4 Indifference curves and consumer surplus",
+    "paras": [
+     "Ordinal approach: an indifference curve joins combinations of two goods giving the same satisfaction; it slopes downward and is convex to the origin. Higher curves give more satisfaction; curves never intersect. The budget line shows combinations affordable with given income and prices. Equilibrium is where the budget line is tangent to the highest attainable indifference curve.",
+     "Consumer surplus is the difference between what a consumer is willing to pay and what he actually pays."
+    ],
+    "examples": [
+     {
+      "question": "Musa is willing to pay N800 for a shirt but buys it at N500. Consumer surplus?",
+      "solution": "N300."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "MU",
+    "question": "TU of 3 units is 45 and of 4 units 52. MU of the 4th unit?",
+    "solution": "7."
+   },
+   {
+    "title": "Maximum",
+    "question": "Total utility is maximum when MU is:",
+    "solution": "zero."
+   },
+   {
+    "title": "Equilibrium",
+    "question": "Condition for consumer equilibrium?",
+    "solution": "MUx/Px = MUy/Py."
+   },
+   {
+    "title": "Indifference",
+    "question": "Indifference curves are:",
+    "solution": "downward sloping, convex to the origin and non-intersecting."
+   },
+   {
+    "title": "Surplus",
+    "question": "Consumer surplus is:",
+    "solution": "willingness to pay minus price actually paid."
+   },
+   {
+    "title": "Average",
+    "question": "TU of 5 units is 60. Average utility?",
+    "solution": "12."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Utility",
+    "meaning": "Satisfaction from consumption."
+   },
+   {
+    "term": "Marginal utility",
+    "meaning": "Extra satisfaction from one more unit."
+   },
+   {
+    "term": "Indifference curve",
+    "meaning": "Combinations giving equal satisfaction."
+   },
+   {
+    "term": "Consumer surplus",
+    "meaning": "Extra satisfaction above price paid."
+   }
+  ],
+  "examTips": [
+   "MU can be negative; TU then falls.",
+   "Equi-marginal: equal MU per naira.",
+   "Budget line tangent to indifference curve = equilibrium."
+  ],
+  "videos": [
+   {
+    "topic": "Consumer behaviour",
+    "search": "law of diminishing marginal utility consumer equilibrium indifference curve economics",
+    "task": "Draw TU and MU from a schedule."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Utility tasting",
+    "steps": "A volunteer eats biscuits one at a time, rating satisfaction out of 10 after each; tabulate TU and MU and plot."
+   }
+  ]
+ },
+ {
+  "topic": "Theory of Supply",
+  "coverage": [
+   "Meaning of supply; supply schedule and curve; law of supply",
+   "Determinants of supply: price, cost of production, technology, prices of other goods, weather, government policy, number of producers, expectations",
+   "Change in quantity supplied versus change in supply",
+   "Types of supply: joint, competitive, composite; exceptions (regressive supply of labour, perishable goods)"
+  ],
+  "intro": "Supply is the quantity of a good producers are willing and able to offer for sale at various prices in a given period. The law of supply states that more is supplied at higher prices. JAMB tests the law of supply, its determinants, shifts versus movements, types of supply and exceptions such as the backward-bending supply curve of labour.",
+  "sections": [
+   {
+    "heading": "1.1 Law of supply",
+    "paras": [
+     "The higher the price, the greater the quantity supplied, and the lower the price, the smaller the quantity supplied, ceteris paribus. The supply curve slopes upward from left to right because higher prices increase profits and attract more producers."
+    ],
+    "table": {
+     "headers": [
+      "Price (N)",
+      "Quantity supplied"
+     ],
+     "rows": [
+      [
+       "10",
+       "10"
+      ],
+      [
+       "20",
+       "20"
+      ],
+      [
+       "30",
+       "30"
+      ],
+      [
+       "40",
+       "40"
+      ],
+      [
+       "50",
+       "50"
+      ]
+     ],
+     "caption": "A supply schedule"
+    },
+    "diagrams": [
+     {
+      "type": "demand-supply",
+      "showDemand": false,
+      "showEquilibrium": false,
+      "caption": "Supply curve: upward sloping."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Determinants of supply",
+    "points": [
+     "Price of the commodity.",
+     "Cost of production (prices of inputs): higher costs reduce supply.",
+     "Technology: improved methods increase supply.",
+     "Prices of other goods (a farmer may switch from maize to rice if rice prices rise).",
+     "Weather and natural factors (especially farm produce).",
+     "Government policy: taxes reduce supply; subsidies increase it.",
+     "Number of producers, expectations, insecurity, transport and storage facilities."
+    ]
+   },
+   {
+    "heading": "1.3 Movement along versus shift",
+    "table": {
+     "headers": [
+      "Change in quantity supplied",
+      "Change in supply"
+     ],
+     "rows": [
+      [
+       "due to change in the good's own price",
+       "due to other determinants"
+      ],
+      [
+       "movement along the curve (extension/contraction)",
+       "shift of curve (right = increase; left = decrease)"
+      ]
+     ],
+     "caption": "Movement vs shift"
+    },
+    "diagrams": [
+     {
+      "type": "demand-supply",
+      "showDemand": false,
+      "showEquilibrium": false,
+      "shift": "supply-left",
+      "caption": "Decrease in supply: curve shifts left from S to S1 (e.g. higher cost of fertiliser)."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Types of supply and exceptions",
+    "table": {
+     "headers": [
+      "Type",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Joint supply",
+       "producing one good automatically produces another",
+       "beef and hides; petrol and kerosene from crude oil"
+      ],
+      [
+       "Competitive supply",
+       "resources used for one good cannot be used for another",
+       "land for cocoa or rubber"
+      ],
+      [
+       "Composite supply",
+       "a want satisfied by several sources",
+       "energy from electricity, gas, kerosene"
+      ]
+     ],
+     "caption": "Types of supply"
+    },
+    "points": [
+     "Regressive (backward-bending) supply of labour: beyond a certain wage, workers prefer leisure, so hours supplied fall.",
+     "Perishable goods: sold at any price before they spoil.",
+     "Fixed supply: land, antiques, seats in a stadium (vertical supply curve).",
+     "Expectation of future price rise: producers withhold supply now."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Law",
+    "question": "The supply curve normally slopes:",
+    "solution": "upward from left to right."
+   },
+   {
+    "title": "Shift",
+    "question": "A subsidy on fertiliser causes the supply curve of maize to:",
+    "solution": "shift to the right."
+   },
+   {
+    "title": "Joint",
+    "question": "Beef and hides are in:",
+    "solution": "joint supply."
+   },
+   {
+    "title": "Exception",
+    "question": "A backward-bending supply curve applies to:",
+    "solution": "labour."
+   },
+   {
+    "title": "Tax",
+    "question": "An increase in excise tax on cigarettes:",
+    "solution": "reduces supply (shifts curve left)."
+   },
+   {
+    "title": "Movement",
+    "question": "A rise in the price of yam leads to:",
+    "solution": "an extension of supply (movement up the curve)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Supply",
+    "meaning": "Quantity offered for sale at various prices."
+   },
+   {
+    "term": "Joint supply",
+    "meaning": "Two goods produced together."
+   },
+   {
+    "term": "Regressive supply",
+    "meaning": "Supply falls as price rises beyond a point."
+   },
+   {
+    "term": "Subsidy",
+    "meaning": "Government payment that lowers production cost."
+   }
+  ],
+  "examTips": [
+   "Taxes shift supply left; subsidies right.",
+   "Own price = movement; cost/technology = shift.",
+   "Fixed supply curve is vertical."
+  ],
+  "videos": [
+   {
+    "topic": "Supply",
+    "search": "law of supply determinants shift of supply curve economics",
+    "task": "Draw shifts for tax, subsidy and technology."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Seller interviews",
+    "steps": "Ask market traders how they would change the quantity of tomatoes they bring if prices rose or fell, and why; draw their supply curve."
+   }
+  ]
+ },
+ {
+  "topic": "Elasticity",
+  "coverage": [
+   "Price elasticity of demand: meaning, measurement, types (perfectly elastic, elastic, unitary, inelastic, perfectly inelastic)",
+   "Determinants of price elasticity of demand; relationship with total revenue",
+   "Income elasticity (normal, inferior, luxury goods) and cross elasticity (substitutes, complements)",
+   "Price elasticity of supply and its determinants",
+   "Uses of elasticity: pricing, taxation (incidence), devaluation"
+  ],
+  "intro": "Elasticity measures how responsive quantity demanded or supplied is to a change in price, income or the price of another good. It helps firms set prices and governments choose what to tax. JAMB tests elasticity calculations, interpretation of coefficients, determinants and the link between elasticity and total revenue.",
+  "sections": [
+   {
+    "heading": "1.1 Price elasticity of demand (PED)",
+    "formula": "PED = percentage change in quantity demanded / percentage change in price",
+    "examples": [
+     {
+      "question": "Price rises from N10 to N12 and quantity demanded falls from 100 to 80. PED?",
+      "solution": "% change in Q = -20%; % change in P = 20%; PED = 1 (unitary, ignoring sign)."
+     },
+     {
+      "question": "Price falls from N50 to N40 and quantity rises from 200 to 300. PED?",
+      "solution": "50% / 20% = 2.5 (elastic)."
+     }
+    ],
+    "table": {
+     "headers": [
+      "Coefficient",
+      "Type",
+      "Example"
+     ],
+     "rows": [
+      [
+       "0",
+       "perfectly inelastic (vertical curve)",
+       "life-saving drugs (in theory)"
+      ],
+      [
+       "between 0 and 1",
+       "inelastic",
+       "salt, fuel, necessities"
+      ],
+      [
+       "1",
+       "unitary",
+       "rectangular hyperbola"
+      ],
+      [
+       "greater than 1",
+       "elastic",
+       "luxuries, goods with many substitutes"
+      ],
+      [
+       "infinity",
+       "perfectly elastic (horizontal curve)",
+       "firm's demand in perfect competition"
+      ]
+     ],
+     "caption": "Types of price elasticity"
+    }
+   },
+   {
+    "heading": "1.2 Determinants and total revenue",
+    "points": [
+     "Availability of close substitutes (more substitutes, more elastic).",
+     "Nature of the good: necessities inelastic, luxuries elastic.",
+     "Proportion of income spent (small proportion: inelastic, e.g. matches).",
+     "Number of uses of the good; habit (addictive goods inelastic); time period (more elastic in the long run).",
+     "Durability and possibility of postponing purchase."
+    ],
+    "table": {
+     "headers": [
+      "Demand",
+      "Price rise",
+      "Price fall"
+     ],
+     "rows": [
+      [
+       "elastic",
+       "total revenue falls",
+       "total revenue rises"
+      ],
+      [
+       "inelastic",
+       "total revenue rises",
+       "total revenue falls"
+      ],
+      [
+       "unitary",
+       "total revenue unchanged",
+       "total revenue unchanged"
+      ]
+     ],
+     "caption": "Elasticity and total revenue"
+    }
+   },
+   {
+    "heading": "1.3 Income and cross elasticity",
+    "formula": "YED = % change in quantity demanded / % change in income; XED = % change in quantity of X / % change in price of Y",
+    "points": [
+     "YED positive: normal good (greater than 1: luxury; between 0 and 1: necessity). YED negative: inferior good.",
+     "XED positive: substitutes (e.g. beef and fish). XED negative: complements (e.g. cars and petrol). XED zero: unrelated goods."
+    ],
+    "examples": [
+     {
+      "question": "Income rises by 10% and demand for a good falls by 5%. YED and type of good?",
+      "solution": "-0.5: inferior good."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Elasticity of supply and uses",
+    "paras": [
+     "Price elasticity of supply (PES) = % change in quantity supplied / % change in price. Supply is more elastic when production time is short, spare capacity and stocks exist, factors are mobile, and in the long run. Agricultural supply is inelastic in the short run."
+    ],
+    "points": [
+     "Pricing: firms raise prices of goods with inelastic demand to increase revenue.",
+     "Taxation: governments tax goods with inelastic demand (fuel, tobacco, alcohol) for revenue; the burden (incidence) falls mostly on consumers when demand is inelastic.",
+     "Devaluation succeeds if demand for exports and imports is elastic (Marshall-Lerner condition).",
+     "Farmers' incomes: a bumper harvest with inelastic demand lowers price sharply and may reduce farmers' income."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "PED",
+    "question": "Price rises 10%, quantity demanded falls 25%. PED?",
+    "solution": "2.5 (elastic)."
+   },
+   {
+    "title": "Revenue",
+    "question": "If demand is inelastic, a price increase will:",
+    "solution": "increase total revenue."
+   },
+   {
+    "title": "Perfectly elastic",
+    "question": "A perfectly elastic demand curve is:",
+    "solution": "horizontal."
+   },
+   {
+    "title": "Cross",
+    "question": "Cross elasticity between complements is:",
+    "solution": "negative."
+   },
+   {
+    "title": "Income",
+    "question": "YED of 1.8 indicates:",
+    "solution": "a luxury (normal) good."
+   },
+   {
+    "title": "Tax",
+    "question": "Governments prefer to tax goods with:",
+    "solution": "inelastic demand."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Price elasticity of demand",
+    "meaning": "Responsiveness of quantity demanded to price."
+   },
+   {
+    "term": "Inelastic",
+    "meaning": "Coefficient less than 1."
+   },
+   {
+    "term": "Cross elasticity",
+    "meaning": "Response of demand for X to price of Y."
+   },
+   {
+    "term": "Incidence of tax",
+    "meaning": "Who finally bears the tax burden."
+   }
+  ],
+  "examTips": [
+   "Use percentage changes, not absolute changes.",
+   "Elastic: price and revenue move in opposite directions.",
+   "Negative YED = inferior good."
+  ],
+  "videos": [
+   {
+    "topic": "Elasticity",
+    "search": "price elasticity of demand calculation income cross elasticity total revenue economics",
+    "task": "Solve eight elasticity problems."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Revenue test",
+    "steps": "Using a class demand schedule for snacks, compute total revenue at each price and find where demand is elastic or inelastic."
+   }
+  ]
+ },
+ {
+  "topic": "Price Determination",
+  "coverage": [
+   "Equilibrium price and quantity; market forces of demand and supply",
+   "Effects of shifts in demand and supply on equilibrium",
+   "Government intervention: price control (maximum price), minimum price, black markets, rationing; effects of taxes and subsidies",
+   "The price mechanism and its functions; determination of price in auctions and by haggling"
+  ],
+  "intro": "In a free market, price is determined by the interaction of demand and supply. Equilibrium occurs where quantity demanded equals quantity supplied. Governments sometimes fix maximum or minimum prices, with predictable side effects. JAMB tests equilibrium calculations, effects of shifts, price control, black markets and the functions of the price mechanism.",
+  "sections": [
+   {
+    "heading": "1.1 Equilibrium",
+    "paras": [
+     "Equilibrium price is the price at which quantity demanded equals quantity supplied; the market clears. Above it there is excess supply (surplus), pushing price down; below it excess demand (shortage), pushing price up."
+    ],
+    "diagrams": [
+     {
+      "type": "demand-supply",
+      "caption": "Market equilibrium at E where demand equals supply."
+     }
+    ],
+    "examples": [
+     {
+      "question": "Qd = 100 - 2P and Qs = 20 + 2P. Find equilibrium price and quantity.",
+      "solution": "100 - 2P = 20 + 2P; 4P = 80; P = N20; Q = 60."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Effects of shifts",
+    "table": {
+     "headers": [
+      "Change",
+      "Equilibrium price",
+      "Equilibrium quantity"
+     ],
+     "rows": [
+      [
+       "Increase in demand",
+       "rises",
+       "rises"
+      ],
+      [
+       "Decrease in demand",
+       "falls",
+       "falls"
+      ],
+      [
+       "Increase in supply",
+       "falls",
+       "rises"
+      ],
+      [
+       "Decrease in supply",
+       "rises",
+       "falls"
+      ]
+     ],
+     "caption": "Effects of shifts"
+    },
+    "diagrams": [
+     {
+      "type": "demand-supply",
+      "shift": "supply-right",
+      "caption": "Increase in supply (e.g. bumper harvest): price falls from E to E1, quantity rises."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Price control",
+    "points": [
+     "Maximum price (price ceiling) is fixed below equilibrium to protect consumers (e.g. on essential foods or fuel). Effects: shortages, queues, rationing, hoarding and black markets (goods sold illegally above the control price).",
+     "Minimum price (price floor) is fixed above equilibrium to protect producers (e.g. guaranteed farm prices, minimum wage). Effects: surplus (unsold stock or unemployment); government may buy and store the surplus.",
+     "Rationing: allocation of limited goods by coupons or quotas when prices are controlled."
+    ],
+    "examples": [
+     {
+      "question": "With Qd = 100 - 2P and Qs = 20 + 2P, the government fixes a maximum price of N15. Shortage?",
+      "solution": "Qd = 70, Qs = 50: shortage of 20 units."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Taxes and subsidies",
+    "paras": [
+     "An indirect tax shifts the supply curve upward (left) by the amount of the tax: price rises and quantity falls. Consumers bear more of the tax when demand is inelastic. A subsidy shifts supply to the right, lowering price and increasing quantity."
+    ]
+   },
+   {
+    "heading": "1.5 The price mechanism",
+    "points": [
+     "Functions: rationing scarce goods, signalling changes in demand and supply, allocating resources to where they are most wanted, providing incentives to producers.",
+     "Other methods of price determination: auction (highest bidder wins), haggling/bargaining (common in Nigerian markets), fixed prices in supermarkets, government fixing (utility tariffs)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Equilibrium",
+    "question": "Qd = 60 - 3P, Qs = 4P - 10. Equilibrium price?",
+    "solution": "60 - 3P = 4P - 10; P = 10."
+   },
+   {
+    "title": "Shift",
+    "question": "An increase in demand with supply constant causes price to:",
+    "solution": "rise."
+   },
+   {
+    "title": "Ceiling",
+    "question": "A maximum price below equilibrium leads to:",
+    "solution": "shortages and black markets."
+   },
+   {
+    "title": "Floor",
+    "question": "A minimum price above equilibrium leads to:",
+    "solution": "a surplus."
+   },
+   {
+    "title": "Tax",
+    "question": "An indirect tax on a good causes:",
+    "solution": "supply to shift left: higher price, lower quantity."
+   },
+   {
+    "title": "Function",
+    "question": "A function of the price mechanism is:",
+    "solution": "rationing / allocating resources."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Equilibrium price",
+    "meaning": "Price where Qd = Qs."
+   },
+   {
+    "term": "Excess demand",
+    "meaning": "Shortage when Qd > Qs."
+   },
+   {
+    "term": "Price ceiling",
+    "meaning": "Legal maximum price."
+   },
+   {
+    "term": "Black market",
+    "meaning": "Illegal trading above the controlled price."
+   }
+  ],
+  "examTips": [
+   "Set Qd = Qs to find equilibrium.",
+   "Maximum price is effective only below equilibrium.",
+   "Supply increase: price falls, quantity rises."
+  ],
+  "videos": [
+   {
+    "topic": "Price determination",
+    "search": "market equilibrium shifts price control maximum minimum price economics",
+    "task": "Draw diagrams for each shift."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Market simulation",
+    "steps": "Give half the class 'buyer' cards with maximum prices and half 'seller' cards with minimum prices for a good; let them trade by haggling and record the prices to find the equilibrium."
+   }
+  ]
+ },
+ {
+  "topic": "Theory of Production",
+  "coverage": [
+   "Meaning of production; types (primary, secondary, tertiary); direct and indirect production",
+   "Division of labour and specialisation: merits and demerits",
+   "Total, average and marginal product; law of variable proportions (diminishing returns); stages of production",
+   "Returns to scale; economies and diseconomies of scale (internal and external)",
+   "Scale of production; localisation of industry"
+  ],
+  "intro": "Production is the creation of goods and services to satisfy human wants. Output depends on how inputs are combined; adding more of a variable factor to fixed factors eventually yields diminishing returns. JAMB tests calculation of TP, AP and MP, the law of diminishing returns, division of labour and economies of scale.",
+  "sections": [
+   {
+    "heading": "1.1 Meaning and types of production",
+    "points": [
+     "Production includes making goods and providing services until they reach the final consumer.",
+     "Primary production: extraction (farming, fishing, mining, forestry).",
+     "Secondary production: manufacturing and construction.",
+     "Tertiary production: commercial services (trade, banking, transport, insurance) and direct services (teachers, doctors, lawyers).",
+     "Direct production: for one's own use (subsistence); indirect: for exchange."
+    ]
+   },
+   {
+    "heading": "1.2 Division of labour and specialisation",
+    "paras": [
+     "Division of labour breaks production into separate processes, each done by different workers (Adam Smith's pin factory). Specialisation is concentration on a particular task, product or area."
+    ],
+    "table": {
+     "headers": [
+      "Merits",
+      "Demerits"
+     ],
+     "rows": [
+      [
+       "increased output and efficiency",
+       "monotony and boredom"
+      ],
+      [
+       "skills develop through practice",
+       "loss of craftsmanship"
+      ],
+      [
+       "saves time and tools",
+       "interdependence: a strike in one stage stops all"
+      ],
+      [
+       "use of machinery encouraged",
+       "risk of unemployment when demand changes"
+      ],
+      [
+       "workers do what they are best at",
+       "standardised goods, less variety"
+      ]
+     ],
+     "caption": "Division of labour"
+    },
+    "note": "Division of labour is limited by the size of the market, nature of the product, and availability of capital."
+   },
+   {
+    "heading": "1.3 Product concepts and diminishing returns",
+    "formula": "AP = TP / L; MP = change in TP / change in L",
+    "table": {
+     "headers": [
+      "Labour",
+      "TP",
+      "AP",
+      "MP"
+     ],
+     "rows": [
+      [
+       "1",
+       "10",
+       "10",
+       "10"
+      ],
+      [
+       "2",
+       "24",
+       "12",
+       "14"
+      ],
+      [
+       "3",
+       "39",
+       "13",
+       "15"
+      ],
+      [
+       "4",
+       "48",
+       "12",
+       "9"
+      ],
+      [
+       "5",
+       "50",
+       "10",
+       "2"
+      ],
+      [
+       "6",
+       "48",
+       "8",
+       "-2"
+      ]
+     ],
+     "caption": "Product schedule with fixed land"
+    },
+    "paras": [
+     "Law of variable proportions (diminishing returns): as more units of a variable factor are added to a fixed factor, the marginal product first rises, then falls, and may become negative. Stage I: AP rising (up to AP = MP, AP maximum). Stage II: AP falling but MP positive (rational stage). Stage III: MP negative, TP falling."
+    ],
+    "diagrams": [
+     {
+      "type": "graph",
+      "xRange": [
+       0,
+       6
+      ],
+      "yRange": [
+       -3,
+       52
+      ],
+      "xLabel": "labour",
+      "yLabel": "output",
+      "curves": [
+       {
+        "points": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          10
+         ],
+         [
+          2,
+          24
+         ],
+         [
+          3,
+          39
+         ],
+         [
+          4,
+          48
+         ],
+         [
+          5,
+          50
+         ],
+         [
+          6,
+          48
+         ]
+        ],
+        "label": "TP"
+       },
+       {
+        "points": [
+         [
+          1,
+          10
+         ],
+         [
+          2,
+          12
+         ],
+         [
+          3,
+          13
+         ],
+         [
+          4,
+          12
+         ],
+         [
+          5,
+          10
+         ],
+         [
+          6,
+          8
+         ]
+        ],
+        "label": "AP",
+        "dashed": true
+       },
+       {
+        "points": [
+         [
+          1,
+          10
+         ],
+         [
+          2,
+          14
+         ],
+         [
+          3,
+          15
+         ],
+         [
+          4,
+          9
+         ],
+         [
+          5,
+          2
+         ],
+         [
+          6,
+          -2
+         ]
+        ],
+        "label": "MP"
+       }
+      ],
+      "caption": "TP, AP and MP: MP cuts AP at its maximum; TP is maximum when MP = 0."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Returns to scale and economies of scale",
+    "points": [
+     "Returns to scale (long run, all factors variable): increasing (output rises proportionately more than inputs), constant, decreasing.",
+     "Internal economies (within a firm as it grows): technical (large machines), managerial (specialists), marketing (bulk buying and selling), financial (easier credit), risk-bearing (diversification), research.",
+     "External economies (from growth of the industry): skilled labour pool, ancillary firms, infrastructure, research institutes, trade associations.",
+     "Diseconomies: management problems, poor communication, labour unrest, congestion and pollution (external)."
+    ]
+   },
+   {
+    "heading": "1.5 Localisation of industry",
+    "paras": [
+     "Localisation is the concentration of firms of one industry in an area (e.g. textiles in Kano and Kaduna, cement near limestone deposits, tyre and rubber in the south). Factors: raw materials, power, market, labour, transport, government policy, historical factors. Advantages: external economies; disadvantages: congestion, regional unemployment if the industry declines."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "MP",
+    "question": "TP rises from 39 to 48 when the 4th worker is employed. MP?",
+    "solution": "9."
+   },
+   {
+    "title": "AP",
+    "question": "5 workers produce 50 units. AP?",
+    "solution": "10."
+   },
+   {
+    "title": "Diminishing",
+    "question": "Diminishing returns set in when:",
+    "solution": "marginal product starts to fall."
+   },
+   {
+    "title": "TP maximum",
+    "question": "TP is at its maximum when MP is:",
+    "solution": "zero."
+   },
+   {
+    "title": "Tertiary",
+    "question": "A banker is engaged in:",
+    "solution": "tertiary production."
+   },
+   {
+    "title": "Economies",
+    "question": "Bulk buying is an example of:",
+    "solution": "a marketing (internal) economy of scale."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Marginal product",
+    "meaning": "Extra output from one more unit of a factor."
+   },
+   {
+    "term": "Diminishing returns",
+    "meaning": "Fall in MP as variable factor increases."
+   },
+   {
+    "term": "Economies of scale",
+    "meaning": "Cost advantages of large-scale production."
+   },
+   {
+    "term": "Specialisation",
+    "meaning": "Concentration on a particular task."
+   }
+  ],
+  "examTips": [
+   "MP cuts AP at AP's maximum.",
+   "Diminishing returns = short run; returns to scale = long run.",
+   "External economies come from the industry, not the firm."
+  ],
+  "videos": [
+   {
+    "topic": "Production",
+    "search": "law of diminishing returns total average marginal product economies of scale",
+    "task": "Plot TP, AP, MP from a table."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Paper aeroplanes",
+    "steps": "Add workers one at a time to a table with one pair of scissors and one stapler making paper aeroplanes for 3 minutes; record output and compute MP to show diminishing returns."
+   }
+  ]
+ },
+ {
+  "topic": "Factors of Production",
+  "coverage": [
+   "Land: features and reward (rent); economic rent and transfer earnings",
+   "Labour: features, supply of labour, efficiency and mobility of labour; wages",
+   "Capital: types (fixed, circulating, social), capital formation; reward (interest)",
+   "Entrepreneur: functions; reward (profit)",
+   "Factor rewards and theories (marginal productivity)"
+  ],
+  "intro": "The factors of production are the resources used to produce goods and services: land, labour, capital and entrepreneurship. Each earns a reward: rent, wages, interest and profit. JAMB tests features and rewards of each factor, efficiency and mobility of labour, types of capital and functions of the entrepreneur.",
+  "sections": [
+   {
+    "heading": "1.1 Land",
+    "points": [
+     "Land includes all natural resources: soil, minerals, forests, rivers, sea.",
+     "Features: free gift of nature, fixed in supply, geographically immobile, subject to diminishing returns, varies in fertility.",
+     "Reward: rent. Economic rent is earnings above transfer earnings (the minimum needed to keep a factor in its present use)."
+    ],
+    "examples": [
+     {
+      "question": "A footballer earns N2m per month but would play for N500,000 rather than change jobs. Economic rent?",
+      "solution": "N1.5m (transfer earnings N500,000)."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Labour",
+    "paras": [
+     "Labour is human effort, physical or mental, used in production. Its reward is wages or salaries. Labour cannot be separated from the labourer and cannot be stored."
+    ],
+    "points": [
+     "Supply of labour depends on population size and structure, working age, participation rate (women, education), hours worked, wage rate, migration.",
+     "Efficiency of labour depends on education and training, health, working conditions, wages and incentives, tools and machines, management.",
+     "Mobility: geographical (moving between places) and occupational (changing jobs). Barriers: family ties, cost of moving, cultural and language differences, lack of skills, ignorance of vacancies, discrimination.",
+     "Wages are determined by demand and supply of labour, trade union bargaining, government minimum wage (N70,000 per month from 2024 in Nigeria)."
+    ]
+   },
+   {
+    "heading": "1.3 Capital",
+    "table": {
+     "headers": [
+      "Type",
+      "Meaning",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Fixed capital",
+       "durable, used repeatedly",
+       "machines, buildings, vehicles"
+      ],
+      [
+       "Circulating (working) capital",
+       "used up in one production cycle",
+       "raw materials, fuel, cash"
+      ],
+      [
+       "Social capital",
+       "owned by society",
+       "roads, schools, hospitals"
+      ],
+      [
+       "Human capital",
+       "skills and knowledge of workers",
+       "education, training"
+      ]
+     ],
+     "caption": "Types of capital"
+    },
+    "paras": [
+     "Capital is man-made goods used to produce other goods. Its reward is interest. Capital formation (accumulation) requires saving, which means sacrificing current consumption. Depreciation is the wearing out of capital."
+    ]
+   },
+   {
+    "heading": "1.4 The entrepreneur",
+    "points": [
+     "Functions: initiates business ideas, organises and coordinates other factors, bears risks and uncertainty, makes decisions, raises capital, innovates.",
+     "Reward: profit (residual income after paying other factors); may be a loss.",
+     "Normal profit is the minimum to keep the entrepreneur in the business; supernormal profit is above that.",
+     "Uninsurable risks (changes in demand, fashion, government policy) are borne by the entrepreneur."
+    ]
+   },
+   {
+    "heading": "1.5 Factor rewards",
+    "paras": [
+     "The marginal productivity theory states that a factor is paid according to the value of its marginal product. A firm employs labour up to the point where the wage equals the marginal revenue product (MRP = MP x price)."
+    ],
+    "examples": [
+     {
+      "question": "The 5th worker adds 4 units, each sold at N2,500. MRP?",
+      "solution": "N10,000: the firm employs him if the wage is N10,000 or less."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Reward",
+    "question": "The reward for capital is:",
+    "solution": "interest."
+   },
+   {
+    "title": "Land",
+    "question": "A feature of land is that it is:",
+    "solution": "fixed in supply and geographically immobile."
+   },
+   {
+    "title": "Mobility",
+    "question": "A teacher becoming a banker shows:",
+    "solution": "occupational mobility."
+   },
+   {
+    "title": "Capital",
+    "question": "Raw materials are an example of:",
+    "solution": "circulating (working) capital."
+   },
+   {
+    "title": "Entrepreneur",
+    "question": "The main function of the entrepreneur is:",
+    "solution": "risk-bearing and organising the other factors."
+   },
+   {
+    "title": "Economic rent",
+    "question": "Economic rent is:",
+    "solution": "earnings above transfer earnings."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Transfer earnings",
+    "meaning": "Minimum payment to keep a factor in its present use."
+   },
+   {
+    "term": "Mobility of labour",
+    "meaning": "Ease of moving between jobs or places."
+   },
+   {
+    "term": "Capital formation",
+    "meaning": "Accumulation of capital goods."
+   },
+   {
+    "term": "Normal profit",
+    "meaning": "Minimum profit to keep an entrepreneur in business."
+   }
+  ],
+  "examTips": [
+   "Land-rent, labour-wages, capital-interest, entrepreneur-profit.",
+   "Economic rent = earnings - transfer earnings.",
+   "Entrepreneur bears uninsurable risks."
+  ],
+  "videos": [
+   {
+    "topic": "Factors of production",
+    "search": "factors of production land labour capital entrepreneur rewards economics",
+    "task": "List local examples of each factor."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Business case",
+    "steps": "Interview a local business owner (e.g. a bakery) to identify their land, labour, capital and entrepreneurial roles and rewards."
+   }
+  ]
+ },
+ {
+  "topic": "Theory of Costs & Revenue",
+  "coverage": [
+   "Cost concepts: fixed, variable, total, average, marginal; short-run and long-run costs",
+   "Shapes of cost curves; relationship between MC and AC",
+   "Revenue concepts: total, average and marginal revenue",
+   "Profit maximisation (MC = MR); break-even and shut-down points",
+   "Opportunity cost, explicit and implicit costs"
+  ],
+  "intro": "Costs are the expenses of producing output, and revenue is the income from selling it. Firms maximise profit where marginal cost equals marginal revenue. JAMB tests cost calculations (TC, AFC, AVC, ATC, MC), the U-shaped curves, revenue concepts and the profit-maximising condition.",
+  "sections": [
+   {
+    "heading": "1.1 Cost concepts",
+    "formula": "TC = TFC + TVC; AFC = TFC/Q; AVC = TVC/Q; ATC = TC/Q = AFC + AVC; MC = change in TC / change in Q",
+    "table": {
+     "headers": [
+      "Q",
+      "TFC",
+      "TVC",
+      "TC",
+      "ATC",
+      "MC"
+     ],
+     "rows": [
+      [
+       "0",
+       "100",
+       "0",
+       "100",
+       "-",
+       "-"
+      ],
+      [
+       "1",
+       "100",
+       "50",
+       "150",
+       "150",
+       "50"
+      ],
+      [
+       "2",
+       "100",
+       "80",
+       "180",
+       "90",
+       "30"
+      ],
+      [
+       "3",
+       "100",
+       "120",
+       "220",
+       "73.3",
+       "40"
+      ],
+      [
+       "4",
+       "100",
+       "180",
+       "280",
+       "70",
+       "60"
+      ],
+      [
+       "5",
+       "100",
+       "270",
+       "370",
+       "74",
+       "90"
+      ]
+     ],
+     "caption": "Cost schedule (naira)"
+    },
+    "points": [
+     "Fixed costs do not change with output (rent, salaries of permanent staff, insurance); they exist even at zero output.",
+     "Variable costs change with output (raw materials, wages of casual workers, fuel).",
+     "Explicit costs are actual payments; implicit costs are the opportunity cost of the owner's own resources."
+    ]
+   },
+   {
+    "heading": "1.2 Shapes of cost curves",
+    "paras": [
+     "AFC falls continuously as output rises. AVC, ATC and MC are U-shaped because of the law of variable proportions. MC cuts AVC and ATC at their minimum points. In the long run, the LAC curve is U-shaped (economies then diseconomies of scale) and envelopes short-run curves."
+    ],
+    "diagrams": [
+     {
+      "type": "cost-curves",
+      "showAVC": true,
+      "caption": "Short-run cost curves: MC cuts AVC and ATC at their lowest points."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Revenue concepts",
+    "formula": "TR = P x Q; AR = TR/Q = P; MR = change in TR / change in Q",
+    "table": {
+     "headers": [
+      "Q",
+      "P = AR",
+      "TR",
+      "MR"
+     ],
+     "rows": [
+      [
+       "1",
+       "20",
+       "20",
+       "20"
+      ],
+      [
+       "2",
+       "18",
+       "36",
+       "16"
+      ],
+      [
+       "3",
+       "16",
+       "48",
+       "12"
+      ],
+      [
+       "4",
+       "14",
+       "56",
+       "8"
+      ],
+      [
+       "5",
+       "12",
+       "60",
+       "4"
+      ]
+     ],
+     "caption": "Revenue for a firm facing a downward-sloping demand curve"
+    },
+    "points": [
+     "In perfect competition price is constant, so AR = MR = P (horizontal line).",
+     "Under imperfect competition AR slopes down and MR lies below AR."
+    ]
+   },
+   {
+    "heading": "1.4 Profit maximisation",
+    "points": [
+     "Profit = TR - TC. A firm maximises profit where MC = MR (and MC is rising).",
+     "Break-even point: TR = TC (ATC = AR); normal profit only.",
+     "Shut-down point (short run): price falls below minimum AVC; the firm cannot cover variable costs.",
+     "In the short run a firm continues producing at a loss as long as price covers AVC (it contributes to fixed costs)."
+    ],
+    "examples": [
+     {
+      "question": "A firm sells 100 units at N50 each. TFC = N1,000 and AVC = N30. Profit?",
+      "solution": "TR = 5,000; TC = 1,000 + 3,000 = 4,000; profit N1,000."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "TC",
+    "question": "TFC = N500, TVC = N700. TC?",
+    "solution": "N1,200."
+   },
+   {
+    "title": "AFC",
+    "question": "TFC = N600 at output 20. AFC?",
+    "solution": "N30."
+   },
+   {
+    "title": "MC",
+    "question": "TC rises from N220 to N280 when output rises from 3 to 4. MC?",
+    "solution": "N60."
+   },
+   {
+    "title": "Curve",
+    "question": "Which cost curve falls continuously?",
+    "solution": "AFC."
+   },
+   {
+    "title": "Profit",
+    "question": "Profit-maximising condition?",
+    "solution": "MC = MR."
+   },
+   {
+    "title": "Shut down",
+    "question": "A firm shuts down in the short run when price is below:",
+    "solution": "minimum AVC."
+   },
+   {
+    "title": "AR",
+    "question": "Average revenue is equal to:",
+    "solution": "price."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Fixed cost",
+    "meaning": "Cost that does not vary with output."
+   },
+   {
+    "term": "Marginal cost",
+    "meaning": "Extra cost of one more unit."
+   },
+   {
+    "term": "Average revenue",
+    "meaning": "Revenue per unit = price."
+   },
+   {
+    "term": "Break-even",
+    "meaning": "Point where TR = TC."
+   }
+  ],
+  "examTips": [
+   "ATC = AFC + AVC.",
+   "MC cuts ATC and AVC at their minimum.",
+   "Profit is maximum where MC = MR."
+  ],
+  "videos": [
+   {
+    "topic": "Costs and revenue",
+    "search": "fixed variable average marginal cost curves revenue profit maximisation economics",
+    "task": "Complete a cost table and plot the curves."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Bakery costs",
+    "steps": "Estimate the fixed and variable costs of a small bakery producing 100, 200 and 300 loaves; calculate ATC and MC and discuss the best output."
+   }
+  ]
+ },
+ {
+  "topic": "Market Structures",
+  "coverage": [
+   "Meaning of market; types of market structure",
+   "Perfect competition: assumptions, short-run and long-run equilibrium",
+   "Monopoly: sources, equilibrium, price discrimination, merits and demerits, control",
+   "Monopolistic competition and oligopoly (features, product differentiation, kinked demand)",
+   "Comparison of market structures; cartels; contestable markets (brief)"
+  ],
+  "intro": "Market structure describes the number of firms, the type of product and the ease of entry into an industry. It ranges from perfect competition (many firms, identical products) to monopoly (one firm). JAMB tests assumptions of perfect competition, equilibrium of firms, sources of monopoly power, price discrimination and features of oligopoly and monopolistic competition.",
+  "sections": [
+   {
+    "heading": "1.1 Perfect competition",
+    "points": [
+     "Assumptions: many buyers and sellers; homogeneous product; free entry and exit; perfect knowledge; perfect mobility of factors; no transport costs; firms are price takers.",
+     "The firm's demand curve is horizontal (perfectly elastic): P = AR = MR.",
+     "Short run: firms may make supernormal profits or losses. Long run: free entry and exit remove supernormal profits; firms earn only normal profit where P = MC = minimum ATC.",
+     "Examples close to perfect competition: markets for agricultural produce, foreign exchange (in theory)."
+    ]
+   },
+   {
+    "heading": "1.2 Monopoly",
+    "paras": [
+     "A monopoly is a market with a single seller of a product with no close substitutes and barriers to entry. The monopolist is a price maker but faces a downward-sloping demand curve; it cannot set both price and quantity."
+    ],
+    "points": [
+     "Sources: control of raw materials, patents and copyrights, government licence or statute (e.g. formerly NEPA), economies of scale (natural monopoly), mergers, high start-up costs.",
+     "Equilibrium where MC = MR; price is read from the AR curve above, giving supernormal profit that can persist in the long run.",
+     "Price discrimination: charging different prices to different buyers for the same product (e.g. electricity tariffs, airline seats, doctors). Conditions: markets can be separated, different elasticities, no resale.",
+     "Demerits: higher prices, lower output, exploitation, inefficiency. Merits: economies of scale, research funds, avoid wasteful duplication.",
+     "Control: legislation (Federal Competition and Consumer Protection Commission, FCCPC), price regulation, nationalisation, encouraging competition."
+    ]
+   },
+   {
+    "heading": "1.3 Monopolistic competition and oligopoly",
+    "table": {
+     "headers": [
+      "Feature",
+      "Monopolistic competition",
+      "Oligopoly"
+     ],
+     "rows": [
+      [
+       "Number of firms",
+       "many",
+       "few large firms"
+      ],
+      [
+       "Product",
+       "differentiated (brands)",
+       "homogeneous or differentiated"
+      ],
+      [
+       "Entry",
+       "free",
+       "difficult (barriers)"
+      ],
+      [
+       "Key behaviour",
+       "advertising, branding",
+       "interdependence; price rigidity (kinked demand curve), non-price competition, possible collusion (cartels)"
+      ],
+      [
+       "Examples",
+       "restaurants, hairdressers, soap brands",
+       "telecom networks (MTN, Airtel, Glo), cement, banks, petrol marketers"
+      ]
+     ],
+     "caption": "Imperfect competition"
+    },
+    "paras": [
+     "A cartel is a group of firms or countries that agree to fix prices or output (e.g. OPEC). A duopoly has two sellers."
+    ]
+   },
+   {
+    "heading": "1.4 Comparison",
+    "table": {
+     "headers": [
+      "",
+      "Perfect competition",
+      "Monopolistic comp.",
+      "Oligopoly",
+      "Monopoly"
+     ],
+     "rows": [
+      [
+       "Firms",
+       "very many",
+       "many",
+       "few",
+       "one"
+      ],
+      [
+       "Product",
+       "identical",
+       "differentiated",
+       "similar/differentiated",
+       "unique"
+      ],
+      [
+       "Demand curve",
+       "horizontal",
+       "downward, elastic",
+       "kinked",
+       "downward"
+      ],
+      [
+       "Long-run profit",
+       "normal",
+       "normal",
+       "supernormal possible",
+       "supernormal"
+      ]
+     ],
+     "caption": "Market structures compared"
+    }
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Perfect",
+    "question": "In perfect competition the firm's demand curve is:",
+    "solution": "perfectly elastic (horizontal)."
+   },
+   {
+    "title": "Long run",
+    "question": "In the long run a perfectly competitive firm earns:",
+    "solution": "normal profit."
+   },
+   {
+    "title": "Monopoly",
+    "question": "A source of monopoly power is:",
+    "solution": "a patent / control of raw materials / government licence."
+   },
+   {
+    "title": "Discrimination",
+    "question": "A condition for price discrimination?",
+    "solution": "Markets can be separated with different elasticities and no resale."
+   },
+   {
+    "title": "Oligopoly",
+    "question": "The kinked demand curve is associated with:",
+    "solution": "oligopoly."
+   },
+   {
+    "title": "Cartel",
+    "question": "OPEC is an example of:",
+    "solution": "a cartel."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Price taker",
+    "meaning": "Firm that accepts the market price."
+   },
+   {
+    "term": "Monopoly",
+    "meaning": "Single seller with no close substitutes."
+   },
+   {
+    "term": "Price discrimination",
+    "meaning": "Different prices for the same product."
+   },
+   {
+    "term": "Oligopoly",
+    "meaning": "Market dominated by a few firms."
+   }
+  ],
+  "examTips": [
+   "Perfect competition: P = AR = MR.",
+   "All firms maximise profit at MC = MR.",
+   "Product differentiation = monopolistic competition."
+  ],
+  "videos": [
+   {
+    "topic": "Market structures",
+    "search": "perfect competition monopoly oligopoly monopolistic competition economics",
+    "task": "Make a comparison table."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Market classification",
+    "steps": "List ten Nigerian markets (telecoms, garri sellers, electricity distribution, cement, barbers) and classify each market structure with reasons."
+   }
+  ]
+ },
+ {
+  "topic": "National Income",
+  "coverage": [
+   "Concepts: GDP, GNP, NNP, national income at market price and factor cost, per capita income, disposable income",
+   "Methods of measurement: output (product), income, expenditure; problems of measurement",
+   "Uses and limitations of national income statistics",
+   "Circular flow of income; consumption, saving and investment; the multiplier (simple)"
+  ],
+  "intro": "National income is the total value of goods and services produced in a country in a year. It is measured by the output, income or expenditure method and is used to compare living standards and growth. JAMB tests definitions and conversions (GDP to GNP to NNP), calculation questions, problems of measurement and the multiplier.",
+  "sections": [
+   {
+    "heading": "1.1 Concepts",
+    "table": {
+     "headers": [
+      "Concept",
+      "Definition / formula"
+     ],
+     "rows": [
+      [
+       "GDP",
+       "value of final goods and services produced within a country in a year (by citizens and foreigners)"
+      ],
+      [
+       "GNP",
+       "GDP + net income from abroad (income of citizens abroad minus income of foreigners at home)"
+      ],
+      [
+       "NNP",
+       "GNP - depreciation (capital consumption)"
+      ],
+      [
+       "National income (NNP at factor cost)",
+       "NNP at market price - indirect taxes + subsidies"
+      ],
+      [
+       "Per capita income",
+       "national income / population"
+      ],
+      [
+       "Disposable income",
+       "personal income - direct taxes"
+      ]
+     ],
+     "caption": "National income concepts"
+    },
+    "examples": [
+     {
+      "question": "GDP = N800bn, net income from abroad = -N50bn, depreciation = N30bn, indirect taxes = N40bn, subsidies = N10bn. Find GNP, NNP and NI at factor cost.",
+      "solution": "GNP = 750; NNP = 720; NI = 720 - 40 + 10 = N690bn."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Methods of measurement",
+    "points": [
+     "Output (product/value-added) method: sum of value added at each stage of production to avoid double counting.",
+     "Income method: sum of factor incomes (wages, rent, interest, profits); transfer payments (pensions, gifts, scholarships) are excluded.",
+     "Expenditure method: C + I + G + (X - M), i.e. consumption, investment, government spending and net exports.",
+     "All three methods should give the same total (in theory)."
+    ],
+    "examples": [
+     {
+      "question": "C = 500, I = 150, G = 200, X = 120, M = 170 (N bn). GDP by expenditure?",
+      "solution": "500 + 150 + 200 + (120 - 170) = N800bn."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Problems of measurement in Nigeria",
+    "points": [
+     "Double counting.",
+     "Large subsistence sector and informal sector not recorded.",
+     "Illiteracy and poor record keeping.",
+     "Inadequate statistical data and personnel.",
+     "Valuing government services and depreciation.",
+     "Changes in prices (need to use real, not nominal, values)."
+    ]
+   },
+   {
+    "heading": "1.4 Uses and limitations",
+    "points": [
+     "Uses: measuring standard of living and growth, comparing countries, planning, policy formulation, international obligations (e.g. contributions to the UN).",
+     "Limitations: per capita income ignores distribution of income; does not show quality of life, leisure, pollution; different price levels and exchange rates distort comparisons; non-market activities excluded."
+    ]
+   },
+   {
+    "heading": "1.5 Circular flow and the multiplier",
+    "paras": [
+     "In a simple two-sector economy, households supply factors to firms and receive income; they spend it on firms' goods. Leakages (saving, taxes, imports) reduce the flow; injections (investment, government spending, exports) add to it. Equilibrium: injections = leakages.",
+     "The multiplier shows that an increase in investment increases national income by a larger amount."
+    ],
+    "formula": "Multiplier k = 1 / (1 - MPC) = 1 / MPS; change in income = k x change in investment; MPC + MPS = 1",
+    "examples": [
+     {
+      "question": "MPC = 0.8. Investment rises by N10bn. Change in income?",
+      "solution": "k = 1/0.2 = 5; income rises by N50bn."
+     }
+    ],
+    "diagrams": [
+     {
+      "type": "generic",
+      "width": 300,
+      "height": 150,
+      "shapes": [
+       {
+        "kind": "rect",
+        "x": 10,
+        "y": 55,
+        "w": 90,
+        "h": 40
+       },
+       {
+        "kind": "text",
+        "x": 55,
+        "y": 80,
+        "text": "Households"
+       },
+       {
+        "kind": "rect",
+        "x": 200,
+        "y": 55,
+        "w": 90,
+        "h": 40
+       },
+       {
+        "kind": "text",
+        "x": 245,
+        "y": 80,
+        "text": "Firms"
+       },
+       {
+        "kind": "arrow",
+        "x1": 100,
+        "y1": 62,
+        "x2": 200,
+        "y2": 62
+       },
+       {
+        "kind": "arrow",
+        "x1": 200,
+        "y1": 88,
+        "x2": 100,
+        "y2": 88
+       },
+       {
+        "kind": "text",
+        "x": 150,
+        "y": 30,
+        "text": "factors / spending"
+       },
+       {
+        "kind": "text",
+        "x": 150,
+        "y": 120,
+        "text": "income / goods"
+       }
+      ],
+      "caption": "Simple circular flow of income between households and firms."
+     }
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "GNP",
+    "question": "GNP = GDP + ?",
+    "solution": "net income (factor income) from abroad."
+   },
+   {
+    "title": "Depreciation",
+    "question": "NNP = GNP minus:",
+    "solution": "depreciation."
+   },
+   {
+    "title": "Transfer",
+    "question": "Why are pensions excluded from national income?",
+    "solution": "They are transfer payments (no production in return)."
+   },
+   {
+    "title": "Per capita",
+    "question": "National income N900bn, population 180m. Per capita income?",
+    "solution": "N5,000."
+   },
+   {
+    "title": "Multiplier",
+    "question": "MPS = 0.25. Multiplier?",
+    "solution": "4."
+   },
+   {
+    "title": "Double counting",
+    "question": "Double counting is avoided by:",
+    "solution": "counting only final goods or value added."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "GDP",
+    "meaning": "Value of output produced within a country."
+   },
+   {
+    "term": "Per capita income",
+    "meaning": "National income divided by population."
+   },
+   {
+    "term": "Transfer payment",
+    "meaning": "Payment without production in return."
+   },
+   {
+    "term": "Multiplier",
+    "meaning": "Ratio of change in income to change in investment."
+   }
+  ],
+  "examTips": [
+   "Market price - indirect taxes + subsidies = factor cost.",
+   "k = 1/(1 - MPC).",
+   "Exclude transfer payments and intermediate goods."
+  ],
+  "videos": [
+   {
+    "topic": "National income",
+    "search": "GDP GNP NNP methods of measuring national income multiplier economics",
+    "task": "Practise conversion problems."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Value added chain",
+    "steps": "Trace bread from wheat farmer to miller to baker to shop, assign prices, and show that total value added equals final price."
+   }
+  ]
+ },
+ {
+  "topic": "Money & Inflation",
+  "coverage": [
+   "Barter and its problems; evolution, functions and qualities of money; types of money",
+   "Demand for money (Keynesian motives) and supply of money; value of money and the quantity theory (MV = PT)",
+   "Inflation: meaning, types (demand-pull, cost-push, imported, hyperinflation), measurement (CPI), effects and control",
+   "Deflation, disinflation and stagflation"
+  ],
+  "intro": "Money is anything generally accepted as a medium of exchange. Its value depends on the price level: when prices rise persistently (inflation), money loses value. JAMB tests functions and qualities of money, the motives for holding money, the quantity theory, causes and effects of inflation and its control.",
+  "sections": [
+   {
+    "heading": "1.1 Barter and money",
+    "points": [
+     "Barter is direct exchange of goods for goods. Problems: double coincidence of wants, indivisibility of goods, lack of a common measure of value, difficulty of storing wealth, difficulty of deferred payment.",
+     "Evolution: commodity money (cowries, manillas, salt), metallic coins, paper money, bank deposits (cheques), electronic money (cards, transfers, eNaira).",
+     "Functions: medium of exchange, unit of account (measure of value), store of value, standard of deferred payment.",
+     "Qualities: general acceptability, portability, divisibility, durability, homogeneity, scarcity (limited supply), stability of value, recognisability."
+    ]
+   },
+   {
+    "heading": "1.2 Demand and supply of money",
+    "points": [
+     "Keynes' motives for holding money (liquidity preference): transactions motive (day-to-day spending), precautionary motive (emergencies), speculative motive (to take advantage of changes in bond prices/interest rates).",
+     "Money supply: currency in circulation plus demand deposits (narrow money, M1) plus savings and time deposits (broad money, M2). It is controlled by the Central Bank of Nigeria."
+    ],
+    "formula": "Quantity theory (Fisher): MV = PT, where M = money supply, V = velocity of circulation, P = price level, T = volume of transactions",
+    "examples": [
+     {
+      "question": "M = N500bn, V = 4, T = 1000bn units. Price level?",
+      "solution": "P = MV/T = 2."
+     },
+     {
+      "question": "If V and T are constant and M doubles, what happens to P?",
+      "solution": "P doubles."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Inflation",
+    "paras": [
+     "Inflation is a persistent rise in the general price level, which reduces the purchasing power of money. It is measured by the Consumer Price Index (CPI), published in Nigeria by the National Bureau of Statistics."
+    ],
+    "table": {
+     "headers": [
+      "Type",
+      "Cause"
+     ],
+     "rows": [
+      [
+       "Demand-pull",
+       "aggregate demand exceeds supply ('too much money chasing too few goods')"
+      ],
+      [
+       "Cost-push",
+       "rising costs of production: wages, fuel, raw materials, exchange-rate depreciation"
+      ],
+      [
+       "Imported",
+       "rising prices of imported goods"
+      ],
+      [
+       "Structural",
+       "bottlenecks in agriculture, infrastructure"
+      ],
+      [
+       "Hyperinflation (galloping)",
+       "extremely rapid inflation, money becomes almost worthless"
+      ],
+      [
+       "Creeping",
+       "mild, slow rise in prices"
+      ]
+     ],
+     "caption": "Types of inflation"
+    }
+   },
+   {
+    "heading": "1.4 Effects and control",
+    "table": {
+     "headers": [
+      "Gainers",
+      "Losers"
+     ],
+     "rows": [
+      [
+       "debtors (repay with money of lower value)",
+       "creditors and lenders"
+      ],
+      [
+       "businessmen with stocks (higher profits)",
+       "fixed income earners (pensioners, salary earners)"
+      ],
+      [
+       "government (higher tax revenue, lower real debt)",
+       "savers"
+      ]
+     ],
+     "caption": "Effects of inflation"
+    },
+    "points": [
+     "Other effects: discourages saving, balance of payments problems (exports less competitive), uncertainty, hoarding.",
+     "Monetary control: raise the Monetary Policy Rate, increase reserve requirements, open market sales of securities, credit restrictions.",
+     "Fiscal control: reduce government spending, increase taxes, budget surplus.",
+     "Others: increase production, price control, wage restraint, improve infrastructure.",
+     "Deflation: persistent fall in prices (reduces output and employment). Stagflation: inflation with stagnation and unemployment. Disinflation: falling rate of inflation."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Barter",
+    "question": "The main problem of barter is:",
+    "solution": "double coincidence of wants."
+   },
+   {
+    "title": "Function",
+    "question": "Money used to compare values of goods serves as a:",
+    "solution": "unit of account."
+   },
+   {
+    "title": "Motive",
+    "question": "Holding money for emergencies is the:",
+    "solution": "precautionary motive."
+   },
+   {
+    "title": "Inflation",
+    "question": "Who gains from inflation?",
+    "solution": "Debtors."
+   },
+   {
+    "title": "Cost-push",
+    "question": "An increase in petrol price leading to higher prices is:",
+    "solution": "cost-push inflation."
+   },
+   {
+    "title": "Control",
+    "question": "A monetary measure to control inflation?",
+    "solution": "Raising the Monetary Policy Rate / open market sales."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Money",
+    "meaning": "Generally accepted medium of exchange."
+   },
+   {
+    "term": "Inflation",
+    "meaning": "Persistent rise in the general price level."
+   },
+   {
+    "term": "Velocity of circulation",
+    "meaning": "Number of times money changes hands."
+   },
+   {
+    "term": "Liquidity preference",
+    "meaning": "Desire to hold money."
+   }
+  ],
+  "examTips": [
+   "Four functions: medium, unit, store, deferred payment.",
+   "Inflation hurts creditors and fixed-income earners.",
+   "MV = PT."
+  ],
+  "videos": [
+   {
+    "topic": "Money and inflation",
+    "search": "functions of money quantity theory types of inflation control economics",
+    "task": "Track the price of five goods for a month."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Barter game",
+    "steps": "Give students different items and let them trade by barter for 5 minutes, then introduce token money; discuss the difficulties of barter."
+   }
+  ]
+ },
+ {
+  "topic": "Financial Institutions",
+  "coverage": [
+   "Central Bank of Nigeria: functions and instruments of monetary policy",
+   "Commercial banks: functions, credit creation; merchant banks",
+   "Development banks and specialised institutions (BOI, BOA, NEXIM, FMBN); microfinance banks",
+   "Money market and capital market; Nigerian Exchange; insurance companies, building societies, NDIC, SEC",
+   "Financial sector reforms (bank consolidation, cashless policy)"
+  ],
+  "intro": "Financial institutions mobilise savings and provide credit for investment. The Central Bank regulates them and controls the money supply. JAMB tests the functions of the CBN and commercial banks, credit creation, instruments of monetary policy, and the money and capital markets.",
+  "sections": [
+   {
+    "heading": "1.1 Central Bank of Nigeria (CBN, established 1958, began operations 1959)",
+    "points": [
+     "Issues currency (with the Nigerian Security Printing and Minting Company).",
+     "Banker to the government and manages the national debt.",
+     "Banker to commercial banks and lender of last resort.",
+     "Controls money supply and credit (monetary policy); maintains price and exchange-rate stability.",
+     "Manages external reserves; supervises and regulates banks; clearing house."
+    ],
+    "table": {
+     "headers": [
+      "Instrument",
+      "To reduce money supply"
+     ],
+     "rows": [
+      [
+       "Open market operations",
+       "sell government securities"
+      ],
+      [
+       "Monetary Policy Rate (bank rate)",
+       "raise it"
+      ],
+      [
+       "Cash reserve ratio",
+       "raise it"
+      ],
+      [
+       "Liquidity ratio",
+       "raise it"
+      ],
+      [
+       "Special deposits, moral suasion, selective credit control",
+       "apply restrictions"
+      ]
+     ],
+     "caption": "Tools of monetary policy"
+    }
+   },
+   {
+    "heading": "1.2 Commercial banks",
+    "points": [
+     "Functions: accept deposits (current, savings, fixed), grant loans and overdrafts, provide means of payment (cheques, cards, transfers), safe custody, foreign exchange, financial advice, agency services.",
+     "Credit creation: banks lend out deposits beyond the cash reserve, creating new deposits."
+    ],
+    "formula": "Total deposits created = initial deposit / cash reserve ratio",
+    "examples": [
+     {
+      "question": "Initial deposit N10,000; cash reserve ratio 20%. Total deposits created?",
+      "solution": "10,000 / 0.2 = N50,000 (new credit N40,000)."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Other institutions",
+    "table": {
+     "headers": [
+      "Institution",
+      "Role"
+     ],
+     "rows": [
+      [
+       "Merchant banks",
+       "wholesale banking, medium and long-term loans, underwriting"
+      ],
+      [
+       "Bank of Industry (BOI)",
+       "long-term loans for industry"
+      ],
+      [
+       "Bank of Agriculture (BOA)",
+       "credit to farmers"
+      ],
+      [
+       "Nigerian Export-Import Bank (NEXIM)",
+       "finances exports"
+      ],
+      [
+       "Federal Mortgage Bank (FMBN)",
+       "housing finance; National Housing Fund"
+      ],
+      [
+       "Microfinance banks",
+       "small loans to low-income people and small businesses"
+      ],
+      [
+       "Nigeria Deposit Insurance Corporation (NDIC)",
+       "insures deposits; protects depositors when banks fail"
+      ],
+      [
+       "Securities and Exchange Commission (SEC)",
+       "regulates the capital market"
+      ],
+      [
+       "Insurance companies, pension fund administrators",
+       "mobilise long-term savings"
+      ]
+     ],
+     "caption": "Other financial institutions"
+    }
+   },
+   {
+    "heading": "1.4 Money and capital markets",
+    "table": {
+     "headers": [
+      "Money market",
+      "Capital market"
+     ],
+     "rows": [
+      [
+       "short-term funds (under one year)",
+       "long-term funds"
+      ],
+      [
+       "instruments: treasury bills, call money, commercial papers, certificates of deposit",
+       "instruments: shares, bonds, debentures, government stocks"
+      ],
+      [
+       "institutions: CBN, commercial and merchant banks, discount houses",
+       "institutions: Nigerian Exchange (NGX), issuing houses, stockbrokers, SEC"
+      ]
+     ],
+     "caption": "Money vs capital market"
+    },
+    "paras": [
+     "Reforms: 2004-2005 consolidation raised banks' minimum capital to N25bn, reducing banks from 89 to about 25; cashless policy (2012) promotes electronic payments; 2024 recapitalisation set new minimum capital (N500bn for international commercial banks)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "CBN",
+    "question": "Lender of last resort is the:",
+    "solution": "Central Bank."
+   },
+   {
+    "title": "Credit creation",
+    "question": "Deposit N5,000, reserve ratio 10%. Total deposits?",
+    "solution": "N50,000."
+   },
+   {
+    "title": "Instrument",
+    "question": "To increase money supply the CBN may:",
+    "solution": "buy securities / lower the MPR / lower reserve ratios."
+   },
+   {
+    "title": "NDIC",
+    "question": "Function of NDIC?",
+    "solution": "Insures bank deposits."
+   },
+   {
+    "title": "Capital market",
+    "question": "Which is a capital market instrument: treasury bill or share?",
+    "solution": "Share."
+   },
+   {
+    "title": "Microfinance",
+    "question": "Microfinance banks mainly serve:",
+    "solution": "low-income earners and small businesses."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Monetary policy",
+    "meaning": "CBN control of money supply and interest rates."
+   },
+   {
+    "term": "Credit creation",
+    "meaning": "Expansion of deposits through bank lending."
+   },
+   {
+    "term": "Money market",
+    "meaning": "Market for short-term funds."
+   },
+   {
+    "term": "Capital market",
+    "meaning": "Market for long-term funds."
+   }
+  ],
+  "examTips": [
+   "Selling securities reduces money supply.",
+   "Credit multiplier = 1/reserve ratio.",
+   "Treasury bills: money market; shares: capital market."
+  ],
+  "videos": [
+   {
+    "topic": "Banking",
+    "search": "functions of central bank commercial bank credit creation money market capital market Nigeria",
+    "task": "Calculate credit creation examples."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Bank visit",
+    "steps": "Visit a bank or study its website; list the accounts, loans and electronic services it offers and classify them under bank functions."
+   }
+  ]
+ },
+ {
+  "topic": "Public Finance",
+  "coverage": [
+   "Meaning and objectives of public finance; fiscal policy",
+   "Sources of government revenue: taxes, rates, fees, royalties and rents (oil), loans, grants",
+   "Taxation: principles (canons), types (direct, indirect), progressive, proportional, regressive; incidence and effects",
+   "Government expenditure: recurrent and capital; budget (surplus, deficit, balanced)",
+   "Public debt (internal and external); revenue allocation in Nigeria (Federation Account)"
+  ],
+  "intro": "Public finance deals with how governments raise revenue and spend it. Taxation is the main source of non-oil revenue, and the budget shows planned revenue and expenditure. JAMB tests canons of taxation, types of taxes, incidence, budgets and deficit financing, public debt and revenue allocation.",
+  "sections": [
+   {
+    "heading": "1.1 Objectives and sources of revenue",
+    "points": [
+     "Objectives: provide public goods, redistribute income, stabilise the economy, promote growth and development.",
+     "Sources in Nigeria: oil revenue (royalties, petroleum profit tax), company income tax, personal income tax, VAT (7.5%), customs and excise duties, fees, licences, fines, rents, borrowing, grants and aids."
+    ]
+   },
+   {
+    "heading": "1.2 Taxation",
+    "paras": [
+     "A tax is a compulsory levy imposed by government on individuals and firms. Adam Smith's canons (principles): equity (ability to pay), certainty, convenience, economy (cheap to collect). Others: flexibility, productivity, simplicity, neutrality."
+    ],
+    "table": {
+     "headers": [
+      "Direct taxes",
+      "Indirect taxes"
+     ],
+     "rows": [
+      [
+       "paid directly to government by those on whom they are levied",
+       "levied on goods and services; burden can be shifted to consumers"
+      ],
+      [
+       "personal income tax, company income tax, capital gains tax, petroleum profit tax",
+       "VAT, import and export duties, excise duties, sales tax"
+      ],
+      [
+       "can be progressive",
+       "often regressive; can discourage consumption of harmful goods"
+      ]
+     ],
+     "caption": "Direct and indirect taxes"
+    },
+    "points": [
+     "Progressive tax: rate rises as income rises (Nigeria's PAYE).",
+     "Proportional tax: same rate for all incomes.",
+     "Regressive tax: takes a larger proportion of low incomes (most indirect taxes).",
+     "Incidence: the final burden. With inelastic demand, most of an indirect tax falls on consumers; with elastic demand, on producers.",
+     "Effects of high taxes: may reduce incentive to work and invest, encourage evasion and avoidance, but can reduce inequality and control inflation."
+    ],
+    "examples": [
+     {
+      "question": "Income N100,000 taxed N10,000; income N200,000 taxed N30,000. Type of tax?",
+      "solution": "Progressive (10% then 15%)."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Government expenditure and the budget",
+    "points": [
+     "Recurrent expenditure: salaries, pensions, maintenance, debt interest.",
+     "Capital expenditure: roads, hospitals, schools, power, buildings.",
+     "Budget: a statement of the government's estimated revenue and expenditure for a fiscal year (in Nigeria January-December).",
+     "Balanced budget: revenue = expenditure. Surplus: revenue > expenditure (used to fight inflation). Deficit: expenditure > revenue (used to fight recession; financed by borrowing or printing money)."
+    ]
+   },
+   {
+    "heading": "1.4 Public debt and revenue allocation",
+    "paras": [
+     "Public debt is money owed by government: internal debt (treasury bills, bonds held by Nigerians) and external debt (from IMF, World Bank, foreign governments, Eurobonds). It is managed by the Debt Management Office (DMO). Debt servicing is payment of interest and principal; heavy debt burdens limit development spending.",
+     "Revenue allocation: federally collected revenue goes into the Federation Account and is shared vertically among federal, state and local governments and horizontally among states using principles such as equality of states, population, land mass, internally generated revenue and derivation (at least 13% for oil-producing states, 1999 Constitution). The Revenue Mobilisation Allocation and Fiscal Commission (RMAFC) advises."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Canon",
+    "question": "The canon of taxation that tax should be based on ability to pay is:",
+    "solution": "equity."
+   },
+   {
+    "title": "Indirect",
+    "question": "VAT is a:",
+    "solution": "an indirect tax."
+   },
+   {
+    "title": "Regressive",
+    "question": "A tax taking a larger share of low incomes is:",
+    "solution": "regressive."
+   },
+   {
+    "title": "Deficit",
+    "question": "A deficit budget occurs when:",
+    "solution": "expenditure exceeds revenue."
+   },
+   {
+    "title": "Derivation",
+    "question": "Minimum derivation share for oil-producing states under the 1999 Constitution?",
+    "solution": "13%."
+   },
+   {
+    "title": "Incidence",
+    "question": "With inelastic demand the incidence of an indirect tax falls mainly on:",
+    "solution": "consumers."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Fiscal policy",
+    "meaning": "Use of taxation and spending to influence the economy."
+   },
+   {
+    "term": "Progressive tax",
+    "meaning": "Tax rate rises with income."
+   },
+   {
+    "term": "Incidence of tax",
+    "meaning": "Final burden of a tax."
+   },
+   {
+    "term": "Budget deficit",
+    "meaning": "Expenditure greater than revenue."
+   }
+  ],
+  "examTips": [
+   "Direct taxes cannot be shifted; indirect taxes can.",
+   "Deficit budget for recession; surplus for inflation.",
+   "Derivation is at least 13%."
+  ],
+  "videos": [
+   {
+    "topic": "Public finance",
+    "search": "canons of taxation direct indirect tax budget deficit revenue allocation Nigeria",
+    "task": "Analyse the latest federal budget headlines."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Budget analysis",
+    "steps": "Study a summary of Nigeria's latest budget; identify revenue sources, recurrent and capital spending, and the deficit."
+   }
+  ]
+ },
+ {
+  "topic": "Economic Growth & Development",
+  "coverage": [
+   "Meaning of economic growth and economic development; differences",
+   "Characteristics of developing countries; indicators (per capita income, HDI, literacy, life expectancy)",
+   "Obstacles to development and ways of promoting development",
+   "Development planning in Nigeria: types of plans, national development plans, problems of planning",
+   "Unemployment: types, causes, effects and solutions"
+  ],
+  "intro": "Economic growth is an increase in a country's real output, while economic development is a broader improvement in living standards, including health, education and income distribution. Nigeria uses development plans to guide growth. JAMB tests the difference between growth and development, features of developing countries, obstacles, planning and unemployment.",
+  "sections": [
+   {
+    "heading": "1.1 Growth versus development",
+    "table": {
+     "headers": [
+      "Economic growth",
+      "Economic development"
+     ],
+     "rows": [
+      [
+       "increase in real GDP / output",
+       "improvement in quality of life and structural change"
+      ],
+      [
+       "quantitative",
+       "qualitative and quantitative"
+      ],
+      [
+       "can occur without development (jobless growth)",
+       "includes reduced poverty, unemployment and inequality"
+      ],
+      [
+       "measured by growth rate of GDP",
+       "measured by HDI, literacy, life expectancy, per capita income"
+      ]
+     ],
+     "caption": "Growth vs development"
+    }
+   },
+   {
+    "heading": "1.2 Characteristics of developing countries",
+    "points": [
+     "Low per capita income and widespread poverty.",
+     "Dependence on primary production (agriculture, mining) and mono-product exports (e.g. crude oil).",
+     "High population growth, high dependency ratio.",
+     "Low levels of education, health and technology.",
+     "Poor infrastructure, low savings and investment.",
+     "Unemployment and underemployment; large informal sector.",
+     "Heavy external debt; political instability; corruption."
+    ]
+   },
+   {
+    "heading": "1.3 Obstacles and solutions",
+    "table": {
+     "headers": [
+      "Obstacle",
+      "Remedy"
+     ],
+     "rows": [
+      [
+       "low capital formation (vicious circle of poverty)",
+       "encourage saving, foreign investment"
+      ],
+      [
+       "poor infrastructure",
+       "invest in power, roads, rail"
+      ],
+      [
+       "low skills",
+       "education and training (human capital)"
+      ],
+      [
+       "corruption and instability",
+       "good governance, rule of law"
+      ],
+      [
+       "over-dependence on oil",
+       "diversify into agriculture, manufacturing, services"
+      ],
+      [
+       "rapid population growth",
+       "family planning, education"
+      ]
+     ],
+     "caption": "Obstacles to development"
+    }
+   },
+   {
+    "heading": "1.4 Development planning",
+    "paras": [
+     "A development plan is a government programme setting targets for the economy over a period. Types: short-term (1-3 years, rolling plans), medium-term (4-6 years), long-term (perspective plans, 10-20 years); comprehensive or partial; centralised or decentralised."
+    ],
+    "table": {
+     "headers": [
+      "Plan",
+      "Period",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Colonial Ten-Year Plan",
+       "1946-1956",
+       "first plan, colonial welfare"
+      ],
+      [
+       "First National Development Plan",
+       "1962-1968",
+       "disrupted by the civil war"
+      ],
+      [
+       "Second NDP",
+       "1970-1974",
+       "reconstruction after the war"
+      ],
+      [
+       "Third NDP",
+       "1975-1980",
+       "largest, oil boom"
+      ],
+      [
+       "Fourth NDP",
+       "1981-1985",
+       ""
+      ],
+      [
+       "Rolling plans / Vision 2010, NEEDS",
+       "1990s-2000s",
+       ""
+      ],
+      [
+       "Vision 20:2020, ERGP 2017-2020",
+       "",
+       "Economic Recovery and Growth Plan"
+      ],
+      [
+       "National Development Plan",
+       "2021-2025",
+       "followed by Agenda 2050"
+      ]
+     ],
+     "caption": "Plans in Nigeria"
+    },
+    "points": [
+     "Problems of planning: inadequate data, poor implementation, corruption, political instability, lack of finance, over-ambitious targets, poor coordination."
+    ]
+   },
+   {
+    "heading": "1.5 Unemployment",
+    "table": {
+     "headers": [
+      "Type",
+      "Cause"
+     ],
+     "rows": [
+      [
+       "Frictional",
+       "people between jobs"
+      ],
+      [
+       "Structural",
+       "change in the structure of the economy or technology; skills mismatch"
+      ],
+      [
+       "Cyclical (demand-deficient)",
+       "recession, fall in aggregate demand"
+      ],
+      [
+       "Seasonal",
+       "seasonal activities (farming, tourism)"
+      ],
+      [
+       "Disguised / underemployment",
+       "more workers than needed; working below capacity"
+      ],
+      [
+       "Residual",
+       "physical or mental disability"
+      ]
+     ],
+     "caption": "Types of unemployment"
+    },
+    "points": [
+     "Effects: loss of output, poverty, crime, brain drain, social unrest.",
+     "Solutions: increase investment, vocational training, support for small businesses, agricultural development, expansionary fiscal and monetary policy."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Difference",
+    "question": "An increase in GDP without improvement in welfare is:",
+    "solution": "growth without development."
+   },
+   {
+    "title": "HDI",
+    "question": "The Human Development Index combines:",
+    "solution": "life expectancy, education and per capita income."
+   },
+   {
+    "title": "Plan",
+    "question": "Nigeria's First National Development Plan covered:",
+    "solution": "1962-1968."
+   },
+   {
+    "title": "Unemployment",
+    "question": "Unemployment due to new technology replacing workers is:",
+    "solution": "structural unemployment."
+   },
+   {
+    "title": "Feature",
+    "question": "A feature of developing countries is:",
+    "solution": "dependence on primary products."
+   },
+   {
+    "title": "Planning problem",
+    "question": "A major problem of planning in Nigeria?",
+    "solution": "Poor implementation / inadequate data / corruption."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Economic growth",
+    "meaning": "Increase in real national output."
+   },
+   {
+    "term": "Economic development",
+    "meaning": "Growth plus improvement in welfare."
+   },
+   {
+    "term": "Development plan",
+    "meaning": "Government programme with targets for a period."
+   },
+   {
+    "term": "Structural unemployment",
+    "meaning": "Unemployment from changes in industry structure."
+   }
+  ],
+  "examTips": [
+   "Development is broader than growth.",
+   "Know the dates of Nigerian plans.",
+   "Disguised unemployment is common in agriculture."
+  ],
+  "videos": [
+   {
+    "topic": "Development",
+    "search": "economic growth and development developing countries development planning Nigeria unemployment",
+    "task": "Compare Nigeria's HDI with other African countries."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Development indicators",
+    "steps": "Collect data on GDP per capita, life expectancy and literacy for five countries; rank them and discuss."
+   }
+  ]
+ },
+ {
+  "topic": "Agriculture in Nigeria",
+  "coverage": [
+   "Importance of agriculture to the Nigerian economy",
+   "Types of agricultural systems: subsistence, commercial, plantation, mixed farming, shifting cultivation",
+   "Problems of agriculture and solutions",
+   "Government agricultural policies and programmes (Operation Feed the Nation, Green Revolution, River Basin Development, ATA, Anchor Borrowers' Programme)",
+   "Marketing of agricultural produce; commodity boards; instability of farm prices"
+  ],
+  "intro": "Agriculture was the mainstay of the Nigerian economy before the oil boom and still employs most of the workforce. It provides food, raw materials, foreign exchange and employment, but faces many problems. JAMB tests the importance of agriculture, its problems, government programmes and marketing.",
+  "sections": [
+   {
+    "heading": "1.1 Importance",
+    "points": [
+     "Provides food for the population.",
+     "Supplies raw materials to industries (cotton, cocoa, rubber, palm oil, groundnuts).",
+     "Major source of employment (about a third or more of the labour force).",
+     "Earns foreign exchange through exports (cocoa, sesame, cashew).",
+     "Contributes to GDP (about 20-25%); market for industrial goods; source of government revenue."
+    ]
+   },
+   {
+    "heading": "1.2 Agricultural systems",
+    "table": {
+     "headers": [
+      "System",
+      "Features"
+     ],
+     "rows": [
+      [
+       "Subsistence farming",
+       "small scale, for family use, simple tools"
+      ],
+      [
+       "Commercial farming",
+       "large scale, for sale, mechanised"
+      ],
+      [
+       "Plantation agriculture",
+       "single cash crop on a large estate (oil palm, rubber)"
+      ],
+      [
+       "Mixed farming",
+       "crops and livestock on the same farm"
+      ],
+      [
+       "Shifting cultivation / bush fallowing",
+       "land cleared, cultivated, then left to regain fertility"
+      ],
+      [
+       "Pastoral nomadism",
+       "herders move with livestock (northern Nigeria)"
+      ]
+     ],
+     "caption": "Farming systems"
+    }
+   },
+   {
+    "heading": "1.3 Problems and solutions",
+    "table": {
+     "headers": [
+      "Problem",
+      "Solution"
+     ],
+     "rows": [
+      [
+       "land tenure system (fragmented holdings)",
+       "land reform (Land Use Act 1978)"
+      ],
+      [
+       "use of crude tools",
+       "mechanisation, tractor hiring services"
+      ],
+      [
+       "inadequate credit",
+       "Bank of Agriculture, Anchor Borrowers' Programme, cooperative credit"
+      ],
+      [
+       "poor storage and processing",
+       "silos, processing industries"
+      ],
+      [
+       "poor transport (rural roads)",
+       "rural infrastructure"
+      ],
+      [
+       "pests, diseases, drought, flooding",
+       "extension services, irrigation, research institutes"
+      ],
+      [
+       "rural-urban migration (ageing farmers)",
+       "make farming attractive; youth programmes"
+      ],
+      [
+       "insecurity (farmer-herder conflicts, banditry)",
+       "security, ranching policy"
+      ],
+      [
+       "price instability",
+       "guaranteed minimum prices, buffer stocks"
+      ]
+     ],
+     "caption": "Problems of agriculture"
+    }
+   },
+   {
+    "heading": "1.4 Government programmes",
+    "table": {
+     "headers": [
+      "Programme",
+      "Year"
+     ],
+     "rows": [
+      [
+       "National Accelerated Food Production Programme",
+       "1972"
+      ],
+      [
+       "Operation Feed the Nation (Obasanjo)",
+       "1976"
+      ],
+      [
+       "River Basin Development Authorities",
+       "1976"
+      ],
+      [
+       "Green Revolution (Shagari)",
+       "1980"
+      ],
+      [
+       "Directorate of Food, Roads and Rural Infrastructure (DFRRI)",
+       "1986"
+      ],
+      [
+       "Agricultural Development Projects (ADPs)",
+       "from 1975, World Bank assisted"
+      ],
+      [
+       "Agricultural Transformation Agenda",
+       "2011"
+      ],
+      [
+       "Anchor Borrowers' Programme (CBN)",
+       "2015"
+      ]
+     ],
+     "caption": "Agricultural programmes"
+    },
+    "points": [
+     "Research institutes: IITA (Ibadan), Cocoa Research Institute (Ibadan), NIFOR (oil palm, Benin), National Root Crops Research Institute (Umudike)."
+    ]
+   },
+   {
+    "heading": "1.5 Marketing of farm produce",
+    "paras": [
+     "Marketing channels: farmers sell to middlemen, cooperatives, processors or directly to consumers. Commodity marketing boards (1947-1986) bought export crops at fixed prices to stabilise farmers' incomes; they were abolished under SAP in 1986. Farm prices fluctuate because supply depends on weather and demand is inelastic (a bumper harvest can reduce farmers' income)."
+    ],
+    "points": [
+     "Stabilisation measures: buffer stock schemes, guaranteed minimum prices, storage, crop insurance, commodity exchanges."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Importance",
+    "question": "The main contribution of agriculture to industry is:",
+    "solution": "provision of raw materials."
+   },
+   {
+    "title": "Programme",
+    "question": "Operation Feed the Nation was launched in:",
+    "solution": "1976."
+   },
+   {
+    "title": "Land",
+    "question": "The Land Use Act was enacted in:",
+    "solution": "1978."
+   },
+   {
+    "title": "Boards",
+    "question": "Commodity boards were abolished in 1986 under:",
+    "solution": "the Structural Adjustment Programme (SAP)."
+   },
+   {
+    "title": "Instability",
+    "question": "Why do farm prices fluctuate?",
+    "solution": "Supply depends on weather while demand is inelastic."
+   },
+   {
+    "title": "Research",
+    "question": "IITA is located in:",
+    "solution": "Ibadan."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Subsistence farming",
+    "meaning": "Farming for family consumption."
+   },
+   {
+    "term": "Buffer stock",
+    "meaning": "Stocks bought and sold to stabilise prices."
+   },
+   {
+    "term": "Land tenure",
+    "meaning": "System of land ownership and use."
+   },
+   {
+    "term": "Extension services",
+    "meaning": "Advisory services to farmers."
+   }
+  ],
+  "examTips": [
+   "Know programme dates.",
+   "Agriculture employs most Nigerians.",
+   "Marketing boards ended in 1986."
+  ],
+  "videos": [
+   {
+    "topic": "Agriculture",
+    "search": "agriculture in Nigeria problems government policies Operation Feed the Nation",
+    "task": "List problems and solutions."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Farmer interview",
+    "steps": "Interview a farmer about problems faced (credit, storage, transport, insecurity) and present solutions in class."
+   }
+  ]
+ },
+ {
+  "topic": "Industry & Industrialisation",
+  "coverage": [
+   "Meaning of industry and industrialisation; types of industries (extractive, manufacturing, construction, service)",
+   "Strategies: import substitution, export promotion, indigenisation, privatisation",
+   "Location of industries and factors",
+   "Benefits and problems of industrialisation in Nigeria; government policies and agencies (SMEDAN, NEPZA, NIPC)"
+  ],
+  "intro": "Industrialisation is the development of manufacturing and other industries to transform an economy. Nigeria has pursued import substitution, indigenisation and export promotion strategies with mixed results. JAMB tests types of industries, strategies, location factors, benefits and problems of industrialisation.",
+  "sections": [
+   {
+    "heading": "1.1 Types of industries",
+    "table": {
+     "headers": [
+      "Type",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Extractive",
+       "mining, quarrying, fishing, oil extraction"
+      ],
+      [
+       "Manufacturing",
+       "textiles, cement, food processing, vehicle assembly"
+      ],
+      [
+       "Construction",
+       "roads, buildings, bridges"
+      ],
+      [
+       "Service (tertiary)",
+       "banking, transport, telecommunications"
+      ]
+     ],
+     "caption": "Types of industry"
+    },
+    "points": [
+     "Heavy industries (steel, cement) versus light industries (food, textiles); capital-intensive versus labour-intensive."
+    ]
+   },
+   {
+    "heading": "1.2 Industrialisation strategies",
+    "table": {
+     "headers": [
+      "Strategy",
+      "Meaning",
+      "Assessment"
+     ],
+     "rows": [
+      [
+       "Import substitution",
+       "producing locally goods formerly imported, protected by tariffs",
+       "saves foreign exchange but relied on imported inputs"
+      ],
+      [
+       "Export promotion",
+       "producing manufactures for export (export processing zones)",
+       "earns foreign exchange; needs competitiveness"
+      ],
+      [
+       "Indigenisation (1972, 1977)",
+       "transferring ownership of firms to Nigerians",
+       "increased local ownership; benefited few"
+      ],
+      [
+       "Privatisation and commercialisation (1988 onward)",
+       "selling or commercialising public enterprises",
+       "efficiency gains; job losses"
+      ],
+      [
+       "Small and medium enterprises",
+       "support through SMEDAN and BOI",
+       "employment generation"
+      ]
+     ],
+     "caption": "Strategies"
+    }
+   },
+   {
+    "heading": "1.3 Location of industries",
+    "points": [
+     "Raw materials (weight-losing industries near raw materials: cement at Ewekoro, Obajana; sugar at Bacita).",
+     "Market (weight-gaining industries near markets: soft drinks, bakeries).",
+     "Power, water, labour, transport and communication.",
+     "Capital, government policy (industrial estates, tax holidays), security, historical accident.",
+     "Major industrial centres: Lagos, Port Harcourt, Kano, Kaduna, Aba, Onitsha, Ota."
+    ]
+   },
+   {
+    "heading": "1.4 Benefits and problems",
+    "table": {
+     "headers": [
+      "Benefits",
+      "Problems"
+     ],
+     "rows": [
+      [
+       "employment",
+       "inadequate power supply"
+      ],
+      [
+       "diversification away from oil",
+       "poor infrastructure and high cost of production"
+      ],
+      [
+       "saves and earns foreign exchange",
+       "dependence on imported inputs and machinery"
+      ],
+      [
+       "use of local raw materials",
+       "shortage of skilled labour and technology"
+      ],
+      [
+       "growth of related sectors (linkages)",
+       "insecurity, corruption, policy inconsistency"
+      ],
+      [
+       "higher incomes and urban growth",
+       "smuggling and dumping of cheap imports"
+      ]
+     ],
+     "caption": "Industrialisation in Nigeria"
+    },
+    "points": [
+     "Agencies: Nigerian Investment Promotion Commission (NIPC), Nigeria Export Processing Zones Authority (NEPZA), Small and Medium Enterprises Development Agency (SMEDAN), Bank of Industry, Standards Organisation of Nigeria (SON), Raw Materials Research and Development Council."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Strategy",
+    "question": "Producing locally goods previously imported is:",
+    "solution": "import substitution."
+   },
+   {
+    "title": "Indigenisation",
+    "question": "The first Indigenisation Decree was in:",
+    "solution": "1972."
+   },
+   {
+    "title": "Location",
+    "question": "Cement factories are located near:",
+    "solution": "limestone deposits (raw materials)."
+   },
+   {
+    "title": "Problem",
+    "question": "The most serious problem of Nigerian industries is:",
+    "solution": "inadequate power supply."
+   },
+   {
+    "title": "Agency",
+    "question": "Agency for small businesses?",
+    "solution": "SMEDAN."
+   },
+   {
+    "title": "Type",
+    "question": "Fishing is an example of:",
+    "solution": "an extractive industry."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Industrialisation",
+    "meaning": "Development of industries in an economy."
+   },
+   {
+    "term": "Import substitution",
+    "meaning": "Local production of formerly imported goods."
+   },
+   {
+    "term": "Indigenisation",
+    "meaning": "Transfer of business ownership to citizens."
+   },
+   {
+    "term": "Export processing zone",
+    "meaning": "Area with incentives for export production."
+   }
+  ],
+  "examTips": [
+   "Weight-losing industries locate near raw materials.",
+   "Indigenisation decrees: 1972 and 1977.",
+   "Power is the key constraint."
+  ],
+  "videos": [
+   {
+    "topic": "Industrialisation",
+    "search": "industrialisation in Nigeria import substitution location of industries problems",
+    "task": "Map industries in your state."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Local industry study",
+    "steps": "Identify three factories in your area, state their raw materials, markets and location factors."
+   }
+  ]
+ },
+ {
+  "topic": "Natural Resources & the Nigerian Economy",
+  "coverage": [
+   "Natural resources in Nigeria: mineral, agricultural, forest, water, human",
+   "Petroleum: history, importance, problems (oil dependence, Dutch disease, gas flaring, pollution, Niger Delta crisis); NNPC and OPEC",
+   "Solid minerals: coal, tin, columbite, limestone, iron ore, gold, bitumen; locations",
+   "Conservation and management of natural resources"
+  ],
+  "intro": "Nigeria is rich in natural resources, especially crude oil and natural gas, which dominate government revenue and exports. Over-dependence on oil has created problems for the economy and the environment. JAMB tests locations of minerals, the importance and problems of petroleum, and diversification.",
+  "sections": [
+   {
+    "heading": "1.1 Types of natural resources",
+    "table": {
+     "headers": [
+      "Mineral",
+      "Location",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Crude oil and natural gas",
+       "Niger Delta (Rivers, Bayelsa, Delta, Akwa Ibom), offshore",
+       "fuel, petrochemicals, revenue"
+      ],
+      [
+       "Coal",
+       "Enugu, Kogi, Benue",
+       "fuel, power"
+      ],
+      [
+       "Tin and columbite",
+       "Jos Plateau",
+       "tin plating, alloys"
+      ],
+      [
+       "Limestone",
+       "Ewekoro (Ogun), Obajana (Kogi), Nkalagu (Ebonyi), Ashaka (Gombe), Sokoto",
+       "cement"
+      ],
+      [
+       "Iron ore",
+       "Itakpe (Kogi)",
+       "steel (Ajaokuta)"
+      ],
+      [
+       "Gold",
+       "Zamfara, Osun (Ilesha), Niger",
+       "jewellery, reserves"
+      ],
+      [
+       "Bitumen",
+       "Ondo, Ogun",
+       "roads"
+      ],
+      [
+       "Lead and zinc",
+       "Ebonyi (Abakaliki)",
+       "batteries, galvanising"
+      ]
+     ],
+     "caption": "Minerals in Nigeria"
+    }
+   },
+   {
+    "heading": "1.2 Petroleum",
+    "paras": [
+     "Oil was discovered in commercial quantity at Oloibiri (Bayelsa) in 1956 by Shell-BP, and export began in 1958. Nigeria joined OPEC in 1971. The Nigerian National Petroleum Corporation (NNPC, 1977) became NNPC Limited in 2022 under the Petroleum Industry Act (2021). Refineries: Port Harcourt (two), Warri, Kaduna; the private Dangote refinery (Lekki) began production in 2024."
+    ],
+    "points": [
+     "Importance: about 80-90% of export earnings and a large share of government revenue; employment; gas for power; petrochemicals.",
+     "Problems: over-dependence (mono-economy) and vulnerability to oil price shocks; neglect of agriculture (Dutch disease); pollution and gas flaring in the Niger Delta; youth restiveness and militancy; pipeline vandalism and oil theft; corruption; fuel scarcity and subsidy burden (subsidy removed in 2023)."
+    ]
+   },
+   {
+    "heading": "1.3 Diversification and management",
+    "points": [
+     "Diversify into agriculture, solid minerals, manufacturing, tourism and ICT.",
+     "Use oil revenue to develop infrastructure (Sovereign Wealth Fund, NSIA 2011).",
+     "Develop local content (Nigerian Content Act 2010) and refining capacity.",
+     "Environmental protection: end gas flaring, clean up oil spills (Ogoniland clean-up), enforce regulations.",
+     "Agencies: Niger Delta Development Commission (NDDC, 2000), Ministry of Niger Delta Affairs, Ministry of Solid Minerals Development."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Discovery",
+    "question": "Oil was discovered in commercial quantity at:",
+    "solution": "Oloibiri in 1956."
+   },
+   {
+    "title": "OPEC",
+    "question": "Nigeria joined OPEC in:",
+    "solution": "1971."
+   },
+   {
+    "title": "Location",
+    "question": "Tin is mined mainly on the:",
+    "solution": "Jos Plateau."
+   },
+   {
+    "title": "Iron ore",
+    "question": "Iron ore for Ajaokuta steel comes from:",
+    "solution": "Itakpe (Kogi)."
+   },
+   {
+    "title": "Dutch disease",
+    "question": "Neglect of agriculture due to an oil boom is known as:",
+    "solution": "Dutch disease."
+   },
+   {
+    "title": "Coal",
+    "question": "Nigeria's main coal field is at:",
+    "solution": "Enugu."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Mono-economy",
+    "meaning": "Economy dependent on one product."
+   },
+   {
+    "term": "Diversification",
+    "meaning": "Broadening the economic base."
+   },
+   {
+    "term": "Gas flaring",
+    "meaning": "Burning of associated gas at oil fields."
+   },
+   {
+    "term": "Local content",
+    "meaning": "Use of Nigerian goods, services and labour in an industry."
+   }
+  ],
+  "examTips": [
+   "Oloibiri 1956; OPEC 1971; NNPC 1977.",
+   "Match each mineral to its location.",
+   "Over-dependence on oil is the key problem."
+  ],
+  "videos": [
+   {
+    "topic": "Natural resources",
+    "search": "mineral resources in Nigeria petroleum oil economy problems diversification",
+    "task": "Map Nigeria's minerals."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Resource map",
+    "steps": "On an outline map of Nigeria, mark the locations of ten minerals and discuss how each could reduce dependence on oil."
+   }
+  ]
+ },
+ {
+  "topic": "Business Organisations",
+  "coverage": [
+   "Types: sole proprietorship, partnership, joint-stock companies (private and public limited), cooperatives, public enterprises",
+   "Features, sources of capital, merits and demerits of each",
+   "Shares and debentures; control of companies",
+   "Public corporations: reasons, problems, privatisation and commercialisation"
+  ],
+  "intro": "Business organisations are the forms in which firms are owned and controlled. They range from the one-person sole proprietorship to large public companies and government-owned corporations. JAMB tests features, merits and demerits of each type, limited liability, sources of finance, shares and debentures, and public enterprises.",
+  "sections": [
+   {
+    "heading": "1.1 Sole proprietorship",
+    "points": [
+     "Owned and controlled by one person who bears all risks and takes all profits.",
+     "Capital from personal savings, family and friends, loans, ploughed-back profits.",
+     "Merits: easy to form, quick decisions, personal contact with customers, secrecy, all profits to owner.",
+     "Demerits: unlimited liability, limited capital, lack of continuity, heavy workload, limited expertise.",
+     "Examples: petty traders, barbers, tailors, provision stores."
+    ]
+   },
+   {
+    "heading": "1.2 Partnership",
+    "points": [
+     "Two to twenty persons (banking up to ten) who agree to carry on business for profit (Partnership Deed).",
+     "Types of partners: active, sleeping (dormant), nominal, limited (in a limited partnership, at least one general partner must have unlimited liability).",
+     "Merits: more capital, shared responsibilities and skills, easy to form.",
+     "Demerits: unlimited liability (general partners), disagreements, lack of continuity (dissolution on death or withdrawal), slow decisions.",
+     "Examples: law, accounting and medical firms."
+    ]
+   },
+   {
+    "heading": "1.3 Joint-stock companies",
+    "table": {
+     "headers": [
+      "Feature",
+      "Private limited company (Ltd)",
+      "Public limited company (Plc)"
+     ],
+     "rows": [
+      [
+       "Members",
+       "minimum 1 (CAMA 2020), maximum 50",
+       "minimum 2, no maximum"
+      ],
+      [
+       "Shares",
+       "not offered to the public; transfer restricted",
+       "offered to the public; freely transferable on the stock exchange"
+      ],
+      [
+       "Capital",
+       "moderate",
+       "large"
+      ],
+      [
+       "Publication of accounts",
+       "limited",
+       "must publish audited accounts"
+      ]
+     ],
+     "caption": "Private and public companies"
+    },
+    "points": [
+     "Registered with the Corporate Affairs Commission (CAC) under the Companies and Allied Matters Act (CAMA). Documents: Memorandum and Articles of Association.",
+     "Merits: limited liability, separate legal entity, continuity (perpetual succession), large capital, professional management.",
+     "Demerits: costly and complex formation, separation of ownership and control, double taxation, less secrecy.",
+     "Ordinary shares: owners bear the most risk, vote, receive variable dividends. Preference shares: fixed dividend paid first, usually no vote. Debentures: long-term loans with fixed interest; debenture holders are creditors, not owners."
+    ]
+   },
+   {
+    "heading": "1.4 Cooperatives and public enterprises",
+    "points": [
+     "Cooperatives: voluntary associations of people with common interests; one member one vote; profit shared by patronage. Types: producers', consumers', thrift and credit, marketing cooperatives.",
+     "Public enterprises (public corporations): owned and financed by government, set up by statute, run by a board (e.g. NNPC formerly, Nigerian Ports Authority, NRC, NTA).",
+     "Reasons: provide essential services, control natural monopolies, huge capital needs, strategic importance, generate revenue.",
+     "Problems: inefficiency, political interference, corruption, overstaffing, losses; leading to privatisation and commercialisation (Bureau of Public Enterprises)."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Liability",
+    "question": "A disadvantage of a sole proprietorship is:",
+    "solution": "unlimited liability."
+   },
+   {
+    "title": "Partnership",
+    "question": "Maximum number of partners in an ordinary partnership?",
+    "solution": "20."
+   },
+   {
+    "title": "Plc",
+    "question": "A public limited company raises capital by:",
+    "solution": "selling shares to the public."
+   },
+   {
+    "title": "Debenture",
+    "question": "Debenture holders are:",
+    "solution": "creditors of the company (receive fixed interest)."
+   },
+   {
+    "title": "Cooperative",
+    "question": "Voting in a cooperative is based on:",
+    "solution": "one member, one vote."
+   },
+   {
+    "title": "Registration",
+    "question": "Companies in Nigeria are registered by:",
+    "solution": "the Corporate Affairs Commission (CAC)."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Limited liability",
+    "meaning": "Owners lose only the amount invested."
+   },
+   {
+    "term": "Sleeping partner",
+    "meaning": "Contributes capital but not management."
+   },
+   {
+    "term": "Debenture",
+    "meaning": "Long-term loan to a company at fixed interest."
+   },
+   {
+    "term": "Public corporation",
+    "meaning": "Government-owned enterprise set up by law."
+   }
+  ],
+  "examTips": [
+   "Shareholders own; debenture holders lend.",
+   "Plc shares are traded on the Nigerian Exchange.",
+   "Sole proprietors and general partners have unlimited liability."
+  ],
+  "videos": [
+   {
+    "topic": "Business organisations",
+    "search": "sole proprietorship partnership limited company cooperative public corporation economics",
+    "task": "Compare all forms in a table."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Business survey",
+    "steps": "Identify ten businesses in your community and classify each by type of organisation; note how they raise capital."
+   }
+  ]
+ },
+ {
+  "topic": "Population",
+  "coverage": [
+   "Meaning; population census: importance and problems in Nigeria",
+   "Theories: Malthusian theory and its criticisms; optimum population theory; demographic transition",
+   "Factors affecting population growth: birth rate, death rate, migration",
+   "Population structure: age, sex, occupational, geographical distribution; dependency ratio",
+   "Effects of population growth; population policy"
+  ],
+  "intro": "Population is the total number of people in a country. Its size, growth and structure affect labour supply, demand, savings and development. JAMB tests the Malthusian and optimum population theories, census problems, age structure and dependency ratio, and effects of rapid growth.",
+  "sections": [
+   {
+    "heading": "1.1 Census",
+    "paras": [
+     "A census is an official count of the population at a particular time. Nigerian censuses: 1952/53, 1962 (cancelled), 1963, 1973 (cancelled), 1991 (88.9 million), 2006 (140.4 million). The National Population Commission (NPC) conducts censuses."
+    ],
+    "points": [
+     "Importance: planning (schools, hospitals, housing), revenue allocation, delimitation of constituencies, market research.",
+     "Problems: illiteracy, inaccessible areas, inadequate funds and personnel, political manipulation and inflated figures, religious and cultural beliefs, insecurity, poor records."
+    ]
+   },
+   {
+    "heading": "1.2 Population theories",
+    "points": [
+     "Malthusian theory (Thomas Malthus, 1798): population grows geometrically (1, 2, 4, 8, 16) while food supply grows arithmetically (1, 2, 3, 4, 5); population will outstrip food unless checked by positive checks (famine, war, disease) or preventive checks (late marriage, moral restraint).",
+     "Criticisms: ignored technological progress in agriculture, international trade, family planning; population growth has slowed in developed countries.",
+     "Optimum population: the size at which output per head (per capita income) is maximum given resources and technology. Below it: underpopulation; above it: overpopulation.",
+     "Demographic transition: stage 1 high birth and death rates; stage 2 falling death rate, rapid growth (Nigeria); stage 3 falling birth rate; stage 4 low birth and death rates."
+    ],
+    "diagrams": [
+     {
+      "type": "graph",
+      "xRange": [
+       0,
+       10
+      ],
+      "yRange": [
+       0,
+       10
+      ],
+      "xLabel": "population",
+      "yLabel": "output per head",
+      "curves": [
+       {
+        "fn": "8-0.35*(x-5)^2",
+        "label": "output per head"
+       }
+      ],
+      "points": [
+       {
+        "x": 5,
+        "y": 8,
+        "label": "optimum"
+       }
+      ],
+      "caption": "Optimum population: output per head is maximum."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Population structure",
+    "points": [
+     "Age structure: 0-14 (young dependants), 15-64 (working population), 65 and above (old dependants). Nigeria has a youthful population (about 42% under 15).",
+     "Dependency ratio = (dependants / working population) x 100.",
+     "Sex structure: ratio of males to females.",
+     "Occupational distribution: proportion in primary, secondary and tertiary sectors.",
+     "Geographical distribution: dense in Lagos, Kano, the south-east; sparse in the middle belt."
+    ],
+    "examples": [
+     {
+      "question": "Population: 0-14 = 80m, 15-64 = 100m, 65+ = 5m. Dependency ratio?",
+      "solution": "85/100 x 100 = 85%."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Effects and policy",
+    "table": {
+     "headers": [
+      "Advantages of a large population",
+      "Disadvantages of rapid growth"
+     ],
+     "rows": [
+      [
+       "large labour force",
+       "unemployment"
+      ],
+      [
+       "large domestic market",
+       "pressure on social services"
+      ],
+      [
+       "economies of scale",
+       "low per capita income and savings"
+      ],
+      [
+       "defence",
+       "food shortage, urban congestion, pollution"
+      ]
+     ],
+     "caption": "Effects of population"
+    },
+    "points": [
+     "Nigeria's National Population Policy (1988, revised 2004): reduce growth rate, encourage family planning, improve education of women and maternal health."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Malthus",
+    "question": "According to Malthus, population grows in:",
+    "solution": "geometric progression."
+   },
+   {
+    "title": "Optimum",
+    "question": "Optimum population is where:",
+    "solution": "output per head is maximum."
+   },
+   {
+    "title": "Census",
+    "question": "Nigeria's 2006 census figure was about:",
+    "solution": "140 million."
+   },
+   {
+    "title": "Dependency",
+    "question": "Dependants are people aged:",
+    "solution": "under 15 and 65 and above."
+   },
+   {
+    "title": "Agency",
+    "question": "Body that conducts censuses in Nigeria?",
+    "solution": "National Population Commission."
+   },
+   {
+    "title": "Check",
+    "question": "War and famine are Malthusian:",
+    "solution": "positive checks."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Census",
+    "meaning": "Official count of a population."
+   },
+   {
+    "term": "Optimum population",
+    "meaning": "Population giving maximum output per head."
+   },
+   {
+    "term": "Dependency ratio",
+    "meaning": "Dependants per 100 working-age people."
+   },
+   {
+    "term": "Overpopulation",
+    "meaning": "Population above the optimum."
+   }
+  ],
+  "examTips": [
+   "Malthus: geometric vs arithmetic.",
+   "Optimum is about output per head, not total output.",
+   "Nigeria is in stage 2 of demographic transition."
+  ],
+  "videos": [
+   {
+    "topic": "Population",
+    "search": "Malthusian theory optimum population census Nigeria dependency ratio economics",
+    "task": "Draw a population pyramid for Nigeria."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Class census",
+    "steps": "Conduct a mini-census of students' households (ages, occupations); compute the dependency ratio and draw a population pyramid."
+   }
+  ]
+ },
+ {
+  "topic": "International Trade",
+  "coverage": [
+   "Meaning; basis of trade: absolute and comparative advantage; terms of trade",
+   "Balance of trade and balance of payments: current, capital and financial accounts; disequilibrium and correction",
+   "Exchange rates: fixed, floating, managed; devaluation and depreciation",
+   "Protectionism: tariffs, quotas, embargoes, exchange control; arguments for and against free trade",
+   "Nigeria's foreign trade: major exports, imports and trading partners"
+  ],
+  "intro": "International trade is the exchange of goods and services between countries. Countries gain by specialising according to comparative advantage. The balance of payments records all transactions with the rest of the world. JAMB tests comparative advantage calculations, terms of trade, balance of payments, exchange rates and protection.",
+  "sections": [
+   {
+    "heading": "1.1 Comparative advantage",
+    "paras": [
+     "Absolute advantage: a country produces a good more efficiently than another. Comparative advantage (David Ricardo): a country should specialise in the good in which it has the lower opportunity cost, even if it is better at producing both."
+    ],
+    "table": {
+     "headers": [
+      "Country",
+      "Cocoa (tonnes)",
+      "Cloth (metres)"
+     ],
+     "rows": [
+      [
+       "Nigeria",
+       "100",
+       "50"
+      ],
+      [
+       "Ghana",
+       "60",
+       "40"
+      ]
+     ],
+     "caption": "Output from equal resources"
+    },
+    "examples": [
+     {
+      "question": "Using the table, which country should specialise in cocoa?",
+      "solution": "Opportunity cost of 1 cocoa: Nigeria 0.5 cloth, Ghana 0.67 cloth. Nigeria has comparative advantage in cocoa; Ghana in cloth (cost 1.5 cocoa vs Nigeria's 2)."
+     }
+    ]
+   },
+   {
+    "heading": "1.2 Terms of trade",
+    "formula": "Terms of trade = (index of export prices / index of import prices) x 100",
+    "examples": [
+     {
+      "question": "Export price index 120, import price index 150. Terms of trade?",
+      "solution": "80: unfavourable (worsened)."
+     }
+    ]
+   },
+   {
+    "heading": "1.3 Balance of payments",
+    "table": {
+     "headers": [
+      "Account",
+      "Contents"
+     ],
+     "rows": [
+      [
+       "Current account",
+       "visible trade (goods: balance of trade), invisible trade (services, income, transfers)"
+      ],
+      [
+       "Capital account",
+       "capital transfers"
+      ],
+      [
+       "Financial account",
+       "foreign direct investment, portfolio investment, loans"
+      ],
+      [
+       "Official reserves / errors and omissions",
+       "balancing items"
+      ]
+     ],
+     "caption": "Balance of payments accounts"
+    },
+    "points": [
+     "Balance of trade = visible exports - visible imports.",
+     "Causes of deficit: over-dependence on imports, falling export prices (oil), mono-product exports, capital flight, debt servicing.",
+     "Corrections: devaluation, tariffs and quotas, exchange control, export promotion, deflationary policies, borrowing from IMF."
+    ],
+    "examples": [
+     {
+      "question": "Visible exports N900bn, visible imports N1,000bn, invisible balance +N150bn. Balance of trade and current account?",
+      "solution": "Balance of trade -N100bn (deficit); current account +N50bn."
+     }
+    ]
+   },
+   {
+    "heading": "1.4 Exchange rates and protection",
+    "points": [
+     "Exchange rate: price of one currency in terms of another. Fixed (set by government), floating (market forces), managed float.",
+     "Devaluation (official reduction under a fixed system) makes exports cheaper and imports dearer; it works if demand is elastic (Marshall-Lerner).",
+     "Protection methods: tariffs (import duties), quotas, embargoes (outright bans), exchange control, subsidies to local producers.",
+     "Arguments for protection: protect infant industries, prevent dumping, correct BOP deficit, save jobs, strategic industries, revenue.",
+     "Arguments for free trade: specialisation and efficiency, wider choice, lower prices, competition."
+    ]
+   },
+   {
+    "heading": "1.5 Nigeria's foreign trade",
+    "points": [
+     "Major exports: crude oil and gas (about 80-90%), cocoa, sesame, cashew, rubber, urea fertiliser.",
+     "Major imports: machinery, refined petroleum (until local refining), vehicles, chemicals, food (wheat, sugar, rice).",
+     "Major partners: China, India, USA, Netherlands, Spain, ECOWAS countries."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "Basis",
+    "question": "International trade is based mainly on:",
+    "solution": "comparative advantage."
+   },
+   {
+    "title": "Terms",
+    "question": "Export index 110, import index 100. Terms of trade?",
+    "solution": "110: favourable."
+   },
+   {
+    "title": "Visible",
+    "question": "Balance of trade refers to:",
+    "solution": "visible exports minus visible imports."
+   },
+   {
+    "title": "Devaluation",
+    "question": "Devaluation makes exports:",
+    "solution": "cheaper abroad."
+   },
+   {
+    "title": "Embargo",
+    "question": "A total ban on imports of a good is:",
+    "solution": "an embargo."
+   },
+   {
+    "title": "Infant",
+    "question": "A common argument for protection?",
+    "solution": "To protect infant industries."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Comparative advantage",
+    "meaning": "Lower opportunity cost in producing a good."
+   },
+   {
+    "term": "Terms of trade",
+    "meaning": "Ratio of export prices to import prices."
+   },
+   {
+    "term": "Balance of payments",
+    "meaning": "Record of all transactions with other countries."
+   },
+   {
+    "term": "Tariff",
+    "meaning": "Tax on imports."
+   }
+  ],
+  "examTips": [
+   "Compare opportunity costs, not absolute output.",
+   "Terms of trade above 100 = favourable.",
+   "Invisibles are services, not goods."
+  ],
+  "videos": [
+   {
+    "topic": "International trade",
+    "search": "comparative advantage terms of trade balance of payments devaluation economics",
+    "task": "Solve comparative advantage problems."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Trade game",
+    "steps": "Two groups produce two items (e.g. paper hats and boats) separately then specialise and trade; compare total output."
+   }
+  ]
+ },
+ {
+  "topic": "International Economic Organisations",
+  "coverage": [
+   "Reasons for international economic cooperation",
+   "IMF, World Bank (IBRD), WTO (formerly GATT), UNCTAD, African Development Bank",
+   "OPEC, ECOWAS, AU (economic aims), African Continental Free Trade Area (AfCFTA), Commonwealth, EU",
+   "Economic integration: free trade area, customs union, common market, economic union",
+   "Benefits and problems of these organisations for Nigeria"
+  ],
+  "intro": "International economic organisations promote cooperation, trade, financial stability and development among member nations. Nigeria is a member of many, including the IMF, World Bank, WTO, OPEC and ECOWAS. JAMB tests the aims, headquarters and functions of these bodies and the levels of economic integration.",
+  "sections": [
+   {
+    "heading": "1.1 Global institutions",
+    "table": {
+     "headers": [
+      "Organisation",
+      "Founded / HQ",
+      "Main functions"
+     ],
+     "rows": [
+      [
+       "International Monetary Fund (IMF)",
+       "1944 Bretton Woods; Washington DC",
+       "short-term loans for balance-of-payments problems, exchange-rate stability, Special Drawing Rights (SDRs)"
+      ],
+      [
+       "World Bank (IBRD)",
+       "1944; Washington DC",
+       "long-term loans for development projects (infrastructure, agriculture, education)"
+      ],
+      [
+       "World Trade Organization (WTO)",
+       "1995 (replaced GATT, 1947); Geneva",
+       "promote free trade, reduce tariffs, settle trade disputes"
+      ],
+      [
+       "UNCTAD",
+       "1964; Geneva",
+       "promote trade and development of developing countries"
+      ],
+      [
+       "African Development Bank (AfDB)",
+       "1964; Abidjan",
+       "development finance for African countries"
+      ]
+     ],
+     "caption": "Global economic organisations"
+    }
+   },
+   {
+    "heading": "1.2 Regional and other organisations",
+    "table": {
+     "headers": [
+      "Organisation",
+      "Details"
+     ],
+     "rows": [
+      [
+       "OPEC",
+       "1960, Baghdad; HQ Vienna; Nigeria joined 1971; coordinates oil policies and stabilises prices"
+      ],
+      [
+       "ECOWAS",
+       "28 May 1975, Lagos Treaty; HQ Abuja; promotes economic integration of West African states; free movement of persons; ECOWAS Bank (EBID); Burkina Faso, Mali and Niger announced withdrawal in 2024 (effective 2025)"
+      ],
+      [
+       "African Union (AU)",
+       "2002 (replaced OAU, 1963); HQ Addis Ababa; Agenda 2063"
+      ],
+      [
+       "AfCFTA",
+       "agreement 2018, trading began 2021; Secretariat in Accra; Africa-wide free trade area"
+      ],
+      [
+       "Commonwealth",
+       "association of mainly former British colonies; Secretariat in London"
+      ],
+      [
+       "European Union",
+       "economic and political union of European states; major trading partner"
+      ]
+     ],
+     "caption": "Regional organisations"
+    }
+   },
+   {
+    "heading": "1.3 Levels of economic integration",
+    "table": {
+     "headers": [
+      "Level",
+      "Features"
+     ],
+     "rows": [
+      [
+       "Free trade area",
+       "no tariffs among members; each keeps its own external tariff"
+      ],
+      [
+       "Customs union",
+       "free trade + common external tariff"
+      ],
+      [
+       "Common market",
+       "customs union + free movement of labour and capital"
+      ],
+      [
+       "Economic union",
+       "common market + harmonised economic policies (possibly common currency)"
+      ]
+     ],
+     "caption": "Stages of integration"
+    }
+   },
+   {
+    "heading": "1.4 Benefits and problems for Nigeria",
+    "points": [
+     "Benefits: loans and technical assistance, wider markets, foreign investment, stable oil prices (OPEC), regional peace and cooperation.",
+     "Problems: IMF/World Bank conditionalities (e.g. SAP 1986: devaluation, subsidy removal) causing hardship; OPEC quotas limit output; ECOWAS faces smuggling, different currencies, political instability, poor infrastructure, and loyalty of francophone members to France."
+    ]
+   }
+  ],
+  "workedExamples": [
+   {
+    "title": "IMF",
+    "question": "The IMF mainly gives:",
+    "solution": "short-term loans for balance-of-payments problems."
+   },
+   {
+    "title": "World Bank",
+    "question": "The World Bank finances:",
+    "solution": "long-term development projects."
+   },
+   {
+    "title": "WTO",
+    "question": "WTO replaced:",
+    "solution": "GATT (in 1995)."
+   },
+   {
+    "title": "ECOWAS",
+    "question": "ECOWAS was established in:",
+    "solution": "1975 (Lagos Treaty)."
+   },
+   {
+    "title": "Integration",
+    "question": "A customs union differs from a free trade area by having:",
+    "solution": "a common external tariff."
+   },
+   {
+    "title": "OPEC HQ",
+    "question": "OPEC's headquarters is in:",
+    "solution": "Vienna."
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Conditionality",
+    "meaning": "Policy conditions attached to IMF/World Bank loans."
+   },
+   {
+    "term": "Customs union",
+    "meaning": "Free trade with a common external tariff."
+   },
+   {
+    "term": "SDR",
+    "meaning": "IMF reserve asset (Special Drawing Rights)."
+   },
+   {
+    "term": "Cartel",
+    "meaning": "Producers' association controlling price/output (OPEC)."
+   }
+  ],
+  "examTips": [
+   "IMF short-term, World Bank long-term.",
+   "ECOWAS HQ Abuja; AU HQ Addis Ababa; OPEC HQ Vienna.",
+   "Know the four stages of integration in order."
+  ],
+  "videos": [
+   {
+    "topic": "International organisations",
+    "search": "IMF World Bank WTO OPEC ECOWAS functions economics",
+    "task": "Make a table of organisations, dates and headquarters."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Organisation profiles",
+    "steps": "Assign each group an organisation to research (aims, members, HQ, benefits to Nigeria) and present to the class."
+   }
+  ]
+ }
+]

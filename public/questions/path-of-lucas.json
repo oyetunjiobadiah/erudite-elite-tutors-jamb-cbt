@@ -1,0 +1,3782 @@
+[
+  {
+    "topic": "Quotations",
+    "question": "The epigraph of Path of Lucas, by Roger Bellefeuille, says:",
+    "options": [
+      "'Never give up.'",
+      "'Family is everything.'",
+      "'Cry when you're happy. When you're sad, fight it.'",
+      "'Love conquers all.'"
+    ],
+    "correct": 2,
+    "explanation": "Epigraph."
+  },
+  {
+    "topic": "Setting",
+    "question": "In her Acknowledgements, the author says writing the book meant travelling through the chapters of",
+    "options": [
+      "her own childhood only",
+      "her husband's life",
+      "her parents' lives",
+      "Canadian history"
+    ],
+    "correct": 2,
+    "explanation": "Acknowledgements."
+  },
+  {
+    "topic": "Setting",
+    "question": "At the opening of the novel, Lucy is driving from Kingston, Ontario, to her hometown of",
+    "options": [
+      "Cornwall",
+      "Quebec City",
+      "Alexandria",
+      "Ottawa"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucy visits her father",
+    "options": [
+      "every day",
+      "one weekend a month",
+      "only at Christmas",
+      "once a year"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "Before setting off, Lucy stops to buy coffee and",
+    "options": [
+      "medicine",
+      "a newspaper",
+      "flowers",
+      "her dad's favourite donuts"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucy's accident happens when",
+    "options": [
+      "her brakes fail on ice",
+      "thick fog rolls in and a car comes straight at her, forcing her into an electrical pole",
+      "she falls asleep at the wheel",
+      "a deer jumps in front of her"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "After the crash, the other vehicle",
+    "options": [
+      "calls 911",
+      "crashes too",
+      "stops to help",
+      "stops for a split second and drives away"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1: a hit-and-run."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucy's husband Mark is",
+    "options": [
+      "a doctor",
+      "a farmer",
+      "a police officer",
+      "a defence lawyer working on a big court case"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucy's eldest son, whom Mark phones first, is",
+    "options": [
+      "Dwayne",
+      "Johnny",
+      "Danny",
+      "Ryan"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucy has four children from",
+    "options": [
+      "adoption",
+      "her marriage to Mark",
+      "her sister",
+      "her previous marriage"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The neurologist who treats Lucy is",
+    "options": [
+      "Dr Wright",
+      "Dr Cameron",
+      "Dr Brown",
+      "Dr Lewis"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Wright tells Mark that Lucy is in a coma with severe swelling around her brain and",
+    "options": [
+      "she needs surgery at once",
+      "the next twenty-four hours will be critical",
+      "she has broken her spine",
+      "she will wake up tomorrow"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Mark phones him, Lucas has",
+    "options": [
+      "gone fishing",
+      "driven to Kingston",
+      "ordered Lucy's favourite supper and set the table for her",
+      "gone to bed"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas tells Lucy he refuses to",
+    "options": [
+      "forgive the other driver",
+      "leave the hospital",
+      "go through this pain all over again",
+      "speak to the police"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 1: a hint of a past loss."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Lucas decides to tell his life story to his comatose daughter",
+    "options": [
+      "in the third person, as though it happened to someone else",
+      "through a diary",
+      "in a letter",
+      "in French only"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 1."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The main story told by Lucas is an example of",
+    "options": [
+      "a dream sequence only",
+      "a frame narrative told in flashback",
+      "a play within a play",
+      "a diary novel"
+    ],
+    "correct": 1,
+    "explanation": "Narrative technique."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas's story begins in",
+    "options": [
+      "the late summer of 1956",
+      "1972",
+      "1945",
+      "1939"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "At seventeen, Lucas's first car is a",
+    "options": [
+      "blue Chevrolet",
+      "1949 red two-door Studebaker",
+      "Ford Model T",
+      "black Cadillac"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's father, John, is",
+    "options": [
+      "a shopkeeper",
+      "a mechanic",
+      "a respected farmer who owns over four hundred acres",
+      "the town mayor"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's mother is",
+    "options": [
+      "Elizabeth",
+      "Debra",
+      "Mary",
+      "Stella"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's elder brother, who lives next door and works on the farm, is",
+    "options": [
+      "James",
+      "Joe",
+      "William",
+      "Steve"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas is called the 'miracle child' because",
+    "options": [
+      "he was adopted",
+      "he was born thirteen years after Mary, after his parents lost a baby son",
+      "he survived a fire",
+      "he was born on Christmas Day"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "John and Elizabeth's third child, who died a few hours after birth, was",
+    "options": [
+      "Tom",
+      "Donald",
+      "William",
+      "Ralph"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas inherited from his mother",
+    "options": [
+      "his blue eyes",
+      "his height",
+      "his deep dark-brown eyes and his gentleness",
+      "his love of money"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas's favourite singers include",
+    "options": [
+      "Frank Sinatra",
+      "Hank Williams, Johnny Horton, Kitty Wells and Patsy Cline",
+      "the Beatles",
+      "Elvis only"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas first meets Isabelle when he",
+    "options": [
+      "meets her at a dance",
+      "offers her and her sister a ride home in his car",
+      "visits her school",
+      "helps her father on the farm"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle's older sister, who does the talking, is",
+    "options": [
+      "Marie",
+      "Debra",
+      "France",
+      "Mary"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Bourgeois family moved to Alexandria from",
+    "options": [
+      "France",
+      "Quebec City",
+      "Montreal",
+      "Toronto"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "The Bourgeois family's first farmhouse",
+    "options": [
+      "was flooded",
+      "burned down three years earlier",
+      "was sold",
+      "is still their home"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle and France have",
+    "options": [
+      "two siblings",
+      "no siblings",
+      "six siblings",
+      "ten siblings"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Quotations",
+    "question": "The only word Isabelle says to Lucas on their first meeting is",
+    "options": [
+      "'Oui'",
+      "'Hello'",
+      "'Merci'",
+      "'Bonjour'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mr Brown, the store clerk, tells Lucas he looks as if he has",
+    "options": [
+      "won a prize",
+      "lost his money",
+      "seen a ghost",
+      "seen an angel from heaven"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas pays for gas at",
+    "options": [
+      "50 cents a gallon",
+      "22 cents per gallon",
+      "5 cents a gallon",
+      "a dollar a gallon"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2: a detail of the 1950s setting."
+  },
+  {
+    "topic": "Plot",
+    "question": "Elizabeth met John when he came by horse and buggy with his cousin Charles to pick up",
+    "options": [
+      "the priest",
+      "her brother Ralph",
+      "her father",
+      "her sister"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 2."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's best friend since grade three is",
+    "options": [
+      "Kris Cameron",
+      "James",
+      "Mr Gordon",
+      "Steve Lewis"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Steve has been training as",
+    "options": [
+      "a pilot in the Air Force",
+      "a doctor",
+      "a mechanic",
+      "a priest"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's own dream is to become",
+    "options": [
+      "a pilot",
+      "a mechanic",
+      "a lawyer",
+      "a teacher"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas cannot pursue his dream yet because",
+    "options": [
+      "his mother forbids it",
+      "he has no money",
+      "his father and brother need him on the farm",
+      "he failed school"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "Steve's uncle Tom",
+    "options": [
+      "owned the hotel",
+      "was a pilot in Korea who survived",
+      "was the town mayor",
+      "died fighting in the Second World War"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 3-4."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The town bully, the mayor's spoiled son, is",
+    "options": [
+      "Mr Gordon",
+      "Arthur",
+      "Steve Lewis",
+      "Kris Cameron"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Setting",
+    "question": "The fight between Steve and Kris takes place at",
+    "options": [
+      "the Alexandria Hotel",
+      "the general store",
+      "Mama Jean's diner",
+      "the church hall"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fight ends when",
+    "options": [
+      "Kris knocks Steve out",
+      "Lucas pulls Steve off Kris, saying 'He's not worth it'",
+      "the mayor arrives",
+      "the police arrive"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Setting",
+    "question": "Steve is first stationed at",
+    "options": [
+      "Halifax",
+      "Trenton, Ontario",
+      "Cold Lake, Alberta",
+      "Vancouver"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "Before leaving, Steve gives Lucas",
+    "options": [
+      "his car",
+      "a photograph of his uncle",
+      "a letter",
+      "a piece of his high-school football memorabilia"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Steve's parting advice to Lucas is to remember his dreams and",
+    "options": [
+      "join the Air Force",
+      "fight Kris",
+      "'go find the pretty French girl'",
+      "leave the farm"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 3."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas learns from a telegram that Steve is",
+    "options": [
+      "getting married",
+      "coming home",
+      "being stationed overseas",
+      "injured"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle cannot speak English, so on the second ride Lucas asks her out",
+    "options": [
+      "through sign language only",
+      "through her sister France as translator",
+      "with his mother's help",
+      "in writing"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas invites Isabelle to supper at",
+    "options": [
+      "the Alexandria Hotel",
+      "his parents' house",
+      "Mama Jean's diner",
+      "the general store"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas sets the time of the date by shouting",
+    "options": [
+      "'Sunday at six'",
+      "'Merci!'",
+      "'SAMEDI' and holding up seven fingers",
+      "'Tonight!'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Steve's mother Stella is famous for her",
+    "options": [
+      "singing",
+      "award-winning pies sold at the general store",
+      "quilts",
+      "garden flowers"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas notices that Steve's father Arthur seems",
+    "options": [
+      "ill with fever",
+      "drunk",
+      "angry",
+      "confused, moving his grass cutter to three different places"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "Arthur says Steve is going overseas on",
+    "options": [
+      "a top-secret practice mission in Europe",
+      "a rescue in Africa",
+      "a holiday",
+      "a war in Korea"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas plans to improve his French for his date by asking for help from",
+    "options": [
+      "France",
+      "the priest",
+      "Mr Brown",
+      "his mother, whose family speaks French"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 4."
+  },
+  {
+    "topic": "Plot",
+    "question": "France helps Isabelle before her first date by giving her",
+    "options": [
+      "a map of the town",
+      "a new dress",
+      "money",
+      "the small book that helped France learn English"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Plot",
+    "question": "France warns Isabelle to be home no later than",
+    "options": [
+      "9 p.m., or Papa will be mad",
+      "midnight",
+      "7 p.m.",
+      "10 p.m."
+    ],
+    "correct": 0,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle is described as",
+    "options": [
+      "tall and blonde",
+      "tiny, about five feet two, with long dark-brown curly hair and big brown eyes",
+      "plump with blue eyes",
+      "red-haired and freckled"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Plot",
+    "question": "On their first date, Isabelle surprises Lucas by",
+    "options": [
+      "speaking only French",
+      "speaking in English, though with mistakes",
+      "speaking fluent English",
+      "refusing to speak"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "At Mama Jean's, Lucas orders for Isabelle because",
+    "options": [
+      "she has never eaten at a restaurant and feels unsure",
+      "she wants him to pay",
+      "she is ill",
+      "she cannot read"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Setting",
+    "question": "Mama Jean's diner is famous for its",
+    "options": [
+      "fried fish",
+      "pancakes",
+      "pies",
+      "hamburgers"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 5."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle has never been to a restaurant or cinema because",
+    "options": [
+      "she is a poor farmer's daughter",
+      "she dislikes crowds",
+      "she lives too far away",
+      "her religion forbids it"
+    ],
+    "correct": 0,
+    "explanation": "Chapters 5-6."
+  },
+  {
+    "topic": "Setting",
+    "question": "On their second date, Lucas and Isabelle watch the John Wayne film",
+    "options": [
+      "Stagecoach",
+      "The Searchers",
+      "Legend of the Lost",
+      "True Grit"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas mentions that John Wayne appears in a commercial for",
+    "options": [
+      "Coca-Cola",
+      "Colgate",
+      "Camel cigarettes",
+      "Ford cars"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the cinema, Lucas likes to sit",
+    "options": [
+      "near the door",
+      "on the aisle",
+      "in the front row",
+      "at the top, in the last row, in the middle"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "After the film, at Mama Jean's, Lucas asks Isabelle",
+    "options": [
+      "to be his girlfriend",
+      "to meet his parents",
+      "to marry him",
+      "to leave town with him"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Their toast at Mama Jean's is",
+    "options": [
+      "'Cheers!'",
+      "'To love!'",
+      "'To us!'",
+      "'To Isabelle!'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Plot",
+    "question": "The evening at the diner ends with Isabelle's",
+    "options": [
+      "first kiss on the lips",
+      "first argument",
+      "first dance",
+      "first letter"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When Isabelle hurries home, she is afraid that",
+    "options": [
+      "a family member, especially her parents, will see them",
+      "Lucas will forget her",
+      "France will be angry",
+      "it will rain"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 6."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle wins over Lucas's family partly through her kindness to",
+    "options": [
+      "Mr Thomas",
+      "Donna and Scott, James's developmentally disabled children",
+      "Mary's husband Joe",
+      "Steve's parents"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle repeatedly refuses to let Lucas",
+    "options": [
+      "meet her parents or come into her home",
+      "meet France",
+      "visit Mama Jean's",
+      "drive her home"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas's favourite place, a campground where he swims with family, is",
+    "options": [
+      "Mama Jean's",
+      "the big oak tree",
+      "Cold Lake",
+      "Loch Garry Park"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "France has left the farm and gone back to Quebec City with",
+    "options": [
+      "Isabelle's parents",
+      "her grand-mere",
+      "a husband",
+      "Lucas's sister"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "France left because she",
+    "options": [
+      "married",
+      "disliked country life and had always said she would leave at eighteen",
+      "got a scholarship",
+      "was sent away by Papa"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle tells Lucas that her family is very poor and that she has started working for",
+    "options": [
+      "Lucas's mother",
+      "the general store",
+      "Mama Jean's",
+      "Mr Thomas, doing housecleaning"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas tells Isabelle that couples need to be",
+    "options": [
+      "of the same religion",
+      "honest with each other",
+      "rich",
+      "of the same language"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Lucas's ultimatum that upsets Isabelle is:",
+    "options": [
+      "'If you don't tell me, there isn't any reason for us to be together.'",
+      "'Marry me now.'",
+      "'Leave your family.'",
+      "'Learn English.'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle feels that talking about her family would",
+    "options": [
+      "please her father",
+      "disrespect her parents",
+      "help her",
+      "be a sin"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 7."
+  },
+  {
+    "topic": "Plot",
+    "question": "After the quarrel at Loch Garry Park, Lucas and Isabelle",
+    "options": [
+      "go to the cinema",
+      "marry",
+      "do not see each other for the whole summer",
+      "move to Quebec"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas's father buys from Mr Thomas",
+    "options": [
+      "a herd of cows",
+      "a car",
+      "forty acres with a gravel pit",
+      "a farmhouse"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mr Thomas is selling his land because he",
+    "options": [
+      "has died",
+      "is nearly ninety and wants to move to the city near his daughter",
+      "is bankrupt",
+      "is moving to France"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mr Thomas's granddaughter is",
+    "options": [
+      "Donna",
+      "Julia",
+      "France",
+      "Wendy"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The family lawyer who prepares the documents is",
+    "options": [
+      "Ken Johnson",
+      "Mr Gordon",
+      "Mr Brown",
+      "Mr Douglass"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas has to deliver the documents himself because his parents are visiting",
+    "options": [
+      "Mary in Montreal",
+      "the bank",
+      "Aunt Sarah in hospital in Cornwall",
+      "Steve in Alberta"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "At Mr Thomas's house, Lucas discovers that",
+    "options": [
+      "Mr Thomas is Isabelle's grandfather",
+      "Julia is Isabelle's sister",
+      "France has returned",
+      "Isabelle is Mr Thomas's maid"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle agrees to meet Lucas after work, provided she is home",
+    "options": [
+      "before midnight",
+      "before dark",
+      "by six",
+      "by noon"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 8."
+  },
+  {
+    "topic": "Plot",
+    "question": "Mr Thomas has paid Isabelle",
+    "options": [
+      "nothing",
+      "a year's wages",
+      "a month in advance to look after his house",
+      "with a car"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Setting",
+    "question": "Isabelle's favourite place at the Clarkson farm is",
+    "options": [
+      "the big oak tree",
+      "the barn",
+      "the porch",
+      "the lake"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle loves the autumn leaves because they remind her that",
+    "options": [
+      "her mother loved them",
+      "nature is cyclical like life: everything dies and is born again",
+      "winter is coming",
+      "she is lonely"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle explains that she could not talk about her childhood because she was",
+    "options": [
+      "in denial",
+      "afraid of Lucas",
+      "too young",
+      "forbidden by the priest"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle reveals that as a child she was",
+    "options": [
+      "raised by her grandmother",
+      "an orphan",
+      "emotionally abused by her father and physically abused by her mother",
+      "abandoned by her parents"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle's father stopped drinking after he developed",
+    "options": [
+      "emphysema",
+      "tuberculosis",
+      "diabetes",
+      "heart disease"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's mother beat her on the day Lucas saw her upset because Isabelle had",
+    "options": [
+      "spoken to Lucas",
+      "spent some of her wages on Julia's spring jacket",
+      "broken a dish",
+      "come home late"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle asks Lucas to promise that",
+    "options": [
+      "he will marry her at once",
+      "what she has told him stays between them",
+      "he will confront her parents",
+      "he will tell his mother"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle says that her parents abused",
+    "options": [
+      "her and France, but never the younger children",
+      "only the boys",
+      "no one but her",
+      "all the children equally"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle tells Lucas her parents 'do have good points' and asks him",
+    "options": [
+      "not to hate her family",
+      "to report them",
+      "to forgive her",
+      "to help her leave"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle sees talking to Lucas about her abuse as",
+    "options": [
+      "catharsis, part of her healing",
+      "a mistake",
+      "a betrayal",
+      "a duty"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 9."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas buys the engagement ring at",
+    "options": [
+      "Ford's Jewelry in Cornwall",
+      "Mama Jean's",
+      "a shop in Ottawa",
+      "the general store"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas learns Isabelle's ring size, a four, from",
+    "options": [
+      "the jeweller's guess",
+      "Julia",
+      "his mother, who had Isabelle try on her rings",
+      "France"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas chooses a ring that stands out for its",
+    "options": [
+      "elegant simplicity",
+      "gold carving",
+      "ruby",
+      "huge diamond"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas plans to propose on",
+    "options": [
+      "Christmas Eve",
+      "Valentine's Day",
+      "Isabelle's eighteenth birthday",
+      "their first anniversary"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "When Lucas arrives, Mr Bourgeois is sitting on the porch with his oxygen tank because",
+    "options": [
+      "the house is too hot",
+      "the doctor told him to",
+      "dying has taught him to admire nature he took for granted",
+      "he is waiting for Lucas"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle's youngest sister, who sits on her lap, is",
+    "options": [
+      "France",
+      "Donna",
+      "Sylvie",
+      "Julia"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Bourdon has told Mr Bourgeois that he",
+    "options": [
+      "must move to the city",
+      "must stop working at once",
+      "will recover",
+      "has only a few years to live"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle tells Lucas that her father",
+    "options": [
+      "asked for her forgiveness and she forgave him",
+      "still drinks",
+      "beat her again",
+      "has left the family"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas tells Isabelle that he respects her father as a human being but",
+    "options": [
+      "has forgiven everything",
+      "hates him",
+      "will never speak to him",
+      "will never respect his actions"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The waitress at Mama Jean's whom Lucas and Isabelle get to know is",
+    "options": [
+      "Stella",
+      "Julia",
+      "Pauline",
+      "Wendy"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Setting",
+    "question": "Mama Jean's 'hot hamburger' is served with",
+    "options": [
+      "fish and chips",
+      "cheese and onions in a bun",
+      "gravy, peas and fries between two slices of bread",
+      "beans"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's birthday cake is trimmed in",
+    "options": [
+      "green",
+      "gold",
+      "pink, her favourite colour",
+      "blue"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas actually proposes",
+    "options": [
+      "in his car",
+      "at the big oak tree",
+      "at Mama Jean's, on one knee, instead of waiting for Loch Garry Park",
+      "at Loch Garry Park"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 10."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas and Isabelle cannot set a wedding date because",
+    "options": [
+      "they are too young by law",
+      "Lucas has no money",
+      "her father refuses",
+      "Isabelle must keep helping to support her family"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas teases Isabelle that he will 'capture' her and marry her in a chapel in",
+    "options": [
+      "Prince Edward Island",
+      "Quebec City",
+      "Alberta",
+      "Toronto"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's dog is named",
+    "options": [
+      "Rex",
+      "Max",
+      "Buddy",
+      "Lassie"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Lucas carves on a big oak tree the words",
+    "options": [
+      "'L + I'",
+      "'I love you'",
+      "'Always'",
+      "'Lucas & Isabelle Forever'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's maternal grandfather Duval was",
+    "options": [
+      "a priest",
+      "an artist who painted designs on horse carriages",
+      "a soldier",
+      "a farmer"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Setting",
+    "question": "Grandfather Duval's painting given to Lucas shows",
+    "options": [
+      "a ship at sea",
+      "a farmhouse in winter",
+      "a church",
+      "a family in a horse-drawn carriage on a forest trail, with a dog behind"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle cooks for Lucas her specialty of",
+    "options": [
+      "fried chicken",
+      "tourtiere",
+      "sirloin steak with caramelised onions and mushrooms, with cream puffs",
+      "pea soup"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle learned French cooking from Quebec from",
+    "options": [
+      "her mother",
+      "her grandmother",
+      "France",
+      "Mrs Clarkson"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 11."
+  },
+  {
+    "topic": "Plot",
+    "question": "After Mr Thomas moves away, Isabelle works for",
+    "options": [
+      "Dr Bates",
+      "Julia's parents",
+      "Mama Jean",
+      "Mr and Mrs Smith, Mr Thomas's cousin"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle fears seeing Dr Bourdon about her pregnancy because",
+    "options": [
+      "her father is always there for his emphysema",
+      "he is a man",
+      "he is far away",
+      "he is expensive"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Julia takes Isabelle to see",
+    "options": [
+      "Dr Andrew Bates",
+      "Dr Lewis",
+      "Dr Wright",
+      "Dr Bourdon"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Themes",
+    "question": "Julia advises Isabelle that if she is pregnant",
+    "options": [
+      "she must think of herself and Lucas first; her family comes second",
+      "she must leave Lucas",
+      "she must go to Quebec",
+      "she must hide it"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Bates confirms that Isabelle is pregnant and advises",
+    "options": [
+      "strong medicine",
+      "a journey to the city",
+      "an operation",
+      "ginger ale and dry toast or crackers for the nausea, and rest"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Themes",
+    "question": "Although ashamed, Isabelle is proud to carry Lucas's baby because",
+    "options": [
+      "Lucas is rich",
+      "she knows the child was conceived through love",
+      "the doctor said so",
+      "her mother wants a grandchild"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 12."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas is excited to go to the Greenfield social because the guest star is",
+    "options": [
+      "John Wayne",
+      "Elvis Presley",
+      "Hank Williams",
+      "Maurice 'Rocket' Richard of the Montreal Canadiens"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's autumn-coloured dress for the Greenfield social was a birthday gift from",
+    "options": [
+      "Julia",
+      "Elizabeth",
+      "France",
+      "Mrs Smith"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Mr Smith tells Lucas about Isabelle:",
+    "options": [
+      "'She should go to school.'",
+      "'You are like my daughter... take good care of her.'",
+      "'She is a poor worker.'",
+      "'She must leave us.'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the Greenfield social, Lucas and Isabelle run",
+    "options": [
+      "the raffle",
+      "the dart-game booth",
+      "the pie contest",
+      "the barbecue"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The relative who always plays the dart game first and gives his prize to Mary's children is",
+    "options": [
+      "Grandfather Duval",
+      "Uncle Bob",
+      "Uncle Joe",
+      "Mr Brown"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Mary's husband Joe is described as",
+    "options": [
+      "a hard-working farmer",
+      "a soldier",
+      "not a good provider for his family",
+      "a kind doctor"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Plot",
+    "question": "John Clarkson photographs Lucas with",
+    "options": [
+      "Uncle Bob",
+      "Maurice 'Rocket' Richard",
+      "Isabelle",
+      "Steve"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle tells Lucas about her pregnancy",
+    "options": [
+      "at church",
+      "at the land his father bought from Mr Thomas",
+      "at Mama Jean's",
+      "at the big oak tree"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas responds to news of the pregnancy by",
+    "options": [
+      "blaming her",
+      "leaving her",
+      "telling her parents at once",
+      "promising to marry Isabelle as soon as possible because he truly loves her"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas tells Isabelle not to feel ashamed because",
+    "options": [
+      "her mother will forgive her",
+      "no one will know",
+      "they both made love together and he feels overjoyed",
+      "it is common"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 13."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas and Isabelle marry on",
+    "options": [
+      "15 November 1958",
+      "1 August 1963",
+      "Christmas Day 1957",
+      "27 May 1959"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "By the wedding, France has married",
+    "options": [
+      "a farmer near Dalkeith, Jean",
+      "Mr Thomas's son",
+      "a Quebec businessman",
+      "Steve"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "France gives Isabelle 'something old':",
+    "options": [
+      "a pearl bracelet and earrings from their grandmother",
+      "a veil",
+      "a ring",
+      "a Bible"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's mother gives her 'something blue':",
+    "options": [
+      "a lacy blue garter she made herself",
+      "a blue rosary",
+      "a blue ribbon",
+      "a blue scarf"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Mr Bourgeois watching his daughter is compared to Tevye in",
+    "options": [
+      "West Side Story",
+      "Fiddler on the Roof ('Sunrise, Sunset')",
+      "The Sound of Music",
+      "Oliver!"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "At Lucas's wedding, the best man is",
+    "options": [
+      "James",
+      "Uncle Bob",
+      "Steve",
+      "Paul"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Julia's role at the wedding is",
+    "options": [
+      "bridesmaid only",
+      "flower girl",
+      "ring bearer",
+      "maid of honour"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas and Isabelle spend their honeymoon in",
+    "options": [
+      "Toronto",
+      "Ottawa",
+      "Prince Edward Island",
+      "Quebec City"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "After the wedding, the couple first live",
+    "options": [
+      "with Lucas's parents",
+      "with Isabelle's parents",
+      "in Mr Thomas's house",
+      "in Toronto"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas announces Isabelle's pregnancy at Christmas after",
+    "options": [
+      "Joe, drunk, rudely asks Isabelle when it is her turn to have a baby",
+      "the priest asks",
+      "Isabelle faints",
+      "his mother asks"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle goes into early labour after",
+    "options": [
+      "lifting heavy boxes",
+      "a car accident",
+      "a quarrel with her mother",
+      "she trips over a rock running to tell Lucas that France is having her baby"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas finds the fallen Isabelle because",
+    "options": [
+      "Isabelle screams",
+      "Elizabeth calls him",
+      "Lassie barks until he follows",
+      "James sees her"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 14."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas and Isabelle's first son is born on",
+    "options": [
+      "15 November 1958",
+      "3 June 1960",
+      "27 May 1959",
+      "1 September 1961"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "The first son is named Richard after",
+    "options": [
+      "Steve's uncle",
+      "a priest",
+      "Isabelle's father",
+      "Maurice 'Rocket' Richard"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "France's baby is born",
+    "options": [
+      "a week later",
+      "at home, a boy, with her mother-in-law's help",
+      "in Quebec",
+      "at the hospital, a girl"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "The second son, born 3 June 1960, is named",
+    "options": [
+      "Johnny William Clarkson",
+      "Steve James Clarkson",
+      "James John Clarkson",
+      "Richard Lucas Clarkson"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "The third son, born 1 September 1961, is named after Lucas's best friend and his brother:",
+    "options": [
+      "Steve James Clarkson",
+      "Tom James Clarkson",
+      "Johnny William Clarkson",
+      "Paul Steve Clarkson"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "After the third birth, the doctor warns that",
+    "options": [
+      "another pregnancy could cost Isabelle the baby or her own life",
+      "they must move to the city",
+      "Isabelle must stop work for ever",
+      "the boys are sickly"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas sells his beloved Studebaker and buys",
+    "options": [
+      "a 1954 Ford station wagon",
+      "a truck",
+      "a Cadillac",
+      "a tractor"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15: family before his own pleasure."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "At the garage, Lucas works full-time helping the Class A Mechanic",
+    "options": [
+      "Jim",
+      "Claude Giroux",
+      "Mr Gordon",
+      "Mr Brown"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle helps pay the bills by working at",
+    "options": [
+      "the hospital",
+      "a school",
+      "a sewing factory in Alexandria",
+      "Mama Jean's"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucy, the daughter, is born on",
+    "options": [
+      "15 November 1958",
+      "19 January 1963",
+      "27 May 1959",
+      "1 September 1961"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas wanted to name his daughter",
+    "options": [
+      "Isabelle",
+      "Elizabeth",
+      "Marybeth",
+      "Sylvie"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle chooses the name",
+    "options": [
+      "Lucy Isabelle Clarkson, joining parts of both parents' names",
+      "France Clarkson",
+      "Julia Clarkson",
+      "Marybeth Clarkson"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Jim, who offers Lucas a job, is",
+    "options": [
+      "Debra's sister Diane's husband, a Class A Mechanic with a garage in Uxbridge",
+      "Claude's boss",
+      "Steve's brother",
+      "Lucas's cousin"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jim offers to",
+    "options": [
+      "lend him a car",
+      "buy Lucas's farm",
+      "help pay Lucas's tuition for his Class A Mechanic papers and give him a job",
+      "take him to Europe"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 15."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas has never told his father that",
+    "options": [
+      "he loves Isabelle",
+      "he drinks",
+      "he sold the car",
+      "farming is not for him"
+    ],
+    "correct": 3,
+    "explanation": "Chapters 15-16."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Lucas asks Isabelle: 'isn't working together and reaching our dreams what",
+    "options": [
+      "friends do?'",
+      "married couples are supposed to do?'",
+      "God wants?'",
+      "parents want?'"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "John's response to Lucas's confession about farming is that",
+    "options": [
+      "Lucas must stay",
+      "he would never love Lucas less for not wanting to farm",
+      "he will sell the farm",
+      "he is ashamed"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Setting",
+    "question": "The family moves to Uxbridge on",
+    "options": [
+      "1 September",
+      "1 August",
+      "15 November",
+      "Christmas Day"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Plot",
+    "question": "The Class A Mechanic programme lasts",
+    "options": [
+      "six months",
+      "three evenings a week for three years",
+      "one year full-time",
+      "five years"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Setting",
+    "question": "The drive from Alexandria to Uxbridge takes about",
+    "options": [
+      "two days",
+      "five hours",
+      "ten hours",
+      "one hour"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 16."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "In Uxbridge, the Clarksons often visit John's sister and her husband,",
+    "options": [
+      "Diane and Jim",
+      "Aunt Betty and Uncle Chuck (Charles)",
+      "Aunt Sarah and Uncle Bob",
+      "Aunt Rita and Uncle Joe"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle's obstetrician in Uxbridge is",
+    "options": [
+      "Dr Davis",
+      "Dr Wright",
+      "Dr Bates",
+      "Dr Coleman"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's fifth pregnancy is dangerous because",
+    "options": [
+      "she works too hard",
+      "she is too old",
+      "she has diabetes",
+      "she haemorrhaged in her last delivery and was warned not to conceive again"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas feels 'seventeen again' after",
+    "options": [
+      "dancing with Isabelle",
+      "meeting Steve",
+      "buying a new car",
+      "repairing an old Studebaker's engine at Jim's garage"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Coleman schedules Isabelle for",
+    "options": [
+      "a caesarean on March nineteenth",
+      "an operation in Toronto",
+      "bed rest in hospital for six months",
+      "a home birth"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle cannot have the planned caesarean because",
+    "options": [
+      "her waters break early and the baby is already in the birth canal",
+      "Lucas refuses",
+      "the hospital is full",
+      "the doctor is away"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the birth, the baby boy is in distress because",
+    "options": [
+      "he was born feet first",
+      "the cord was around his neck",
+      "he had a broken arm",
+      "he was born too small"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The paediatrician who treats the newborn is",
+    "options": [
+      "Dr Davis",
+      "Dr Bates",
+      "Dr Bourdon",
+      "Dr Coleman"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "The fifth child, the 'miracle baby', is named",
+    "options": [
+      "Richard Clarkson",
+      "William Clarkson",
+      "Charles James Clarkson",
+      "Thomas Charles Clarkson"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle chooses the name Thomas in honour of",
+    "options": [
+      "a saint",
+      "Steve's uncle Tom",
+      "her father",
+      "Mr Thomas, who was kind to her when she worked for him"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 17."
+  },
+  {
+    "topic": "Plot",
+    "question": "During his visit, John secretly tells Lucas that",
+    "options": [
+      "he is close to bankruptcy and his asthma is getting worse",
+      "he is moving to Uxbridge",
+      "Elizabeth is ill",
+      "he is selling the farm to James"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "John's money troubles began because",
+    "options": [
+      "he kept paying for Mary's family, since Joe drank and did not work",
+      "he gambled",
+      "the crops failed",
+      "the bank cheated him"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "John sold the land bought from Mr Thomas in order to",
+    "options": [
+      "build a barn",
+      "pay off Mary's mortgage",
+      "buy a truck",
+      "pay James"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "James wants to move to the city so that",
+    "options": [
+      "he can earn more money",
+      "Debra can study",
+      "he can leave his father",
+      "Donna and Scott can have better schooling and therapy"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Plot",
+    "question": "John asks Lucas to",
+    "options": [
+      "lend him money",
+      "move back to the farm to help him save it",
+      "find a buyer",
+      "take Mary's children"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas agrees to help on condition that John",
+    "options": [
+      "sells the cows",
+      "gives him the farm",
+      "tells Elizabeth the truth and stops providing for Joe's responsibilities",
+      "pays him wages"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 18."
+  },
+  {
+    "topic": "Themes",
+    "question": "To go back to the farm, Lucas must give up",
+    "options": [
+      "his last year of training for his Class A Mechanic certificate",
+      "his children's schooling",
+      "his marriage",
+      "his religion"
+    ],
+    "correct": 0,
+    "explanation": "Chapters 18-19."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle reminds Lucas that he is not suited to farm work because",
+    "options": [
+      "he cannot drive a tractor",
+      "he has asthma",
+      "he is lazy",
+      "he is pained by slaughtering animals and won't even go hunting"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle suggests that Lucas could",
+    "options": [
+      "hire James",
+      "send money instead",
+      "let the farm go",
+      "stay one more year to finish his papers before moving"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas explains his decision by saying that",
+    "options": [
+      "he hates Uxbridge",
+      "Jim has sacked him",
+      "he wants to be rich",
+      "family comes first and he would set aside his own dreams for its needs"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle's fear for Lucas is that",
+    "options": [
+      "he will look back one day with regrets",
+      "his father will die",
+      "he will leave her",
+      "the children will suffer"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 19."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "As they leave Uxbridge, Lucas has",
+    "options": [
+      "a gut feeling that life will never be the same",
+      "a sense of relief",
+      "an accident",
+      "a quarrel with Isabelle"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 20: foreshadowing."
+  },
+  {
+    "topic": "Setting",
+    "question": "On the drive back, the family stops for lunch in",
+    "options": [
+      "Kingston",
+      "Ottawa",
+      "Cornwall",
+      "Toronto"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Johnny's innocent word about living with his grandparents is",
+    "options": [
+      "'Forever'",
+      "'Never'",
+      "'Tomorrow'",
+      "'Maybe'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 20: dramatic irony."
+  },
+  {
+    "topic": "Plot",
+    "question": "James's family moves to",
+    "options": [
+      "Ottawa",
+      "Cornwall, near a school for Donna and Scott",
+      "Uxbridge",
+      "Toronto"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Plot",
+    "question": "Back at the farm, Isabelle works at",
+    "options": [
+      "Brown Shoe Company, sewing designs on leather shoes",
+      "Mama Jean's",
+      "a sewing factory in Uxbridge",
+      "a hospital"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Plot",
+    "question": "Jim continues to tell Lucas that",
+    "options": [
+      "the garage has closed",
+      "he must pay back the tuition",
+      "he is always welcome to come back to work for him",
+      "he made a mistake"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 20."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Isabelle's father dies in 1969; his last words to her are:",
+    "options": [
+      "'Isabelle, please forgive me.'",
+      "'Goodbye, my child.'",
+      "'I love you.'",
+      "'Take care of your mother.'"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "After her father's death, Isabelle copes with her painful memories by",
+    "options": [
+      "drinking",
+      "running away",
+      "eating more, and she becomes heavy",
+      "talking to a priest"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "At thirty, Lucas and his father decide to",
+    "options": [
+      "open a garage",
+      "buy more cows",
+      "sell the farm",
+      "sell all the livestock because farming no longer pays"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas hauls logs to",
+    "options": [
+      "the CN Railway",
+      "a mill in Toronto",
+      "Domtar in Cornwall",
+      "Uxbridge"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "On his visit home, Steve tells Lucas he has bought",
+    "options": [
+      "a Studebaker",
+      "a 1966 Beechcraft Musketeer four-seat aeroplane",
+      "a farm",
+      "a house in Alberta"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "By this visit, Steve's rank in the Air Force is",
+    "options": [
+      "colonel",
+      "lieutenant",
+      "sergeant",
+      "captain"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "Steve promises Lucas",
+    "options": [
+      "to marry",
+      "to be godfather to Thomas",
+      "a ride in his plane",
+      "a job in Alberta"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "Three months later, Lucas learns from Colonel Howard Smith that Steve",
+    "options": [
+      "was injured in a car crash",
+      "had married",
+      "was posted to Europe",
+      "died when his plane malfunctioned and crashed into a mountain"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "Steve's written wish was that Lucas should",
+    "options": [
+      "fly his plane",
+      "be notified first and be in charge of his funeral",
+      "inherit his plane",
+      "look after his parents' farm"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "A month after Steve's death, the family suffers again when",
+    "options": [
+      "the barn burns",
+      "Mary's son Darcy is killed by a car while taking a cow across the road",
+      "Isabelle falls ill",
+      "John dies"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "After Darcy's death, Mary's husband Joe",
+    "options": [
+      "stops drinking",
+      "drinks even more and becomes abusive",
+      "joins the army",
+      "leaves Mary"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Lucas realises that his feeling before moving back to the farm was",
+    "options": [
+      "wrong",
+      "about Isabelle's health",
+      "only nerves",
+      "a prophecy that has come true"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 21."
+  },
+  {
+    "topic": "Plot",
+    "question": "In June 1971, Richard falls ill after",
+    "options": [
+      "playing in the snow",
+      "swimming in cold water on a school trip to Upper Canada Park",
+      "eating bad food",
+      "falling from a tree"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle had written a note asking the teacher",
+    "options": [
+      "to give Richard medicine",
+      "to keep Richard at school",
+      "to call her",
+      "not to let Richard into the water if it stayed cold"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr George MacDonald diagnoses Richard with",
+    "options": [
+      "a cold",
+      "pneumonia",
+      "polio",
+      "meningitis"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr MacDonald says Richard has",
+    "options": [
+      "no chance",
+      "a fifty-fifty chance to live",
+      "only a mild illness",
+      "a broken skull"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Quotations",
+    "question": "When Richard recovers, among the first words he says are:",
+    "options": [
+      "'Where am I?'",
+      "'I love you, Daddy.'",
+      "'Mommy, I'm hungry.'",
+      "'Can I go home?'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 22."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas hears of the cable company jobs from his friend",
+    "options": [
+      "Claude",
+      "Jim",
+      "Ron",
+      "Steve"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas sees the cable company job as",
+    "options": [
+      "a way to leave Isabelle",
+      "a step down",
+      "a second chance to earn more for his family",
+      "temporary work only"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas celebrates his new job by",
+    "options": [
+      "taking the whole family to Mama Jean's for supper",
+      "buying a car",
+      "going to Toronto",
+      "throwing a party at the farm"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Plot",
+    "question": "Within a few months at the cable company, Lucas",
+    "options": [
+      "is sacked",
+      "is promoted and given a company truck with a CB radio",
+      "is injured",
+      "quits"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 23."
+  },
+  {
+    "topic": "Plot",
+    "question": "With his new income, Lucas is eventually able to",
+    "options": [
+      "build a new house",
+      "send the children abroad",
+      "pay off the farm",
+      "buy a garage"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "France becomes seriously ill with",
+    "options": [
+      "tuberculosis",
+      "cancer",
+      "obesity, type II diabetes and heart problems",
+      "emphysema"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "At first France loses weight and her husband Jean rewards her by",
+    "options": [
+      "taking her to Quebec",
+      "buying her a car",
+      "giving her a ring",
+      "renovating her kitchen"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "France's last words to her husband are:",
+    "options": [
+      "'Call Isabelle.'",
+      "'Take care of the children.'",
+      "'Forgive me.'",
+      "'Jean... I... love... you.'"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "France dies at the age of",
+    "options": [
+      "thirty-two",
+      "twenty-five",
+      "fifty",
+      "forty"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas is proud when the once-shy Isabelle",
+    "options": [
+      "faints",
+      "refuses to speak",
+      "sings at the funeral",
+      "reads the eulogy for France in church"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "As Lucas tells his story, the recurring chest pains he feels in the hospital are an example of",
+    "options": [
+      "comic relief",
+      "foreshadowing",
+      "a flashback",
+      "a dream"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Quotations",
+    "question": "In her eulogy, Isabelle says France taught her that",
+    "options": [
+      "no matter how bitter a person was, you had to see only the good in that person",
+      "life is short",
+      "family is a burden",
+      "money brings happiness"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 24."
+  },
+  {
+    "topic": "Plot",
+    "question": "In 1974, Isabelle joins a programme to",
+    "options": [
+      "lose weight and stay healthy",
+      "learn English",
+      "learn to drive",
+      "train as a nurse"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Plot",
+    "question": "At the Toronto weight-loss conference, Isabelle",
+    "options": [
+      "meets an old friend",
+      "refuses to speak",
+      "wins the crown and dedicates her speech to France",
+      "faints"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Setting",
+    "question": "Lucas's promotion requires him to work during the week in",
+    "options": [
+      "Kemptville",
+      "Toronto",
+      "Uxbridge",
+      "Kingston"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas's favourite school subject, which he teaches his children on Sunday drives, is",
+    "options": [
+      "mathematics",
+      "French",
+      "science",
+      "history"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Plot",
+    "question": "Little Lucy discovers that her mother has been crying over",
+    "options": [
+      "an old photograph of her father",
+      "a picture of Aunt France hidden under her pillow",
+      "a letter from Lucas",
+      "money troubles"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Isabelle collapses, Elizabeth cannot reach Lucas because he",
+    "options": [
+      "is asleep",
+      "is working overtime and is not at his apartment",
+      "is travelling",
+      "has no phone"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Plot",
+    "question": "Elizabeth must be driven to the hospital by the sick John because she",
+    "options": [
+      "cannot find the keys",
+      "is too upset",
+      "has no driver's licence",
+      "has a broken leg"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 25."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr McKenzie tells Lucas that Isabelle has",
+    "options": [
+      "a brain tumour",
+      "had a stroke",
+      "fallen into a deep depression and her body is shutting down",
+      "a heart attack"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Setting",
+    "question": "Isabelle is moved to a ward for clinical depression at",
+    "options": [
+      "Toronto General",
+      "Glengarry Memorial Hospital",
+      "the General Hospital in Cornwall",
+      "Kemptville Hospital"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The psychiatrist who treats Isabelle is",
+    "options": [
+      "Dr Wright",
+      "Dr Jones",
+      "Dr McKenzie",
+      "Dr Coleman"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Jones expects Isabelle to be diagnosed with",
+    "options": [
+      "psychotic depression",
+      "simple fatigue",
+      "anaemia",
+      "schizophrenia only"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas blames himself, thinking that Isabelle needed",
+    "options": [
+      "a holiday",
+      "more emotional support after France died",
+      "a new house",
+      "more money"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Jones names electroconvulsive therapy (ECT) as",
+    "options": [
+      "the first treatment",
+      "his last resort",
+      "unnecessary",
+      "too expensive"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 26."
+  },
+  {
+    "topic": "Plot",
+    "question": "When Isabelle first wakes on the ward, she",
+    "options": [
+      "does not recognise Lucas and calls him a monster",
+      "cannot speak",
+      "smiles at Lucas",
+      "asks for her children"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas explains to his parents that 'psychotic' means",
+    "options": [
+      "out of touch with reality",
+      "forgetful only",
+      "violent",
+      "lazy"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Themes",
+    "question": "The nurse advises Lucas that whatever Isabelle says",
+    "options": [
+      "should be ignored",
+      "is the truth",
+      "should be reported",
+      "is the illness, not her, so he should not take it personally"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 27."
+  },
+  {
+    "topic": "Plot",
+    "question": "To care for Isabelle, Lucas",
+    "options": [
+      "moves to Kemptville",
+      "quits the job he loves",
+      "sends the children away",
+      "sells the farm"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas tells his children never to",
+    "options": [
+      "pray",
+      "mention their mother",
+      "feel guilty for what has happened to their mother",
+      "visit the hospital"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "In her delusion, Isabelle believes she is in hospital because she",
+    "options": [
+      "broke her leg",
+      "is a nurse",
+      "has just given birth to premature twins, a boy and a girl",
+      "is waiting for France"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "After nearly a year without recovery, Dr Jones recommends",
+    "options": [
+      "moving her to Toronto",
+      "more ECT",
+      "putting Isabelle into an institution",
+      "sending her home at once"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas's plan to help Isabelle is to",
+    "options": [
+      "bring the children to live in the hospital",
+      "give her new medicine",
+      "move her to France",
+      "take her out of the hospital into society in small steps and show her family photos again"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Dr Jones agrees to Lucas's plan, saying:",
+    "options": [
+      "'Take her home for ever.'",
+      "'Do as you wish.'",
+      "'Prove me wrong, Mr Clarkson, and go get your wife back.'",
+      "'This will never work.'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas makes Isabelle face reality by",
+    "options": [
+      "taking her to church",
+      "walking her around the whole floor to show there are no babies or nursery",
+      "giving her a letter",
+      "showing her a film"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Elizabeth advises Lucas to",
+    "options": [
+      "accept the doctor's advice",
+      "send the children to James",
+      "divorce Isabelle",
+      "do whatever it takes to get his wife back and ask about other options"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Plot",
+    "question": "Over the following months, Isabelle begins to cope with reality, although she",
+    "options": [
+      "leaves the hospital alone",
+      "refuses to see Lucas",
+      "still does not remember her family but trusts what Lucas tells her",
+      "remembers everything at once"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 28."
+  },
+  {
+    "topic": "Quotations",
+    "question": "John encourages Lucas with the words:",
+    "options": [
+      "'Give up, son.'",
+      "'Money solves everything.'",
+      "'Believe, and that's when miracles happen.'",
+      "'Time heals all wounds.'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas's idea on December first is to",
+    "options": [
+      "take Isabelle Christmas shopping for the children using a picture cube of their photos",
+      "take Isabelle to Mama Jean's",
+      "show her the wedding film",
+      "bring the children to the hospital"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "The picture cube had been a Christmas gift to Isabelle from",
+    "options": [
+      "little Thomas",
+      "Julia",
+      "Elizabeth",
+      "Lucy"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle chooses for thirteen-year-old Richard",
+    "options": [
+      "a guitar",
+      "a Tonka truck",
+      "a record player",
+      "a train set"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle chooses for nine-year-old Lucy",
+    "options": [
+      "a guitar",
+      "a bicycle",
+      "a record player with a Rene Simard Christmas record",
+      "a doll"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's first flashback while wrapping gifts is of",
+    "options": [
+      "her father's death",
+      "Richard's birth",
+      "France's funeral",
+      "Lucas giving her a ring at a restaurant"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's second flashback is of",
+    "options": [
+      "her wedding day, with Lucas as the groom",
+      "the oak tree",
+      "the cinema",
+      "the train to Toronto"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle realises 'I am married to you, Lucas... I am your wife!' after",
+    "options": [
+      "Dr Jones tells her",
+      "her flashbacks while wrapping Christmas gifts",
+      "seeing her children",
+      "reading a letter"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 29."
+  },
+  {
+    "topic": "Plot",
+    "question": "On Isabelle's first visit home, she",
+    "options": [
+      "refuses to enter",
+      "recognises no one",
+      "panics when the children run towards her and must return to hospital",
+      "stays for Christmas"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle's second visit home is special because",
+    "options": [
+      "Lucas forces her",
+      "the doctor insists",
+      "she decides on her own that she is ready, and it is a surprise",
+      "it is her birthday"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle wants to be home before Christmas in order to",
+    "options": [
+      "go to church",
+      "put up the tree with the children and see them open their gifts",
+      "cook for John",
+      "visit France's grave"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Dr Jones tells Isabelle on her release that she is lucky to have",
+    "options": [
+      "a big house",
+      "good medicine",
+      "rich parents",
+      "a husband like Lucas, a man who never gives up"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas's Christmas gift to Isabelle is",
+    "options": [
+      "a car",
+      "a trip to Paris",
+      "a ring",
+      "a new carved bedroom set, their first brand-new furniture"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle describes the family's Christmas morning as",
+    "options": [
+      "a sad day",
+      "too noisy",
+      "a dream",
+      "a Christmas miracle"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 30."
+  },
+  {
+    "topic": "Plot",
+    "question": "In 1979, Lucas goes back to",
+    "options": [
+      "the logging business, since he has used up his savings on Isabelle's illness",
+      "the cable company",
+      "farming cattle",
+      "Jim's garage"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas's one big rule in raising his children is",
+    "options": [
+      "to respect each other",
+      "to work hard",
+      "to obey without question",
+      "to go to church"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Plot",
+    "question": "At supper, Lucas asks each child to",
+    "options": [
+      "read a book",
+      "wash the dishes",
+      "pray aloud",
+      "say something special about their day"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas and Isabelle call Thomas, who asks many questions,",
+    "options": [
+      "their artist",
+      "their miracle baby",
+      "their little mechanic",
+      "their little scientist"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Which of Lucas's sons is learning mechanics from him?",
+    "options": [
+      "Thomas",
+      "Richard",
+      "Steve",
+      "Johnny"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Richard shows talent as",
+    "options": [
+      "a scientist",
+      "a football player",
+      "a mechanic",
+      "an artist who wins many art contests"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Plot",
+    "question": "At sixteen, Lucy becomes pregnant by her boyfriend",
+    "options": [
+      "Justin",
+      "Mark",
+      "Ron",
+      "Fred"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle sympathises with Lucy because",
+    "options": [
+      "her mother was kind",
+      "she wants grandchildren",
+      "she is angry",
+      "she remembers her own fear when she was pregnant before marriage"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas questions Justin about his plans",
+    "options": [
+      "at church",
+      "at Mama Jean's",
+      "in a boat in the middle of Loch Garry lake",
+      "in the barn"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Isabelle is uneasy on the boat because she",
+    "options": [
+      "cannot swim far",
+      "is afraid of water",
+      "dislikes Justin",
+      "gets seasick"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucas tells Lucy that she",
+    "options": [
+      "must marry Justin at once",
+      "must leave home",
+      "has a choice and is not trapped; he will help support her and the baby",
+      "must give the baby away"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Richard's girlfriend, who is also pregnant, is",
+    "options": [
+      "Janet",
+      "Angie",
+      "Linda",
+      "Chelsea"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 31."
+  },
+  {
+    "topic": "Plot",
+    "question": "Richard and Chelsea's daughter, born 12 November 1979, is",
+    "options": [
+      "Sylvie",
+      "Annabelle",
+      "Lisa",
+      "Paige"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 32."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "By Christmas 1979, Mary's husband Joe has stopped drinking but suffers from",
+    "options": [
+      "asthma",
+      "diabetes",
+      "emphysema",
+      "cirrhosis of the liver"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 32."
+  },
+  {
+    "topic": "Plot",
+    "question": "Early on Boxing Day morning, Chelsea phones because Richard",
+    "options": [
+      "has been in a car crash",
+      "has run away",
+      "has a high fever",
+      "cannot breathe; his throat seems to be swelling"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 32."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The doctor who treats Richard's breathing attack is",
+    "options": [
+      "Dr MacDonald",
+      "Dr Davis",
+      "Dr Franklin",
+      "Dr Jones"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 32."
+  },
+  {
+    "topic": "Plot",
+    "question": "Dr Franklin sends Richard to Ottawa because the tests showed",
+    "options": [
+      "a broken rib",
+      "an infection",
+      "dark spots on his throat that could be cancerous",
+      "a heart problem"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 32."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Richard is described as the family's",
+    "options": [
+      "quiet thinker",
+      "serious leader",
+      "best athlete",
+      "fun-loving joker"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 32."
+  },
+  {
+    "topic": "Plot",
+    "question": "Richard's cancerous tumour is found on his",
+    "options": [
+      "brain",
+      "thyroid",
+      "liver",
+      "lung"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "The surgical oncologist who removes Richard's tumour on New Year's Day 1980 is",
+    "options": [
+      "Dr Franklin",
+      "Dr Reid",
+      "Dr Jones",
+      "Dr Lynch"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas calls Richard's successful operation",
+    "options": [
+      "luck",
+      "a New Year's miracle",
+      "a Christmas gift",
+      "a mistake"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "John Clarkson dies after",
+    "options": [
+      "a fall",
+      "a car accident",
+      "a stroke",
+      "his lung collapses, straining his heart"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "John's death is first reported, by Elizabeth's phone call, to",
+    "options": [
+      "Lucas",
+      "Lucy",
+      "James",
+      "Isabelle"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "John's coffin is carried by",
+    "options": [
+      "six of his grandchildren, as he had requested",
+      "the Air Force",
+      "his three children",
+      "the farm workers"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucy's son, born on February 10th, is named",
+    "options": [
+      "Daniel",
+      "Richard",
+      "Ryan",
+      "Justin"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "Richard's cancer returns, spreading to his",
+    "options": [
+      "stomach",
+      "lymph nodes",
+      "eyes",
+      "bones only"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "To keep Richard's family close, Lucas",
+    "options": [
+      "moves into their apartment",
+      "buys them a house in Ottawa",
+      "brings a mobile home to the farm for Richard, Chelsea and the baby",
+      "sends them to Toronto"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas drives Lucy to her wedding in",
+    "options": [
+      "his Studebaker",
+      "the station wagon",
+      "a company truck",
+      "a white Cadillac"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "Richard dies on",
+    "options": [
+      "Christmas Day 1980",
+      "14 May 1981, with Isabelle by his side",
+      "10 June 1993",
+      "New Year's Day 1980"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "After Richard's funeral, Lucas sees a sign he believes is Richard:",
+    "options": [
+      "a rainbow",
+      "a monarch butterfly",
+      "a rose-breasted grosbeak",
+      "a white dove"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 33."
+  },
+  {
+    "topic": "Plot",
+    "question": "Chelsea takes Paige away after her boyfriend",
+    "options": [
+      "is arrested",
+      "gets a job abroad",
+      "quarrels with Lucy",
+      "falsely claims Lucas kicked him off the property"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Plot",
+    "question": "Losing contact with Paige causes Isabelle to",
+    "options": [
+      "leave Lucas",
+      "go back to work",
+      "fall into another depression and gain weight",
+      "move to Quebec"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Elizabeth's final illness is",
+    "options": [
+      "cancer",
+      "emphysema",
+      "heart failure",
+      "Alzheimer's disease"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Plot",
+    "question": "Elizabeth dies on",
+    "options": [
+      "10 June 1993",
+      "May 1981",
+      "Christmas 1979",
+      "17 August 1990, with a smile on her face"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Lucas says he feels he lost his mother twice:",
+    "options": [
+      "once in Uxbridge and once at home",
+      "once to his father and once to God",
+      "once to James and once to Mary",
+      "once to Alzheimer's and again to her death"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Themes",
+    "question": "When Lucas finally breaks down, Isabelle realises that he",
+    "options": [
+      "no longer loves her",
+      "is weak",
+      "has carried pain and suffering his whole adult life without complaining",
+      "is ill"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Plot",
+    "question": "For Isabelle's fiftieth birthday, the children hold",
+    "options": [
+      "a church service",
+      "a trip to Florida",
+      "a surprise backyard party at Steve's house",
+      "a dinner at Mama Jean's"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas buys a Winnebago and, on the west-coast trip, stops in Alberta to",
+    "options": [
+      "visit Jim",
+      "meet France's family",
+      "buy a farm",
+      "see where Steve used to live"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Setting",
+    "question": "Isabelle's favourite part of the western trip is",
+    "options": [
+      "Newfoundland",
+      "Alberta",
+      "British Columbia, especially Vancouver Island",
+      "Florida"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas and Isabelle plan their next trip to",
+    "options": [
+      "France",
+      "Quebec City, where Isabelle was born",
+      "Prince Edward Island",
+      "Toronto"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Plot",
+    "question": "Isabelle dies on 10 June 1993, aged fifty-three, of",
+    "options": [
+      "cancer",
+      "a car accident",
+      "depression",
+      "a massive heart attack after a milder one"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "Outside the window when Isabelle dies, Lucas sees a monarch butterfly and",
+    "options": [
+      "a rose-breasted grosbeak, which fly off together",
+      "a robin",
+      "an eagle",
+      "a dove"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Characterisation",
+    "question": "Lucy's sons, who come to the hospital, are",
+    "options": [
+      "Danny, Ryan, Dwayne and Johnny",
+      "Mark, Justin, Fred and Ron",
+      "Paul, Scott, Tommy and Lisa",
+      "Richard, Steve, Thomas and Johnny"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 35."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucy shows she can hear her father by",
+    "options": [
+      "moving her feet",
+      "speaking",
+      "opening her eyes at once",
+      "squeezing his hand"
+    ],
+    "correct": 3,
+    "explanation": "Chapter 34."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "When Lucy wakes, she says she had",
+    "options": [
+      "no memory at all",
+      "a dream of her mother",
+      "a vivid dream of her father telling the story of his life",
+      "a dream of the accident"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 35."
+  },
+  {
+    "topic": "Plot",
+    "question": "Lucas dies",
+    "options": [
+      "at Lucy's bedside",
+      "of a massive heart attack in the hospital hallway after phoning his sons",
+      "in a car crash",
+      "in his sleep at home"
+    ],
+    "correct": 1,
+    "explanation": "Chapter 35."
+  },
+  {
+    "topic": "Plot",
+    "question": "As Lucas leaves his body, he sees",
+    "options": [
+      "Isabelle reaching out her hand to him",
+      "Steve's plane",
+      "his father",
+      "Richard"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 35."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "After her father's death, Lucy sees at the window",
+    "options": [
+      "two rose-breasted grosbeaks and a monarch butterfly",
+      "a single robin",
+      "a rainbow",
+      "snow falling"
+    ],
+    "correct": 0,
+    "explanation": "Chapter 35: symbolising Lucas, Isabelle and Richard reunited."
+  },
+  {
+    "topic": "Quotations",
+    "question": "Lucy's eulogy ends: 'You were once my father; now you are",
+    "options": [
+      "at peace'",
+      "my hero'",
+      "my angel'",
+      "my memory'"
+    ],
+    "correct": 2,
+    "explanation": "Chapter 35."
+  },
+  {
+    "topic": "Setting",
+    "question": "The author's closing note says the novel is",
+    "options": [
+      "based on a true story, dedicated to her father Roger Bellefeuille",
+      "a diary",
+      "a history textbook",
+      "pure fantasy"
+    ],
+    "correct": 0,
+    "explanation": "Closing pages."
+  },
+  {
+    "topic": "Setting",
+    "question": "The closing photographs show the real Roger with",
+    "options": [
+      "Hank Williams",
+      "the Prime Minister",
+      "John Wayne",
+      "Maurice 'Rocket' Richard"
+    ],
+    "correct": 3,
+    "explanation": "Closing pages."
+  },
+  {
+    "topic": "Themes",
+    "question": "The main theme of Path of Lucas is",
+    "options": [
+      "revenge",
+      "wealth and success",
+      "the evils of farming",
+      "self-sacrifice and enduring family love through suffering"
+    ],
+    "correct": 3,
+    "explanation": "Theme."
+  },
+  {
+    "topic": "Themes",
+    "question": "Lucas repeatedly giving up his dream of being a mechanic shows his",
+    "options": [
+      "laziness",
+      "fear of change",
+      "loyalty and devotion to family above personal ambition",
+      "lack of talent"
+    ],
+    "correct": 2,
+    "explanation": "Theme."
+  },
+  {
+    "topic": "Narrative Techniques",
+    "question": "The novel is narrated mostly in",
+    "options": [
+      "the future tense",
+      "letters",
+      "the first person by Isabelle",
+      "the present tense, with Lucas's story framed by Lucy's coma"
+    ],
+    "correct": 3,
+    "explanation": "Narrative technique."
+  },
+  {
+    "topic": "Themes",
+    "question": "Isabelle's psychotic depression is traced in the novel to",
+    "options": [
+      "her childhood abuse and the loss of her sister and loved ones",
+      "her marriage",
+      "her work at the factory",
+      "a head injury"
+    ],
+    "correct": 0,
+    "explanation": "Theme."
+  },
+  {
+    "topic": "Setting",
+    "question": "The novel is set mainly in",
+    "options": [
+      "rural Ontario, Canada (Alexandria and surrounding towns)",
+      "Quebec City",
+      "the United States",
+      "France"
+    ],
+    "correct": 0,
+    "explanation": "Setting."
+  }
+]
