@@ -10,7 +10,7 @@ const Eye = ({ open }) => (
   </svg>
 )
 
-export default function PasswordInput({ className = '', style = undefined, ...props }) {
+export default function PasswordInput({ className = '', style = /** @type {any} */ (undefined), ...props }) {
   const [show, setShow] = useState(false)
   return (
     <div className="relative w-full">

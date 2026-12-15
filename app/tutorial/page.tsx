@@ -58,7 +58,7 @@ function ManageCentre({ c, me, plans, onChanged }: { c: any, me: string, plans: 
     setMembers(rows.map((r: any) => ({ ...r, ...byId[r.user_id] })).sort((a: any, b: any) => (order[a.role] - order[b.role]) || String(a.full_name || a.email).localeCompare(String(b.full_name || b.email))))
   }
   useEffect(() => { load() }, [c.centre_id])
-  const run = async (fn: () => Promise<any>, ok: string) => {
+  const run = async (fn: () => PromiseLike<any>, ok: string) => {
     setBusy(true); setMsg('')
     try { const r = await fn(); if (r?.error) throw r.error; setMsg(ok); await load() } catch (e) { setMsg('❌ ' + errText(e)) }
     setBusy(false)

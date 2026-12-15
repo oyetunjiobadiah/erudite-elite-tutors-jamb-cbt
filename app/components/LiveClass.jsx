@@ -43,7 +43,7 @@ export function useLiveClasses() {
 }
 
 // Pulsing banner shown while a class is live
-export function LiveBanner({ live = [], onOpen = undefined }) {
+export function LiveBanner({ live = /** @type {any[]} */ ([]), onOpen = /** @type {any} */ (undefined) }) {
   if (!live.length) return null
   const c = live[0]
   return (

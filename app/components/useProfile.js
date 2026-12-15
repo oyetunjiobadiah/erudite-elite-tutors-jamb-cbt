@@ -24,7 +24,7 @@ export async function loadMyCentres() {
 }
 
 export function useProfile(user) {
-  const [profile, setProfile] = useState(null)
+  const [profile, setProfile] = useState(/** @type {any} */ (null))
   const [centres, setCentres] = useState([])
   const [loaded, setLoaded] = useState(false)
   const [tick, setTick] = useState(0)

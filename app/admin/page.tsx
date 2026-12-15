@@ -96,7 +96,7 @@ export default function AdminPage() {
     members.forEach(x => { if (centreName[x.centre_id]) (m[x.user_id] = m[x.user_id] || []).push(centreName[x.centre_id]) })
     return m
   }, [members, centreName])
-  const centreRun = async (fn: () => Promise<any>, ok: string) => {
+  const centreRun = async (fn: () => PromiseLike<any>, ok: string) => {
     setCMsg(''); setBusy('centre')
     try { const r = await fn(); if (r?.error) throw r.error; setCMsg(ok); await loadCentres(); await loadPeople() } catch (e: any) { setCMsg('❌ ' + (e?.message || e)) }
     setBusy('')
@@ -110,7 +110,7 @@ export default function AdminPage() {
     if (!r.error) setNewC({ name: '', city: '', email: '', years: 1, plan: 'basic', logo: '' }); return r
   }, '✅ Tutorial created and active. Its access key is shown below.')
   // logos: upload into the admin's own folder of the 'centre-logos' bucket
-  const logoFile = async (e: any, then: (url: string) => Promise<any> | void) => {
+  const logoFile = async (e: any, then: (url: string) => PromiseLike<any> | void) => {
     const file = e.target.files?.[0]; e.target.value = ''
     if (!file || !user) return
     setCMsg(''); setBusy('centre')

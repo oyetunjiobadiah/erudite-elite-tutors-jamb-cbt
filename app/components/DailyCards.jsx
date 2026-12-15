@@ -28,7 +28,7 @@ const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } cat
 /* ------------------------------------------------------------------ */
 /*  QUESTION OF THE DAY                                                */
 /* ------------------------------------------------------------------ */
-export function QuestionOfTheDay({ subjects = [], onPractise }) {
+export function QuestionOfTheDay({ subjects = /** @type {any[]} */ ([]), onPractise }) {
   const today = lagosDate()
   const subs = (subjects && subjects.length ? subjects : ['English'])
   const subject = subs[dayNumber(today) % subs.length]

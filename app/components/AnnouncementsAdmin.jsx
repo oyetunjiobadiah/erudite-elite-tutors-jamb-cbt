@@ -25,7 +25,7 @@ export const whatsappLink = (a, origin = '') => {
   return 'https://wa.me/?text=' + encodeURIComponent(`📢 *${a.title}*\n\n${a.body || ''}${link ? `\n\n${link}` : ''}\n\n— Erudite Elite Tutors`)
 }
 
-export default function AnnouncementsAdmin({ isAdmin = false, centres = [], centreId = null, centreName = '', showKeys = false }) {
+export default function AnnouncementsAdmin({ isAdmin = false, centres = /** @type {any[]} */ ([]), centreId = /** @type {any} */ (null), centreName = '', showKeys = false }) {
   const fixed = !!centreId
   const canPush = pushConfigured()
   const blank = { title: '', body: '', link: '', audience: fixed ? 'centre' : 'all', centre: centreId || '', pinned: false, expires: fixed ? '7' : '0', email: false, push: true }

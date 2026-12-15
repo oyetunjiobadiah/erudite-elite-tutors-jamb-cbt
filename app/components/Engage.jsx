@@ -24,6 +24,9 @@ const read = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k) || '
 const errText = e => String(e?.message || e || 'Something went wrong').replace(/^.*?ERROR:\s*/, '')
 const DAY_LETTERS = ['S', 'M', 'T', 'W', 'T', 'F', 'S']
 
+// true once the page is running in the browser (localStorage and the clock are only read after this)
+export function useMounted() { const [m, setM] = useState(false); useEffect(() => setM(true), []); return m }
+
 // ---------- streak ----------
 // The server (user_days) is the real record, shared by all the student's phones. The phone also keeps its own record
 // (eet_days + exam history + Question/Word of the Day), so the streak still shows before the SQL is run, offline,
@@ -80,8 +83,9 @@ export function levelOf(xp) {
   return { n: i + 1, name, xp, from, to, pct: to > from ? Math.min(100, Math.round((xp - from) / (to - from) * 100)) : 100, next: LEVELS[i + 1]?.[1] || null }
 }
 
-export function computeBadges({ results = [], streak = null, profile = null, referral = null }) {
-  const qotd = read('eet_qotd', {}), wotd = read('eet_wotd', { days: [] })
+// local = false on the very first render, so the server's HTML and the phone's first render match (no hydration error)
+export function computeBadges({ results = /** @type {any[]} */ ([]), streak = /** @type {any} */ (null), profile = /** @type {any} */ (null), referral = /** @type {any} */ (null), local = true }) {
+  const qotd = local ? read('eet_qotd', {}) : {}, wotd = local ? read('eet_wotd', { days: [] }) : { days: [] }
   const questions = results.reduce((a, r) => a + (r.total || 0), 0)
   const cbt = results.filter(r => isCbtMode(r.mode))
   const bestJamb = cbt.length ? Math.max(...cbt.map(r => jambScore(r.per, r.score, r.total))) : 0
@@ -123,12 +127,13 @@ function BadgeIcon({ b, size = 'w-12 h-12' }) {
     : <span className={`${size} shrink-0 rounded-2xl bg-gray-100 text-gray-300 flex items-center justify-center border border-dashed border-gray-300`}><LuLock className="w-2/5 h-2/5" aria-hidden="true" /></span>
 }
 
-export function StreakCard({ results = [], profile = null, onBadges }) {
+export function StreakCard({ results = /** @type {any[]} */ ([]), profile = /** @type {any} */ (null), onBadges }) {
   const streak = useStreak()
-  const b = useMemo(() => computeBadges({ results, streak, profile }), [results, streak, profile])
+  const mounted = useMounted()
+  const b = useMemo(() => mounted ? computeBadges({ results, streak, profile }) : computeBadges({ results: [], profile, local: false }), [mounted, results, streak, profile])
   const cur = streak?.current || 0
   const week = streak?.week || []
-  const t = new Date()
+  const t = mounted ? new Date() : new Date(0)
   const letters = Array.from({ length: 7 }, (_, i) => DAY_LETTERS[(t.getDay() - 6 + i + 7) % 7])
   const recent = b.list.filter(x => x.got).slice(-4).reverse()
   return (
@@ -162,11 +167,12 @@ export function StreakCard({ results = [], profile = null, onBadges }) {
   )
 }
 
-export function BadgesPanel({ results = [], profile = null }) {
+export function BadgesPanel({ results = /** @type {any[]} */ ([]), profile = /** @type {any} */ (null) }) {
   const streak = useStreak()
   const [referral, setReferral] = useState(null)
   useEffect(() => { supabase.rpc('my_referral').then(r => { if (!r.error) setReferral(r.data) }, () => {}) }, [])
-  const b = useMemo(() => computeBadges({ results, streak, profile, referral }), [results, streak, profile, referral])
+  const mounted = useMounted()
+  const b = useMemo(() => mounted ? computeBadges({ results, streak, profile, referral }) : computeBadges({ results: [], profile, local: false }), [mounted, results, streak, profile, referral])
   return (
     <div className="mt-4 bg-white rounded-2xl p-5 shadow-sm border">
       <div className="flex items-end justify-between gap-3 flex-wrap">
@@ -264,7 +270,7 @@ export function weeklyReportText(results = [], name = '', streak = null) {
 }
 const waNumber = p => { let d = String(p || '').replace(/\D/g, ''); if (d.startsWith('0')) d = '234' + d.slice(1); return d.length >= 10 ? d : '' }
 
-export function ParentReportButton({ results = [], profile = null, name = '' }) {
+export function ParentReportButton({ results = /** @type {any[]} */ ([]), profile = /** @type {any} */ (null), name = '' }) {
   const streak = useStreak()
   const to = waNumber(profile?.parent_phone)
   const text = weeklyReportText(results, name || profile?.full_name, streak)
@@ -275,7 +281,7 @@ export function ParentReportButton({ results = [], profile = null, name = '' }) 
   )
 }
 
-export function SchoolParentCard({ profile = null, results = [], onSaved }) {
+export function SchoolParentCard({ profile = /** @type {any} */ (null), results = /** @type {any[]} */ ([]), onSaved }) {
   const [f, setF] = useState({ school: '', email: '', phone: '', report: false })
   const [schools, setSchools] = useState([])
   const [busy, setBusy] = useState(false)
@@ -319,7 +325,7 @@ export function SchoolParentCard({ profile = null, results = [], onSaved }) {
 }
 
 // ---------- school + state leaderboards ----------
-export function GroupBoards({ profile = null, onProfile }) {
+export function GroupBoards({ profile = /** @type {any} */ (null), onProfile }) {
   const [kind, setKind] = useState('state')
   const [days, setDays] = useState(30)
   const [rows, setRows] = useState(null)

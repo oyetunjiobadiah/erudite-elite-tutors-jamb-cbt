@@ -8,7 +8,7 @@ import Diagram from './Diagram'
 
 const L = ['A', 'B', 'C', 'D', 'E']
 
-export default function ReviewList({ qs = [], ans = {} }) {
+export default function ReviewList({ qs = /** @type {any[]} */ ([]), ans = {} }) {
   const [filter, setFilter] = useState('all')
   const [subject, setSubject] = useState('All')
 

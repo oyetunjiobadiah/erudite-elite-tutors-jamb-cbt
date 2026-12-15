@@ -29,7 +29,7 @@ const readSeen = () => { try { const v = JSON.parse(localStorage.getItem('eet_se
 const writeSeen = (keys) => { try { localStorage.setItem('eet_seen_rem', JSON.stringify({ day: today(), keys })) } catch {} }
 
 // Reminders the phone can work out by itself (no server needed)
-export function computeReminders({ prof, live = [], upcoming = [] } = {}) {
+export function computeReminders({ prof, live = /** @type {any[]} */ ([]), upcoming = /** @type {any[]} */ ([]) } = {}) {
   const out = []
   const now = new Date()
   const mi = monthInfo(now)
@@ -53,6 +53,8 @@ export function useNotifications(user, prof, liveInfo = {}) {
   const [reads, setReads] = useState(new Set())
   const [notices, setNotices] = useState([])
   const [seenRem, setSeenRem] = useState([])
+  const [mounted, setMounted] = useState(false)   // the clock is read only in the browser (Next.js prerender rule)
+  useEffect(() => setMounted(true), [])
   const load = useCallback(async () => {
     if (!user?.id) return
     setSeenRem(readSeen())
@@ -73,8 +75,8 @@ export function useNotifications(user, prof, liveInfo = {}) {
   }, [user?.id])
   useEffect(() => { load(); const t = setInterval(load, 5 * 60000); return () => clearInterval(t) }, [load])
 
-  const reminders = useMemo(() => computeReminders({ prof, live: liveInfo.live, upcoming: liveInfo.upcoming }),
-    [prof?.profile?.premium_until, prof?.staff, prof?.premium, liveInfo.live, liveInfo.upcoming]) // eslint-disable-line react-hooks/exhaustive-deps
+  const reminders = useMemo(() => mounted ? computeReminders({ prof, live: liveInfo.live, upcoming: liveInfo.upcoming }) : [],
+    [mounted, prof?.profile?.premium_until, prof?.staff, prof?.premium, liveInfo.live, liveInfo.upcoming]) // eslint-disable-line react-hooks/exhaustive-deps
   const sorted = useMemo(() => [...anns].sort((x, y) => (y.pinned - x.pinned) || (new Date(y.created_at) - new Date(x.created_at))), [anns])
   const unreadAnns = sorted.filter(a => !reads.has(a.id))
   const newRem = reminders.filter(r => !seenRem.includes(r.key))

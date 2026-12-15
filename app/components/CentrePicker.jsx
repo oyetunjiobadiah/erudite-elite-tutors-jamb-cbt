@@ -45,7 +45,7 @@ export async function uploadCentreLogo(file, userId) {
   return supabase.storage.from('centre-logos').getPublicUrl(path).data.publicUrl
 }
 
-export default function CentrePicker({ value = null, onChange, compact = false }) {
+export default function CentrePicker({ value = /** @type {any} */ (null), onChange, compact = false }) {
   const [q, setQ] = useState('')
   const [list, setList] = useState(null)
   const [err, setErr] = useState('')

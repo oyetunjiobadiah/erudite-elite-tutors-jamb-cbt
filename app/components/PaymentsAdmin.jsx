@@ -10,7 +10,7 @@ const inputCls = 'w-full border rounded-lg px-3 py-2 text-sm outline-none focus:
 const errText = (e) => String(e?.message || e || 'Something went wrong').replace(/^.*?ERROR:\s*/, '')
 const STATUS = { success: 'bg-green-100 text-green-800', pending: 'bg-amber-100 text-amber-800', failed: 'bg-red-100 text-red-700' }
 
-export default function PaymentsAdmin({ people = [], centres = [], plans = [], onChanged }) {
+export default function PaymentsAdmin({ people = /** @type {any[]} */ ([]), centres = /** @type {any[]} */ ([]), plans = /** @type {any[]} */ ([]), onChanged }) {
   const [rows, setRows] = useState(null)
   const [err, setErr] = useState('')
   const [f, setF] = useState({ status: 'success', purpose: '', q: '' })
