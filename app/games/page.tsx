@@ -11,6 +11,8 @@ import { supabase } from '../../lib/supabase'
 import MathText from '../components/MathText'
 import { SUBJECTS } from '../data/topics'
 import { withContent } from '../components/contentStore'
+import { useProfile } from '../components/useProfile'
+import { claimPlay, useFreeLimits, PlaysLeft, LimitModal } from '../components/freeLimits'
 
 const GAMES: Record<string, { title: string, icon: string, desc: string }> = {
   blitz: { title: 'True or False Blitz', icon: '⚡', desc: 'A question and ONE suggested answer. Is it right? Beat the 60-second clock. Streaks multiply your points.' },
@@ -29,9 +31,24 @@ export default function Games() {
   const [bank, setBank] = useState<any[]>([])
   const [phase, setPhase] = useState<'menu' | 'play' | 'over'>('menu')
   const [best, setBestState] = useState(0)
+  const [user, setUser] = useState<any>(null)
+  const prof = useProfile(user)
+  const [limTick, setLimTick] = useState(0)
+  const lim = useFreeLimits(prof.premium, limTick)
+  const [limitGame, setLimitGame] = useState('')
+  const [starting, setStarting] = useState(false)
+  // free plan: 3 plays of each game a day (Premium unlimited)
+  const playNow = async () => {
+    if (starting) return
+    setStarting(true)
+    const r = await claimPlay(game, prof.premium)
+    setStarting(false); setLimTick(t => t + 1)
+    if (!r.ok) { setLimitGame(game); return }
+    setPhase('play')
+  }
 
   useEffect(() => {
-    supabase.auth.getSession().then(({ data }: any) => { if (!data.session?.user) router.push('/') })
+    supabase.auth.getSession().then(({ data }: any) => { if (!data.session?.user) router.push('/'); else setUser(data.session.user) })
     const q = new URLSearchParams(window.location.search)
     const g = q.get('g') || ''; setGame(GAMES[g] ? g : 'blitz')
     try { const s = JSON.parse(localStorage.getItem('eet_game_subject') || 'null'); if (s) setSubject(s) } catch {}
@@ -57,6 +74,7 @@ export default function Games() {
           <p className="text-xs font-bold text-[#D4AF37]">Best: {best}</p>
         </div>
       </div>
+      <LimitModal game={limitGame} onClose={() => setLimitGame('')} onPremium={() => router.push('/payment')} />
       <div className="max-w-3xl mx-auto px-4 mt-5">
         {phase === 'menu' && (
           <div className="bg-white rounded-3xl p-6 shadow-2xl text-center">
@@ -65,7 +83,8 @@ export default function Games() {
             <p className="text-sm text-gray-600 mt-2">{info.desc}</p>
             <p className="font-bold text-sm mt-5">Choose a subject</p>
             <div className="flex flex-wrap gap-2 justify-center mt-2">{SUBJECTS.map(s => <button key={s.name} onClick={() => setSubject(s.name)} className={`px-3 py-1.5 rounded-full text-xs font-bold border ${subject === s.name ? 'bg-[#0A2463] text-white' : 'bg-white'}`}>{s.icon} {s.name}</button>)}</div>
-            <button disabled={bank.length < 12} onClick={() => setPhase('play')} className="mt-6 w-full py-4 rounded-2xl font-black text-lg text-white shadow-xl disabled:opacity-40" style={{ background: 'linear-gradient(120deg,#D4AF37,#F97316 50%,#DC2626)' }}>{bank.length < 12 ? 'No questions for this subject yet' : '▶ PLAY'}</button>
+            <button disabled={bank.length < 12 || starting} onClick={playNow} className="mt-6 w-full py-4 rounded-2xl font-black text-lg text-white shadow-xl disabled:opacity-40" style={{ background: 'linear-gradient(120deg,#D4AF37,#F97316 50%,#DC2626)' }}>{bank.length < 12 ? 'No questions for this subject yet' : '▶ PLAY'}</button>
+            <PlaysLeft lim={lim} game={game} />
             <div className="flex gap-2 justify-center mt-4 flex-wrap">{Object.entries(GAMES).filter(([k]) => k !== game).map(([k, g]) => <button key={k} onClick={() => { setGame(k); window.history.replaceState(null, '', `?g=${k}`) }} className="text-xs font-bold bg-[#F5F7FF] px-3 py-1.5 rounded-full">{g.icon} {g.title}</button>)}</div>
           </div>
         )}
@@ -79,7 +98,7 @@ export default function Games() {
             <p className="text-5xl font-black text-[#0A2463] mt-2">{last}</p>
             <p className="text-sm text-gray-500">{last >= best && last > 0 ? 'New best score!' : `Your best: ${best}`}</p>
             <div className="flex gap-2 mt-6">
-              <button onClick={() => setPhase('play')} className="flex-1 py-3 rounded-xl font-black text-white" style={{ background: 'linear-gradient(120deg,#D4AF37,#F97316)' }}>Play again</button>
+              <button onClick={playNow} disabled={starting} className="flex-1 py-3 rounded-xl font-black text-white" style={{ background: 'linear-gradient(120deg,#D4AF37,#F97316)' }}>Play again</button>
               <button onClick={() => setPhase('menu')} className="flex-1 py-3 rounded-xl font-bold bg-[#F5F7FF] text-[#0A2463]">Change game</button>
             </div>
           </div>

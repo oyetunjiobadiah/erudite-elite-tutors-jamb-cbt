@@ -246,7 +246,7 @@ export default function Exam() {
       localStorage.removeItem('eet_pending')
       setTime(duration)
       if (all.length) {
-        try { localStorage.setItem('eet_session', JSON.stringify({ key, start: sid, qs: all })) } catch {}
+        try { localStorage.setItem('eet_session', JSON.stringify({ key, start: sid, qs: all, t0: Date.now() })) } catch {}
         localStorage.setItem('eet_time', String(duration))
       }
       setQs(all); setLoading(false)
@@ -270,10 +270,13 @@ export default function Exam() {
       if (ans[i] === q.correct) { score++; per[q.subject].score++ }
     })
     const prev = JSON.parse(localStorage.getItem('eet_results') || '[]')
+    // time spent on the paper (JAMB Wrapped "hours practised"); capped at 4 hours, unknown = 0
+    let secs = 0
+    try { const t0 = Number(JSON.parse(localStorage.getItem('eet_session') || '{}').t0); if (t0 > 0) secs = Math.max(0, Math.min(4 * 3600, Math.round((Date.now() - t0) / 1000))) } catch {}
     // Each history entry keeps the questions and the student's answers, so Exam History can show corrections.
     // Only the newest 25 keep their questions (localStorage is small); older entries keep just the score.
     const examId = Date.now()
-    prev.unshift({ id: examId, subject: subjects.join(' + '), mode, topic: custom?.topic || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length, date: new Date().toLocaleDateString(), time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), per, qs, ans, ...(isCbtMode(mode) ? { leaves } : {}) })
+    prev.unshift({ id: examId, subject: subjects.join(' + '), mode, topic: custom?.topic || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length, date: new Date().toLocaleDateString(), time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), per, qs, ans, ...(secs ? { secs, at: examId } : { at: examId }), ...(isCbtMode(mode) ? { leaves } : {}) })
     let keep = 25
     while (true) {
       const list = prev.map((r: any, i: number) => i < keep ? r : (({ qs, ans, ...rest }: any) => rest)(r))
@@ -291,7 +294,7 @@ export default function Exam() {
       if (ans[i] === q.correct) perTopic[k].score++
     })
     saveResultOnline({ mode, subjects, topic: custom?.topic || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length,
-      jamb_score: jambScore(per, score, qs.length), per_subject: per, per_topic: perTopic })
+      jamb_score: jambScore(per, score, qs.length), per_subject: per, per_topic: perTopic, ...(secs ? { duration_s: secs } : {}) })
     if (mode === 'monthly' && custom?.month) {
       try { localStorage.setItem(`eet_monthly_${custom.month}`, 'done') } catch {}
     }

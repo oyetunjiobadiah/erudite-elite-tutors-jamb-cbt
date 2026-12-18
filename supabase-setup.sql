@@ -969,6 +969,22 @@ create policy "staff delete content" on storage.objects for delete to authentica
 --   premium -> profiles.premium_until = later of (now, current end) + 1 year
 --   centre  -> centres.paid_until + 1 year, plan set, a pending centre becomes active (key + director made)
 -- =====================================================================
+-- REPAIR (Dec 15): an OLDER 'payments' table (from an earlier setup) without amount_kobo is kept
+-- as payments_old_backup (data not lost) and a fresh table is made below.
+do $$
+declare r record;
+begin
+  if to_regclass('public.payments') is not null and not exists (
+       select 1 from information_schema.columns
+       where table_schema = 'public' and table_name = 'payments' and column_name = 'amount_kobo') then
+    for r in select indexrelid::regclass::text as ix from pg_index where indrelid = 'public.payments'::regclass loop
+      execute format('alter index %s rename to %I', r.ix, replace(r.ix, 'public.', '') || '_old');
+    end loop;
+    alter table public.payments rename to payments_old_backup;
+    alter table public.payments_old_backup enable row level security;
+    raise notice 'Old payments table kept as payments_old_backup';
+  end if;
+end $$;
 create table if not exists public.payments (
   id           uuid primary key default gen_random_uuid(),
   reference    text not null unique,
@@ -1895,3 +1911,883 @@ begin
 end $$;
 revoke all on function public.admin_growth(int) from public, anon;
 grant execute on function public.admin_growth(int) to authenticated;
+
+-- =====================================================================
+-- ---------- 25. STUDY PLAN + PRACTICE TIME (Phase O, Dec 16) ----------
+-- Students plan what to read and when; the server sends a phone reminder about 5 minutes before
+-- and another at the start time (netlify/functions/study-reminders.mts, every 5 minutes).
+-- =====================================================================
+alter table public.exam_results add column if not exists duration_s int;
+
+create table if not exists public.study_sessions (
+  id          uuid primary key default gen_random_uuid(),
+  user_id     uuid not null references auth.users(id) on delete cascade default auth.uid(),
+  title       text not null check (length(btrim(title)) between 1 and 120),
+  subject     text check (subject is null or length(subject) <= 40),
+  topic       text check (topic is null or length(topic) <= 120),
+  note        text check (note is null or length(note) <= 500),
+  starts_at   timestamptz not null,
+  minutes     int not null default 60 check (minutes between 5 and 600),
+  repeat      text not null default 'none' check (repeat in ('none','daily','weekdays','weekly')),
+  remind_before int not null default 5 check (remind_before in (0,5,10,15,30,60)),
+  done_on     date,                -- last day it was ticked as done (Lagos date)
+  soon_sent   timestamptz,         -- "starts in 5 minutes" sent for this starts_at
+  start_sent  timestamptz,         -- "time to study" sent for this starts_at
+  created_at  timestamptz not null default now()
+);
+create index if not exists study_sessions_user on public.study_sessions (user_id, starts_at);
+create index if not exists study_sessions_due on public.study_sessions (starts_at) where start_sent is null;
+alter table public.study_sessions enable row level security;
+drop policy if exists "own plan read" on public.study_sessions;
+create policy "own plan read" on public.study_sessions for select to authenticated using (user_id = auth.uid());
+drop policy if exists "own plan add" on public.study_sessions;
+create policy "own plan add" on public.study_sessions for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "own plan change" on public.study_sessions;
+create policy "own plan change" on public.study_sessions for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+drop policy if exists "own plan delete" on public.study_sessions;
+create policy "own plan delete" on public.study_sessions for delete to authenticated using (user_id = auth.uid());
+grant select, insert, update, delete on public.study_sessions to authenticated;
+
+-- at most 150 plan items per student; moving the time resets the reminders; only the server marks reminders sent
+create or replace function public.guard_study_session() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  if tg_op = 'INSERT' then
+    if (select count(*) from public.study_sessions where user_id = new.user_id) >= 150 then
+      raise exception 'Your study plan is full (150 items). Delete some old ones first.';
+    end if;
+    if auth.uid() is not null then new.soon_sent := null; new.start_sent := null; end if;
+  else
+    new.user_id := old.user_id; new.created_at := old.created_at;
+    if auth.uid() is not null then
+      if new.starts_at is distinct from old.starts_at or new.remind_before is distinct from old.remind_before then
+        new.soon_sent := null; new.start_sent := null;
+      else
+        new.soon_sent := old.soon_sent; new.start_sent := old.start_sent;
+      end if;
+    end if;
+  end if;
+  return new;
+end $$;
+drop trigger if exists guard_study_session on public.study_sessions;
+create trigger guard_study_session before insert or update on public.study_sessions
+  for each row execute function public.guard_study_session();
+
+-- =====================================================================
+-- ---------- 26. COMMUNITY: public questions + answers, moderated (Phase O) ----------
+-- No private messages (most students are under 18). Links, phone numbers and emails are refused.
+-- Moderators = staff (teacher/admin/super_admin): hide/unhide, pin, ban/unban, clear reports.
+-- 3 different reports hide a post or answer until a moderator looks at it.
+-- =====================================================================
+create table if not exists public.community_bans (
+  user_id    uuid primary key references auth.users(id) on delete cascade,
+  until      timestamptz,             -- null = until a moderator lifts it
+  reason     text,
+  banned_by  uuid,
+  created_at timestamptz not null default now()
+);
+alter table public.community_bans enable row level security;
+drop policy if exists "see own ban, staff see all" on public.community_bans;
+create policy "see own ban, staff see all" on public.community_bans for select to authenticated using (user_id = auth.uid() or public.is_staff());
+grant select on public.community_bans to authenticated;
+
+create or replace function public.community_banned(p_user uuid) returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.community_bans b where b.user_id = p_user and (b.until is null or b.until > now()))
+$$;
+
+create table if not exists public.community_posts (
+  id           uuid primary key default gen_random_uuid(),
+  user_id      uuid not null references auth.users(id) on delete cascade default auth.uid(),
+  subject      text not null default 'General' check (length(subject) <= 40),
+  title        text not null check (length(btrim(title)) between 5 and 150),
+  body         text not null default '' check (length(body) <= 3000),
+  author_name  text,
+  author_state text,
+  author_avatar text,
+  author_role  text,
+  answer_count int not null default 0,
+  report_count int not null default 0,
+  solved       boolean not null default false,
+  pinned       boolean not null default false,
+  hidden       boolean not null default false,
+  hidden_reason text,
+  last_activity timestamptz not null default now(),
+  created_at   timestamptz not null default now()
+);
+create index if not exists community_posts_feed on public.community_posts (pinned desc, last_activity desc);
+create index if not exists community_posts_subject on public.community_posts (subject, last_activity desc);
+create index if not exists community_posts_user on public.community_posts (user_id, created_at desc);
+
+create table if not exists public.community_answers (
+  id           uuid primary key default gen_random_uuid(),
+  post_id      uuid not null references public.community_posts(id) on delete cascade,
+  user_id      uuid not null references auth.users(id) on delete cascade default auth.uid(),
+  body         text not null check (length(btrim(body)) between 2 and 3000),
+  author_name  text,
+  author_state text,
+  author_avatar text,
+  author_role  text,
+  helpful      int not null default 0,
+  report_count int not null default 0,
+  best         boolean not null default false,
+  hidden       boolean not null default false,
+  hidden_reason text,
+  created_at   timestamptz not null default now()
+);
+create index if not exists community_answers_post on public.community_answers (post_id, created_at);
+create index if not exists community_answers_user on public.community_answers (user_id, created_at desc);
+
+create table if not exists public.community_helpful (
+  answer_id  uuid not null references public.community_answers(id) on delete cascade,
+  user_id    uuid not null references auth.users(id) on delete cascade default auth.uid(),
+  created_at timestamptz not null default now(),
+  primary key (answer_id, user_id)
+);
+
+create table if not exists public.community_reports (
+  id          uuid primary key default gen_random_uuid(),
+  kind        text not null check (kind in ('post','answer')),
+  target_id   uuid not null,
+  reporter    uuid not null references auth.users(id) on delete cascade default auth.uid(),
+  reason      text not null check (length(btrim(reason)) between 2 and 300),
+  created_at  timestamptz not null default now(),
+  resolved_at timestamptz,
+  resolved_by uuid,
+  unique (kind, target_id, reporter)
+);
+create index if not exists community_reports_open on public.community_reports (created_at desc) where resolved_at is null;
+
+alter table public.community_posts enable row level security;
+alter table public.community_answers enable row level security;
+alter table public.community_helpful enable row level security;
+alter table public.community_reports enable row level security;
+
+drop policy if exists "read visible posts" on public.community_posts;
+create policy "read visible posts" on public.community_posts for select to authenticated
+  using (not hidden or user_id = auth.uid() or public.is_staff());
+drop policy if exists "ask" on public.community_posts;
+create policy "ask" on public.community_posts for insert to authenticated
+  with check (user_id = auth.uid() and not public.community_banned(auth.uid()));
+drop policy if exists "edit own post" on public.community_posts;
+create policy "edit own post" on public.community_posts for update to authenticated
+  using (user_id = auth.uid() or public.is_staff()) with check (user_id = auth.uid() or public.is_staff());
+drop policy if exists "delete own post" on public.community_posts;
+create policy "delete own post" on public.community_posts for delete to authenticated
+  using (user_id = auth.uid() or public.is_staff());
+
+drop policy if exists "read visible answers" on public.community_answers;
+create policy "read visible answers" on public.community_answers for select to authenticated
+  using ((not hidden or user_id = auth.uid() or public.is_staff())
+         and exists (select 1 from public.community_posts p where p.id = post_id));
+drop policy if exists "answer" on public.community_answers;
+create policy "answer" on public.community_answers for insert to authenticated
+  with check (user_id = auth.uid() and not public.community_banned(auth.uid())
+              and exists (select 1 from public.community_posts p where p.id = post_id and not p.hidden));
+drop policy if exists "edit own answer" on public.community_answers;
+create policy "edit own answer" on public.community_answers for update to authenticated
+  using (user_id = auth.uid() or public.is_staff()) with check (user_id = auth.uid() or public.is_staff());
+drop policy if exists "delete own answer" on public.community_answers;
+create policy "delete own answer" on public.community_answers for delete to authenticated
+  using (user_id = auth.uid() or public.is_staff());
+
+drop policy if exists "own helpful" on public.community_helpful;
+create policy "own helpful" on public.community_helpful for select to authenticated using (user_id = auth.uid());
+drop policy if exists "mark helpful" on public.community_helpful;
+create policy "mark helpful" on public.community_helpful for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "unmark helpful" on public.community_helpful;
+create policy "unmark helpful" on public.community_helpful for delete to authenticated using (user_id = auth.uid());
+
+drop policy if exists "report" on public.community_reports;
+create policy "report" on public.community_reports for insert to authenticated with check (reporter = auth.uid());
+drop policy if exists "staff read reports" on public.community_reports;
+create policy "staff read reports" on public.community_reports for select to authenticated using (public.is_staff() or reporter = auth.uid());
+
+grant select, insert, update, delete on public.community_posts, public.community_answers to authenticated;
+grant select, insert, delete on public.community_helpful to authenticated;
+grant select, insert on public.community_reports to authenticated;
+
+-- text checks: no links, emails or phone numbers (keeps students safe and stops spam)
+create or replace function public.community_text_ok(t text) returns text
+language plpgsql immutable as $$
+declare d text := regexp_replace(coalesce(t, ''), '[\s\-\.\(\)]', '', 'g');
+begin
+  if coalesce(t, '') ~* '(https?://|www\.|\.com\b|\.ng\b|\.net\b|\.org\b|wa\.me|t\.me/|bit\.ly)' then return 'Links are not allowed in the Community.'; end if;
+  if coalesce(t, '') ~* '[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}' then return 'Email addresses are not allowed in the Community.'; end if;
+  if d ~ '(\+?234|0)[789][01][0-9]{8}' or d ~ '[0-9]{10,}' then return 'Phone numbers are not allowed in the Community.'; end if;
+  return null;
+end $$;
+
+-- fills the author snapshot, enforces the text rules + speed limits, keeps moderator-only fields safe
+create or replace function public.guard_community() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare p record; msg text; n int; staff boolean := public.is_staff();
+begin
+  if tg_op = 'INSERT' then
+    if public.community_banned(new.user_id) then raise exception 'You cannot post in the Community right now.'; end if;
+    select full_name, nickname, state, avatar_url, role into p from public.profiles where id = new.user_id;
+    new.author_name := coalesce(nullif(btrim(p.nickname), ''), split_part(coalesce(nullif(btrim(p.full_name), ''), 'Student'), ' ', 1));
+    new.author_state := p.state; new.author_avatar := p.avatar_url;
+    new.author_role := case when p.role in ('teacher','admin','super_admin') then 'tutor' else 'student' end;
+    new.hidden := false; new.hidden_reason := null; new.report_count := 0; new.created_at := now();
+    if tg_table_name = 'community_posts' then
+      new.answer_count := 0; new.solved := false; new.pinned := false; new.last_activity := now();
+      msg := coalesce(public.community_text_ok(new.title), public.community_text_ok(new.body));
+      select count(*) into n from public.community_posts where user_id = new.user_id and created_at > now() - interval '1 hour';
+      if n >= 8 and not staff then raise exception 'Slow down: you can ask 8 questions an hour.'; end if;
+    else
+      new.helpful := 0; new.best := false;
+      msg := public.community_text_ok(new.body);
+      select count(*) into n from public.community_answers where user_id = new.user_id and created_at > now() - interval '1 hour';
+      if n >= 40 and not staff then raise exception 'Slow down: you can answer 40 times an hour.'; end if;
+    end if;
+    if msg is not null then raise exception '%', msg; end if;
+  else -- UPDATE
+    new.user_id := old.user_id; new.created_at := old.created_at;
+    new.author_name := old.author_name; new.author_state := old.author_state; new.author_avatar := old.author_avatar; new.author_role := old.author_role;
+    -- counts/flags changed by the app's own triggers and moderator functions (they set eet.sys) pass through
+    if auth.uid() is not null and coalesce(current_setting('eet.sys', true), '') <> '1' then
+      new.report_count := old.report_count;
+      if not staff then new.hidden := old.hidden; new.hidden_reason := old.hidden_reason; end if;
+      if tg_table_name = 'community_posts' then
+        new.answer_count := old.answer_count;
+        if not staff then new.pinned := old.pinned; new.last_activity := old.last_activity; end if;
+        if new.title is distinct from old.title or new.body is distinct from old.body then
+          msg := coalesce(public.community_text_ok(new.title), public.community_text_ok(new.body));
+        end if;
+      else
+        new.post_id := old.post_id; new.helpful := old.helpful; new.best := old.best;
+        if new.body is distinct from old.body then msg := public.community_text_ok(new.body); end if;
+      end if;
+      if msg is not null then raise exception '%', msg; end if;
+    end if;
+  end if;
+  return new;
+end $$;
+drop trigger if exists guard_community_posts on public.community_posts;
+create trigger guard_community_posts before insert or update on public.community_posts for each row execute function public.guard_community();
+drop trigger if exists guard_community_answers on public.community_answers;
+create trigger guard_community_answers before insert or update on public.community_answers for each row execute function public.guard_community();
+
+-- answer counts + "new answer" note to the asker
+create or replace function public.community_answer_count() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare pid uuid := coalesce(new.post_id, old.post_id); asker uuid; ttl text;
+begin
+  perform set_config('eet.sys', '1', true);
+  update public.community_posts p set answer_count = (select count(*) from public.community_answers a where a.post_id = pid and not a.hidden),
+    last_activity = case when tg_op = 'INSERT' then now() else p.last_activity end
+  where p.id = pid returning user_id, title into asker, ttl;
+  if tg_op = 'INSERT' and asker is not null and asker <> new.user_id then
+    -- one unseen note per question (no flood of pop-ups)
+    if not exists (select 1 from public.notices where user_id = asker and kind = 'community' and seen_at is null and body like '%' || pid::text || '%') then
+      insert into public.notices (user_id, kind, title, body)
+      values (asker, 'community', '💬 New answer to your question',
+              '"' || left(ttl, 80) || '" has a new answer in the Community. (ref ' || pid::text || ')');
+    end if;
+  end if;
+  return null;
+end $$;
+drop trigger if exists community_answer_count on public.community_answers;
+create trigger community_answer_count after insert or delete or update of hidden on public.community_answers
+  for each row execute function public.community_answer_count();
+
+-- helpful votes (not on your own answer)
+create or replace function public.community_helpful_count() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare aid uuid := coalesce(new.answer_id, old.answer_id);
+begin
+  perform set_config('eet.sys', '1', true);
+  if tg_op = 'INSERT' and exists (select 1 from public.community_answers where id = aid and user_id = new.user_id) then
+    raise exception 'You cannot mark your own answer as helpful.';
+  end if;
+  update public.community_answers set helpful = (select count(*) from public.community_helpful h where h.answer_id = aid) where id = aid;
+  return null;
+end $$;
+drop trigger if exists community_helpful_count on public.community_helpful;
+create trigger community_helpful_count after insert or delete on public.community_helpful
+  for each row execute function public.community_helpful_count();
+
+-- reports: count distinct reporters; 3 reports hide it until a moderator checks; max 20 reports a day per student
+create or replace function public.community_report_added() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare n int;
+begin
+  perform set_config('eet.sys', '1', true);
+  if (select count(*) from public.community_reports where reporter = new.reporter and created_at > now() - interval '1 day') > 20 then
+    raise exception 'You have sent many reports today. A moderator will look at them.';
+  end if;
+  select count(*) into n from public.community_reports where kind = new.kind and target_id = new.target_id and resolved_at is null;
+  if new.kind = 'post' then
+    update public.community_posts set report_count = n,
+      hidden = case when n >= 3 then true else hidden end,
+      hidden_reason = case when n >= 3 and not hidden then 'Waiting for a moderator (reported)' else hidden_reason end
+    where id = new.target_id;
+  else
+    update public.community_answers set report_count = n,
+      hidden = case when n >= 3 then true else hidden end,
+      hidden_reason = case when n >= 3 and not hidden then 'Waiting for a moderator (reported)' else hidden_reason end
+    where id = new.target_id;
+  end if;
+  return null;
+end $$;
+drop trigger if exists community_report_added on public.community_reports;
+create trigger community_report_added after insert on public.community_reports
+  for each row execute function public.community_report_added();
+
+-- asker marks the best answer (one per question; also marks the question solved)
+create or replace function public.community_mark_best(p_answer uuid) returns void
+language plpgsql security definer set search_path = public as $$
+declare r record;
+begin
+  select ans.id, ans.post_id, p.user_id as asker into r from public.community_answers ans join public.community_posts p on p.id = ans.post_id where ans.id = p_answer;
+  if r.id is null then raise exception 'Answer not found'; end if;
+  if r.asker <> auth.uid() and not public.is_staff() then raise exception 'Only the person who asked can choose the best answer'; end if;
+  perform set_config('eet.sys', '1', true);
+  update public.community_answers set best = (id = p_answer) where post_id = r.post_id;
+  update public.community_posts set solved = true where id = r.post_id;
+end $$;
+
+-- MODERATION (staff only)
+create or replace function public.community_moderate(p_kind text, p_id uuid, p_action text, p_reason text default null)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_staff() then raise exception 'Only tutors and admins can moderate'; end if;
+  if p_kind not in ('post','answer') then raise exception 'Unknown item'; end if;
+  perform set_config('eet.sys', '1', true);
+  if p_action = 'hide' then
+    if p_kind = 'post' then update public.community_posts set hidden = true, hidden_reason = coalesce(nullif(btrim(p_reason), ''), 'Removed by a moderator') where id = p_id;
+    else update public.community_answers set hidden = true, hidden_reason = coalesce(nullif(btrim(p_reason), ''), 'Removed by a moderator') where id = p_id; end if;
+  elsif p_action = 'show' then
+    if p_kind = 'post' then update public.community_posts set hidden = false, hidden_reason = null, report_count = 0 where id = p_id;
+    else update public.community_answers set hidden = false, hidden_reason = null, report_count = 0 where id = p_id; end if;
+  elsif p_action = 'pin' and p_kind = 'post' then update public.community_posts set pinned = not pinned where id = p_id;
+  elsif p_action <> 'clear' then raise exception 'Unknown action';
+  end if;
+  -- any moderator decision closes the open reports on that item
+  update public.community_reports set resolved_at = now(), resolved_by = auth.uid()
+  where kind = p_kind and target_id = p_id and resolved_at is null;
+  if p_action = 'clear' then
+    if p_kind = 'post' then update public.community_posts set report_count = 0 where id = p_id;
+    else update public.community_answers set report_count = 0 where id = p_id; end if;
+  end if;
+end $$;
+
+create or replace function public.community_ban(p_user uuid, p_days int, p_reason text default null)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_staff() then raise exception 'Only tutors and admins can ban'; end if;
+  if p_user = auth.uid() then raise exception 'You cannot ban yourself'; end if;
+  if exists (select 1 from public.profiles where id = p_user and role in ('admin','super_admin')) and not public.is_admin() then
+    raise exception 'Only admins can ban an admin';
+  end if;
+  if p_days is null or p_days <= 0 then
+    delete from public.community_bans where user_id = p_user;   -- lift the ban
+    return;
+  end if;
+  insert into public.community_bans (user_id, until, reason, banned_by)
+  values (p_user, case when p_days >= 3650 then null else now() + make_interval(days => p_days) end, nullif(btrim(p_reason), ''), auth.uid())
+  on conflict (user_id) do update set until = excluded.until, reason = excluded.reason, banned_by = excluded.banned_by, created_at = now();
+  insert into public.notices (user_id, kind, title, body)
+  values (p_user, 'community', '🚫 Community access paused',
+          case when p_days >= 3650 then 'A moderator has stopped you from posting in the Community.'
+               else 'A moderator has stopped you from posting in the Community for ' || p_days || ' day(s).' end
+          || coalesce(' Reason: ' || nullif(btrim(p_reason), ''), ''));
+end $$;
+
+-- moderator queue: open reports with the reported text
+create or replace function public.community_report_queue()
+returns table (kind text, target_id uuid, reports bigint, reasons text, last_report timestamptz,
+               body text, author_id uuid, author_name text, hidden boolean, post_id uuid)
+language sql stable security definer set search_path = public as $$
+  select r.kind, r.target_id, count(*), string_agg(distinct r.reason, ' | '), max(r.created_at),
+         coalesce(p.title || ' — ' || p.body, a.body), coalesce(p.user_id, a.user_id), coalesce(p.author_name, a.author_name),
+         coalesce(p.hidden, a.hidden), coalesce(p.id, a.post_id)
+  from public.community_reports r
+  left join public.community_posts p on r.kind = 'post' and p.id = r.target_id
+  left join public.community_answers a on r.kind = 'answer' and a.id = r.target_id
+  where r.resolved_at is null and public.is_staff()
+  group by r.kind, r.target_id, p.title, p.body, a.body, p.user_id, a.user_id, p.author_name, a.author_name, p.hidden, a.hidden, p.id, a.post_id
+  order by max(r.created_at) desc
+  limit 200
+$$;
+
+create or replace function public.community_ban_list()
+returns table (user_id uuid, name text, email text, until timestamptz, reason text, created_at timestamptz)
+language sql stable security definer set search_path = public as $$
+  select b.user_id, coalesce(pr.full_name, ''), coalesce(pr.email, ''), b.until, b.reason, b.created_at
+  from public.community_bans b left join public.profiles pr on pr.id = b.user_id
+  where public.is_staff() and (b.until is null or b.until > now())
+  order by b.created_at desc
+$$;
+
+revoke all on function public.community_mark_best(uuid) from public, anon;
+revoke all on function public.community_moderate(text, uuid, text, text) from public, anon;
+revoke all on function public.community_ban(uuid, int, text) from public, anon;
+revoke all on function public.community_report_queue() from public, anon;
+revoke all on function public.community_ban_list() from public, anon;
+revoke all on function public.community_banned(uuid) from public, anon;
+grant execute on function public.community_mark_best(uuid), public.community_moderate(text, uuid, text, text),
+  public.community_ban(uuid, int, text), public.community_report_queue(), public.community_ban_list(),
+  public.community_banned(uuid) to authenticated;
+
+-- =====================================================================
+-- ---------- 27. TRIVIA PROGRESS (no repeats across phones) (Phase O) ----------
+-- seen = base64 bitset of trivia question ids already shown to this student.
+-- =====================================================================
+create table if not exists public.trivia_progress (
+  user_id     uuid primary key references auth.users(id) on delete cascade default auth.uid(),
+  seen        text not null default '' check (length(seen) <= 20000),
+  answered    int not null default 0 check (answered >= 0),
+  correct     int not null default 0 check (correct >= 0),
+  best_round  int not null default 0 check (best_round >= 0),
+  best_streak int not null default 0 check (best_streak >= 0),
+  rounds      int not null default 0 check (rounds >= 0),
+  updated_at  timestamptz not null default now()
+);
+alter table public.trivia_progress enable row level security;
+drop policy if exists "own trivia" on public.trivia_progress;
+create policy "own trivia" on public.trivia_progress for select to authenticated using (user_id = auth.uid());
+drop policy if exists "own trivia add" on public.trivia_progress;
+create policy "own trivia add" on public.trivia_progress for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists "own trivia change" on public.trivia_progress;
+create policy "own trivia change" on public.trivia_progress for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+grant select, insert, update on public.trivia_progress to authenticated;
+
+-- =====================================================================
+-- 28. STREAK SAVER REMINDERS (Phase O6): phone notifications at 10 pm, 11 pm, 11:30 pm and 11:50 pm (Lagos)
+--     to students who have NOT studied today. Sent by netlify/functions/streak-reminders.mts.
+--     Students can switch them off (profiles.streak_alerts) on My Profile / My Study Plan.
+-- =====================================================================
+alter table public.profiles add column if not exists streak_alerts boolean not null default true;
+
+create or replace function public.set_my_streak_alerts(p_on boolean) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then raise exception 'Please log in'; end if;
+  update public.profiles set streak_alerts = coalesce(p_on, true) where id = auth.uid();
+end $$;
+revoke all on function public.set_my_streak_alerts(boolean) from public, anon;
+grant execute on function public.set_my_streak_alerts(boolean) to authenticated;
+
+-- who to nudge tonight: has a phone with notifications on, alerts not switched off, has NOT studied today,
+-- and studied at least once in the last 30 days (so long-gone accounts are not pestered).
+-- streak = the run that ends yesterday (0 = no streak to lose; the message then invites them to start one).
+create or replace function public.streak_save_targets() returns table (user_id uuid, streak int, best int, name text)
+language plpgsql stable security definer set search_path = public as $$
+declare t date := public.lagos_today(); r record; n int; b int;
+begin
+  for r in
+    select p.id, coalesce(nullif(p.nickname, ''), split_part(coalesce(p.full_name, ''), ' ', 1)) as nm
+    from public.profiles p
+    where coalesce(p.streak_alerts, true)
+      and exists (select 1 from public.push_subscriptions s where s.user_id = p.id)
+      and not exists (select 1 from public.user_days d where d.user_id = p.id and d.day = t)
+      and exists (select 1 from public.user_days d where d.user_id = p.id and d.day >= t - 30)
+  loop
+    n := 0;
+    while exists (select 1 from public.user_days d where d.user_id = r.id and d.day = t - 1 - n) and n < 3660 loop
+      n := n + 1;
+    end loop;
+    b := coalesce((public.streak_of(r.id)->>'best')::int, 0);
+    user_id := r.id; streak := n; best := b; name := r.nm;
+    return next;
+  end loop;
+end $$;
+revoke all on function public.streak_save_targets() from public, anon, authenticated;
+grant execute on function public.streak_save_targets() to service_role;
+
+-- refresh the API's table list so new columns are seen at once
+
+-- ---------- 29. CHALLENGE A FRIEND: live race rooms with a join code (Dec 17) ----------
+-- A student creates a challenge (Trivia race or Academic sprint), gets a 6-letter CODE and shares it (WhatsApp).
+-- Friends enter the code to join the LOBBY (up to 50). When the host presses Start, the room locks: nobody can
+-- join after that. Everyone sees the same question at the same time; the FIRST correct answer wins the round
+-- (1 point) and the round ends for all. One try per question. Answers live in challenge_keys (never readable).
+create table if not exists public.challenge_rooms (
+  id           uuid primary key default gen_random_uuid(),
+  code         text not null unique,
+  host_id      uuid not null references auth.users(id) on delete cascade,
+  kind         text not null check (kind in ('trivia', 'academic')),
+  title        text not null default '',
+  n            int  not null default 10,
+  secs         int  not null default 20 check (secs between 5 and 120),
+  max_players  int  not null default 50,
+  status       text not null default 'lobby' check (status in ('lobby', 'live', 'finished', 'cancelled')),
+  cur          int  not null default 0,
+  phase        text not null default 'question' check (phase in ('question', 'reveal')),
+  q_started_at timestamptz,
+  reveal_at    timestamptz,
+  reveal       jsonb,
+  created_at   timestamptz not null default now(),
+  started_at   timestamptz,
+  finished_at  timestamptz
+);
+create index if not exists challenge_rooms_host on public.challenge_rooms (host_id, created_at desc);
+create table if not exists public.challenge_keys (
+  room_id uuid primary key references public.challenge_rooms(id) on delete cascade,
+  items   jsonb not null,           -- questions (no answers), handed out one at a time
+  answers jsonb not null            -- [{a: index, e: explanation or fun fact}]
+);
+create table if not exists public.challenge_players (
+  room_id    uuid not null references public.challenge_rooms(id) on delete cascade,
+  user_id    uuid not null references auth.users(id) on delete cascade,
+  name       text not null default 'Player',
+  avatar_url text,
+  score      int not null default 0,
+  wrong      int not null default 0,
+  win_ms     bigint not null default 0,
+  joined_at  timestamptz not null default now(),
+  primary key (room_id, user_id)
+);
+create index if not exists challenge_players_user on public.challenge_players (user_id);
+create table if not exists public.challenge_responses (
+  room_id uuid not null,
+  user_id uuid not null,
+  q       int  not null,
+  choice  int  not null,
+  ok      boolean not null,
+  ms      int  not null,
+  at      timestamptz not null default now(),
+  primary key (room_id, user_id, q),
+  foreign key (room_id, user_id) references public.challenge_players(room_id, user_id) on delete cascade
+);
+alter table public.challenge_rooms enable row level security;
+alter table public.challenge_keys enable row level security;
+alter table public.challenge_players enable row level security;
+alter table public.challenge_responses enable row level security;
+revoke insert, update, delete on public.challenge_rooms, public.challenge_players, public.challenge_responses from anon, authenticated;
+revoke all on public.challenge_keys from anon, authenticated;
+revoke all on public.challenge_responses from anon;
+
+create or replace function public.in_challenge(p_room uuid) returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.challenge_players where room_id = p_room and user_id = auth.uid())
+$$;
+grant execute on function public.in_challenge(uuid) to authenticated;
+
+-- players may read their own rooms and fellow players (this also lets the app get live updates)
+drop policy if exists "challenge rooms: players read" on public.challenge_rooms;
+create policy "challenge rooms: players read" on public.challenge_rooms for select to authenticated using (public.in_challenge(id));
+drop policy if exists "challenge players: players read" on public.challenge_players;
+create policy "challenge players: players read" on public.challenge_players for select to authenticated using (public.in_challenge(room_id));
+
+-- live updates (Supabase Realtime); skipped where the publication does not exist
+do $$ begin
+  if exists (select 1 from pg_publication where pubname = 'supabase_realtime') then
+    if not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'challenge_rooms') then
+      alter publication supabase_realtime add table public.challenge_rooms;
+    end if;
+    if not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'challenge_players') then
+      alter publication supabase_realtime add table public.challenge_players;
+    end if;
+  end if;
+end $$;
+
+create or replace function public.challenge_name(p_user uuid) returns text
+language sql stable security definer set search_path = public as $$
+  select coalesce(nullif(trim(p.nickname), ''), nullif(split_part(trim(coalesce(p.full_name, '')), ' ', 1), ''), 'Player')
+  from public.profiles p where p.id = p_user
+$$;
+revoke all on function public.challenge_name(uuid) from public, anon, authenticated;
+
+-- FREE PLAN (user, Dec 17): free students may play ONE Challenge a Friend game a day (hosting or joining, trivia or
+-- academic). A game counts once it has STARTED (a lobby that never started does not use the day's challenge).
+-- Premium (or staff / active tutorial centre) = unlimited. Returns how many challenges are left today (99 = unlimited).
+create or replace function public.challenge_free_left(p_except uuid default null) returns int
+language plpgsql stable security definer set search_path = public as $$
+declare v int;
+begin
+  if auth.uid() is null then return 0; end if;
+  if public.i_am_premium() then return 99; end if;
+  select count(distinct p.room_id) into v from public.challenge_players p join public.challenge_rooms r on r.id = p.room_id
+  where p.user_id = auth.uid() and r.started_at is not null and r.id is distinct from p_except
+    and (r.started_at at time zone 'Africa/Lagos')::date = public.lagos_today();
+  return greatest(0, 1 - v);
+end $$;
+grant execute on function public.challenge_free_left(uuid) to authenticated;
+
+create or replace function public.create_challenge(p_kind text, p_title text, p_items jsonb, p_answers jsonb, p_secs int)
+returns json language plpgsql security definer set search_path = public as $$
+declare me uuid := auth.uid(); v_n int; v_code text; v_id uuid; i int;
+  abc constant text := 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+begin
+  if me is null then raise exception 'Please log in first'; end if;
+  if p_kind not in ('trivia', 'academic') then raise exception 'Unknown challenge type'; end if;
+  if public.challenge_free_left() <= 0 then raise exception 'FREE_LIMIT: On the free plan you can play 1 Challenge a Friend game a day. Get Premium for unlimited challenges, or come back tomorrow.'; end if;
+  if jsonb_typeof(p_items) <> 'array' or jsonb_typeof(p_answers) <> 'array' then raise exception 'Bad questions'; end if;
+  v_n := jsonb_array_length(p_items);
+  if v_n < 3 or v_n > 50 or jsonb_array_length(p_answers) <> v_n then raise exception 'A challenge needs 3 to 50 questions'; end if;
+  if pg_column_size(p_items) > 600000 then raise exception 'These questions are too large'; end if;
+  for i in 0 .. v_n - 1 loop
+    if jsonb_typeof(p_answers -> i -> 'a') <> 'number' or (p_answers -> i ->> 'a')::int not between 0 and 4 then
+      raise exception 'Bad answer key'; end if;
+  end loop;
+  if (select count(*) from public.challenge_rooms where host_id = me and created_at > now() - interval '1 hour') >= 20 then
+    raise exception 'You have created many challenges in the last hour. Please wait a little.'; end if;
+  -- an unstarted room of mine is closed when I make a new one
+  update public.challenge_rooms set status = 'cancelled' where host_id = me and status = 'lobby';
+  loop
+    v_code := '';
+    for i in 1 .. 6 loop v_code := v_code || substr(abc, 1 + floor(random() * length(abc))::int, 1); end loop;
+    exit when not exists (select 1 from public.challenge_rooms where code = v_code);
+  end loop;
+  insert into public.challenge_rooms (code, host_id, kind, title, n, secs)
+  values (v_code, me, p_kind, left(coalesce(p_title, ''), 80), v_n, greatest(5, least(120, coalesce(p_secs, 20))))
+  returning id into v_id;
+  insert into public.challenge_keys (room_id, items, answers) values (v_id, p_items, p_answers);
+  insert into public.challenge_players (room_id, user_id, name, avatar_url)
+  select v_id, me, public.challenge_name(me), (select avatar_url from public.profiles where id = me);
+  return json_build_object('id', v_id, 'code', v_code);
+end $$;
+grant execute on function public.create_challenge(text, text, jsonb, jsonb, int) to authenticated;
+
+create or replace function public.join_challenge(p_code text) returns uuid
+language plpgsql security definer set search_path = public as $$
+declare me uuid := auth.uid(); r public.challenge_rooms;
+begin
+  if me is null then raise exception 'Please log in first'; end if;
+  select * into r from public.challenge_rooms where code = upper(regexp_replace(coalesce(p_code, ''), '[^A-Za-z0-9]', '', 'g')) for update;
+  if not found then raise exception 'No challenge has that code. Check it and try again.'; end if;
+  if exists (select 1 from public.challenge_players where room_id = r.id and user_id = me) then return r.id; end if;
+  if public.challenge_free_left(r.id) <= 0 then raise exception 'FREE_LIMIT: On the free plan you can play 1 Challenge a Friend game a day. Get Premium for unlimited challenges, or come back tomorrow.'; end if;
+  if r.status = 'cancelled' then raise exception 'That challenge was cancelled by its host.'; end if;
+  if r.status <> 'lobby' then raise exception 'That challenge has already started, so nobody new can join. Ask for a new code.'; end if;
+  -- a code is only valid for 30 minutes (until the host starts the game)
+  if r.created_at < now() - interval '30 minutes' then raise exception 'That code has expired (codes last 30 minutes). Ask for a new one.'; end if;
+  if (select count(*) from public.challenge_players where room_id = r.id) >= r.max_players then raise exception 'That challenge is full (% players).', r.max_players; end if;
+  insert into public.challenge_players (room_id, user_id, name, avatar_url)
+  select r.id, me, public.challenge_name(me), (select avatar_url from public.profiles where id = me);
+  return r.id;
+end $$;
+grant execute on function public.join_challenge(text) to authenticated;
+
+create or replace function public.leave_challenge(p_room uuid) returns void
+language plpgsql security definer set search_path = public as $$
+declare me uuid := auth.uid(); r public.challenge_rooms;
+begin
+  select * into r from public.challenge_rooms where id = p_room for update;
+  if not found then return; end if;
+  if r.status = 'lobby' then
+    if r.host_id = me then update public.challenge_rooms set status = 'cancelled' where id = p_room;
+    else delete from public.challenge_players where room_id = p_room and user_id = me; end if;
+  end if;
+end $$;
+grant execute on function public.leave_challenge(uuid) to authenticated;
+
+create or replace function public.start_challenge(p_room uuid) returns void
+language plpgsql security definer set search_path = public as $$
+declare me uuid := auth.uid(); r public.challenge_rooms;
+begin
+  select * into r from public.challenge_rooms where id = p_room for update;
+  if not found or r.host_id <> me then raise exception 'Only the person who created this challenge can start it'; end if;
+  if r.status <> 'lobby' then raise exception 'This challenge has already started'; end if;
+  if public.challenge_free_left(r.id) <= 0 then raise exception 'FREE_LIMIT: On the free plan you can play 1 Challenge a Friend game a day. Get Premium for unlimited challenges, or come back tomorrow.'; end if;
+  if r.created_at < now() - interval '30 minutes' then raise exception 'This code has expired (codes last 30 minutes). Make a new challenge.'; end if;
+  if (select count(*) from public.challenge_players where room_id = p_room) < 2 then raise exception 'Wait for at least one friend to join'; end if;
+  update public.challenge_rooms set status = 'live', started_at = now(), cur = 0, phase = 'question',
+    q_started_at = now() + interval '4 seconds', reveal = null, reveal_at = null where id = p_room;
+end $$;
+grant execute on function public.start_challenge(uuid) to authenticated;
+
+-- one try per question; the first correct answer wins the round and ends it for everyone
+create or replace function public.answer_challenge(p_room uuid, p_q int, p_choice int) returns json
+language plpgsql security definer set search_path = public as $$
+declare me uuid := auth.uid(); r public.challenge_rooms; k public.challenge_keys; v_a int; v_ok boolean; v_ms int; v_first boolean := false; v_left int;
+begin
+  select * into r from public.challenge_rooms where id = p_room for update;
+  if not found or not exists (select 1 from public.challenge_players where room_id = p_room and user_id = me) then raise exception 'You are not in this challenge'; end if;
+  if r.status <> 'live' or r.cur <> p_q or r.phase <> 'question' then return json_build_object('late', true); end if;
+  if now() < r.q_started_at or now() > r.q_started_at + make_interval(secs => r.secs + 1.5) then return json_build_object('late', true); end if;
+  if exists (select 1 from public.challenge_responses where room_id = p_room and user_id = me and q = p_q) then return json_build_object('late', true); end if;
+  select * into k from public.challenge_keys where room_id = p_room;
+  v_a := (k.answers -> p_q ->> 'a')::int;
+  v_ok := p_choice = v_a;
+  v_ms := greatest(0, floor(extract(epoch from (now() - r.q_started_at)) * 1000))::int;
+  insert into public.challenge_responses (room_id, user_id, q, choice, ok, ms) values (p_room, me, p_q, p_choice, v_ok, v_ms);
+  if v_ok then
+    v_first := true;
+    update public.challenge_players set score = score + 1, win_ms = win_ms + v_ms where room_id = p_room and user_id = me;
+    update public.challenge_rooms set phase = 'reveal', reveal_at = now(),
+      reveal = json_build_object('q', p_q, 'a', v_a, 'e', k.answers -> p_q -> 'e', 'winner', public.challenge_name(me), 'winner_id', me, 'ms', v_ms)::jsonb
+    where id = p_room;
+  else
+    update public.challenge_players set wrong = wrong + 1 where room_id = p_room and user_id = me;
+    select count(*) into v_left from public.challenge_players p where p.room_id = p_room
+      and not exists (select 1 from public.challenge_responses x where x.room_id = p_room and x.user_id = p.user_id and x.q = p_q);
+    if v_left = 0 then   -- everybody tried and missed
+      update public.challenge_rooms set phase = 'reveal', reveal_at = now(),
+        reveal = json_build_object('q', p_q, 'a', v_a, 'e', k.answers -> p_q -> 'e', 'winner', null)::jsonb where id = p_room;
+    end if;
+  end if;
+  return json_build_object('ok', v_ok, 'first', v_first);
+end $$;
+grant execute on function public.answer_challenge(uuid, int, int) to authenticated;
+
+-- moves the game on when time is up (any player's phone may call it; it only acts when it is due)
+create or replace function public.tick_challenge(p_room uuid, p_q int) returns void
+language plpgsql security definer set search_path = public as $$
+declare r public.challenge_rooms; k public.challenge_keys;
+begin
+  if not public.in_challenge(p_room) then return; end if;
+  select * into r from public.challenge_rooms where id = p_room for update;
+  if not found or r.status <> 'live' or r.cur <> p_q then return; end if;
+  if r.phase = 'question' and now() > r.q_started_at + make_interval(secs => r.secs + 1) then
+    select * into k from public.challenge_keys where room_id = p_room;
+    update public.challenge_rooms set phase = 'reveal', reveal_at = now(),
+      reveal = json_build_object('q', p_q, 'a', (k.answers -> p_q ->> 'a')::int, 'e', k.answers -> p_q -> 'e', 'winner', null, 'timeout', true)::jsonb
+    where id = p_room;
+  elsif r.phase = 'reveal' and now() >= r.reveal_at + interval '4 seconds' then
+    if r.cur + 1 >= r.n then
+      update public.challenge_rooms set status = 'finished', finished_at = now() where id = p_room;
+    else
+      update public.challenge_rooms set cur = r.cur + 1, phase = 'question', q_started_at = now() + interval '1 second', reveal = null, reveal_at = null where id = p_room;
+    end if;
+  end if;
+end $$;
+grant execute on function public.tick_challenge(uuid, int) to authenticated;
+
+-- everything a player's screen needs, in one call (only the CURRENT question, never the answers before the reveal)
+create or replace function public.challenge_state(p_room uuid) returns json
+language plpgsql stable security definer set search_path = public as $$
+declare me uuid := auth.uid(); r public.challenge_rooms; v_item jsonb; v_mine jsonb;
+begin
+  select * into r from public.challenge_rooms where id = p_room;
+  if not found or not public.in_challenge(p_room) then raise exception 'You are not in this challenge'; end if;
+  if r.status = 'live' and now() >= r.q_started_at then
+    select items -> r.cur into v_item from public.challenge_keys where room_id = p_room;
+  end if;
+  select json_build_object('choice', choice, 'ok', case when r.phase = 'reveal' or ok then ok end)::jsonb into v_mine
+  from public.challenge_responses where room_id = p_room and user_id = me and q = r.cur;
+  return json_build_object(
+    'id', r.id, 'code', r.code, 'kind', r.kind, 'title', r.title, 'n', r.n, 'secs', r.secs, 'max', r.max_players,
+    'status', case when r.status = 'lobby' and r.created_at < now() - interval '30 minutes' then 'expired' else r.status end,
+    'expires_at', r.created_at + interval '30 minutes', 'cur', r.cur, 'phase', r.phase, 'q_started_at', r.q_started_at, 'reveal_at', r.reveal_at,
+    'reveal', r.reveal, 'host', r.host_id = me, 'host_name', public.challenge_name(r.host_id), 'me', me,
+    'now', now(), 'item', v_item, 'mine', v_mine,
+    'answered', (select count(*) from public.challenge_responses where room_id = p_room and q = r.cur),
+    'players', coalesce((select json_agg(json_build_object('id', p.user_id, 'name', p.name, 'avatar', p.avatar_url, 'score', p.score, 'wrong', p.wrong, 'host', p.user_id = r.host_id)
+       order by p.score desc, p.win_ms asc, p.wrong asc, p.joined_at asc) from public.challenge_players p where p.room_id = p_room), '[]'::json));
+end $$;
+grant execute on function public.challenge_state(uuid) to authenticated;
+
+-- my live or waiting challenge (to return to it after closing the page)
+create or replace function public.my_open_challenge() returns uuid
+language sql stable security definer set search_path = public as $$
+  select r.id from public.challenge_rooms r join public.challenge_players p on p.room_id = r.id and p.user_id = auth.uid()
+  where ((r.status = 'lobby' and r.created_at > now() - interval '30 minutes') or (r.status = 'live' and r.created_at > now() - interval '3 hours')) order by r.created_at desc limit 1
+$$;
+grant execute on function public.my_open_challenge() to authenticated;
+
+-- Challenge leaderboard: finished games with 2+ players; a WIN = top score in that game (ties share it)
+create or replace function public.challenge_leaderboard(p_days int default 30) returns table (name text, avatar_url text, wins bigint, games bigint, rounds bigint, me boolean)
+language sql stable security definer set search_path = public as $$
+  with g as (
+    select r.id from public.challenge_rooms r
+    where r.status = 'finished' and r.finished_at > now() - make_interval(days => greatest(1, least(coalesce(p_days, 30), 3650)))
+      and (select count(*) from public.challenge_players p where p.room_id = r.id) >= 2
+  ), s as (
+    select p.user_id, p.room_id, p.score, max(p.score) over (partition by p.room_id) as top
+    from public.challenge_players p join g on g.id = p.room_id
+  )
+  select public.challenge_name(s.user_id), (select avatar_url from public.profiles where id = s.user_id),
+         count(*) filter (where s.score = s.top and s.top > 0), count(*), sum(s.score), s.user_id = auth.uid()
+  from s group by s.user_id
+  order by 3 desc, 5 desc, 4 asc limit 50
+$$;
+grant execute on function public.challenge_leaderboard(int) to authenticated;
+
+-- ---------- 30. FREE PLAN GAME LIMITS (user, Dec 17) ----------
+-- Free students get 3 plays of EACH game per day (Lagos day); Premium (or staff / active tutorial centre) = unlimited.
+-- Games: word (Word Challenge), speed (Speed CBT), maths (Maths Sprint), blitz, climb, match, trivia (one 10-question round).
+-- The app calls claim_game_play('<game>') when a game starts; it says ok=false once the day's free plays are used.
+create table if not exists public.game_plays (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  game    text not null,
+  day     date not null,
+  n       int  not null default 0,
+  primary key (user_id, game, day)
+);
+alter table public.game_plays enable row level security;
+drop policy if exists "own game plays" on public.game_plays;
+create policy "own game plays" on public.game_plays for select to authenticated using (user_id = auth.uid());
+revoke insert, update, delete on public.game_plays from anon, authenticated;
+
+create or replace function public.claim_game_play(p_game text) returns json
+language plpgsql security definer set search_path = public as $$
+declare me uuid := auth.uid(); v_prem boolean; v_n int; v_limit constant int := 3;
+begin
+  if me is null then raise exception 'Please log in first'; end if;
+  if p_game not in ('word', 'speed', 'maths', 'blitz', 'climb', 'match', 'trivia') then raise exception 'Unknown game'; end if;
+  v_prem := public.i_am_premium();
+  insert into public.game_plays as g (user_id, game, day, n) values (me, p_game, public.lagos_today(), 1)
+  on conflict (user_id, game, day) do update set n = g.n + 1 where v_prem or g.n < v_limit
+  returning n into v_n;
+  if v_n is null then
+    return json_build_object('ok', false, 'premium', false, 'used', v_limit, 'left', 0, 'limit', v_limit);
+  end if;
+  return json_build_object('ok', true, 'premium', v_prem, 'used', v_n, 'left', case when v_prem then 99 else greatest(0, v_limit - v_n) end, 'limit', v_limit);
+end $$;
+grant execute on function public.claim_game_play(text) to authenticated;
+
+-- what is left today (for the "2 of 3 free plays left today" labels)
+create or replace function public.my_free_limits() returns json
+language sql stable security definer set search_path = public as $$
+  select json_build_object(
+    'premium', public.i_am_premium(), 'game_limit', 3, 'challenge_limit', 1,
+    'plays', coalesce((select json_object_agg(game, n) from public.game_plays where user_id = auth.uid() and day = public.lagos_today()), '{}'::json),
+    'challenges_left', public.challenge_free_left())
+$$;
+grant execute on function public.my_free_limits() to authenticated;
+-- keep 60 days of play counts
+delete from public.game_plays where day < current_date - 60;
+
+-- ---------- 31. RECORDED CLASSES (user, Dec 17): Learning Portal > "🎬 Class Videos" ----------
+-- Tutors add the recording of every class (a YouTube / Google Drive / Vimeo / any https link, or an uploaded video
+-- file in the public Storage bucket 'class-videos') so students can watch again. centre_id null = Erudite Elite
+-- (every student); a centre id = only that tutorial centre's members. Post: global tutors/staff for everyone,
+-- active centre directors/tutors for their own centre. Free plan: newest recording of each subject; Premium: all.
+create table if not exists public.class_videos (
+  id          uuid primary key default gen_random_uuid(),
+  subject     text,                       -- null = general / several subjects
+  topic       text,
+  title       text not null check (char_length(title) between 3 and 140),
+  description text check (char_length(coalesce(description, '')) <= 1500),
+  url         text not null check (url ~* '^https://[^[:space:]"<>]+$' and char_length(url) <= 600),
+  class_date  date not null default current_date,
+  duration_min int check (duration_min is null or duration_min between 1 and 600),
+  centre_id   uuid references public.centres(id) on delete cascade,
+  posted_by   uuid references auth.users(id) on delete set null default auth.uid(),
+  created_at  timestamptz not null default now()
+);
+create index if not exists class_videos_subject_idx on public.class_videos (subject, class_date desc);
+alter table public.class_videos enable row level security;
+drop policy if exists "see class videos" on public.class_videos;
+create policy "see class videos" on public.class_videos for select to authenticated
+  using (centre_id is null or public.centre_role(centre_id) is not null or public.is_admin());
+drop policy if exists "post class videos" on public.class_videos;
+create policy "post class videos" on public.class_videos for insert to authenticated
+  with check (posted_by = auth.uid() and ((centre_id is null and public.is_tutor())
+              or (centre_id is not null and public.is_centre_staff(centre_id) and public.centre_active(centre_id))));
+drop policy if exists "edit class videos" on public.class_videos;
+create policy "edit class videos" on public.class_videos for update to authenticated
+  using (public.is_admin() or (centre_id is null and public.is_tutor()) or (centre_id is not null and public.is_centre_staff(centre_id)))
+  with check (public.is_admin() or (centre_id is null and public.is_tutor()) or (centre_id is not null and public.is_centre_staff(centre_id)));
+drop policy if exists "delete class videos" on public.class_videos;
+create policy "delete class videos" on public.class_videos for delete to authenticated
+  using (public.is_admin() or posted_by = auth.uid() or (centre_id is not null and public.centre_role(centre_id) = 'director'));
+grant select, insert, update, delete on public.class_videos to authenticated;
+revoke all on public.class_videos from anon;
+
+-- video files: public bucket 'class-videos', folder 'all/...' (tutors) or '<centre id>/...' (that centre's staff)
+insert into storage.buckets (id, name, public) values ('class-videos', 'class-videos', true) on conflict (id) do update set public = true;
+drop policy if exists "tutors upload class videos" on storage.objects;
+create policy "tutors upload class videos" on storage.objects for insert to authenticated
+  with check (bucket_id = 'class-videos' and (
+    ((storage.foldername(name))[1] = 'all' and public.is_tutor())
+    or ((storage.foldername(name))[1] ~ '^[0-9a-f-]{36}$' and public.is_centre_staff(((storage.foldername(name))[1])::uuid))));
+drop policy if exists "tutors delete class videos" on storage.objects;
+create policy "tutors delete class videos" on storage.objects for delete to authenticated
+  using (bucket_id = 'class-videos' and (owner = auth.uid() or public.is_admin()));
+
+notify pgrst, 'reload schema';

@@ -206,7 +206,7 @@ export function InstallHelp({ open, onClose }) {
       <div className="bg-white rounded-2xl w-full max-w-sm p-5 shadow-2xl" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Install the app">
         <div className="flex items-center gap-3">
           <img src="/icons/icon-192.png" alt="" className="w-12 h-12 rounded-xl" />
-          <div><p className="font-black text-[#0A2463]">Install Erudite CBT</p><p className="text-xs text-gray-500">Opens like an app, faster, and works offline</p></div>
+          <div><p className="font-black text-[#0A2463]">Install Erudite Test Hub</p><p className="text-xs text-gray-500">Opens like an app, faster, and works offline</p></div>
         </div>
         <ol className="mt-4 space-y-2 text-sm text-gray-700 list-decimal pl-5">
           {ios ? <>

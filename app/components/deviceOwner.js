@@ -9,7 +9,7 @@ export const PER_USER_KEYS = [
   'eet_results', 'eet_last_result', 'eet_combo', 'eet_novel', 'eet_game_best', 'eet_game_subject',
   'eet_session', 'eet_time', 'eet_ans', 'eet_marked', 'eet_ended', 'eet_pending',
   'eet_subjects', 'eet_mode', 'eet_custom', 'eet_quick_pref', 'eet_practice_pref',
-  'eet_qotd', 'eet_wotd', 'eet_days',
+  'eet_qotd', 'eet_wotd', 'eet_trivia', 'eet_trivia_best', 'eet_plan_rang', 'eet_wrapped_seen', 'eet_days', 'eet_plays',
 ]
 const OWNER = 'eet_owner'
 const pack = id => 'eet_u_' + id
@@ -17,7 +17,7 @@ const pack = id => 'eet_u_' + id
 // The daily cards (Question / Word of the Day) save their keys as soon as the dashboard shows, which can be a moment
 // BEFORE the login check finishes. They are newer than the old shared history, so they never count as "old history"
 // (otherwise a brand-new phone was asked "Exam history found on this device - is it yours?").
-const NOT_HISTORY = ['eet_qotd', 'eet_wotd', 'eet_days']
+const NOT_HISTORY = ['eet_qotd', 'eet_wotd', 'eet_days', 'eet_plays', 'eet_trivia', 'eet_trivia_best', 'eet_plan_rang', 'eet_wrapped_seen']
 function hasData() {
   try { return PER_USER_KEYS.some(k => !NOT_HISTORY.includes(k) && localStorage.getItem(k) !== null) } catch { return false }
 }

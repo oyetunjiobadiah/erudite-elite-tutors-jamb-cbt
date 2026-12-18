@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -14,8 +14,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Erudite Elite Tutors JAMB CBT",
-  description: "JAMB UTME CBT practice: mock exams scored out of 400, corrections, lesson notes and progress tracking.",
+  title: "Erudite Test Hub | Erudite Elite Tutors",
+  applicationName: "Erudite Test Hub",
+  description: "JAMB UTME CBT practice: mock exams scored out of 400, corrections, lesson notes and progress tracking by Erudite Elite Tutors.",
+  appleWebApp: {
+    capable: true,
+    title: "Erudite Test Hub",
+    statusBarStyle: "black-translucent",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0A2463",
 };
 
 export default function RootLayout({
@@ -30,7 +40,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <Suspense fallback={null}>{children}</Suspense>
-      </body>
+      </body> 
     </html>
   );
 }

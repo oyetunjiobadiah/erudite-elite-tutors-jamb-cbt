@@ -32,6 +32,8 @@ import { useProfile } from '../components/useProfile'
 import { withContent } from '../components/contentStore'
 import TopicResources from '../components/TopicResources'
 import { PREMIUM_PRICE, naira } from '../components/payments'
+import FormulaBook, { hasFormulaBook } from '../components/FormulaBook'
+import ClassVideos from '../components/ClassVideos'
 
 const file = (subject: string) => subject.toLowerCase()
 const getJSON = async (path: string): Promise<any[]> => {
@@ -57,6 +59,9 @@ export default function Learn() {
   const [loading, setLoading] = useState(false)
   const [user, setUser] = useState<any>(null)
   const [showLive, setShowLive] = useState(false)
+  // subject page tabs (user, Dec 17): topics | formula book | recorded classes; allVideos = recordings of every subject
+  const [subTab, setSubTab] = useState<'topics' | 'formulas' | 'videos'>('topics')
+  const [allVideos, setAllVideos] = useState(false)
   const { classes, live, reload } = useLiveClasses()
   // Roles + Premium come from the profiles table (managed at /admin); the old app_metadata / email checks still work.
   const prof = useProfile(user)
@@ -65,18 +70,23 @@ export default function Learn() {
   // Premium = tutors, app_metadata.premium = true, or profiles.premium_until still in the future (yearly plan).
   const premium = teacher || user?.app_metadata?.premium === true || prof.premium
   const freeCards = Math.max(1, Math.ceil(cards.length * 0.2))
+  // who may add class recordings for everyone (global tutors/staff); centre staff add for their own centre
+  const teacherAll = isTeacherUser(user) || prof.globalStaff
+  const centreNames: Record<string, string> = Object.fromEntries((prof.centres || []).map((c: any) => [c.centre_id, c.name]))
   const lockedCard = !premium && ci >= freeCards
 
   useEffect(() => {
     supabase.auth.getSession().then(({ data }: any) => { if (!data.session?.user) router.push('/'); else setUser(data.session.user) })
     const q = new URLSearchParams(window.location.search)
     const s = q.get('subject'); if (s && TOPICS[s]) setSubject(s)
+    const tb = q.get('tab'); if (tb === 'formulas' || tb === 'videos') { setSubTab(tb); if (!s && tb === 'videos') setAllVideos(true) }
     try { const z = Number(localStorage.getItem('eet_learn_zoom')); if (z) setZoom(z) } catch {}
   }, [router])
 
   // Load notes + question bank when the subject changes
   useEffect(() => {
     if (!subject) return
+    setSubTab(t => (t === 'formulas' && !hasFormulaBook(subject) ? 'topics' : t))
     setLoading(true); setTopic(''); setNotes({}); setBank([])
     Promise.all([getJSON(`/notes/${file(subject)}.json`), getJSON(`/questions/${file(subject)}.json`)]).then(([n, b]) => {
       const map: Record<string, any> = {}
@@ -250,16 +260,21 @@ export default function Learn() {
             <div className="bg-gradient-to-r from-[#0A2463] to-[#1E4DB5] text-white rounded-2xl p-5 border-b-4 border-[#D4AF37]">
               <h1 className="font-black text-xl">Choose a Subject</h1>
               <p className="text-white/70 text-xs mt-1">Every JAMB topic has its own lesson: notes, worked examples, key terms, exam tips and flashcards. Use Teach Mode when sharing your screen in a class.</p>
+              <div className="flex gap-2 flex-wrap mt-3">
+                <button onClick={() => router.push('/challenge')} className="bg-[#D4AF37] text-[#0A2463] font-black text-xs px-3 py-2 rounded-lg">⚔️ Challenge a friend: live academic race</button>
+                <button onClick={() => setAllVideos(v => !v)} className={`font-black text-xs px-3 py-2 rounded-lg ${allVideos ? 'bg-white text-[#0A2463]' : 'bg-white/15 text-white border border-white/40'}`}>{allVideos ? '← Back to subjects' : '🎬 All class recordings'}</button>
+              </div>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">
+            {allVideos && <ClassVideos premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={() => router.push('/payment')} />}
+            {!allVideos && <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">
               {SUBJECTS.map(s => (
                 <button key={s.name} onClick={() => setSubject(s.name)} className="bg-white rounded-xl p-4 text-left shadow-sm border-2 border-transparent hover:border-[#D4AF37]">
                   <p className={`text-2xl w-10 h-10 rounded-lg flex items-center justify-center ${s.color}`}>{s.icon}</p>
                   <p className="font-bold text-sm mt-2">{s.name}</p>
-                  <p className="text-[11px] text-gray-500">{(TOPICS[s.name] || []).length} topics</p>
+                  <p className="text-[11px] text-gray-500">{(TOPICS[s.name] || []).length} topics{hasFormulaBook(s.name) ? ' · 🧮 formulas' : ''}</p>
                 </button>
               ))}
-            </div>
+            </div>}
           </div>
         )}
 
@@ -268,10 +283,17 @@ export default function Learn() {
           <div className="mt-4">
             <div className="flex items-center gap-2 flex-wrap">
               <button onClick={() => setSubject('')} className="bg-white border px-3 py-1.5 rounded-lg text-xs font-bold">← All subjects</button>
+              <button onClick={() => router.push(`/challenge?new=academic&subject=${encodeURIComponent(subject)}`)} className="bg-[#7C3AED] text-white px-3 py-1.5 rounded-lg text-xs font-bold">⚔️ Challenge a friend</button>
               <h1 className="font-black text-[#0A2463] text-lg">{SUBJECTS.find(s => s.name === subject)?.icon} {subject}</h1>
-              <input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search topics..." className="ml-auto border rounded-lg px-3 py-1.5 text-sm w-full md:w-60" />
+              {subTab === 'topics' && <input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search topics..." className="ml-auto border rounded-lg px-3 py-1.5 text-sm w-full md:w-60" />}
             </div>
-            {loading ? <p className="text-center text-sm text-gray-500 py-10">Loading {subject}...</p> : (
+            <div className="flex gap-1 mt-3 bg-white rounded-xl p-1 shadow-sm overflow-x-auto">
+              {([['topics', '📘 Topics & Lessons'], ...(hasFormulaBook(subject) ? [['formulas', '🧮 Formula Book']] : []), ['videos', '🎬 Class Videos']] as [string, string][]).map(([k, label]) => (
+                <button key={k} onClick={() => setSubTab(k as any)} className={`flex-1 shrink-0 whitespace-nowrap text-xs font-black px-3 py-2 rounded-lg ${subTab === k ? 'bg-[#0A2463] text-white' : 'text-[#0A2463]'}`}>{label}</button>))}
+            </div>
+            {subTab === 'formulas' && <FormulaBook subject={subject} premium={premium} onOpenTopic={(t: string) => openTopic(t)} onPremium={() => router.push('/payment')} />}
+            {subTab === 'videos' && <ClassVideos subject={subject} premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={() => router.push('/payment')} />}
+            {subTab !== 'topics' ? null : loading ? <p className="text-center text-sm text-gray-500 py-10">Loading {subject}...</p> : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">
                 {topics.map((t, i) => {
                   const has = !!notes[t], n = countFor(t)
@@ -306,6 +328,7 @@ export default function Learn() {
                 <button onClick={toggleTeach} className={`px-3 py-1.5 rounded-lg text-xs font-bold border ${teach ? 'bg-red-600 text-white' : 'bg-[#D4AF37] text-[#0A2463] border-[#D4AF37]'}`}>{teach ? '✕ Exit Teach Mode' : '🖥 Teach Mode'}</button>
                 {teach && <><button onClick={() => setZ(zoom - 0.1)} className="bg-white border w-8 rounded-lg font-black text-xs">A-</button><button onClick={() => setZ(zoom + 0.1)} className="bg-white border w-8 rounded-lg font-black">A+</button></>}
                 {!teach && <button onClick={practise} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-green-600 text-white">✍ Practise this topic</button>}
+                {!teach && <button onClick={() => router.push(`/challenge?new=academic&subject=${encodeURIComponent(subject)}&topic=${encodeURIComponent(topic)}`)} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#7C3AED] text-white">⚔️ Challenge a friend</button>}
                 {teacher && <button onClick={() => setShowLive(true)} className="px-3 py-1.5 rounded-lg text-xs font-black text-white shadow-md" style={{ background: 'linear-gradient(120deg,#DC2626,#9333EA)' }}>🔴 Start Live Class</button>}
               </div>
             </div>

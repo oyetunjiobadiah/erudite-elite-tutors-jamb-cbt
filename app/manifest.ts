@@ -5,8 +5,8 @@ import type { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Erudite Elite Tutors - JAMB CBT',
-    short_name: 'Erudite CBT',
+    name: 'Erudite Test Hub - Erudite Elite Tutors JAMB CBT',
+    short_name: 'Erudite Test Hub',
     description: 'JAMB UTME CBT practice, lessons, live classes and mock exams by Erudite Elite Tutors.',
     id: '/dashboard',
     start_url: '/dashboard',

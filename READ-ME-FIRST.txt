@@ -1,0 +1,22 @@
+ERUDITE TEST HUB - UPDATE OF 17 DECEMBER (everything in one go)
+
+This zip contains every file from today's work:
+  - Free plan limits (1 Challenge a Friend game a day, 3 plays of each game a day)
+  - Challenge codes that expire after 30 minutes
+  - Formula Book for 8 subjects (Learning Portal > subject > Formula Book)
+  - Class Videos (Learning Portal > subject > Class Videos, and "All class recordings")
+  - New logo, app icons and the name "Erudite Test Hub"
+
+STEP 1 - FILES
+  Extract this zip INTO your project folder (the folder that has package.json).
+  When Windows asks, choose "Replace the files in the destination".
+
+STEP 2 - DATABASE (one time)
+  Open Supabase > SQL Editor > New query.
+  Open RUN-THIS-IN-SUPABASE.sql (inside this zip), copy ALL of it, paste, click Run.
+  It is safe to run again later; it never deletes your data.
+  It should end with "Success. No rows returned".
+
+STEP 3 - TEST AND UPLOAD
+  npm run dev   -> check the app on http://localhost:3000
+  Then commit + push to GitHub; Netlify deploys by itself.

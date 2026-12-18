@@ -56,7 +56,9 @@ export async function saveResultOnline(row) {
   try {
     const { data } = await supabase.auth.getSession()
     if (!data?.session?.user) return
-    await supabase.from('exam_results').insert({ ...row, user_id: data.session.user.id })
+    const { error } = await supabase.from('exam_results').insert({ ...row, user_id: data.session.user.id })
+    // before supabase-setup.sql section 25 is run the table has no duration_s column: save without it
+    if (error && row && 'duration_s' in row) { const { duration_s, ...rest } = row; await supabase.from('exam_results').insert({ ...rest, user_id: data.session.user.id }) }
   } catch {}
   markActive()
 }

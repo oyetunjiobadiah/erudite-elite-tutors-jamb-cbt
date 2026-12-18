@@ -36,7 +36,7 @@ export default function GetApp() {
       <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-blue-500 opacity-25 rounded-full blur-3xl" />
       <div className="relative w-full max-w-md">
         <div className="text-center">
-          <img src="/icons/icon-192.png" alt="Erudite CBT app icon" className="w-24 h-24 mx-auto rounded-3xl shadow-2xl ring-4 ring-[#D4AF37]/60" />
+          <img src="/icons/icon-192.png" alt="Erudite Test Hub app icon" className="w-24 h-24 mx-auto rounded-3xl shadow-2xl ring-4 ring-[#D4AF37]/60" />
           <h1 className="text-3xl font-black mt-5 leading-tight" style={DISPLAY}>Erudite Elite <span className="text-[#D4AF37]">JAMB CBT</span></h1>
           <p className="text-sm text-white/80 mt-2">Practise for JAMB UTME like the real exam hall, on your phone or computer.</p>
         </div>

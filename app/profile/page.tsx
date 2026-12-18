@@ -10,7 +10,7 @@ import { useProfile, premiumActive } from '../components/useProfile'
 import { NIGERIAN_STATES } from '../components/AccountPopups'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { PushToggle, PwaSetup } from '../components/pwa'
-import { SchoolParentCard, InviteCard } from '../components/Engage'
+import { SchoolParentCard, InviteCard, StreakAlertsToggle } from '../components/Engage'
 
 const ROLE_LABEL: Record<string, string> = { student: 'Student', teacher: 'Teacher', admin: 'Admin', super_admin: 'Super Admin' }
 const fmtDate = (d: any) => d ? new Date(d).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) : ''
@@ -146,6 +146,7 @@ export default function ProfilePage() {
             <input type="checkbox" checked={emailOk} disabled={busy === 'email'} onChange={e => setEmails(e.target.checked)} className="w-4 h-4 mt-0.5" />
             <span>📧 Email me announcements and reminders <span className="block text-[11px] font-normal text-gray-500">Class news, Monthly Assessment and Premium renewal reminders. Payment receipts are always emailed.</span></span></label>
           <PushToggle />
+          <StreakAlertsToggle profile={prof.profile} />
           <PwaSetup />
           {msg && <p className="text-xs font-bold text-[#0A2463]">{msg}</p>}
           <button disabled={!!busy} onClick={save} className="w-full bg-[#0A2463] text-white font-black py-3 rounded-xl disabled:opacity-50">{busy === 'save' ? 'Saving…' : 'Save profile'}</button>

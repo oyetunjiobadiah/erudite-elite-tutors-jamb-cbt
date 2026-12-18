@@ -74,7 +74,30 @@ export function useStreak() {
 }
 
 // ---------- badges + levels ----------
-const LEVELS = [[0, 'Aspirant'], [300, 'Learner'], [900, 'Scholar'], [2000, 'Achiever'], [4000, 'Elite'], [8000, 'Erudite Legend']]
+// THE LEVEL LADDER (all levels are shown on /levels). The first six keep their old XP so nobody drops a level.
+export const LEVEL_LIST = [
+  { xp: 0, name: 'Aspirant', icon: '🌱', tag: 'Every champion starts here.' },
+  { xp: 300, name: 'Learner', icon: '📘', tag: 'You have started the journey.' },
+  { xp: 900, name: 'Scholar', icon: '🎓', tag: 'Reading is now a habit.' },
+  { xp: 2000, name: 'Achiever', icon: '🏅', tag: 'Your hard work is showing.' },
+  { xp: 4000, name: 'Elite', icon: '💎', tag: 'Among the most serious students.' },
+  { xp: 8000, name: 'Erudite Legend', icon: '🦅', tag: 'A true Erudite Elite.' },
+  { xp: 12000, name: 'Grand Scholar', icon: '📜', tag: 'Few students ever get here.' },
+  { xp: 18000, name: 'Master', icon: '🧠', tag: 'You know your syllabus inside out.' },
+  { xp: 26000, name: 'Grandmaster', icon: '♛', tag: 'Ready for any question JAMB brings.' },
+  { xp: 36000, name: 'JAMB Champion', icon: '🏆', tag: 'The 300+ mindset.' },
+  { xp: 50000, name: 'Hall of Fame', icon: '👑', tag: 'The very top. Legendary.' },
+]
+// how XP is earned (shown on /levels and under the badges)
+export const XP_RULES = [
+  ['Each question answered (any mode: Study, Topic, Quick, Exam, Mock, games)', 2],
+  ['Each day you study (streak day)', 25],
+  ['Each badge earned', 100],
+  ['Each Question of the Day answered', 10],
+  ['Each Word of the Day learnt', 5],
+  ['Each trivia question answered correctly', 1],
+]
+const LEVELS = LEVEL_LIST.map(l => [l.xp, l.name])
 export function levelOf(xp) {
   let i = 0
   while (i + 1 < LEVELS.length && xp >= LEVELS[i + 1][0]) i++
@@ -113,7 +136,8 @@ export function computeBadges({ results = /** @type {any[]} */ ([]), streak = /*
     B('invite', LuUsers, 'Team Player', 'Invite a friend who joins', (referral?.invited || 0) >= 1, 'blue'),
   ]
   const earned = list.filter(b => b.got).length
-  const xp = questions * 2 + (streak?.total || 0) * 25 + earned * 100 + (qotd.total || 0) * 10 + words * 5
+  const trivia = local ? read('eet_trivia', {}) : {}
+  const xp = questions * 2 + (streak?.total || 0) * 25 + earned * 100 + (qotd.total || 0) * 10 + words * 5 + (Number(trivia.correct) || 0)
   return { list, earned, xp, level: levelOf(xp), bestJamb, questions }
 }
 const TONE = {
@@ -136,8 +160,15 @@ export function StreakCard({ results = /** @type {any[]} */ ([]), profile = /** 
   const t = mounted ? new Date() : new Date(0)
   const letters = Array.from({ length: 7 }, (_, i) => DAY_LETTERS[(t.getDay() - 6 + i + 7) % 7])
   const recent = b.list.filter(x => x.got).slice(-4).reverse()
+  // evening and not studied yet: "save your streak" warning (from 6 pm; red from 10 pm)
+  const hr = mounted ? t.getHours() : 0
+  const danger = mounted && streak && !streak.today && hr >= 18
   return (
     <div className="rounded-2xl bg-white border shadow-sm overflow-hidden">
+      {danger && <a href="/study-mode" className={`block px-4 py-2 text-xs font-black text-white ${hr >= 22 ? 'bg-red-600 animate-pulse' : 'bg-[#0A2463]'}`}>
+        {cur ? `${hr >= 22 ? '🚨' : '🔥'} Save your ${cur}-day streak! ${hr >= 22 ? `Only ${24 - hr === 1 ? 'minutes' : (24 - hr) + ' hours'} left today.` : 'You haven\u2019t studied today.'} Tap to practise →`
+             : `📚 Today isn\u2019t over! Answer a few questions to start your streak →`}
+      </a>}
       <div className="grid grid-cols-1">
         <div className="p-4 flex items-center gap-3 text-white" style={{ background: 'linear-gradient(135deg,#F97316,#DC2626)' }}>
           <span className="w-14 h-14 rounded-2xl bg-white/15 flex items-center justify-center"><LuFlame className={`w-8 h-8 ${cur ? 'text-yellow-200' : 'text-white/80'}`} aria-hidden="true" /></span>
@@ -156,7 +187,7 @@ export function StreakCard({ results = /** @type {any[]} */ ([]), profile = /** 
           </div>
           <p className="font-black text-[#0A2463] text-lg leading-tight" style={DISPLAY}>{b.level.name}</p>
           <div className="w-full h-2 rounded-full bg-gray-100 mt-2 overflow-hidden"><div className="h-2 rounded-full" style={{ width: `${b.level.pct}%`, background: `linear-gradient(90deg,#F5D76E,${GOLD})` }} /></div>
-          <p className="text-[10px] text-gray-500 mt-1">{b.level.next ? `${(b.level.to - b.xp).toLocaleString()} XP to ${b.level.next}` : 'Top level reached!'}</p>
+          <p className="text-[10px] text-gray-500 mt-1">{b.level.next ? `${(b.level.to - b.xp).toLocaleString()} XP to ${b.level.next}` : 'Top level reached!'} · <a href="/levels" className="font-black text-[#0A2463] underline">See all {LEVEL_LIST.length} levels</a></p>
           <div className="flex items-center gap-2 mt-3">
             {recent.length ? recent.map(x => <span key={x.id} title={x.name}><BadgeIcon b={x} size="w-9 h-9" /></span>) : <span className="text-[11px] text-gray-500">Finish a test to earn your first badge.</span>}
             <button onClick={onBadges} className="ml-auto text-xs font-black text-[#0A2463] inline-flex items-center gap-0.5 hover:underline">{b.earned}/{b.list.length} badges<LuChevronRight className="w-4 h-4" aria-hidden="true" /></button>
@@ -193,7 +224,7 @@ export function BadgesPanel({ results = /** @type {any[]} */ ([]), profile = /**
           </div>
         ))}
       </div>
-      <p className="text-[10px] text-gray-400 mt-3">XP: 2 per question answered, 25 per study day, 100 per badge, 10 per Question of the Day, 5 per Word of the Day.</p>
+      <p className="text-[10px] text-gray-400 mt-3">XP: 2 per question answered, 25 per study day, 100 per badge, 10 per Question of the Day, 5 per Word of the Day, 1 per correct trivia answer. <a href="/levels" className="font-black text-[#0A2463] underline">See all {LEVEL_LIST.length} levels →</a></p>
     </div>
   )
 }
@@ -369,5 +400,38 @@ export function GroupBoards({ profile = /** @type {any} */ (null), onProfile }) 
           })}
       </div>
     </div>
+  )
+}
+
+// "🔥 Streak saver reminders" switch (supabase-setup.sql section 28). Phone notifications at 10 pm, 11 pm,
+// 11:30 pm and 11:50 pm on days the student has not studied. Needs phone notifications switched on (PushToggle).
+export function StreakAlertsToggle({ profile = /** @type {any} */ (null), onSaved = /** @type {any} */ (null) }) {
+  const [on, setOn] = useState(true)
+  const [busy, setBusy] = useState(false)
+  const [msg, setMsg] = useState('')
+  useEffect(() => {
+    if (profile) { setOn(profile.streak_alerts !== false); return }
+    // no profile passed: read my own setting
+    supabase.auth.getUser().then(({ data }) => {
+      const id = data?.user?.id; if (!id) return
+      supabase.from('profiles').select('streak_alerts').eq('id', id).maybeSingle()
+        .then(({ data: p }) => { if (p) setOn(p.streak_alerts !== false) }, () => {})
+    })
+  }, [profile])
+  const change = async (v) => {
+    setBusy(true); setMsg(''); setOn(v)
+    const { error } = await supabase.rpc('set_my_streak_alerts', { p_on: v })
+    setBusy(false)
+    if (error) { setOn(!v); setMsg(/function|schema/i.test(error.message) ? 'Not ready yet: your tutor must update the app database.' : error.message) }
+    else { setMsg(v ? 'Streak reminders are ON 🔥' : 'Streak reminders are off.'); onSaved?.() }
+  }
+  return (
+    <label className="flex items-start gap-2 text-sm font-bold text-[#0A2463]">
+      <input type="checkbox" checked={on} disabled={busy} onChange={e => change(e.target.checked)} className="w-4 h-4 mt-0.5" />
+      <span>🔥 Remind me to save my streak
+        <span className="block text-[11px] font-normal text-gray-500">On days you haven't studied, your phone reminds you at 10 pm, 11 pm, 11:30 pm and 11:50 pm. Needs phone notifications on.</span>
+        {msg && <span className="block text-[11px] text-[#B8860B]">{msg}</span>}
+      </span>
+    </label>
   )
 }
