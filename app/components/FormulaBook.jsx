@@ -37,7 +37,7 @@ export default function FormulaBook({ subject, premium, onOpenTopic, onPremium }
         <h2 className="font-black text-xl">🧮 Every {subject} formula in one place</h2>
         <p className="text-xs text-white/75 mt-1">{total} formulas across {sections.length} topics. Tap a topic to jump to it. Search by name or symbol.</p>
         <div className="flex gap-2 mt-3 print:hidden">
-          <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search e.g. velocity, area, moles…" className="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm text-[#0A2463]" />
+          <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search e.g. velocity, area, moles…" className="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm text-white placeholder:text-white bg-white/15 border border-white/60 outline-none focus:bg-white/25 focus:border-white" />
           {premium && <button onClick={() => window.print()} className="bg-[#D4AF37] text-[#0A2463] font-black text-xs px-3 rounded-lg">🖨 Print</button>}
         </div>
       </div>

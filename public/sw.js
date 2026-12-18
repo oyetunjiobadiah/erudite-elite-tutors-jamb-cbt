@@ -6,7 +6,7 @@
       - /api/* (payments, Monthly Assessment, emails...) and Supabase are NEVER cached
    2. Shows PHONE PUSH NOTIFICATIONS sent by the server (app/api/notify/_push.ts) and opens the app when tapped.
    On localhost (npm run dev) nothing is cached, so code you are editing is never stale. */
-const VERSION = 'eet-v3'
+const VERSION = 'eet-v4'
 const STATIC = VERSION + '-static', DATA = VERSION + '-data', PAGES = VERSION + '-pages'
 const LOCAL = ['localhost', '127.0.0.1', '[::1]'].includes(self.location.hostname)
 
