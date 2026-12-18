@@ -40,7 +40,7 @@ export async function uploadCentreLogo(file, userId) {
   if (file.size > 10 * 1024 * 1024) throw new Error('That picture is too large (max 10 MB)')
   const blob = await containJpeg(file)
   const path = `${userId}/logo-${Date.now()}.jpg`
-  const up = await supabase.storage.from('centre-logos').upload(path, blob, { contentType: 'image/jpeg', upsert: true })
+  const up = await supabase.storage.from('centre-logos').upload(path, blob, { contentType: 'image/jpeg', upsert: false })  // new name each time, so no overwrite needed
   if (up.error) throw new Error('Could not upload the logo: ' + up.error.message)
   return supabase.storage.from('centre-logos').getPublicUrl(path).data.publicUrl
 }
