@@ -212,7 +212,7 @@ export default function TriviaPage() {
             ? <button onClick={start} className="w-full mt-5 bg-[#F5D76E] text-[#0A2463] font-black text-lg rounded-2xl py-4 shadow-xl active:scale-[0.98]">▶ Play {Math.min(ROUND, pool)} questions</button>
             : <div className="mt-5 bg-white rounded-2xl p-4 text-center"><p className="font-black text-[#0A2463]">🎉 You have answered every question here!</p><p className="text-xs text-gray-600 mt-1">New questions are added often. Try another category, or start this one again.</p><button onClick={resetCat} className="mt-3 text-sm font-black bg-[#0A2463] text-white rounded-xl px-4 py-2">Start this category again</button></div>)}
           <div className="text-center"><PlaysLeft lim={lim} game="trivia" dark /></div>
-          <button onClick={() => router.push('/challenge?new=trivia')} className="w-full mt-3 bg-white/10 border-2 border-[#F5D76E] text-[#F5D76E] font-black rounded-2xl py-3.5 active:scale-[0.98]">⚔️ Challenge a friend (live race, up to 50 players)</button>
+          <button onClick={() => router.push('/challenge?new=trivia')} className="w-full mt-3 bg-white/10 border-2 border-[#F5D76E] text-[#F5D76E] font-black rounded-2xl py-3.5 active:scale-[0.98]">⚔️ Challenge a friend (live race, up to 1,000 players)</button>
         </>}
 
         {phase === 'loading' && <p className="text-center text-white/80 py-20 font-bold">Shuffling questions…</p>}

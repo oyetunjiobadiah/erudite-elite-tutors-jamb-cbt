@@ -8,7 +8,7 @@ import { PwaSetup, useInstall, InstallHelp } from '../components/pwa'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 
 const FEATURES: [string, string][] = [
-  ['📚', '30,000+ JAMB-style questions in 13 subjects'],
+  ['📚', '38,000+ JAMB-style questions in 13 subjects'],
   ['⏱️', 'Real 2-hour mock exam, scored out of 400'],
   ['✅', 'Corrections with full explanations'],
   ['📈', 'Progress charts, weak topics and predicted score'],
@@ -37,7 +37,7 @@ export default function GetApp() {
       <div className="relative w-full max-w-md">
         <div className="text-center">
           <img src="/icons/icon-192.png" alt="Erudite TestHub app icon" className="w-24 h-24 mx-auto rounded-3xl shadow-2xl ring-4 ring-[#D4AF37]/60" />
-          <h1 className="text-3xl font-black mt-5 leading-tight" style={DISPLAY}>Erudite Elite <span className="text-[#D4AF37]">JAMB CBT</span></h1>
+          <h1 className="text-3xl font-black mt-5 leading-tight" style={DISPLAY}>Erudite <span className="text-[#D4AF37]">TestHub</span></h1>
           <p className="text-sm text-white/80 mt-2">Practise for JAMB UTME like the real exam hall, on your phone or computer.</p>
         </div>
 

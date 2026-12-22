@@ -1,0 +1,134 @@
+From a639991a749facac0b96f8ef14a867648605f774 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 22 Dec 2026 19:12:46 +0000
+Subject: [PATCH] Update old wording to Erudite TestHub, 1,000 players and
+ 38,000+ questions
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Pdf14BpAEbyh5hG38cvZub
+---
+ app/components/GrowthAdmin.jsx | 2 +-
+ app/components/pwa.jsx         | 2 +-
+ app/dashboard/page.tsx         | 2 +-
+ app/get-app/page.tsx           | 4 ++--
+ app/trivia/page.tsx            | 2 +-
+ app/wrapped/page.tsx           | 8 ++++----
+ 6 files changed, 10 insertions(+), 10 deletions(-)
+
+diff --git a/app/components/GrowthAdmin.jsx b/app/components/GrowthAdmin.jsx
+index f78a008..0157c61 100644
+--- a/app/components/GrowthAdmin.jsx
++++ b/app/components/GrowthAdmin.jsx
+@@ -75,7 +75,7 @@ export default function GrowthAdmin() {
+     g.avgJamb != null ? `• Average JAMB-style score ${g.avgJamb}/400; ${pct(g.pass200)} of papers at 200+, ${pct(g.pass250)} at 250+` : '',
+     `• ${n0(g.premium)} students with Premium access, ${n0(g.paying)} paying in the last 12 months; revenue ${naira(g.revenueAll)} to date`,
+     `• ${n0(g.centres)} partner tutorial centres on the platform; ${n0(g.referrals)} students joined through friend invites`,
+-    '• 13 JAMB subjects, 30,000+ practice questions, full lesson notes for every syllabus topic',
++    '• 13 JAMB subjects, 38,000+ practice questions, full lesson notes for every syllabus topic',
+   ].filter(Boolean).join('\n') : '', [g])
+   const copy = async () => { try { await navigator.clipboard.writeText(summary); setCopied(true); setTimeout(() => setCopied(false), 2000) } catch {} }
+ 
+diff --git a/app/components/pwa.jsx b/app/components/pwa.jsx
+index f6d1184..06672cf 100644
+--- a/app/components/pwa.jsx
++++ b/app/components/pwa.jsx
+@@ -209,7 +209,7 @@ export function InstallHelp({ open, onClose }) {
+       <div className="bg-white rounded-2xl w-full max-w-sm p-5 shadow-2xl" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Install the app">
+         <div className="flex items-center gap-3">
+           <img src="/icons/icon-192.png" alt="" className="w-12 h-12 rounded-xl" />
+-          <div><p className="font-black text-[#0A2463]">Install Erudite CBT</p><p className="text-xs text-gray-500">Opens like an app, faster, and works offline</p></div>
++          <div><p className="font-black text-[#0A2463]">Install Erudite TestHub</p><p className="text-xs text-gray-500">Opens like an app, faster, and works offline</p></div>
+         </div>
+         <ol className="mt-4 space-y-2 text-sm text-gray-700 list-decimal pl-5">
+           {ios ? <>
+diff --git a/app/dashboard/page.tsx b/app/dashboard/page.tsx
+index f662c1f..21acdc0 100644
+--- a/app/dashboard/page.tsx
++++ b/app/dashboard/page.tsx
+@@ -132,7 +132,7 @@ return(
+ {tab==='syllabus'&&(<SyllabusPanel subjects={SUBJECTS}/>)}
+ {tab==='leaderboard'&&(<><div className="mt-4 flex gap-1.5 flex-wrap">{[['monthly','🏆 Monthly Assessment'],['groups','🏫 Schools & States']].map(([k,l])=><button key={k} onClick={()=>setBoard(k)} className={`px-4 py-2 rounded-full text-xs font-black border ${board===k?'bg-[#0A2463] text-white border-[#0A2463]':'bg-white text-[#0A2463]'}`}>{l}</button>)}</div>{board==='monthly'?<Leaderboard userId={userId}/>:<GroupBoards profile={prof.profile} onProfile={()=>router.push('/profile')}/>}</>)}
+ {tab==='about'&&<AboutEET/>}
+-{tab==='games'&&(<div className="mt-4"><LimitModal game={limitGame} onClose={()=>setLimitGame('')} onPremium={()=>router.push('/payment')}/><h2 className="font-black text-[#0A2463] text-lg" style={DISPLAY}>Games Zone - Study With Play</h2><button onClick={()=>router.push('/challenge')} className="w-full mt-3 text-left rounded-2xl p-4 text-white shadow-xl flex items-center gap-4 active:scale-[0.99]" style={{background:'linear-gradient(135deg,#B91C1C,#7C3AED)'}}><span className="text-4xl">⚔️</span><span className="flex-1 min-w-0"><span className="block text-[10px] font-black tracking-widest text-[#F5D76E]">NEW • LIVE MULTIPLAYER</span><span className="block font-black text-lg" style={DISPLAY}>Challenge a Friend</span><span className="block text-xs text-white/80">Create a race, share the code on WhatsApp, up to 50 friends join. Same questions, first correct answer wins!</span>{lim&&!lim.premium&&lim.challengesLeft!=null&&<span className="block text-[11px] font-bold text-[#F5D76E] mt-1">{lim.challengesLeft>0?'Free plan: 1 challenge today':'🔒 Today\'s free challenge is used'}</span>}</span><span className="bg-[#F5D76E] text-[#0A2463] font-black rounded-xl px-3 py-2 text-sm shrink-0">Go</span></button><button onClick={()=>router.push('/trivia')} className="w-full mt-3 text-left rounded-2xl p-5 text-white shadow-xl flex items-center gap-4 active:scale-[0.99]" style={{background:'linear-gradient(135deg,#0A2463,#3B0764 55%,#831843)'}}><span className="text-5xl">🌍</span><span className="flex-1 min-w-0"><span className="block text-[10px] font-black tracking-widest text-[#F5D76E]">NEW • NEVER REPEATS</span><span className="block font-black text-xl" style={DISPLAY}>Trivia Mania</span><span className="block text-xs text-white/75">General knowledge, space, animals, Nigeria & Africa, sport, music, mysteries and mind-blowing facts. Thousands of questions; you never see the same one twice.</span></span><span className="bg-[#F5D76E] text-[#0A2463] font-black rounded-xl px-4 py-2 text-sm shrink-0">Play</span></button><div className="text-center"><PlaysLeft lim={lim} game="trivia"/></div><button onClick={()=>router.push('/challenge?new=trivia')} className="w-full mt-2 bg-white text-[#7C3AED] border border-[#7C3AED] font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend to Trivia Mania</button><div className="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3"><div className="bg-white rounded-xl p-5 border text-center"><p className="text-3xl">🔤</p><p className="font-bold mt-2">Word Challenge / Quiz</p><p className="text-xs text-gray-500">English words, spellings, meanings - race the clock</p><button onClick={()=>playGame('word','game-word',{subjects:['English'],topic:'Vocabulary',count:20,time:5})} className="w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game="word"/><button onClick={()=>router.push('/challenge?new=academic&subject=English&topic=Vocabulary')} className="w-full mt-2 bg-white text-[#7C3AED] border border-[#7C3AED] font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div><div className="bg-[#0A2463] text-white rounded-xl p-5 text-center"><p className="text-3xl">⚡</p><p className="font-bold mt-2">Speed CBT Challenge</p><p className="text-xs text-white/70">Answer 20 questions in 5 mins. How fast are you?</p><button onClick={()=>playGame('speed','game-speed',{subjects:selected,count:20,time:5})} className="w-full mt-3 bg-white text-[#0A2463] font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game="speed" dark/><button onClick={()=>router.push('/challenge?new=academic')} className="w-full mt-2 bg-white/15 text-white border border-white/40 font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div><div className="bg-white rounded-xl p-5 border text-center"><p className="text-3xl">🧮</p><p className="font-bold mt-2">Maths Sprint</p><p className="text-xs text-gray-500">Quick maths - solve as many as you can in 3 mins</p><button onClick={()=>playGame('maths','game-maths',{subjects:['Mathematics'],count:30,time:3})} className="w-full mt-3 bg-[#0A2463] text-white font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game="maths"/><button onClick={()=>router.push('/challenge?new=academic&subject=Mathematics')} className="w-full mt-2 bg-white text-[#7C3AED] border border-[#7C3AED] font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div>
++{tab==='games'&&(<div className="mt-4"><LimitModal game={limitGame} onClose={()=>setLimitGame('')} onPremium={()=>router.push('/payment')}/><h2 className="font-black text-[#0A2463] text-lg" style={DISPLAY}>Games Zone - Study With Play</h2><button onClick={()=>router.push('/challenge')} className="w-full mt-3 text-left rounded-2xl p-4 text-white shadow-xl flex items-center gap-4 active:scale-[0.99]" style={{background:'linear-gradient(135deg,#B91C1C,#7C3AED)'}}><span className="text-4xl">⚔️</span><span className="flex-1 min-w-0"><span className="block text-[10px] font-black tracking-widest text-[#F5D76E]">NEW • LIVE MULTIPLAYER</span><span className="block font-black text-lg" style={DISPLAY}>Challenge a Friend</span><span className="block text-xs text-white/80">Create a race, share the code on WhatsApp, up to 1,000 friends join. Same questions, first correct answer wins!</span>{lim&&!lim.premium&&lim.challengesLeft!=null&&<span className="block text-[11px] font-bold text-[#F5D76E] mt-1">{lim.challengesLeft>0?'Free plan: 1 challenge today':'🔒 Today\'s free challenge is used'}</span>}</span><span className="bg-[#F5D76E] text-[#0A2463] font-black rounded-xl px-3 py-2 text-sm shrink-0">Go</span></button><button onClick={()=>router.push('/trivia')} className="w-full mt-3 text-left rounded-2xl p-5 text-white shadow-xl flex items-center gap-4 active:scale-[0.99]" style={{background:'linear-gradient(135deg,#0A2463,#3B0764 55%,#831843)'}}><span className="text-5xl">🌍</span><span className="flex-1 min-w-0"><span className="block text-[10px] font-black tracking-widest text-[#F5D76E]">NEW • NEVER REPEATS</span><span className="block font-black text-xl" style={DISPLAY}>Trivia Mania</span><span className="block text-xs text-white/75">General knowledge, space, animals, Nigeria & Africa, sport, music, mysteries and mind-blowing facts. Thousands of questions; you never see the same one twice.</span></span><span className="bg-[#F5D76E] text-[#0A2463] font-black rounded-xl px-4 py-2 text-sm shrink-0">Play</span></button><div className="text-center"><PlaysLeft lim={lim} game="trivia"/></div><button onClick={()=>router.push('/challenge?new=trivia')} className="w-full mt-2 bg-white text-[#7C3AED] border border-[#7C3AED] font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend to Trivia Mania</button><div className="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3"><div className="bg-white rounded-xl p-5 border text-center"><p className="text-3xl">🔤</p><p className="font-bold mt-2">Word Challenge / Quiz</p><p className="text-xs text-gray-500">English words, spellings, meanings - race the clock</p><button onClick={()=>playGame('word','game-word',{subjects:['English'],topic:'Vocabulary',count:20,time:5})} className="w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game="word"/><button onClick={()=>router.push('/challenge?new=academic&subject=English&topic=Vocabulary')} className="w-full mt-2 bg-white text-[#7C3AED] border border-[#7C3AED] font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div><div className="bg-[#0A2463] text-white rounded-xl p-5 text-center"><p className="text-3xl">⚡</p><p className="font-bold mt-2">Speed CBT Challenge</p><p className="text-xs text-white/70">Answer 20 questions in 5 mins. How fast are you?</p><button onClick={()=>playGame('speed','game-speed',{subjects:selected,count:20,time:5})} className="w-full mt-3 bg-white text-[#0A2463] font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game="speed" dark/><button onClick={()=>router.push('/challenge?new=academic')} className="w-full mt-2 bg-white/15 text-white border border-white/40 font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div><div className="bg-white rounded-xl p-5 border text-center"><p className="text-3xl">🧮</p><p className="font-bold mt-2">Maths Sprint</p><p className="text-xs text-gray-500">Quick maths - solve as many as you can in 3 mins</p><button onClick={()=>playGame('maths','game-maths',{subjects:['Mathematics'],count:30,time:3})} className="w-full mt-3 bg-[#0A2463] text-white font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game="maths"/><button onClick={()=>router.push('/challenge?new=academic&subject=Mathematics')} className="w-full mt-2 bg-white text-[#7C3AED] border border-[#7C3AED] font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div>
+ {[{g:'blitz',i:'⚡',t:'True or False Blitz',d:'One question, one suggested answer: true or false? 60 seconds, streaks multiply your points.'},{g:'climb',i:'🏔️',t:"Scholar's Climb",d:'Climb 15 levels of rising points with 3 lives, a Remove-2 and a Skip.'},{g:'match',i:'🧠',t:'Memory Match',d:'Flip cards and pair each question with its answer in as few moves as possible.'}].map(x=><div key={x.g} className="rounded-xl p-5 text-center text-white shadow-lg" style={{background:'linear-gradient(135deg,#1E4DB5,#6D28D9)'}}><p className="text-3xl">{x.i}</p><p className="font-bold mt-2">{x.t} <span className="text-[9px] bg-[#D4AF37] text-[#0A2463] px-1.5 py-0.5 rounded-full align-middle">NEW</span></p><p className="text-xs text-white/75">{x.d}</p><button onClick={()=>router.push(`/games?g=${x.g}`)} className="w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-bold py-2 rounded-lg text-sm">Play</button><PlaysLeft lim={lim} game={x.g} dark/><button onClick={()=>router.push('/challenge?new=academic')} className="w-full mt-2 bg-white/15 text-white border border-white/40 font-bold py-2 rounded-lg text-xs">⚔️ Challenge a friend</button></div>)}</div></div>)}
+ <p className="text-center text-[11px] text-gray-400 mt-6">Erudite Elite Tutors - Knowledge Today, Excellence Forever</p>
+ </div>
+diff --git a/app/get-app/page.tsx b/app/get-app/page.tsx
+index 4014603..7fec646 100644
+--- a/app/get-app/page.tsx
++++ b/app/get-app/page.tsx
+@@ -8,7 +8,7 @@ import { PwaSetup, useInstall, InstallHelp } from '../components/pwa'
+ import { FONT_CLASSES, DISPLAY } from '../components/fonts'
+ 
+ const FEATURES: [string, string][] = [
+-  ['📚', '30,000+ JAMB-style questions in 13 subjects'],
++  ['📚', '38,000+ JAMB-style questions in 13 subjects'],
+   ['⏱️', 'Real 2-hour mock exam, scored out of 400'],
+   ['✅', 'Corrections with full explanations'],
+   ['📈', 'Progress charts, weak topics and predicted score'],
+@@ -37,7 +37,7 @@ export default function GetApp() {
+       <div className="relative w-full max-w-md">
+         <div className="text-center">
+           <img src="/icons/icon-192.png" alt="Erudite TestHub app icon" className="w-24 h-24 mx-auto rounded-3xl shadow-2xl ring-4 ring-[#D4AF37]/60" />
+-          <h1 className="text-3xl font-black mt-5 leading-tight" style={DISPLAY}>Erudite Elite <span className="text-[#D4AF37]">JAMB CBT</span></h1>
++          <h1 className="text-3xl font-black mt-5 leading-tight" style={DISPLAY}>Erudite <span className="text-[#D4AF37]">TestHub</span></h1>
+           <p className="text-sm text-white/80 mt-2">Practise for JAMB UTME like the real exam hall, on your phone or computer.</p>
+         </div>
+ 
+diff --git a/app/trivia/page.tsx b/app/trivia/page.tsx
+index f5d8fa7..d8cc18e 100644
+--- a/app/trivia/page.tsx
++++ b/app/trivia/page.tsx
+@@ -212,7 +212,7 @@ export default function TriviaPage() {
+             ? <button onClick={start} className="w-full mt-5 bg-[#F5D76E] text-[#0A2463] font-black text-lg rounded-2xl py-4 shadow-xl active:scale-[0.98]">▶ Play {Math.min(ROUND, pool)} questions</button>
+             : <div className="mt-5 bg-white rounded-2xl p-4 text-center"><p className="font-black text-[#0A2463]">🎉 You have answered every question here!</p><p className="text-xs text-gray-600 mt-1">New questions are added often. Try another category, or start this one again.</p><button onClick={resetCat} className="mt-3 text-sm font-black bg-[#0A2463] text-white rounded-xl px-4 py-2">Start this category again</button></div>)}
+           <div className="text-center"><PlaysLeft lim={lim} game="trivia" dark /></div>
+-          <button onClick={() => router.push('/challenge?new=trivia')} className="w-full mt-3 bg-white/10 border-2 border-[#F5D76E] text-[#F5D76E] font-black rounded-2xl py-3.5 active:scale-[0.98]">⚔️ Challenge a friend (live race, up to 50 players)</button>
++          <button onClick={() => router.push('/challenge?new=trivia')} className="w-full mt-3 bg-white/10 border-2 border-[#F5D76E] text-[#F5D76E] font-black rounded-2xl py-3.5 active:scale-[0.98]">⚔️ Challenge a friend (live race, up to 1,000 players)</button>
+         </>}
+ 
+         {phase === 'loading' && <p className="text-center text-white/80 py-20 font-bold">Shuffling questions…</p>}
+diff --git a/app/wrapped/page.tsx b/app/wrapped/page.tsx
+index b1eb8b4..8730bd0 100644
+--- a/app/wrapped/page.tsx
++++ b/app/wrapped/page.tsx
+@@ -160,7 +160,7 @@ export default function WrappedPage() {
+       const blob = await drawCard(w, name)
+       const file = new File([blob], `my-jamb-wrapped-${WRAPPED_YEAR}.png`, { type: 'image/png' })
+       const nav: any = navigator
+-      if (nav.canShare?.({ files: [file] })) { await nav.share({ files: [file], title: `My JAMB Wrapped ${WRAPPED_YEAR}`, text: `My JAMB Wrapped ${WRAPPED_YEAR} on the Erudite Elite JAMB CBT app 🎁` }); return }
++      if (nav.canShare?.({ files: [file] })) { await nav.share({ files: [file], title: `My JAMB Wrapped ${WRAPPED_YEAR}`, text: `My JAMB Wrapped ${WRAPPED_YEAR} on the Erudite TestHub app 🎁` }); return }
+       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000)
+       setMsg('Saved to your downloads.')
+     } catch (e: any) { if (e?.name !== 'AbortError') setMsg('Could not make the picture on this phone.') }
+@@ -196,7 +196,7 @@ export default function WrappedPage() {
+ 
+       {i < 0 ? (
+         <div className="h-full flex flex-col items-center justify-center text-center p-6">
+-          <p className="text-[11px] font-black tracking-widest text-[#F5D76E]">ERUDITE ELITE • JAMB CBT</p>
++          <p className="text-[11px] font-black tracking-widest text-[#F5D76E]">ERUDITE TESTHUB</p>
+           <p className="text-6xl font-black mt-3 leading-none" style={DISPLAY}>JAMB<br />Wrapped</p>
+           <p className="text-2xl font-black text-[#F5D76E] mt-2">{WRAPPED_YEAR}</p>
+           <p className="text-white/85 mt-4 max-w-xs">Your year of practice, told in {slides.length} slides.</p>
+@@ -236,7 +236,7 @@ function SummaryCard({ w, name }: { w: any; name: string }) {
+           <div key={String(l)}><p className="text-xl font-black leading-tight truncate">{v}</p><p className="text-[11px] text-white/75">{l}</p></div>
+         ))}
+       </div>
+-      <p className="text-[11px] text-white/70 mt-4">Erudite Elite JAMB CBT • Knowledge Today, Excellence Forever</p>
++      <p className="text-[11px] text-white/70 mt-4">Erudite TestHub • Knowledge Today, Excellence Forever</p>
+     </div>
+   )
+ }
+@@ -248,7 +248,7 @@ async function drawCard(w: any, name: string): Promise<Blob> {
+   const g = x.createLinearGradient(0, 0, 1080, 1920); g.addColorStop(0, '#1DB954'); g.addColorStop(0.45, '#0A2463'); g.addColorStop(1, '#7C3AED')
+   x.fillStyle = g; x.fillRect(0, 0, 1080, 1920)
+   x.fillStyle = 'rgba(255,255,255,0.08)'; x.beginPath(); x.arc(960, 180, 260, 0, Math.PI * 2); x.fill(); x.beginPath(); x.arc(120, 1700, 220, 0, Math.PI * 2); x.fill()
+-  x.textAlign = 'center'; x.fillStyle = '#F5D76E'; x.font = '800 40px Poppins, Arial, sans-serif'; x.fillText('ERUDITE ELITE • JAMB CBT', 540, 190)
++  x.textAlign = 'center'; x.fillStyle = '#F5D76E'; x.font = '800 40px Poppins, Arial, sans-serif'; x.fillText('ERUDITE TESTHUB', 540, 190)
+   x.fillStyle = '#fff'; x.font = '900 130px Georgia, serif'; x.fillText('JAMB Wrapped', 540, 350)
+   x.fillStyle = '#F5D76E'; x.font = '900 90px Poppins, Arial, sans-serif'; x.fillText(String(WRAPPED_YEAR), 540, 460)
+   x.fillStyle = '#fff'; x.font = '800 64px Poppins, Arial, sans-serif'; x.fillText(`${name} • ${w.persona.name}`.slice(0, 32), 540, 600)
+-- 
+2.43.0
+

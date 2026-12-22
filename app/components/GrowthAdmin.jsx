@@ -75,7 +75,7 @@ export default function GrowthAdmin() {
     g.avgJamb != null ? `• Average JAMB-style score ${g.avgJamb}/400; ${pct(g.pass200)} of papers at 200+, ${pct(g.pass250)} at 250+` : '',
     `• ${n0(g.premium)} students with Premium access, ${n0(g.paying)} paying in the last 12 months; revenue ${naira(g.revenueAll)} to date`,
     `• ${n0(g.centres)} partner tutorial centres on the platform; ${n0(g.referrals)} students joined through friend invites`,
-    '• 13 JAMB subjects, 30,000+ practice questions, full lesson notes for every syllabus topic',
+    '• 13 JAMB subjects, 38,000+ practice questions, full lesson notes for every syllabus topic',
   ].filter(Boolean).join('\n') : '', [g])
   const copy = async () => { try { await navigator.clipboard.writeText(summary); setCopied(true); setTimeout(() => setCopied(false), 2000) } catch {} }
 

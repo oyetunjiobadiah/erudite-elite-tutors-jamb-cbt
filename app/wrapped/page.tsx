@@ -160,7 +160,7 @@ export default function WrappedPage() {
       const blob = await drawCard(w, name)
       const file = new File([blob], `my-jamb-wrapped-${WRAPPED_YEAR}.png`, { type: 'image/png' })
       const nav: any = navigator
-      if (nav.canShare?.({ files: [file] })) { await nav.share({ files: [file], title: `My JAMB Wrapped ${WRAPPED_YEAR}`, text: `My JAMB Wrapped ${WRAPPED_YEAR} on the Erudite Elite JAMB CBT app 🎁` }); return }
+      if (nav.canShare?.({ files: [file] })) { await nav.share({ files: [file], title: `My JAMB Wrapped ${WRAPPED_YEAR}`, text: `My JAMB Wrapped ${WRAPPED_YEAR} on the Erudite TestHub app 🎁` }); return }
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000)
       setMsg('Saved to your downloads.')
     } catch (e: any) { if (e?.name !== 'AbortError') setMsg('Could not make the picture on this phone.') }
@@ -196,7 +196,7 @@ export default function WrappedPage() {
 
       {i < 0 ? (
         <div className="h-full flex flex-col items-center justify-center text-center p-6">
-          <p className="text-[11px] font-black tracking-widest text-[#F5D76E]">ERUDITE ELITE • JAMB CBT</p>
+          <p className="text-[11px] font-black tracking-widest text-[#F5D76E]">ERUDITE TESTHUB</p>
           <p className="text-6xl font-black mt-3 leading-none" style={DISPLAY}>JAMB<br />Wrapped</p>
           <p className="text-2xl font-black text-[#F5D76E] mt-2">{WRAPPED_YEAR}</p>
           <p className="text-white/85 mt-4 max-w-xs">Your year of practice, told in {slides.length} slides.</p>
@@ -236,7 +236,7 @@ function SummaryCard({ w, name }: { w: any; name: string }) {
           <div key={String(l)}><p className="text-xl font-black leading-tight truncate">{v}</p><p className="text-[11px] text-white/75">{l}</p></div>
         ))}
       </div>
-      <p className="text-[11px] text-white/70 mt-4">Erudite Elite JAMB CBT • Knowledge Today, Excellence Forever</p>
+      <p className="text-[11px] text-white/70 mt-4">Erudite TestHub • Knowledge Today, Excellence Forever</p>
     </div>
   )
 }
@@ -248,7 +248,7 @@ async function drawCard(w: any, name: string): Promise<Blob> {
   const g = x.createLinearGradient(0, 0, 1080, 1920); g.addColorStop(0, '#1DB954'); g.addColorStop(0.45, '#0A2463'); g.addColorStop(1, '#7C3AED')
   x.fillStyle = g; x.fillRect(0, 0, 1080, 1920)
   x.fillStyle = 'rgba(255,255,255,0.08)'; x.beginPath(); x.arc(960, 180, 260, 0, Math.PI * 2); x.fill(); x.beginPath(); x.arc(120, 1700, 220, 0, Math.PI * 2); x.fill()
-  x.textAlign = 'center'; x.fillStyle = '#F5D76E'; x.font = '800 40px Poppins, Arial, sans-serif'; x.fillText('ERUDITE ELITE • JAMB CBT', 540, 190)
+  x.textAlign = 'center'; x.fillStyle = '#F5D76E'; x.font = '800 40px Poppins, Arial, sans-serif'; x.fillText('ERUDITE TESTHUB', 540, 190)
   x.fillStyle = '#fff'; x.font = '900 130px Georgia, serif'; x.fillText('JAMB Wrapped', 540, 350)
   x.fillStyle = '#F5D76E'; x.font = '900 90px Poppins, Arial, sans-serif'; x.fillText(String(WRAPPED_YEAR), 540, 460)
   x.fillStyle = '#fff'; x.font = '800 64px Poppins, Arial, sans-serif'; x.fillText(`${name} • ${w.persona.name}`.slice(0, 32), 540, 600)
