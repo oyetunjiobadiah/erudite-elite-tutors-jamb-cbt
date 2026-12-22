@@ -13,6 +13,7 @@ import { supabase } from '../../lib/supabase'
 import { PushToggle } from './pwa'
 import { premiumActive } from './useProfile'
 import { monthInfo } from './MonthlyMock'
+import { isPlayApp } from './playApp'
 
 const DISPLAY = { fontFamily: 'var(--font-display), Georgia, serif' }
 const ago = (d) => {
@@ -75,7 +76,7 @@ export function useNotifications(user, prof, liveInfo = {}) {
   }, [user?.id])
   useEffect(() => { load(); const t = setInterval(load, 5 * 60000); return () => clearInterval(t) }, [load])
 
-  const reminders = useMemo(() => mounted ? computeReminders({ prof, live: liveInfo.live, upcoming: liveInfo.upcoming }) : [],
+  const reminders = useMemo(() => mounted ? computeReminders({ prof, live: liveInfo.live, upcoming: liveInfo.upcoming }).filter(r => !(isPlayApp() && r.go === '/payment')) : [],  // Play Store app: no renew reminders
     [mounted, prof?.profile?.premium_until, prof?.staff, prof?.premium, liveInfo.live, liveInfo.upcoming]) // eslint-disable-line react-hooks/exhaustive-deps
   const sorted = useMemo(() => [...anns].sort((x, y) => (y.pinned - x.pinned) || (new Date(y.created_at) - new Date(x.created_at))), [anns])
   const unreadAnns = sorted.filter(a => !reads.has(a.id))

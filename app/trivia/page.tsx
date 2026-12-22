@@ -6,6 +6,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { markActive, useProfile } from '../components/useProfile'
 import { claimPlay, useFreeLimits, PlaysLeft, LimitModal } from '../components/freeLimits'

@@ -6,6 +6,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { SUBJECTS } from '../data/topics'
 
 const COUNTS = [10, 20, 40, 60, 80, 100]

@@ -32945,5 +32945,1205 @@
     ],
     "correct": 1,
     "explanation": "Mismatch."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biotechnology can be defined as",
+    "options": [
+      "the use of living organisms, cells or their products to make useful products or carry out useful processes",
+      "the study of rocks",
+      "the use of machines to replace farmers",
+      "the classification of animals"
+    ],
+    "correct": 0,
+    "explanation": "Definition."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The oldest form of biotechnology practised by man is",
+    "options": [
+      "genetic engineering",
+      "cloning of mammals",
+      "gene therapy",
+      "fermentation, as in making bread, wine and yoghurt"
+    ],
+    "correct": 3,
+    "explanation": "Traditional biotechnology."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Modern biotechnology differs from traditional biotechnology mainly because it",
+    "options": [
+      "involves direct manipulation of genes (genetic engineering)",
+      "does not use living things",
+      "uses only yeast",
+      "is older"
+    ],
+    "correct": 0,
+    "explanation": "Recombinant DNA technology."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Genetic engineering is",
+    "options": [
+      "the building of machines with genes",
+      "the breeding of animals by chance",
+      "the deliberate alteration of an organism's genetic material, often by transferring genes between organisms",
+      "the study of fossils"
+    ],
+    "correct": 2,
+    "explanation": "Genetic modification."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "An organism whose genetic material has been altered by genetic engineering is called a",
+    "options": [
+      "mutant by radiation only",
+      "clone",
+      "genetically modified organism (GMO)",
+      "hybrid by chance"
+    ],
+    "correct": 2,
+    "explanation": "GMO."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A transgenic organism is one that",
+    "options": [
+      "is a fossil",
+      "reproduces only asexually",
+      "contains a gene transferred from another species",
+      "has no genes"
+    ],
+    "correct": 2,
+    "explanation": "Transgenic."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Recombinant DNA is",
+    "options": [
+      "a protein",
+      "DNA from a single cell only",
+      "DNA formed by joining pieces of DNA from different sources",
+      "RNA from a virus"
+    ],
+    "correct": 2,
+    "explanation": "rDNA."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Small circular rings of DNA in bacteria that are commonly used to carry genes into new cells are called",
+    "options": [
+      "chromosomes of the nucleus",
+      "plasmids",
+      "ribosomes",
+      "mitochondria"
+    ],
+    "correct": 1,
+    "explanation": "Vectors."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A vector in genetic engineering is",
+    "options": [
+      "a type of enzyme",
+      "a cell wall",
+      "a carrier, such as a plasmid or virus, used to transfer a gene into a host cell",
+      "an insect that spreads disease"
+    ],
+    "correct": 2,
+    "explanation": "Vector."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The bacterium most often used as a host in genetic engineering is",
+    "options": [
+      "Clostridium tetani",
+      "Mycobacterium tuberculosis",
+      "Vibrio cholerae",
+      "Escherichia coli"
+    ],
+    "correct": 3,
+    "explanation": "E. coli."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The polymerase chain reaction (PCR) is used to",
+    "options": [
+      "produce bread",
+      "cut DNA",
+      "digest proteins",
+      "make many copies of a small piece of DNA"
+    ],
+    "correct": 3,
+    "explanation": "DNA amplification."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Gel electrophoresis is used in biotechnology to",
+    "options": [
+      "kill bacteria",
+      "separate DNA fragments according to their size",
+      "ferment sugar",
+      "produce insulin"
+    ],
+    "correct": 1,
+    "explanation": "Separation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Tissue culture is",
+    "options": [
+      "growing cells or tissues in a sterile nutrient medium to produce new plants or tissues",
+      "farming fish in ponds",
+      "keeping bees",
+      "using fertilisers"
+    ],
+    "correct": 0,
+    "explanation": "Micropropagation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A major advantage of plant tissue culture is that it",
+    "options": [
+      "needs seeds only",
+      "produces large numbers of identical, disease-free plantlets quickly",
+      "requires no laboratory",
+      "produces genetic variation in every plant"
+    ],
+    "correct": 1,
+    "explanation": "Clonal propagation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "In Nigeria, tissue culture is used to produce disease-free planting materials of",
+    "options": [
+      "cassava, yam and plantain",
+      "fish",
+      "cattle",
+      "cocoa beans only"
+    ],
+    "correct": 0,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Cloning is the production of",
+    "options": [
+      "different varieties by cross-breeding",
+      "hybrid animals",
+      "mutant plants only",
+      "genetically identical copies of an organism, cell or gene"
+    ],
+    "correct": 3,
+    "explanation": "Clone."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The first mammal cloned from an adult cell, born in 1996, was",
+    "options": [
+      "Dolly the sheep",
+      "a cow named Daisy",
+      "a mouse named Max",
+      "a goat named Ade"
+    ],
+    "correct": 0,
+    "explanation": "Dolly, Roslin Institute."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Applications of biotechnology in agriculture include",
+    "options": [
+      "making plastic bags",
+      "drilling oil",
+      "building tractors",
+      "pest-resistant crops, tissue culture and artificial insemination"
+    ],
+    "correct": 3,
+    "explanation": "Agriculture."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Bt crops are resistant to insect pests because they contain a gene from the bacterium",
+    "options": [
+      "Escherichia coli",
+      "Bacillus thuringiensis, which produces a toxin harmful to certain insects",
+      "Rhizobium",
+      "Lactobacillus"
+    ],
+    "correct": 1,
+    "explanation": "Bt toxin."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "In 2019, Nigeria approved for commercial release a genetically modified variety of",
+    "options": [
+      "cocoa",
+      "yam",
+      "rice",
+      "cowpea (beans) resistant to the pod borer"
+    ],
+    "correct": 3,
+    "explanation": "Bt cowpea (SAMPEA 20-T)."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Nigeria also approved the commercial release of a genetically modified insect-resistant",
+    "options": [
+      "orange",
+      "palm",
+      "cotton",
+      "kola"
+    ],
+    "correct": 2,
+    "explanation": "Bt cotton, 2018."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Herbicide-tolerant crops are useful because",
+    "options": [
+      "farmers can spray weedkillers without killing the crop",
+      "they grow without soil",
+      "they need no water",
+      "they produce herbicides"
+    ],
+    "correct": 0,
+    "explanation": "Weed control."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Drought-tolerant varieties produced by biotechnology help farmers in",
+    "options": [
+      "very wet swamps only",
+      "cities only",
+      "the oceans",
+      "dry areas with low rainfall"
+    ],
+    "correct": 3,
+    "explanation": "Climate resilience."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Golden rice was developed by genetic engineering to contain more",
+    "options": [
+      "fat",
+      "beta-carotene, which the body converts to vitamin A",
+      "protein",
+      "iron only"
+    ],
+    "correct": 1,
+    "explanation": "Vitamin A deficiency."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Artificial insemination in livestock is",
+    "options": [
+      "the introduction of semen from a selected male into a female without mating",
+      "the vaccination of animals",
+      "the cloning of animals",
+      "the feeding of animals with hormones"
+    ],
+    "correct": 0,
+    "explanation": "AI."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Embryo transfer in cattle allows",
+    "options": [
+      "cows to produce milk without calving",
+      "cattle to live longer",
+      "bulls to produce milk",
+      "embryos from a high-quality cow to be carried by other cows"
+    ],
+    "correct": 3,
+    "explanation": "Embryo transfer."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biofertilisers make use of",
+    "options": [
+      "chemical salts only",
+      "plastic granules",
+      "microorganisms such as nitrogen-fixing bacteria to improve soil fertility",
+      "crude oil"
+    ],
+    "correct": 2,
+    "explanation": "Rhizobium, Azotobacter."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Rhizobium is used as a biofertiliser because it",
+    "options": [
+      "fixes atmospheric nitrogen in the root nodules of legumes",
+      "kills pests",
+      "digests cellulose",
+      "produces oxygen"
+    ],
+    "correct": 0,
+    "explanation": "Nitrogen fixation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biopesticides are",
+    "options": [
+      "pest-control agents derived from living organisms such as bacteria, fungi or plants",
+      "growth hormones only",
+      "fertilisers",
+      "chemical poisons made from crude oil"
+    ],
+    "correct": 0,
+    "explanation": "Biological control."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Applications of biotechnology in medicine include",
+    "options": [
+      "construction of hospitals",
+      "manufacture of syringes",
+      "printing of prescriptions",
+      "production of insulin, vaccines and diagnosis of diseases"
+    ],
+    "correct": 3,
+    "explanation": "Medicine."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Before genetic engineering, insulin for diabetics was obtained mainly from",
+    "options": [
+      "chicken eggs",
+      "yeast",
+      "the pancreas of pigs and cattle",
+      "plants"
+    ],
+    "correct": 2,
+    "explanation": "Animal insulin."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "An advantage of insulin produced by genetic engineering is that it",
+    "options": [
+      "cannot be stored",
+      "is more expensive",
+      "is identical to human insulin and can be made in large quantities",
+      "causes more allergies"
+    ],
+    "correct": 2,
+    "explanation": "Advantages."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The hepatitis B vaccine is produced by biotechnology using",
+    "options": [
+      "plants only",
+      "genetically modified yeast cells",
+      "snake venom",
+      "live hepatitis viruses from patients"
+    ],
+    "correct": 1,
+    "explanation": "Recombinant vaccine."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "DNA fingerprinting is reliable for identification because",
+    "options": [
+      "it uses fingerprints on the hand",
+      "no two people, except identical twins, have the same DNA profile",
+      "everybody has the same DNA",
+      "DNA changes every day"
+    ],
+    "correct": 1,
+    "explanation": "Uniqueness."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The technique of DNA fingerprinting was developed in 1984 by",
+    "options": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Alec Jeffreys",
+      "Gregor Mendel"
+    ],
+    "correct": 2,
+    "explanation": "Jeffreys."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Monoclonal antibodies produced by biotechnology are used in",
+    "options": [
+      "brewing beer",
+      "pregnancy test kits and targeted treatment of some cancers",
+      "fixing nitrogen",
+      "making cheese"
+    ],
+    "correct": 1,
+    "explanation": "Diagnostics."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Stem cells are important in medical biotechnology because they",
+    "options": [
+      "are viruses",
+      "are found only in plants",
+      "cannot divide",
+      "can develop into many different types of cells for repairing tissues"
+    ],
+    "correct": 3,
+    "explanation": "Regenerative medicine."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "In-vitro fertilisation (IVF) involves",
+    "options": [
+      "fertilising plants with pollen",
+      "giving vaccines to pregnant women",
+      "cloning a baby",
+      "fertilising an egg with sperm outside the body and placing the embryo in the uterus"
+    ],
+    "correct": 3,
+    "explanation": "Assisted reproduction."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biotechnology helps in the diagnosis of diseases such as HIV and COVID-19 through",
+    "options": [
+      "tests that detect the virus's genetic material or antibodies, such as PCR tests",
+      "blood pressure measurement",
+      "X-ray photographs only",
+      "taking body temperature only"
+    ],
+    "correct": 0,
+    "explanation": "Molecular diagnostics."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Applications of biotechnology in the pharmaceutical industry include",
+    "options": [
+      "production of antibiotics, hormones and vaccines",
+      "producing petrol",
+      "production of cement",
+      "making textbooks"
+    ],
+    "correct": 0,
+    "explanation": "Pharmaceuticals."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Penicillin, the first widely used antibiotic, is obtained from the fungus",
+    "options": [
+      "Aspergillus niger",
+      "Rhizopus",
+      "Penicillium",
+      "Saccharomyces"
+    ],
+    "correct": 2,
+    "explanation": "Penicillium notatum/chrysogenum."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Streptomycin, an antibiotic used against tuberculosis, is obtained from",
+    "options": [
+      "yeast",
+      "Penicillium",
+      "Streptomyces, a soil bacterium",
+      "algae"
+    ],
+    "correct": 2,
+    "explanation": "Streptomyces griseus."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Antibiotics are produced on a large scale in",
+    "options": [
+      "fermenters (bioreactors) containing the microorganisms and nutrients",
+      "open fields",
+      "rivers",
+      "ovens"
+    ],
+    "correct": 0,
+    "explanation": "Industrial fermentation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Human growth hormone produced by genetically modified bacteria is used to treat",
+    "options": [
+      "tooth decay",
+      "tuberculosis",
+      "malaria",
+      "children with growth hormone deficiency (dwarfism)"
+    ],
+    "correct": 3,
+    "explanation": "Somatotropin."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Interferon produced by biotechnology is used to",
+    "options": [
+      "fight some viral infections and cancers",
+      "make bread rise",
+      "tenderise meat",
+      "fix nitrogen"
+    ],
+    "correct": 0,
+    "explanation": "Interferons."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A fermenter used in industry must be kept sterile mainly to",
+    "options": [
+      "prevent contamination by unwanted microorganisms",
+      "reduce the product",
+      "increase the temperature",
+      "kill the useful microorganism"
+    ],
+    "correct": 0,
+    "explanation": "Aseptic conditions."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Applications of biotechnology in the food industry include",
+    "options": [
+      "frying foods",
+      "making plastic plates",
+      "making bread, yoghurt, cheese, vinegar and alcoholic drinks",
+      "canning food without microbes"
+    ],
+    "correct": 2,
+    "explanation": "Food industry."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "In bread making, yeast causes the dough to rise by",
+    "options": [
+      "producing oxygen",
+      "producing carbon dioxide during fermentation of sugar",
+      "absorbing water",
+      "producing lactic acid only"
+    ],
+    "correct": 1,
+    "explanation": "Alcoholic fermentation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The yeast used in baking and brewing is",
+    "options": [
+      "Saccharomyces cerevisiae",
+      "Rhizobium",
+      "Aspergillus niger",
+      "Lactobacillus bulgaricus"
+    ],
+    "correct": 0,
+    "explanation": "Baker's/brewer's yeast."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Yoghurt is made from milk by the action of",
+    "options": [
+      "lactic acid bacteria such as Lactobacillus",
+      "moulds such as Penicillium",
+      "viruses",
+      "yeast only"
+    ],
+    "correct": 0,
+    "explanation": "Lactic acid fermentation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Milk thickens and turns sour during yoghurt making because",
+    "options": [
+      "water evaporates",
+      "bacteria convert lactose into lactic acid, which coagulates milk protein",
+      "sugar is added",
+      "the milk is boiled"
+    ],
+    "correct": 1,
+    "explanation": "Coagulation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The enzyme traditionally used to clot milk in cheese making is",
+    "options": [
+      "cellulase",
+      "amylase",
+      "rennin (chymosin)",
+      "lipase"
+    ],
+    "correct": 2,
+    "explanation": "Rennet."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Chymosin for cheese making is now often produced by",
+    "options": [
+      "killing calves only",
+      "genetically modified microorganisms",
+      "chemical synthesis from crude oil",
+      "plants alone"
+    ],
+    "correct": 1,
+    "explanation": "Recombinant chymosin."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Vinegar is produced by the action of bacteria called",
+    "options": [
+      "Lactobacillus",
+      "Acetobacter, which convert ethanol into ethanoic acid",
+      "Rhizobium",
+      "Clostridium"
+    ],
+    "correct": 1,
+    "explanation": "Acetic acid bacteria."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Citric acid used in soft drinks is produced industrially using the fungus",
+    "options": [
+      "Penicillium",
+      "Saccharomyces",
+      "Mucor",
+      "Aspergillus niger"
+    ],
+    "correct": 3,
+    "explanation": "Citric acid fermentation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The enzyme pectinase is used in the food industry to",
+    "options": [
+      "clot milk",
+      "make bread rise",
+      "tenderise meat",
+      "clarify fruit juices and increase juice yield"
+    ],
+    "correct": 3,
+    "explanation": "Juice extraction."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Proteases such as papain from pawpaw are used to",
+    "options": [
+      "clarify juice",
+      "sweeten drinks",
+      "make vinegar",
+      "tenderise meat"
+    ],
+    "correct": 3,
+    "explanation": "Meat tenderiser."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Amylases are used in the food industry to",
+    "options": [
+      "produce vinegar",
+      "convert starch into sugars, for example in making syrups",
+      "tenderise meat",
+      "clot milk"
+    ],
+    "correct": 1,
+    "explanation": "Starch hydrolysis."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Single-cell protein (SCP) refers to",
+    "options": [
+      "a type of vitamin",
+      "protein in a single cell of meat",
+      "protein from one animal",
+      "protein-rich food produced from microorganisms such as yeast, bacteria or fungi"
+    ],
+    "correct": 3,
+    "explanation": "SCP."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Mycoprotein, sold as a meat substitute, is produced from the fungus",
+    "options": [
+      "Fusarium",
+      "Rhizobium",
+      "Plasmodium",
+      "Penicillium"
+    ],
+    "correct": 0,
+    "explanation": "Fusarium venenatum."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Traditional Nigerian foods produced by fermentation include",
+    "options": [
+      "roasted plantain",
+      "bread from imported flour only",
+      "boiled rice",
+      "garri, ogi, iru (dawadawa) and burukutu"
+    ],
+    "correct": 3,
+    "explanation": "Indigenous fermented foods."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The fermentation of cassava in garri processing helps to",
+    "options": [
+      "reduce poisonous cyanide compounds and improve flavour",
+      "remove all starch",
+      "increase cyanide",
+      "add vitamins A and D"
+    ],
+    "correct": 0,
+    "explanation": "Detoxification."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Iru (dawadawa), a seasoning in Nigerian cooking, is produced by fermenting",
+    "options": [
+      "locust bean seeds",
+      "palm wine",
+      "maize grains",
+      "cassava tubers"
+    ],
+    "correct": 0,
+    "explanation": "Parkia biglobosa."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biotechnology is used in the environment for",
+    "options": [
+      "mining coal",
+      "building dams",
+      "making cement",
+      "treating sewage, producing biogas and cleaning oil spills (bioremediation)"
+    ],
+    "correct": 3,
+    "explanation": "Environmental biotechnology."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Bioremediation is",
+    "options": [
+      "the dumping of waste in rivers",
+      "the use of microorganisms to break down pollutants such as oil",
+      "the burning of waste",
+      "the use of chemical pesticides"
+    ],
+    "correct": 1,
+    "explanation": "Bioremediation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biogas, produced from animal dung and plant waste by bacteria in the absence of oxygen, consists mainly of",
+    "options": [
+      "hydrogen sulphide only",
+      "oxygen",
+      "methane",
+      "nitrogen"
+    ],
+    "correct": 2,
+    "explanation": "Anaerobic digestion."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biofuels such as bioethanol are produced by",
+    "options": [
+      "splitting atoms",
+      "drilling oil wells",
+      "fermentation of sugars or starch from crops such as sugarcane and cassava",
+      "burning coal"
+    ],
+    "correct": 2,
+    "explanation": "Bioethanol."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A benefit of biotechnology to food security is that it",
+    "options": [
+      "increases crop yields and reduces losses to pests and diseases",
+      "ends farming",
+      "makes crops more susceptible to pests",
+      "reduces food supply"
+    ],
+    "correct": 0,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A benefit of biotechnology in medicine is",
+    "options": [
+      "increase in disease",
+      "higher cost of all drugs",
+      "fewer medical tests",
+      "safer and cheaper production of drugs and vaccines"
+    ],
+    "correct": 3,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A concern about genetically modified crops is that",
+    "options": [
+      "they have no genes",
+      "genes may spread to wild relatives and affect biodiversity",
+      "they never grow",
+      "they are always poisonous"
+    ],
+    "correct": 1,
+    "explanation": "Gene flow."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Another concern about genetically modified foods is the possibility of",
+    "options": [
+      "making food tasteless always",
+      "increasing human height",
+      "curing all diseases",
+      "allergic reactions in some people"
+    ],
+    "correct": 3,
+    "explanation": "Health concerns."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Ethical concerns about biotechnology include",
+    "options": [
+      "making yoghurt",
+      "the use of yeast in bread",
+      "planting maize",
+      "human cloning and the patenting of living organisms"
+    ],
+    "correct": 3,
+    "explanation": "Ethics."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biosafety refers to",
+    "options": [
+      "the safety of roads",
+      "measures to protect human health and the environment from possible risks of biotechnology",
+      "the security of banks",
+      "the safety of farm tools"
+    ],
+    "correct": 1,
+    "explanation": "Biosafety."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The agency that regulates genetically modified organisms in Nigeria is the",
+    "options": [
+      "NAFDAC only",
+      "National Biosafety Management Agency (NBMA)",
+      "Nigeria Police",
+      "INEC"
+    ],
+    "correct": 1,
+    "explanation": "NBMA Act 2015."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The National Biosafety Management Agency was established by an Act of",
+    "options": [
+      "2023",
+      "2015",
+      "1960",
+      "1990"
+    ],
+    "correct": 1,
+    "explanation": "NBMA Act 2015."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The international agreement on the safe transfer and use of living modified organisms is the",
+    "options": [
+      "Kyoto Protocol",
+      "Geneva Convention",
+      "Cartagena Protocol on Biosafety",
+      "Montreal Protocol"
+    ],
+    "correct": 2,
+    "explanation": "Cartagena 2000."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The Human Genome Project, completed in 2003, aimed to",
+    "options": [
+      "map all the genes in human DNA",
+      "produce insulin",
+      "make vaccines",
+      "clone humans"
+    ],
+    "correct": 0,
+    "explanation": "HGP."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Genetically modified mosquitoes are being developed to",
+    "options": [
+      "produce honey",
+      "increase the number of mosquitoes",
+      "reduce the spread of malaria",
+      "make mosquitoes bite more"
+    ],
+    "correct": 2,
+    "explanation": "Vector control."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Which of these is a product of traditional biotechnology?",
+    "options": [
+      "Palm wine",
+      "Golden rice",
+      "Bt cotton",
+      "Recombinant insulin"
+    ],
+    "correct": 0,
+    "explanation": "Natural fermentation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Which of these is a product of modern biotechnology?",
+    "options": [
+      "Burukutu",
+      "Bt cowpea",
+      "Ogi",
+      "Yoghurt made at home"
+    ],
+    "correct": 1,
+    "explanation": "Genetic engineering."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The correct order of steps in producing insulin by genetic engineering is",
+    "options": [
+      "extract insulin from plants, purify it, inject it",
+      "isolate the insulin gene, insert it into a plasmid, introduce the plasmid into bacteria, grow the bacteria and extract insulin",
+      "grow bacteria, kill them, add sugar, collect insulin",
+      "cut the pancreas, culture it in soil, extract insulin"
+    ],
+    "correct": 1,
+    "explanation": "Steps."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "In genetic engineering, the same restriction enzyme is used to cut both the plasmid and the human DNA so that",
+    "options": [
+      "both are destroyed",
+      "no gene is transferred",
+      "they have matching 'sticky ends' that can join",
+      "the plasmid disappears"
+    ],
+    "correct": 2,
+    "explanation": "Sticky ends."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Bacteria are useful in genetic engineering because they",
+    "options": [
+      "cannot make proteins",
+      "reproduce rapidly and can take up plasmids",
+      "are large and slow-growing",
+      "have no DNA"
+    ],
+    "correct": 1,
+    "explanation": "Fast growth."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Marker genes, such as antibiotic resistance genes, are added to plasmids to",
+    "options": [
+      "join DNA",
+      "identify the bacteria that have taken up the recombinant plasmid",
+      "kill all bacteria",
+      "cut DNA"
+    ],
+    "correct": 1,
+    "explanation": "Selection."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A farmer who replaces diseased yam setts with plantlets from a tissue culture laboratory is applying biotechnology in",
+    "options": [
+      "agriculture",
+      "pharmaceuticals",
+      "forensic science",
+      "the food industry only"
+    ],
+    "correct": 0,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A court that uses DNA evidence to identify the father of a child is applying biotechnology in",
+    "options": [
+      "agriculture",
+      "forensic and legal medicine",
+      "fisheries",
+      "brewing"
+    ],
+    "correct": 1,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A company that uses enzymes to clear apple juice is applying biotechnology in",
+    "options": [
+      "forestry only",
+      "medicine",
+      "the food industry",
+      "mining"
+    ],
+    "correct": 2,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A hospital laboratory that confirms malaria using a molecular test is applying biotechnology in",
+    "options": [
+      "the food industry",
+      "agriculture",
+      "fermentation of drinks",
+      "medicine (diagnosis)"
+    ],
+    "correct": 3,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The enzymes in biological washing powders, which remove protein and fat stains, are produced by",
+    "options": [
+      "chemical reactions of crude oil",
+      "plants only",
+      "animals only",
+      "microorganisms grown in fermenters"
+    ],
+    "correct": 3,
+    "explanation": "Industrial enzymes."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Biotechnology contributes to the economy by",
+    "options": [
+      "increasing pollution only",
+      "reducing production",
+      "creating new industries, jobs and products",
+      "ending agriculture"
+    ],
+    "correct": 2,
+    "explanation": "Economic importance."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "The term 'biotechnology' combines biology with",
+    "options": [
+      "astronomy",
+      "economics only",
+      "geology",
+      "technology, the application of science for practical purposes"
+    ],
+    "correct": 3,
+    "explanation": "Word meaning."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Kenkey and fufu are examples of foods whose preparation involves",
+    "options": [
+      "cloning",
+      "genetic engineering",
+      "fermentation by microorganisms",
+      "tissue culture"
+    ],
+    "correct": 2,
+    "explanation": "Traditional biotechnology."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Palm wine becomes sour if left for several days because",
+    "options": [
+      "bacteria convert the alcohol into acid",
+      "oxygen turns it into water",
+      "the wine evaporates completely",
+      "yeast produces more sugar"
+    ],
+    "correct": 0,
+    "explanation": "Acetic fermentation."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Burukutu, a traditional Nigerian beer, is produced by fermenting",
+    "options": [
+      "yam peels",
+      "palm kernel",
+      "sorghum (guinea corn)",
+      "cassava leaves"
+    ],
+    "correct": 2,
+    "explanation": "Sorghum beer."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Vaccines produced by modern biotechnology are often safer because",
+    "options": [
+      "they contain only harmless parts of the pathogen made by genetically modified cells",
+      "they contain no antigens",
+      "they contain live, strong pathogens",
+      "they are made from patients' blood"
+    ],
+    "correct": 0,
+    "explanation": "Subunit vaccines."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Some COVID-19 vaccines were produced quickly using biotechnology based on",
+    "options": [
+      "plant oils",
+      "snake venom",
+      "killed bacteria",
+      "messenger RNA (mRNA) carrying instructions for a viral protein"
+    ],
+    "correct": 3,
+    "explanation": "mRNA vaccines."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Vitamin B12 and some amino acids are produced industrially by",
+    "options": [
+      "mining",
+      "drying fruits",
+      "fermentation using microorganisms",
+      "distillation of crude oil"
+    ],
+    "correct": 2,
+    "explanation": "Microbial production."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "A tissue culture medium usually contains",
+    "options": [
+      "soil and manure",
+      "salt water only",
+      "nutrients, sugar and plant growth hormones in a sterile gel",
+      "crude oil"
+    ],
+    "correct": 2,
+    "explanation": "Culture medium."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Plant growth hormones used in tissue culture to promote root and shoot formation include",
+    "options": [
+      "thyroxine and glucagon",
+      "auxins and cytokinins",
+      "pepsin and trypsin",
+      "insulin and adrenaline"
+    ],
+    "correct": 1,
+    "explanation": "Hormones."
+  },
+  {
+    "topic": "Biotechnology",
+    "question": "Resistance of pests to Bt crops may develop over time, which is",
+    "options": [
+      "the purpose of Bt crops",
+      "a disadvantage of relying on a single biotechnology method",
+      "an advantage",
+      "impossible"
+    ],
+    "correct": 1,
+    "explanation": "Pest resistance."
   }
 ]

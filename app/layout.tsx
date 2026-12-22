@@ -14,12 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Erudite Test Hub | Erudite Elite Tutors",
-  applicationName: "Erudite Test Hub",
+  title: "Erudite TestHub | Erudite Elite Tutors",
+  applicationName: "Erudite TestHub",
   description: "JAMB UTME CBT practice: mock exams scored out of 400, corrections, lesson notes and progress tracking by Erudite Elite Tutors.",
   appleWebApp: {
     capable: true,
-    title: "Erudite Test Hub",
+    title: "Erudite TestHub",
     statusBarStyle: "black-translucent",
   },
 };

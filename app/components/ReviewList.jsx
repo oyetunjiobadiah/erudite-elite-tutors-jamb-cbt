@@ -61,7 +61,7 @@ export default function ReviewList({ qs = /** @type {any[]} */ ([]), ans = {} })
                   )
                 })}
               </div>
-              {q.explanation && <p className="text-xs text-gray-600 mt-2 bg-[#F5F7FF] rounded-lg p-2">💡 <MathText text={q.explanation} /></p>}
+              {q.explanation && <p className="text-xs text-gray-600 mt-2 bg-[#F5F7FF] rounded-lg p-2 whitespace-pre-line">💡 <MathText text={q.explanation} /></p>}
             </div>
           )
         })}

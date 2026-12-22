@@ -7,6 +7,7 @@
 //   <ProgressPanel   results={results} onPractise={(custom) => ...} onStudyTopic={(subject, topic) => ...} />  (My Progress tab)
 import { useEffect, useMemo, useState } from 'react'
 import { supabase } from '../../lib/supabase'
+import './offlineAuth'   // keeps students logged in when offline
 import { jambScore, isCbtMode, subjectMark } from './jambScore'
 
 const DISPLAY = { fontFamily: 'var(--font-display), Georgia, serif' }

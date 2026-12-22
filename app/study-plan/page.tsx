@@ -8,6 +8,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { StreakAlertsToggle } from '../components/Engage'
 import { PushToggle, PwaSetup } from '../components/pwa'

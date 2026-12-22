@@ -5,12 +5,15 @@
 //             add teachers by email, change teachers back to students, remove members, open student reports (/admin).
 //  Teachers of a centre: see the key and the member list.
 //  Logos (SQL section 18): a logo is REQUIRED to register; students pick their tutorial from a searchable list with logos.
+//  Classroom (SQL section 33, Dec 22): "🏫 Open classroom" -> /tutorial/class (assignments, mock tests, leaderboard, overview).
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { useProfile } from '../components/useProfile'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { startPayment } from '../components/payments'
+import { usePlayApp } from '../components/playApp'
 import AnnouncementsAdmin from '../components/AnnouncementsAdmin'
 import CentrePicker, { CentreLogo, uploadCentreLogo } from '../components/CentrePicker'
 
@@ -20,7 +23,7 @@ const lim = (n: any) => n == null ? 'unlimited' : n
 // plan + usage line, e.g. "Silver plan · 3/15 staff · 20/50 students"
 const usage = (c: any) => c.plan_name ? `${c.plan_name} plan · ${c.staff_count ?? 0}/${lim(c.max_staff)} tutors · ${c.student_count ?? 0}/${lim(c.max_students)} students` : ''
 const priceText = (n: any) => n == null ? 'Contact us' : Number(n) === 0 ? 'Free' : naira(n)
-const TIER: Record<string, string> = { basic: '#64748B', bronze: '#B45309', silver: '#6B7280', gold: '#D4AF37', platinum: '#0E7490', diamond: '#7C3AED', elite: '#0A2463' }
+const TIER: Record<string, string> = { basic: '#64748B', bronze: '#B45309', silver: '#6B7280', gold: '#D4AF37', platinum: '#0E7490', diamond: '#7C3AED', elite: '#0A2463', grandmaster: '#9F1239' }
 const fmtDate = (d: any) => d ? new Date(d).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) : ''
 const ROLE_LABEL: Record<string, string> = { director: 'Director', teacher: 'Tutor', student: 'Student' }
 const errText = (e: any) => String(e?.message || e || 'Something went wrong').replace(/^.*?ERROR:\s*/, '')
@@ -33,6 +36,7 @@ function statusOf(c: any) {
 }
 
 function ManageCentre({ c, me, plans, onChanged }: { c: any, me: string, plans: any[], onChanged?: () => void }) {
+  const play = usePlayApp()   // Play Store app: centre fees are not paid here (Google Play rule)
   const plan = plans.find(p => p.code === c.plan)
   const fee = plan?.price_naira ? `${naira(plan.price_naira)} for the ${plan.name} plan` : FEE
   const free = plan && Number(plan.price_naira) === 0
@@ -101,7 +105,7 @@ function ManageCentre({ c, me, plans, onChanged }: { c: any, me: string, plans: 
           {!c.active && <p className="text-xs font-bold text-red-600 mt-2">The yearly subscription has expired: students lose Premium and you cannot start live classes until it is renewed.</p>}
         </>
       )}
-      {director && plan && !free && c.status !== 'suspended' && (
+      {director && plan && !free && c.status !== 'suspended' && !play && (
         <div className="mt-3 bg-[#FFF8DC] border border-[#D4AF37] rounded-xl p-3 flex items-center gap-3 flex-wrap">
           <p className="flex-1 min-w-[180px] text-xs text-[#0A2463]"><b>{c.status === 'pending' ? 'Activate your tutorial' : 'Renew your plan'}</b> · {plan.name} plan · {naira(plan.price_naira)} a year{c.status === 'active' && c.paid_until ? ` · the new year is added after ${fmtDate(c.paid_until)}` : ''}</p>
           <button disabled={busy} onClick={async () => { setBusy(true); setMsg(''); const err = await startPayment('centre', { centre_id: c.centre_id, plan: c.plan }); if (err) { setMsg('❌ ' + err); setBusy(false) } }} className="bg-[#0A2463] text-white px-4 py-2 rounded-lg text-xs font-black disabled:opacity-50">💳 Pay {naira(plan.price_naira)} with Paystack</button>
@@ -245,6 +249,7 @@ export default function TutorialPage() {
                     <span className={`text-[10px] font-bold px-2 py-1 rounded-full ${st.cls}`}>{st.t}</span>
                   </div>
                   <div className="flex gap-2 mt-2 flex-wrap">
+                    {(c.active || (staffHere && c.status === 'active')) && <button onClick={() => router.push(`/tutorial/class?c=${c.centre_id}`)} className="px-3 py-1.5 rounded-lg text-xs font-black bg-[#D4AF37] text-[#0A2463]">🏫 Open classroom</button>}
                     {staffHere && <button onClick={() => setOpen(open === c.centre_id ? '' : c.centre_id)} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#0A2463] text-white">{open === c.centre_id ? 'Close' : '⚙️ Manage'}</button>}
                     {staffHere && c.active && <button onClick={() => router.push('/admin')} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-white border">📊 Student reports</button>}
                     {c.role === 'student' && <button onClick={() => leave(c)} className="px-3 py-1.5 rounded-lg text-xs font-bold text-red-600 border border-red-200">Leave</button>}

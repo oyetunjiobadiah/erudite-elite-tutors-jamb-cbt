@@ -90,7 +90,7 @@ export const LEVEL_LIST = [
 ]
 // how XP is earned (shown on /levels and under the badges)
 export const XP_RULES = [
-  ['Each question answered (any mode: Study, Topic, Quick, Exam, Mock, games)', 2],
+  ['Each question answered (any mode: Study, Topic, Quick, Exam, Mock, games)', 5],
   ['Each day you study (streak day)', 25],
   ['Each badge earned', 100],
   ['Each Question of the Day answered', 10],
@@ -137,7 +137,7 @@ export function computeBadges({ results = /** @type {any[]} */ ([]), streak = /*
   ]
   const earned = list.filter(b => b.got).length
   const trivia = local ? read('eet_trivia', {}) : {}
-  const xp = questions * 2 + (streak?.total || 0) * 25 + earned * 100 + (qotd.total || 0) * 10 + words * 5 + (Number(trivia.correct) || 0)
+  const xp = questions * 5 + (streak?.total || 0) * 25 + earned * 100 + (qotd.total || 0) * 10 + words * 5 + (Number(trivia.correct) || 0)
   return { list, earned, xp, level: levelOf(xp), bestJamb, questions }
 }
 const TONE = {
@@ -224,7 +224,7 @@ export function BadgesPanel({ results = /** @type {any[]} */ ([]), profile = /**
           </div>
         ))}
       </div>
-      <p className="text-[10px] text-gray-400 mt-3">XP: 2 per question answered, 25 per study day, 100 per badge, 10 per Question of the Day, 5 per Word of the Day, 1 per correct trivia answer. <a href="/levels" className="font-black text-[#0A2463] underline">See all {LEVEL_LIST.length} levels →</a></p>
+      <p className="text-[10px] text-gray-400 mt-3">XP: 5 per question answered, 25 per study day, 100 per badge, 10 per Question of the Day, 5 per Word of the Day, 1 per correct trivia answer. <a href="/levels" className="font-black text-[#0A2463] underline">See all {LEVEL_LIST.length} levels →</a></p>
     </div>
   )
 }

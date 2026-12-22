@@ -7198,5 +7198,1205 @@
     ],
     "correct": 2,
     "explanation": "hill/still, men/again."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Foreshadowing is a literary device in which",
+    "options": [
+      "the writer gives hints or clues about what will happen later in the story",
+      "a character speaks alone on stage",
+      "the story is told backwards",
+      "two unlike things are compared"
+    ],
+    "correct": 0,
+    "explanation": "Foreshadowing prepares the reader for later events."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Suspense in a literary work is",
+    "options": [
+      "the feeling of anxious uncertainty about what will happen next",
+      "the time and place of the action",
+      "the final solution of the plot",
+      "the moral lesson of the story"
+    ],
+    "correct": 0,
+    "explanation": "Suspense keeps the audience eager to know the outcome."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A writer creates suspense mainly by",
+    "options": [
+      "revealing the ending at the beginning",
+      "avoiding conflict",
+      "delaying the outcome and leaving important questions unanswered",
+      "using only dialogue"
+    ],
+    "correct": 2,
+    "explanation": "Delay and uncertainty."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In literature, the term theatre refers to",
+    "options": [
+      "the moral of a fable",
+      "a short poem of fourteen lines",
+      "a type of novel",
+      "the art of performing plays before an audience, and also the building where plays are staged"
+    ],
+    "correct": 3,
+    "explanation": "Theatre: art form and venue."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A dialogue is",
+    "options": [
+      "a poem praising a hero",
+      "a conversation between two or more characters",
+      "a speech by one character alone on stage",
+      "a description of the setting"
+    ],
+    "correct": 1,
+    "explanation": "Exchange of speech."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The main difference between a soliloquy and a monologue is that in a soliloquy",
+    "options": [
+      "the character is alone and speaks his private thoughts",
+      "two characters speak together",
+      "the speech is always short",
+      "the speech is sung"
+    ],
+    "correct": 0,
+    "explanation": "Soliloquy implies solitude."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Symbolism is the use of",
+    "options": [
+      "the same sound at the beginning of words",
+      "a speech by one actor",
+      "an object, person or action to stand for an idea beyond its literal meaning",
+      "exaggeration for effect"
+    ],
+    "correct": 2,
+    "explanation": "Symbols carry wider meanings."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The protagonist of a story or play is",
+    "options": [
+      "the narrator only",
+      "a minor character",
+      "the main character, around whom the action revolves",
+      "the character who opposes the hero"
+    ],
+    "correct": 2,
+    "explanation": "Chief character."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The antagonist of a story or play is",
+    "options": [
+      "the author",
+      "the character or force that opposes the protagonist",
+      "the audience",
+      "the main character"
+    ],
+    "correct": 1,
+    "explanation": "Opponent."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "An antagonist need not be a person; it can be",
+    "options": [
+      "a force such as nature, society or the protagonist's own weakness",
+      "only a villain in a mask",
+      "only an animal",
+      "only a god"
+    ],
+    "correct": 0,
+    "explanation": "Forces of opposition."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Satire is a form of writing that",
+    "options": [
+      "praises a dead hero",
+      "uses humour, irony or ridicule to expose and criticise folly or vice",
+      "tells a love story only",
+      "describes nature only"
+    ],
+    "correct": 1,
+    "explanation": "Corrective ridicule."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The main aim of satire is to",
+    "options": [
+      "correct society by exposing its faults",
+      "entertain without any message",
+      "praise rulers",
+      "mourn the dead"
+    ],
+    "correct": 0,
+    "explanation": "Reform through ridicule."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Stream of consciousness is a narrative technique that",
+    "options": [
+      "uses only dialogue",
+      "describes only the setting",
+      "presents the continuous flow of a character's thoughts and feelings as they occur",
+      "tells events in strict time order"
+    ],
+    "correct": 2,
+    "explanation": "Interior monologue."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Writers associated with the stream of consciousness technique include",
+    "options": [
+      "Homer and Virgil",
+      "James Joyce and Virginia Woolf",
+      "Chinua Achebe and Wole Soyinka only",
+      "William Shakespeare and Ben Jonson"
+    ],
+    "correct": 1,
+    "explanation": "Modernist novelists."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Synecdoche is a figure of speech in which",
+    "options": [
+      "an inanimate object is given human qualities",
+      "something is named after a thing closely associated with it",
+      "two unlike things are compared with 'like'",
+      "a part is used to represent the whole, or the whole to represent a part"
+    ],
+    "correct": 3,
+    "explanation": "Part for whole."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Metonymy is a figure of speech in which",
+    "options": [
+      "a thing is referred to by the name of something closely associated with it",
+      "a part stands for the whole",
+      "contradictory words are put together",
+      "a statement is exaggerated"
+    ],
+    "correct": 0,
+    "explanation": "Association."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'All hands on deck!' shouted the captain. The word 'hands' is an example of",
+    "options": [
+      "hyperbole",
+      "synecdoche",
+      "personification",
+      "metonymy"
+    ],
+    "correct": 1,
+    "explanation": "'Hands' (part) stands for sailors (whole)."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'The pen is mightier than the sword.' This sentence contains",
+    "options": [
+      "metonymy",
+      "apostrophe",
+      "alliteration only",
+      "synecdoche"
+    ],
+    "correct": 0,
+    "explanation": "Pen = writing; sword = force."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'Aso Rock has announced new policies.' The use of 'Aso Rock' for the Nigerian Presidency is",
+    "options": [
+      "metonymy",
+      "simile",
+      "litotes",
+      "synecdoche"
+    ],
+    "correct": 0,
+    "explanation": "Place associated with the institution."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'He has many mouths to feed.' The word 'mouths' is an example of",
+    "options": [
+      "oxymoron",
+      "synecdoche",
+      "irony",
+      "metonymy"
+    ],
+    "correct": 1,
+    "explanation": "Part for people."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'The crown will not tolerate rebellion.' Here 'the crown' stands for",
+    "options": [
+      "a piece of jewellery only, used literally",
+      "a synecdoche for the head",
+      "the monarch or royal authority, an example of metonymy",
+      "a simile"
+    ],
+    "correct": 2,
+    "explanation": "Symbolic association."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'Nigeria won the match.' Using the name of a country for its football team is an example of",
+    "options": [
+      "hyperbole",
+      "onomatopoeia",
+      "synecdoche (whole for part)",
+      "metonymy"
+    ],
+    "correct": 2,
+    "explanation": "Whole for part."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a story, a black cat crosses the hero's path on the morning of his journey, and later he meets disaster. The black cat functions mainly as",
+    "options": [
+      "denouement",
+      "flashback",
+      "comic relief",
+      "foreshadowing"
+    ],
+    "correct": 3,
+    "explanation": "A hint of what is to come."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a play, a character alone on stage says, 'Shall I confess, or shall I keep silent and live with this shame?' This speech is",
+    "options": [
+      "a dialogue",
+      "a prologue sung by a chorus",
+      "an aside to another actor",
+      "a soliloquy"
+    ],
+    "correct": 3,
+    "explanation": "Private thoughts, alone on stage."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "During a feast scene, a character turns to the audience and whispers, 'If only they knew what poison is in this cup!' while the others carry on. This is",
+    "options": [
+      "a soliloquy",
+      "an epilogue",
+      "a monologue to the guests",
+      "an aside"
+    ],
+    "correct": 3,
+    "explanation": "Remark unheard by others on stage."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A chief stands before the assembled villagers and speaks at length about the history of their land while they listen. This long speech is best described as",
+    "options": [
+      "a monologue",
+      "an aside",
+      "a soliloquy",
+      "a stichomythia"
+    ],
+    "correct": 0,
+    "explanation": "Others are present."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'I went to the market, and the market went to my head; prices like tall iroko trees, prices that laughed at my purse...' The writer here mocks the cost of living mainly through",
+    "options": [
+      "elegy",
+      "pastoral",
+      "satire",
+      "ode"
+    ],
+    "correct": 2,
+    "explanation": "Ridicule of a social problem."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'She thought of the rain, the rain on her mother's roof, the roof she had left, left like a coward, a coward, yes, and Lagos screaming outside...' This passage is written in the style of",
+    "options": [
+      "an omniscient summary",
+      "stream of consciousness",
+      "an epistolary narrative",
+      "a dramatic monologue in verse"
+    ],
+    "correct": 1,
+    "explanation": "Flow of associated thoughts."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a novel, a broken calabash keeps appearing whenever a marriage in the family fails. The broken calabash is",
+    "options": [
+      "a foreshadowing aside",
+      "a protagonist",
+      "a symbol",
+      "an antagonist"
+    ],
+    "correct": 2,
+    "explanation": "Recurring object with meaning."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a play about a farmer who struggles against a drought that destroys his crops, the drought can be regarded as",
+    "options": [
+      "the antagonist",
+      "the narrator",
+      "the chorus",
+      "the protagonist"
+    ],
+    "correct": 0,
+    "explanation": "A natural force opposing the hero."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A story ends each chapter with an unanswered question about whether the kidnapped child will be found. The writer is mainly creating",
+    "options": [
+      "bathos",
+      "suspense",
+      "anticlimax",
+      "satire"
+    ],
+    "correct": 1,
+    "explanation": "Uncertainty keeps readers reading."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The setting of a literary work refers to",
+    "options": [
+      "the main idea of the work",
+      "the people in the work",
+      "the rhyme of a poem",
+      "the time and place in which the events occur"
+    ],
+    "correct": 3,
+    "explanation": "Setting."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Theme in a literary work is",
+    "options": [
+      "the title of the work",
+      "the central idea or message the work conveys",
+      "the time and place of action",
+      "the main character"
+    ],
+    "correct": 1,
+    "explanation": "Theme."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Characterisation is",
+    "options": [
+      "the arrangement of events",
+      "the use of stage props",
+      "the way a writer creates and presents characters",
+      "the rhyme scheme"
+    ],
+    "correct": 2,
+    "explanation": "Characterisation."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Conflict in a literary work is",
+    "options": [
+      "the struggle between opposing forces that drives the plot",
+      "the title",
+      "the happy ending",
+      "the setting"
+    ],
+    "correct": 0,
+    "explanation": "Conflict."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The denouement (resolution) of a plot is",
+    "options": [
+      "the part where the complications are resolved after the climax",
+      "the title page",
+      "the beginning of the story",
+      "the first conflict"
+    ],
+    "correct": 0,
+    "explanation": "Resolution."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Exposition in a plot is",
+    "options": [
+      "the final scene",
+      "the introductory part that presents the characters, setting and background",
+      "a speech alone on stage",
+      "the turning point"
+    ],
+    "correct": 1,
+    "explanation": "Exposition."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A flashback is",
+    "options": [
+      "a joke in a tragedy",
+      "the presentation of events that happened before the present action of the story",
+      "a speech to the audience",
+      "a hint of future events"
+    ],
+    "correct": 1,
+    "explanation": "Retrospection."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In medias res means beginning a story",
+    "options": [
+      "with a prayer",
+      "in the middle of the action",
+      "at the end",
+      "at the very beginning in time"
+    ],
+    "correct": 1,
+    "explanation": "Latin: into the middle of things."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Point of view refers to",
+    "options": [
+      "the climax",
+      "the perspective from which a story is told",
+      "the moral of the story",
+      "the setting"
+    ],
+    "correct": 1,
+    "explanation": "Narrative perspective."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A first-person narrator",
+    "options": [
+      "never appears in the story",
+      "knows everything about every character always",
+      "tells the story using 'I' and takes part in or witnesses the events",
+      "is always the author"
+    ],
+    "correct": 2,
+    "explanation": "First person."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Narration, the telling of events, is found in",
+    "options": [
+      "prose, poetry (as in narrative poems) and drama (as in messengers' reports or a narrator)",
+      "prose only",
+      "drama only",
+      "poetry only"
+    ],
+    "correct": 0,
+    "explanation": "Overlap of genres."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Verse, a feature usually linked with poetry, is also found in",
+    "options": [
+      "scientific papers",
+      "drama, as in the plays of Shakespeare",
+      "prose news reports only",
+      "dictionaries"
+    ],
+    "correct": 1,
+    "explanation": "Verse drama."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Dialogue, typical of drama, also appears in",
+    "options": [
+      "dictionaries only",
+      "legal documents only",
+      "no other genre",
+      "novels and narrative poems"
+    ],
+    "correct": 3,
+    "explanation": "Overlap of genres."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A play written mainly in poetic lines is called",
+    "options": [
+      "prose drama",
+      "an essay",
+      "verse drama",
+      "a novel"
+    ],
+    "correct": 2,
+    "explanation": "Poetic drama."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A narrative poem is one that",
+    "options": [
+      "tells a story",
+      "describes only feelings",
+      "is written for the stage only",
+      "has no characters"
+    ],
+    "correct": 0,
+    "explanation": "E.g. ballads, epics."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Tone in a literary work refers to",
+    "options": [
+      "the setting",
+      "the loudness of the reader's voice",
+      "the length of the work",
+      "the writer's attitude towards the subject or audience"
+    ],
+    "correct": 3,
+    "explanation": "Tone."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Mood (atmosphere) in a literary work refers to",
+    "options": [
+      "the writer's biography",
+      "the feeling the work creates in the reader",
+      "the number of characters",
+      "the rhyme scheme"
+    ],
+    "correct": 1,
+    "explanation": "Mood."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Diction in literature means",
+    "options": [
+      "the number of acts",
+      "the plot structure",
+      "the setting",
+      "the writer's choice of words"
+    ],
+    "correct": 3,
+    "explanation": "Word choice."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A motif is",
+    "options": [
+      "a recurring image, idea or symbol in a work",
+      "the narrator",
+      "the title",
+      "the final scene"
+    ],
+    "correct": 0,
+    "explanation": "Motif."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Irony is",
+    "options": [
+      "the use of rhyme",
+      "a direct comparison",
+      "a list of events",
+      "a contrast between what is said or expected and what is meant or happens"
+    ],
+    "correct": 3,
+    "explanation": "Irony."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Comic relief is",
+    "options": [
+      "a sad ending",
+      "the climax of a comedy",
+      "a humorous scene or character in a serious work that eases tension",
+      "a type of rhyme"
+    ],
+    "correct": 2,
+    "explanation": "Comic relief."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Catharsis, a term from Aristotle, refers to",
+    "options": [
+      "the happy ending of a comedy",
+      "the purging of pity and fear felt by the audience of a tragedy",
+      "the hero's tragic flaw",
+      "the setting of a tragedy"
+    ],
+    "correct": 1,
+    "explanation": "Emotional release."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Hamartia (tragic flaw) is",
+    "options": [
+      "the weakness or error of judgement that leads to the hero's downfall",
+      "the villain's plan",
+      "the chorus",
+      "the hero's good luck"
+    ],
+    "correct": 0,
+    "explanation": "Tragic flaw."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Hubris is",
+    "options": [
+      "fear",
+      "great humility",
+      "sadness",
+      "excessive pride that leads a character to defy limits or the gods"
+    ],
+    "correct": 3,
+    "explanation": "Pride."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Poetic justice is",
+    "options": [
+      "the rewarding of virtue and punishment of vice in a literary work",
+      "a type of rhyme",
+      "a long poem",
+      "the use of verse in courts"
+    ],
+    "correct": 0,
+    "explanation": "Poetic justice."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Pathos is the quality in a work that",
+    "options": [
+      "causes laughter",
+      "creates fear only",
+      "arouses pity or sorrow",
+      "explains the setting"
+    ],
+    "correct": 2,
+    "explanation": "Pathos."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Bathos is",
+    "options": [
+      "a speech to oneself",
+      "a type of hero",
+      "a sad ending",
+      "a sudden, often ridiculous, fall from the serious or elevated to the trivial"
+    ],
+    "correct": 3,
+    "explanation": "Anticlimax for comic effect."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Parody is",
+    "options": [
+      "a type of narrator",
+      "an original epic",
+      "an imitation of a work or style for comic or critical effect",
+      "a stage direction"
+    ],
+    "correct": 2,
+    "explanation": "Parody."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Caricature is",
+    "options": [
+      "a love poem",
+      "a realistic portrait",
+      "a description that exaggerates certain features of a person for comic effect",
+      "a type of rhyme"
+    ],
+    "correct": 2,
+    "explanation": "Caricature."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Lampoon is",
+    "options": [
+      "a piece of writing that ridicules a specific person",
+      "a stage set",
+      "a funeral song",
+      "a book of prayers"
+    ],
+    "correct": 0,
+    "explanation": "Personal satire."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A prologue is",
+    "options": [
+      "a song in the middle",
+      "the final speech of a play",
+      "the climax",
+      "an introductory section of a play or poem before the main action"
+    ],
+    "correct": 3,
+    "explanation": "Prologue."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "An epilogue is",
+    "options": [
+      "a list of characters",
+      "a concluding section after the main action of a work",
+      "the opening scene",
+      "the climax"
+    ],
+    "correct": 1,
+    "explanation": "Epilogue."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A chorus in Greek drama",
+    "options": [
+      "is the villain",
+      "is the stage manager",
+      "comments on the action and links it to the audience",
+      "is the main character"
+    ],
+    "correct": 2,
+    "explanation": "Chorus."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A round character is one who",
+    "options": [
+      "is complex and develops in the course of the work",
+      "never changes and has one trait",
+      "is always the villain",
+      "never appears"
+    ],
+    "correct": 0,
+    "explanation": "E. M. Forster's terms."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A flat character is one who",
+    "options": [
+      "is complex and changes",
+      "is the narrator",
+      "has one or two traits and does not develop",
+      "is the protagonist always"
+    ],
+    "correct": 2,
+    "explanation": "Flat character."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A foil is a character who",
+    "options": [
+      "narrates the story",
+      "contrasts with another character, highlighting his or her qualities",
+      "is always the protagonist",
+      "speaks the prologue"
+    ],
+    "correct": 1,
+    "explanation": "Foil."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Verisimilitude means",
+    "options": [
+      "a tragic flaw",
+      "a speech alone",
+      "the appearance of being true or real in a work of fiction",
+      "a type of rhyme"
+    ],
+    "correct": 2,
+    "explanation": "Lifelikeness."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "An anachronism is",
+    "options": [
+      "a type of narrator",
+      "something placed in a time period to which it does not belong",
+      "a comparison",
+      "a sad poem"
+    ],
+    "correct": 1,
+    "explanation": "Out of time."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The persona in a poem is",
+    "options": [
+      "the speaker or voice adopted in the poem, who may differ from the poet",
+      "the poet's real name",
+      "the title of the poem",
+      "the rhyme scheme"
+    ],
+    "correct": 0,
+    "explanation": "Persona."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A tragedy is a play that",
+    "options": [
+      "always ends with a wedding",
+      "has no conflict",
+      "is always funny",
+      "presents the downfall of the protagonist and ends unhappily"
+    ],
+    "correct": 3,
+    "explanation": "Tragedy."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A tragicomedy is a play that",
+    "options": [
+      "is purely tragic",
+      "is a novel",
+      "is purely comic",
+      "combines elements of tragedy and comedy"
+    ],
+    "correct": 3,
+    "explanation": "Tragicomedy."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Melodrama is a play marked by",
+    "options": [
+      "no conflict",
+      "only one actor",
+      "subtle characterisation",
+      "exaggerated emotions, sensational events and clear heroes and villains"
+    ],
+    "correct": 3,
+    "explanation": "Melodrama."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "Literary terms that apply to all three genres (drama, prose and poetry) include",
+    "options": [
+      "chapters only",
+      "theme, setting, imagery and symbolism",
+      "stage directions only",
+      "rhyme scheme only"
+    ],
+    "correct": 1,
+    "explanation": "General terms."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "The purpose of learning general literary terms is to",
+    "options": [
+      "memorise authors' names",
+      "learn grammar rules only",
+      "replace reading the texts",
+      "help the reader identify and discuss how writers create meaning and effect"
+    ],
+    "correct": 3,
+    "explanation": "Literary appreciation."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A work that uses animals to criticise the leaders of a society, as in George Orwell's Animal Farm, is both",
+    "options": [
+      "an allegory and a satire",
+      "a farce and a melodrama",
+      "a sonnet and a ballad",
+      "an elegy and an ode"
+    ],
+    "correct": 0,
+    "explanation": "Political allegory and satire."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a tragedy, the king laughs at a prophet's warning and says no man can defeat him; he is killed in the next act. The king's attitude illustrates",
+    "options": [
+      "catharsis",
+      "denouement",
+      "comic relief",
+      "hubris"
+    ],
+    "correct": 3,
+    "explanation": "Pride before a fall."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "After watching a tragedy in which a good but rash hero dies, the audience leaves feeling cleansed of pity and fear. This experience is called",
+    "options": [
+      "suspense",
+      "farce",
+      "catharsis",
+      "bathos"
+    ],
+    "correct": 2,
+    "explanation": "Aristotle's catharsis."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a serious play about a funeral, a drunken gatekeeper makes the audience laugh with silly jokes. The gatekeeper's scene provides",
+    "options": [
+      "the exposition",
+      "a soliloquy",
+      "foreshadowing",
+      "comic relief"
+    ],
+    "correct": 3,
+    "explanation": "Humour easing tension."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A novel opens with a man running from a burning house, and only later explains how the fire began. The novel begins",
+    "options": [
+      "with an epilogue",
+      "in medias res",
+      "with exposition in strict time order",
+      "with a prologue in verse"
+    ],
+    "correct": 1,
+    "explanation": "In the middle of action."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In Chapter 10 of a novel, the heroine suddenly remembers, in detail, her childhood in the village twenty years earlier. This technique is",
+    "options": [
+      "dramatic irony",
+      "stream of consciousness only",
+      "flashback",
+      "foreshadowing"
+    ],
+    "correct": 2,
+    "explanation": "Return to past events."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A story is told by Ada, a market woman, who says, 'I saw it all with my own eyes.' The story uses",
+    "options": [
+      "stage directions",
+      "a first-person narrator",
+      "an omniscient narrator",
+      "a chorus"
+    ],
+    "correct": 1,
+    "explanation": "Narrator as 'I'."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A poem begins, 'Listen, my children, and you shall hear / of the night the river swallowed the bridge...' and goes on to tell the story of a flood. This is",
+    "options": [
+      "a narrative poem",
+      "a dirge",
+      "a lyric of pure feeling",
+      "a sonnet of love"
+    ],
+    "correct": 0,
+    "explanation": "Narration in poetry."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a play, a messenger rushes in and describes the battle that has taken place off stage. This shows",
+    "options": [
+      "stream of consciousness",
+      "a soliloquy",
+      "an epilogue",
+      "narration within drama"
+    ],
+    "correct": 3,
+    "explanation": "Overlap of genres."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A writer describes a greedy politician with an enormous belly, tiny eyes and a voice like a trumpet, to make readers laugh at him. This technique is",
+    "options": [
+      "caricature",
+      "pastoral",
+      "elegy",
+      "allusion"
+    ],
+    "correct": 0,
+    "explanation": "Exaggeration of features."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A writer copies the grand style of an epic to describe a quarrel between two neighbours over a goat. This is",
+    "options": [
+      "mock-heroic parody",
+      "elegy",
+      "ode",
+      "tragedy"
+    ],
+    "correct": 0,
+    "explanation": "Elevated style for a trivial subject."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "'The general rode in triumph, his medals shining, his sword raised high, and then he fell off his horse into the gutter.' The sudden drop from grandeur to the ridiculous is",
+    "options": [
+      "hubris",
+      "pathos",
+      "catharsis",
+      "bathos"
+    ],
+    "correct": 3,
+    "explanation": "Comic anticlimax."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A poem about an orphan child who dies of hunger on a cold night mainly creates",
+    "options": [
+      "pathos",
+      "farce",
+      "satire",
+      "bathos"
+    ],
+    "correct": 0,
+    "explanation": "Pity and sorrow."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a novel, Chike is greedy and dishonest, while his brother Obi is generous and truthful. Obi serves as Chike's",
+    "options": [
+      "antagonist",
+      "chorus",
+      "narrator",
+      "foil"
+    ],
+    "correct": 3,
+    "explanation": "Contrast highlights qualities."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A character in a historical play set in 1800 looks at his wristwatch and checks his mobile phone. This is",
+    "options": [
+      "a symbol",
+      "an allusion",
+      "an anachronism",
+      "a motif"
+    ],
+    "correct": 2,
+    "explanation": "Out of its time."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a novel, every time the heroine faces danger, a hawk is seen circling overhead. The recurring hawk is a",
+    "options": [
+      "denouement",
+      "farce",
+      "prologue",
+      "motif"
+    ],
+    "correct": 3,
+    "explanation": "Recurring image."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A poet writes, 'Like Samson, he pulled down the house upon his enemies.' The reference to Samson is",
+    "options": [
+      "a synecdoche",
+      "a paradox",
+      "an allusion",
+      "an onomatopoeia"
+    ],
+    "correct": 2,
+    "explanation": "Reference to a well-known story."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A playwright writes, '(Enter Okoro, limping, a bandage on his head. He sits heavily.)' The words in brackets are",
+    "options": [
+      "an aside",
+      "stage directions",
+      "a chorus",
+      "a soliloquy"
+    ],
+    "correct": 1,
+    "explanation": "Instructions for performance."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "At the end of a novel, the wicked chief is exiled and the honest farmer becomes king. This ending illustrates",
+    "options": [
+      "dramatic irony",
+      "poetic justice",
+      "an anachronism",
+      "a flashback"
+    ],
+    "correct": 1,
+    "explanation": "Virtue rewarded, vice punished."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In the last act, when all seems lost, a long-lost uncle suddenly arrives with money to pay the family's debts. This device is",
+    "options": [
+      "foreshadowing",
+      "stream of consciousness",
+      "comic relief",
+      "deus ex machina"
+    ],
+    "correct": 3,
+    "explanation": "Contrived solution."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a play, the audience sees the villain poison the wine, but the hero happily drinks it. The audience experiences",
+    "options": [
+      "verbal irony",
+      "bathos",
+      "dramatic irony",
+      "comic relief"
+    ],
+    "correct": 2,
+    "explanation": "Audience knows more than the character."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A fire officer's house burns down because his own smoke alarm had no battery. This is an example of",
+    "options": [
+      "dramatic irony",
+      "situational irony",
+      "an aside",
+      "metonymy"
+    ],
+    "correct": 1,
+    "explanation": "Unexpected outcome."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A story tells of a tortoise who tricks the other animals at a feast and is punished, ending, 'So greed brings shame.' This story is",
+    "options": [
+      "a sonnet",
+      "a tragedy",
+      "a fable",
+      "an epic"
+    ],
+    "correct": 2,
+    "explanation": "Moral tale with animals."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "In a play, characters named Greed, Envy and Patience compete for the soul of a young man. The play is",
+    "options": [
+      "a farce",
+      "a tragicomedy",
+      "an allegory",
+      "a melodrama"
+    ],
+    "correct": 2,
+    "explanation": "Characters as abstract qualities."
+  },
+  {
+    "topic": "General Literary Terms",
+    "question": "A comedy in which a husband hides in a cupboard, slips on soap and is chased around the stage by his mother-in-law relies mainly on",
+    "options": [
+      "tragedy",
+      "satire of ideas only",
+      "elegy",
+      "farce"
+    ],
+    "correct": 3,
+    "explanation": "Horseplay."
   }
 ]

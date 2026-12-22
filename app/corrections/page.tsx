@@ -9,6 +9,7 @@ import MathText from '../components/MathText'
 import Diagram from '../components/Diagram'
 import { jambScore, isCbtMode, subjectMark } from '../components/jambScore'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
+import { TOPICS } from '../data/topics'
 
 const L = ['A', 'B', 'C', 'D', 'E']
 
@@ -88,7 +89,7 @@ function Corrections() {
         <div className="max-w-5xl mx-auto flex justify-between items-center gap-2">
           <button onClick={back} className="font-bold text-sm whitespace-nowrap">← Exit</button>
           <div className="text-center min-w-0">
-            <p className="font-bold text-sm truncate">CORRECTIONS • {String(exam.mode || '').toUpperCase()} {cbt ? 'EXAM' : ''}</p>
+            <p className="font-bold text-sm truncate">CORRECTIONS • {exam.mode === 'centre' ? 'TUTORIAL TEST' : String(exam.mode || '').toUpperCase()} {cbt ? 'EXAM' : ''}</p>
             <p className="text-[11px] text-white/70 truncate">{cur.subject}{cur.topic ? ` • ${cur.topic}` : ''} - Q{idx + 1}/{qs.length}</p>
           </div>
           <div className="font-black px-3 py-1 rounded-lg bg-[#D4AF37] text-[#0A2463] whitespace-nowrap text-sm">{cbt ? `${jamb}/400` : `${exam.score}/${exam.total}`}</div>
@@ -164,9 +165,14 @@ function Corrections() {
           {cur.explanation && (
             <div className="mt-4 bg-[#FFF8DC] border border-[#D4AF37] rounded-xl p-3">
               <p className="text-[11px] font-black text-[#0A2463] tracking-widest mb-1">💡 EXPLANATION</p>
-              <p className="text-sm text-gray-800 leading-relaxed"><MathText text={cur.explanation} /></p>
+              <p className="text-sm text-gray-800 leading-relaxed whitespace-pre-line"><MathText text={cur.explanation} /></p>
             </div>
           )}
+          {(() => {   // 📘 open this question's topic in the Learning Portal (lesson notes, worked examples, flashcards)
+            const list: string[] = TOPICS[cur.subject] || []
+            const t = list.filter(x => String(cur.topic || '').toLowerCase().includes(x.toLowerCase())).sort((a, b) => b.length - a.length)[0]
+            return t ? <a href={`/learn?subject=${encodeURIComponent(cur.subject)}&topic=${encodeURIComponent(t)}`} className="inline-block mt-3 text-xs font-black text-[#0A2463] bg-white border-2 border-[#0A2463] rounded-lg px-3 py-2">📘 Revise this topic: {t}</a> : null
+          })()}
         </div>
 
         <div className="flex gap-2 mt-4">

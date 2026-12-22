@@ -1,6 +1,7 @@
 'use client'
 // Phase H: browser helpers for Paystack payments (the server routes are in app/api/paystack/).
 import { supabase } from '../../lib/supabase'
+import './offlineAuth'   // keeps students logged in when offline
 
 // Shown on screen only; the real price is set on the server (PREMIUM_PRICE_NAIRA, default 5000).
 export const PREMIUM_PRICE = Number(process.env.NEXT_PUBLIC_PREMIUM_PRICE) || 5000

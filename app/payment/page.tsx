@@ -6,9 +6,11 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { useProfile, premiumActive } from '../components/useProfile'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { PREMIUM_PRICE, naira, fmtDate, daysLeft, startPayment } from '../components/payments'
+import { usePlayApp } from '../components/playApp'
 
 const PERKS = [
   'Full lesson notes for every topic in all 13 subjects (not just the first 20%)',
@@ -51,6 +53,7 @@ function Receipt({ p, name, onClose }: { p: any; name: string; onClose: () => vo
 
 export default function PaymentPage() {
   const router = useRouter()
+  const play = usePlayApp()   // Play Store app: Premium is not sold here (Google Play rule); status and receipts still show
   const [user, setUser] = useState<any>(null)
   const prof = useProfile(user)
   const [history, setHistory] = useState<any[] | null>(null)
@@ -103,7 +106,7 @@ export default function PaymentPage() {
           <div className={`rounded-2xl p-5 shadow border ${own ? 'bg-green-50 border-green-300' : 'bg-white'}`}>
             {own ? (
               <>
-                <p className="font-black text-green-800 text-lg">{trial ? '🎁 Your 7-day free Premium trial is on' : '✅ Your Premium is active'}</p>
+                <p className="font-black text-green-800 text-lg">{trial ? '🎁 Your 1-month free Premium trial is on' : '✅ Your Premium is active'}</p>
                 <p className="text-sm text-gray-700 mt-1">{trial ? 'Free until' : 'Valid until'} <b>{fmtDate(until)}</b> ({left} day{left === 1 ? '' : 's'} left).</p>
                 {trial ? <p className="text-sm font-bold text-amber-700 mt-2">Pay now to keep Premium after the trial: the full year is added after {fmtDate(until)}, so you lose none of your free days.</p>
                   : left !== null && left <= 30 && <p className="text-sm font-bold text-amber-700 mt-2">⏰ It ends soon. Renew now and the new year is added after {fmtDate(until)}.</p>}
@@ -115,14 +118,20 @@ export default function PaymentPage() {
             ) : (
               <>
                 <p className="font-black text-[#0A2463] text-lg">You are on the Free plan</p>
-                <p className="text-sm text-gray-600 mt-1">{until ? (tu && new Date(tu).getTime() === new Date(until).getTime() ? `Your 7-day free trial ended on ${fmtDate(until)}. ` : `Your Premium ended on ${fmtDate(until)}. `) : ''}Free accounts get the first 20% of every topic's notes and flashcards.</p>
+                <p className="text-sm text-gray-600 mt-1">{until ? (tu && new Date(tu).getTime() === new Date(until).getTime() ? `Your 1-month free trial ended on ${fmtDate(until)}. ` : `Your Premium ended on ${fmtDate(until)}. `) : ''}Free accounts get the first 20% of every topic's notes and flashcards.</p>
               </>
             )}
           </div>
         )}
 
-        {/* plan card */}
-        <div className="rounded-2xl overflow-hidden shadow-lg bg-white border-4 border-[#D4AF37]">
+        {/* plan card (not in the Play Store app) */}
+        {play ? (
+          <div className="rounded-2xl shadow bg-white border-2 border-[#E5E9F5] p-5 text-center">
+            <p className="text-3xl">⭐</p>
+            <p className="font-black text-[#0A2463] mt-1">Premium cannot be bought in this app.</p>
+            <p className="text-xs text-gray-500 mt-1">If your account already has Premium, everything is unlocked here automatically.</p>
+          </div>
+        ) : <div className="rounded-2xl overflow-hidden shadow-lg bg-white border-4 border-[#D4AF37]">
           <div className="p-5 text-white text-center" style={{ background: 'linear-gradient(135deg,#0A2463,#6D28D9)' }}>
             <p className="text-xs font-bold text-[#D4AF37] tracking-widest">STUDENT PREMIUM</p>
             <p className="text-4xl font-black mt-1" style={DISPLAY}>{naira(PREMIUM_PRICE)}</p>
@@ -137,7 +146,7 @@ export default function PaymentPage() {
             <p className="text-[11px] text-gray-500 text-center mt-2">🔒 Secure payment by Paystack: card, bank transfer, USSD or bank app. Premium starts as soon as the payment is confirmed.</p>
             <p className="text-[11px] text-gray-500 text-center mt-1">Paid by cash or transfer at the office? Ask the admin to record it for you.</p>
           </div>
-        </div>
+        </div>}
 
         {/* history */}
         <div className="bg-white rounded-2xl shadow p-5">

@@ -11,6 +11,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { useProfile, premiumActive } from '../components/useProfile'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import ContentManager from '../components/ContentManager'

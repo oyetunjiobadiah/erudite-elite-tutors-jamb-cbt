@@ -6,6 +6,7 @@
 // If the profiles table is missing (SQL not run yet) everything falls back to the old behaviour.
 import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
+import './offlineAuth'   // keeps students logged in when offline
 import { isTeacherUser } from './LiveClass'
 import { switchDeviceOwner } from './deviceOwner'
 
@@ -52,15 +53,55 @@ export function useProfile(user) {
 
 // Save a finished exam to Supabase (table exam_results) so tutors can see it. Never blocks or breaks the exam:
 // any error (offline, not signed in, table missing) is ignored; the result is still in localStorage as before.
+// OFFLINE QUEUE (Dec 18): a result that cannot reach the server (no internet) waits on the phone in 'eet_sync_queue'
+// (each row keeps its user id) and is sent by flushResults() when the app opens online or the internet comes back.
+const QUEUE = 'eet_sync_queue'
+const readQ = () => { try { const q = JSON.parse(localStorage.getItem(QUEUE) || '[]'); return Array.isArray(q) ? q : [] } catch { return [] } }
+const writeQ = (q) => { try { if (q.length) localStorage.setItem(QUEUE, JSON.stringify(q.slice(-100))); else localStorage.removeItem(QUEUE) } catch {} }
+const isNetErr = (e) => { try { if (navigator.onLine === false) return true } catch {} return /fetch|network|load failed|timed? ?out/i.test(String((e && (e.message || e.details)) || e || '')) }
+async function insertResult(row) {
+  const { error } = await supabase.from('exam_results').insert(row)
+  if (!error) return null
+  // before supabase-setup.sql section 25 is run the table has no duration_s column: save without it
+  if (row && 'duration_s' in row && !isNetErr(error)) { const { duration_s, ...rest } = row; const r2 = await supabase.from('exam_results').insert(rest); return r2.error || null }
+  return error
+}
 export async function saveResultOnline(row) {
   try {
     const { data } = await supabase.auth.getSession()
     if (!data?.session?.user) return
-    const { error } = await supabase.from('exam_results').insert({ ...row, user_id: data.session.user.id })
-    // before supabase-setup.sql section 25 is run the table has no duration_s column: save without it
-    if (error && row && 'duration_s' in row) { const { duration_s, ...rest } = row; await supabase.from('exam_results').insert({ ...rest, user_id: data.session.user.id }) }
+    const full = { ...row, user_id: data.session.user.id }
+    let err = null
+    try { err = await insertResult(full) } catch (e) { err = e }
+    if (err && isNetErr(err)) writeQ([...readQ(), { ...full, _queued: Date.now() }])
   } catch {}
   markActive()
+}
+let flushing = false
+export async function flushResults() {
+  if (flushing) return
+  const q = readQ(); if (!q.length) return
+  try { if (navigator.onLine === false) return } catch {}
+  flushing = true
+  try {
+    const { data } = await supabase.auth.getSession()
+    const me = data?.session?.user?.id; if (!me) return
+    const keep = []
+    for (const item of q) {
+      if (item.user_id !== me) { keep.push(item); continue }          // another account on this phone: wait for them
+      const { _queued, ...row } = item
+      let err = null
+      try { err = await insertResult(row) } catch (e) { err = e }
+      if (err && isNetErr(err)) keep.push(item)                       // still offline: try again later; other errors are dropped
+    }
+    writeQ(keep)
+    if (keep.length < q.length) markActive()
+  } catch {} finally { flushing = false }
+}
+if (typeof window !== 'undefined' && !window.__eetFlush) {
+  window.__eetFlush = true
+  window.addEventListener('online', () => { flushResults() })
+  setTimeout(() => { flushResults() }, 4000)
 }
 
 // STUDY STREAK (supabase-setup.sql section 24): records "studied today" once per day per account and returns the streak

@@ -20,9 +20,10 @@
 //    "activities": [ {title, steps} ]                           -> Class Activities
 //    "assignment": ["..."], "modelAnswers": ["..."]             -> Assignment; Tutor's Marking Guide (tutors only)
 // Flashcards are made automatically from the topic's questions in /public/questions/{subject}.json.
-import { useEffect, useState, useCallback } from 'react'
+import { useEffect, useState, useCallback, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import MathText from '../components/MathText'
 import Diagram from '../components/Diagram'
 import { SUBJECTS, TOPICS } from '../data/topics'
@@ -34,6 +35,7 @@ import TopicResources from '../components/TopicResources'
 import { PREMIUM_PRICE, naira } from '../components/payments'
 import FormulaBook, { hasFormulaBook } from '../components/FormulaBook'
 import ClassVideos from '../components/ClassVideos'
+import { usePlayApp } from '../components/playApp'
 
 const file = (subject: string) => subject.toLowerCase()
 const getJSON = async (path: string): Promise<any[]> => {
@@ -44,6 +46,8 @@ const L = ['A', 'B', 'C', 'D', 'E']
 
 export default function Learn() {
   const router = useRouter()
+  const play = usePlayApp()   // Play Store app: no buy buttons (Google Play rule); locked items just say they are Premium
+  const goPremium = () => { if (play) alert('This is part of Premium. Premium cannot be bought in this app.'); else router.push('/payment') }
   const [subject, setSubject] = useState('')
   const [topic, setTopic] = useState('')
   const [notes, setNotes] = useState<Record<string, any>>({})       // topic -> note (for the chosen subject)
@@ -75,10 +79,12 @@ export default function Learn() {
   const centreNames: Record<string, string> = Object.fromEntries((prof.centres || []).map((c: any) => [c.centre_id, c.name]))
   const lockedCard = !premium && ci >= freeCards
 
+  const wantTopic = useRef('')   // ?topic= from the corrections page
   useEffect(() => {
     supabase.auth.getSession().then(({ data }: any) => { if (!data.session?.user) router.push('/'); else setUser(data.session.user) })
     const q = new URLSearchParams(window.location.search)
     const s = q.get('subject'); if (s && TOPICS[s]) setSubject(s)
+    const tp = q.get('topic'); if (s && tp && TOPICS[s]?.includes(tp)) wantTopic.current = tp   // corrections: 'Revise this topic'
     const tb = q.get('tab'); if (tb === 'formulas' || tb === 'videos') { setSubTab(tb); if (!s && tb === 'videos') setAllVideos(true) }
     try { const z = Number(localStorage.getItem('eet_learn_zoom')); if (z) setZoom(z) } catch {}
   }, [router])
@@ -120,6 +126,8 @@ export default function Learn() {
   const sections: any[] = premium || allSections.length <= freeSecs ? allSections
     : [...allSections.slice(0, freeSecs), { heading: 'Premium lesson', locked: true, free: freeSecs, total: allSections.length }]
 
+  // opened with ?topic= (from corrections): open that topic once its notes and questions have loaded
+  useEffect(() => { if (!loading && wantTopic.current && notes[wantTopic.current]) { const t = wantTopic.current; wantTopic.current = ''; openTopic(t) } }, [loading, notes, bank]) // eslint-disable-line
   const openTopic = (t: string) => {
     setTopic(t); setStep(0); setCi(0); setFlipped(false)
     const pool = bank.filter((q: any) => (q.topic || '').toLowerCase().includes(t.toLowerCase()))
@@ -162,7 +170,7 @@ export default function Learn() {
       <p className="text-4xl">🔒</p>
       <p className="font-black text-lg mt-2">Premium lesson</p>
       <p className="text-xs text-white/80 mt-1 max-w-md mx-auto">The first {s.free} of the {s.total} parts of this lesson are free. Upgrade to Premium to unlock the full notes, worked examples, key terms, exam tips and activities for every topic.</p>
-      <button onClick={() => router.push('/payment')} className="mt-4 bg-[#D4AF37] text-[#0A2463] font-black px-5 py-2.5 rounded-xl text-sm">⭐ Get Premium • {naira(PREMIUM_PRICE)} a year</button>
+      {!play && <button onClick={() => router.push('/payment')} className="mt-4 bg-[#D4AF37] text-[#0A2463] font-black px-5 py-2.5 rounded-xl text-sm">⭐ Get Premium • {naira(PREMIUM_PRICE)} a year</button>}
     </div>
   ) : (
     <div className={`rounded-2xl p-5 border ${s.tips ? 'bg-[#FFF8DC] border-[#D4AF37]' : 'bg-white'}`}>
@@ -265,7 +273,7 @@ export default function Learn() {
                 <button onClick={() => setAllVideos(v => !v)} className={`font-black text-xs px-3 py-2 rounded-lg ${allVideos ? 'bg-white text-[#0A2463]' : 'bg-white/15 text-white border border-white/40'}`}>{allVideos ? '← Back to subjects' : '🎬 All class recordings'}</button>
               </div>
             </div>
-            {allVideos && <ClassVideos premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={() => router.push('/payment')} />}
+            {allVideos && <ClassVideos premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={goPremium} />}
             {!allVideos && <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">
               {SUBJECTS.map(s => (
                 <button key={s.name} onClick={() => setSubject(s.name)} className="bg-white rounded-xl p-4 text-left shadow-sm border-2 border-transparent hover:border-[#D4AF37]">
@@ -291,8 +299,8 @@ export default function Learn() {
               {([['topics', '📘 Topics & Lessons'], ...(hasFormulaBook(subject) ? [['formulas', '🧮 Formula Book']] : []), ['videos', '🎬 Class Videos']] as [string, string][]).map(([k, label]) => (
                 <button key={k} onClick={() => setSubTab(k as any)} className={`flex-1 shrink-0 whitespace-nowrap text-xs font-black px-3 py-2 rounded-lg ${subTab === k ? 'bg-[#0A2463] text-white' : 'text-[#0A2463]'}`}>{label}</button>))}
             </div>
-            {subTab === 'formulas' && <FormulaBook subject={subject} premium={premium} onOpenTopic={(t: string) => openTopic(t)} onPremium={() => router.push('/payment')} />}
-            {subTab === 'videos' && <ClassVideos subject={subject} premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={() => router.push('/payment')} />}
+            {subTab === 'formulas' && <FormulaBook subject={subject} premium={premium} onOpenTopic={(t: string) => openTopic(t)} onPremium={play ? undefined : goPremium} />}
+            {subTab === 'videos' && <ClassVideos subject={subject} premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={goPremium} />}
             {subTab !== 'topics' ? null : loading ? <p className="text-center text-sm text-gray-500 py-10">Loading {subject}...</p> : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">
                 {topics.map((t, i) => {
@@ -377,7 +385,7 @@ export default function Learn() {
                     <p className="text-4xl mt-2">🔒</p>
                     <p className="font-black text-lg mt-2">Premium flashcard</p>
                     <p className="text-xs text-white/80 mt-1 max-w-sm">Cards 1–{freeCards} of this topic are free. Upgrade to Premium to unlock all {cards.length} flashcards in every topic.</p>
-                    <div className="mt-4 flex flex-wrap gap-2 justify-center"><button onClick={() => router.push('/payment')} className="bg-[#D4AF37] text-[#0A2463] font-black px-4 py-2 rounded-xl text-sm">⭐ Get Premium • {naira(PREMIUM_PRICE)} a year</button><button onClick={() => { setCi(0); setFlipped(false) }} className="border border-white/60 text-white font-bold px-4 py-2 rounded-xl text-sm">Back to the free cards</button></div>
+                    <div className="mt-4 flex flex-wrap gap-2 justify-center">{!play && <button onClick={() => router.push('/payment')} className="bg-[#D4AF37] text-[#0A2463] font-black px-4 py-2 rounded-xl text-sm">⭐ Get Premium • {naira(PREMIUM_PRICE)} a year</button>}<button onClick={() => { setCi(0); setFlipped(false) }} className="border border-white/60 text-white font-bold px-4 py-2 rounded-xl text-sm">Back to the free cards</button></div>
                   </div>
                 ) : (
                 <button onClick={() => setFlipped(!flipped)} className={`w-full min-h-[260px] rounded-2xl p-6 text-left shadow-lg border-4 transition-colors ${flipped ? 'bg-[#0A2463] text-white border-[#D4AF37]' : 'bg-white border-[#0A2463]'}`}>
@@ -391,7 +399,7 @@ export default function Learn() {
                   ) : (
                     <div className="mt-3">
                       <p className="font-black" style={{ fontSize: `${1.2 * zoom}rem` }}>{L[cards[ci].correct]}. <MathText text={cards[ci].options?.[cards[ci].correct] || ''} /></p>
-                      {cards[ci].explanation && <p className="mt-3 text-white/90 leading-relaxed">💡 <MathText text={cards[ci].explanation} /></p>}
+                      {cards[ci].explanation && <p className="mt-3 text-white/90 leading-relaxed whitespace-pre-line">💡 <MathText text={cards[ci].explanation} /></p>}
                     </div>
                   )}
                 </button>

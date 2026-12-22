@@ -4,6 +4,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import CountTimePicker, { fmtTime } from '../components/CountTimePicker'
 import { SUBJECTS, TOPICS } from '../data/topics'
 import { withContent } from '../components/contentStore'

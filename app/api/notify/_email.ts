@@ -92,7 +92,7 @@ export function premiumSoonMail(r: { email: string; full_name?: string | null; p
   if (isTrial(r)) {
     const t = layout({
       name: r.full_name, heading: `Your free Premium trial ends in ${days} day${days === 1 ? '' : 's'}`, site, optional: true,
-      paras: [`Your 7-day free trial ends on ${day(r.premium_until)}.`, 'Get Premium for a full year to keep every lesson note, flashcard and Premium practice. If you pay now, the year is added after your free days, so you lose nothing.'],
+      paras: [`Your 1-month free trial ends on ${day(r.premium_until)}.`, 'Get Premium for a full year to keep every lesson note, flashcard and Premium practice. If you pay now, the year is added after your free days, so you lose nothing.'],
       button: site ? { label: 'Get Premium', url: site + '/payment' } : null,
     })
     return { to: r.email, subject: '🎁 Your free Premium trial ends soon', html: t.html, text: t.text }
@@ -109,7 +109,7 @@ export function premiumEndedMail(r: { email: string; full_name?: string | null; 
   if (isTrial(r)) {
     const t = layout({
       name: r.full_name, heading: 'Your free Premium trial has ended', site, optional: true,
-      paras: [`Your 7-day free trial ended on ${day(r.premium_until)}. Your progress and exam history are safe, and the first 20% of every topic stays free.`, 'Get Premium for a year to unlock everything again.'],
+      paras: [`Your 1-month free trial ended on ${day(r.premium_until)}. Your progress and exam history are safe, and the first 20% of every topic stays free.`, 'Get Premium for a year to unlock everything again.'],
       button: site ? { label: 'Get Premium', url: site + '/payment' } : null,
     })
     return { to: r.email, subject: 'Your free Premium trial has ended', html: t.html, text: t.text }

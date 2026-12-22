@@ -50,7 +50,7 @@ export default function Home() {
       if (refCode.trim()) data.ref = refCode.trim().toUpperCase()
       const { error } = await supabase.auth.signUp({ email, password, options: { data } })
       if (error) setMessage('Error: ' + error.message)
-      else setMessage('Account created! 🎁 You get 7 days of FREE Premium. Now click Login to enter ✅')
+      else setMessage('Account created! 🎁 You get 1 month of FREE Premium. Now click Login to enter ✅')
     }
     setLoading(false)
   }
@@ -117,7 +117,7 @@ export default function Home() {
                     <p className="text-[11px] text-gray-500 mt-1 px-1">Your tutorial gives you this key. You can also join later from the menu: My Tutorial.</p></>}
                 </div>
               )}
-              <p className="text-[11px] font-bold text-[#0A2463] bg-[#FFF8DC] border border-[#D4AF37]/60 rounded-lg px-3 py-2 mb-3">🎁 New accounts get <b>7 days of FREE Premium</b>: every lesson note, flashcard and Premium practice.</p>
+              <p className="text-[11px] font-bold text-[#0A2463] bg-[#FFF8DC] border border-[#D4AF37]/60 rounded-lg px-3 py-2 mb-3">🎁 New accounts get <b>1 month of FREE Premium</b>: every lesson note, flashcard and Premium practice.</p>
             </>
           )}
 

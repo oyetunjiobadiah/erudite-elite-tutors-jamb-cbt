@@ -6,7 +6,7 @@
       - /api/* (payments, Monthly Assessment, emails...) and Supabase are NEVER cached
    2. Shows PHONE PUSH NOTIFICATIONS sent by the server (app/api/notify/_push.ts) and opens the app when tapped.
    On localhost (npm run dev) nothing is cached, so code you are editing is never stale. */
-const VERSION = 'eet-v4'
+const VERSION = 'eet-v5'
 const STATIC = VERSION + '-static', DATA = VERSION + '-data', PAGES = VERSION + '-pages'
 const LOCAL = ['localhost', '127.0.0.1', '[::1]'].includes(self.location.hostname)
 
@@ -38,14 +38,65 @@ async function staleWhileRevalidate(name, req, e) {
   const res = await fresh
   return res || new Response('[]', { status: 503, headers: { 'Content-Type': 'application/json' } })
 }
-async function networkFirstPage(req) {
+// Pages: fresh from the internet; but on a VERY slow network (no answer in 5 s) the saved copy is shown and the
+// fresh copy still lands in the cache for next time (Dec 18). No saved copy -> keep waiting for the network.
+async function savedPage(req) {
+  const url = new URL(req.url)
+  return (await caches.match(req, { ignoreSearch: true })) || (await caches.match(url.pathname))
+}
+async function networkFirstPage(req, e) {
+  const net = fetch(req).then((res) => put(PAGES, req, res))
+  const saved = await savedPage(req)
   try {
-    return put(PAGES, req, await fetch(req))
+    if (!saved) return await net
+    const slow = new Promise((r) => setTimeout(() => r(null), 5000))
+    const res = await Promise.race([net.catch(() => null), slow])
+    if (res) return res
+    e.waitUntil(net.catch(() => {}))
+    return saved
   } catch {
-    const url = new URL(req.url)
-    return (await caches.match(req, { ignoreSearch: true })) || (await caches.match(url.pathname)) || (await caches.match('/offline.html')) || Response.error()
+    return saved || (await caches.match('/offline.html')) || Response.error()
   }
 }
+
+// ---------- "Download for offline" (Dec 18; app/components/OfflinePack.jsx sends the list) ----------
+// pages: app pages to save, plus every /_next/static file their HTML uses; data: question banks, notes, formulas...
+async function saveForOffline(msg, reply) {
+  const pages = (msg.pages || []).filter((u) => typeof u === 'string' && u.startsWith('/'))
+  const data = (msg.data || []).filter((u) => typeof u === 'string' && u.startsWith('/'))
+  const total = pages.length + data.length
+  let done = 0, failed = 0
+  const tick = () => reply({ type: 'eet-offline-progress', done, total, failed })
+  const statics = new Set()
+  const pc = await caches.open(PAGES), dc = await caches.open(DATA), sc = await caches.open(STATIC)
+  for (const u of pages) {
+    try {
+      const res = await fetch(u, { cache: 'reload', credentials: 'same-origin' })
+      if (!res.ok) throw new Error(String(res.status))
+      const html = await res.clone().text()
+      await pc.put(u, res)
+      for (const m of html.matchAll(/\/_next\/static\/[^"'\s)\\<>]+/g)) statics.add(m[0])
+    } catch { failed++ }
+    done++; tick()
+  }
+  for (const u of data) {
+    try { const res = await fetch(u, { cache: 'reload' }); if (!res.ok) throw new Error(String(res.status)); await dc.put(u, res) } catch { failed++ }
+    done++; tick()
+  }
+  const list = [...statics]
+  for (let i = 0; i < list.length; i += 6) {
+    await Promise.all(list.slice(i, i + 6).map(async (u) => { try { if (!(await sc.match(u))) { const r = await fetch(u); if (r.ok) await sc.put(u, r) } } catch {} }))
+  }
+  reply({ type: 'eet-offline-done', total, failed, files: list.length })
+}
+self.addEventListener('message', (e) => {
+  const d = e.data || {}
+  if (d.type !== 'eet-offline') return
+  const port = e.ports && e.ports[0]
+  const reply = (m) => { try { port ? port.postMessage(m) : e.source && e.source.postMessage(m) } catch {} }
+  if (LOCAL) { reply({ type: 'eet-offline-done', total: 0, failed: 0, files: 0, local: true }); return }
+  e.waitUntil(saveForOffline(d, reply))
+})
 
 self.addEventListener('fetch', (e) => {
   const req = e.request
@@ -58,7 +109,7 @@ self.addEventListener('fetch', (e) => {
   if (p.startsWith('/_next/static/')) return e.respondWith(cacheFirst(STATIC, req))
   if (p.startsWith('/questions/') || p.startsWith('/notes/') || p.startsWith('/formulas/') || p === '/words.json') return e.respondWith(staleWhileRevalidate(DATA, req, e))
   if (/\.(png|jpe?g|webp|gif|svg|ico|woff2?|ttf)$/i.test(p)) return e.respondWith(cacheFirst(STATIC, req))
-  if (req.mode === 'navigate') return e.respondWith(networkFirstPage(req))
+  if (req.mode === 'navigate') return e.respondWith(networkFirstPage(req, e))
 })
 
 // ---------- phone push notifications ----------

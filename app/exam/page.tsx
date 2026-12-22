@@ -9,6 +9,7 @@ import { jambScore, isCbtMode, subjectMark } from '../components/jambScore'
 import { withContent } from '../components/contentStore'
 import { setTextGroup, setTextQuestions } from '../components/setTexts'
 import { monthlyApi } from '../components/MonthlyMock'
+import { supabase } from '../../lib/supabase'
 
 const FALLBACK: any = {
   English: [{ q: 'Choose antonym of ANCIENT:', o: ['old', 'modern', 'past', 'aged'], c: 1, t: 'Vocabulary', e: 'Ancient = old, opposite = modern' }],
@@ -115,6 +116,36 @@ export default function Exam() {
       let saved: any = null
       try { saved = JSON.parse(localStorage.getItem('eet_session') || 'null') } catch {}
 
+      // TUTORIAL MOCK TEST (mode "centre", Dec 22): set by the student's tutorial (My Tutorial > Classroom).
+      // Like the Monthly Assessment: the server sends the paper WITHOUT answers, keeps the clock and marks it.
+      if (m === 'centre') {
+        const back = `/tutorial/class?c=${c?.centre || ''}&tab=tests`
+        const pending = localStorage.getItem('eet_pending')
+        const resuming = !!saved && saved.key === key && (!saved.start || !sid || saved.start === sid)
+        if (!c?.centreMock || (!resuming && (!pending || (pending !== '1' && pending !== sid)))) { router.replace(c?.centre ? back : '/dashboard'); return }
+        const { data: r, error } = await supabase.rpc('start_centre_mock', { p_mock: c.centreMock })
+        if (cancelled) return
+        localStorage.removeItem('eet_pending')
+        if (error || !r?.ok) {
+          alert(/fetch|network/i.test(String(error?.message || '')) ? 'No internet connection. Tutorial tests need the internet to open.' : String(error?.message || 'Could not open this test.').replace(/^.*?ERROR:\s*/, ''))
+          router.replace(back); return
+        }
+        if (r.done) { clearSession(); markEnded(sid); alert('You have already submitted this test.'); router.replace(back); return }
+        const list = (r.questions || []).map((q: any) => ({ ...q, correct: -1, explanation: '' }))
+        let a: any = r.answers || {}
+        if (resuming) {
+          try { a = { ...a, ...JSON.parse(localStorage.getItem('eet_ans') || '{}') } } catch {}
+          try { setMarked(JSON.parse(localStorage.getItem('eet_marked') || '{}')) } catch {}
+        } else { clearSession(); setMarked({}) }
+        setAns(Object.fromEntries(Object.entries(a).map(([k, v]) => [Number(k), Number(v)])))
+        setSubjects(Array.from(new Set(list.map((q: any) => q.subject))) as string[])
+        setTime(r.remaining)
+        try { localStorage.setItem('eet_session', JSON.stringify({ key, start: sid, qs: list, t0: Date.now() })) } catch {}
+        localStorage.setItem('eet_time', String(r.remaining))
+        setLeaves(resuming ? Number(localStorage.getItem('eet_leaves')) || 0 : 0)
+        setQs(list); setLoading(false)
+        return
+      }
       // MONTHLY ASSESSMENT: the server gives the paper WITHOUT answers and the time left on ITS clock.
       // Asking again (refresh) returns the same paper and the real time left, so the timer cannot be reset.
       if (m === 'monthly') {
@@ -276,7 +307,7 @@ export default function Exam() {
     // Each history entry keeps the questions and the student's answers, so Exam History can show corrections.
     // Only the newest 25 keep their questions (localStorage is small); older entries keep just the score.
     const examId = Date.now()
-    prev.unshift({ id: examId, subject: subjects.join(' + '), mode, topic: custom?.topic || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length, date: new Date().toLocaleDateString(), time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), per, qs, ans, ...(secs ? { secs, at: examId } : { at: examId }), ...(isCbtMode(mode) ? { leaves } : {}) })
+    prev.unshift({ id: examId, subject: subjects.join(' + '), mode, topic: custom?.topic || custom?.title || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length, date: new Date().toLocaleDateString(), time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), per, qs, ans, ...(secs ? { secs, at: examId } : { at: examId }), ...(isCbtMode(mode) ? { leaves } : {}) })
     let keep = 25
     while (true) {
       const list = prev.map((r: any, i: number) => i < keep ? r : (({ qs, ans, ...rest }: any) => rest)(r))
@@ -293,7 +324,7 @@ export default function Exam() {
       perTopic[k].total++
       if (ans[i] === q.correct) perTopic[k].score++
     })
-    saveResultOnline({ mode, subjects, topic: custom?.topic || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length,
+    saveResultOnline({ mode, subjects, topic: custom?.topic || custom?.title || (custom?.weak ? 'My weak topics' : ''), score, total: qs.length,
       jamb_score: jambScore(per, score, qs.length), per_subject: per, per_topic: perTopic, ...(secs ? { duration_s: secs } : {}) })
     if (mode === 'monthly' && custom?.month) {
       try { localStorage.setItem(`eet_monthly_${custom.month}`, 'done') } catch {}
@@ -304,6 +335,31 @@ export default function Exam() {
   }
 
   const submit = useCallback(() => {
+    if (mode === 'centre') {
+      // TUTORIAL TEST: the server marks it; corrections come back now, or after the test closes (tutor's choice)
+      if (markingRef.current) return
+      markingRef.current = true; setMarking(true)
+      ;(async () => {
+        const back = `/tutorial/class?c=${custom?.centre || ''}&tab=tests`
+        const { data: r, error } = await supabase.rpc('submit_centre_mock', { p_mock: custom?.centreMock, p_answers: ans, p_leaves: leaves })
+        if (error || !r?.done) {
+          markingRef.current = false; setMarking(false)
+          alert('Could not reach the server to submit. Your answers were being saved as you wrote. Check your internet and press Submit again.')
+          return
+        }
+        if (r.hidden) {
+          clearSession(); markEnded(startId())
+          const when = r.opens_review ? new Date(r.opens_review).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''
+          alert(`✅ Submitted! Your score: ${r.score}/${r.total} (${Math.round((r.score / Math.max(1, r.total)) * 100)}%).\n\nCorrections open when the test closes${when ? ' (' + when + ')' : ''}. Find them in your Classroom.`)
+          router.replace(back); return
+        }
+        const full = (r.questions || []).map((q: any, i: number) => ({ ...q, correct: r.key?.[i]?.correct ?? -1, explanation: r.key?.[i]?.explanation || '' }))
+        const a: Record<number, number> = Object.fromEntries(Object.entries(r.answers || {}).map(([k, v]) => [Number(k), Number(v)]))
+        setQs(full); setAns(a); setMarking(false)
+        record(full, a)
+      })()
+      return
+    }
     if (mode !== 'monthly') { record(qs, ans); return }
     // MONTHLY: the server marks the paper and only then sends the answers and explanations for corrections
     if (markingRef.current) return
@@ -325,10 +381,13 @@ export default function Exam() {
     })()
   }, [qs, ans, subjects, mode, custom, leaves])
 
-  // MONTHLY: keep the answers on the server while the student writes (every few seconds after a change)
+  // MONTHLY + TUTORIAL TEST: keep the answers on the server while the student writes (every few seconds after a change)
   useEffect(() => {
-    if (mode !== 'monthly' || loading || finished || !qs.length) return
-    const t = setTimeout(() => { monthlyApi('save', { answers: ans }) }, 4000)
+    if ((mode !== 'monthly' && mode !== 'centre') || loading || finished || !qs.length) return
+    const t = setTimeout(() => {
+      if (mode === 'centre') supabase.rpc('save_centre_mock_answers', { p_mock: custom?.centreMock, p_answers: ans, p_leaves: leaves }).then(() => {}, () => {})
+      else monthlyApi('save', { answers: ans })
+    }, 4000)
     return () => clearTimeout(t)
   }, [ans, mode, loading, finished, qs.length])
 
@@ -338,6 +397,7 @@ export default function Exam() {
   const exit = () => {
     if (!finished && qs.length) {
       if (mode === 'monthly') { if (!confirm('Leave the Monthly Assessment? Your paper will be SUBMITTED now and you cannot retake it this month.')) return; submit(); return }
+      if (mode === 'centre') { if (!confirm('Leave this tutorial test? Your paper will be SUBMITTED now (one attempt only).')) return; submit(); return }
       if (!confirm('Exit this exam? Your answers will not be saved.')) return
       clearSession()
     }
@@ -351,9 +411,10 @@ export default function Exam() {
     const guard = () => { try { window.history.pushState({ ...(window.history.state || {}), eetGuard: true }, '', window.location.href) } catch {} }
     guard()
     const onPop = () => {
-      const msg = mode === 'monthly' ? 'Leave the Monthly Assessment? Your paper will be SUBMITTED now and you cannot retake it this month.' : 'Exit this exam? Your answers will not be saved.'
+      const msg = mode === 'monthly' ? 'Leave the Monthly Assessment? Your paper will be SUBMITTED now and you cannot retake it this month.'
+        : mode === 'centre' ? 'Leave this tutorial test? Your paper will be SUBMITTED now (one attempt only).' : 'Exit this exam? Your answers will not be saved.'
       if (confirm(msg)) {
-        if (mode === 'monthly') { submit(); return }
+        if (mode === 'monthly' || mode === 'centre') { submit(); return }
         clearSession(); markEnded(startId()); router.replace('/dashboard')
       } else guard()
     }
@@ -380,7 +441,7 @@ export default function Exam() {
   // CBT papers: count every time the student leaves the exam screen and warn them when they come back
   // (in the real JAMB hall there are no other tabs). The count is kept with the result in Exam History.
   useEffect(() => {
-    if (loading || finished || !qs.length || !isCbtMode(mode)) return
+    if (loading || finished || !qs.length || !(isCbtMode(mode) || mode === 'centre')) return
     const onVis = () => {
       if (document.visibilityState !== 'hidden') return
       setLeaves(n => { const v = n + 1; try { localStorage.setItem('eet_leaves', String(v)) } catch {}; return v })
@@ -416,6 +477,13 @@ export default function Exam() {
 
   if (loading) return <div className="p-10 text-center">Loading rugged question bank...</div>
 
+  if (!qs.length && typeof navigator !== 'undefined' && navigator.onLine === false) return (
+    <div className="p-10 text-center">
+      <p className="font-bold">📴 You are offline, and this subject is not saved on your phone yet.</p>
+      <p className="text-sm text-gray-600 mt-1">Connect to the internet, or next time download it first: menu → 📥 Use offline.</p>
+      <button onClick={() => router.replace('/dashboard')} className="mt-4 bg-[#0A2463] text-white px-4 py-2 rounded-lg">Back to Dashboard</button>
+    </div>
+  )
   if (!qs.length) return (
     <div className="p-10 text-center">
       <p className="font-bold">No questions for this topic yet.</p>
@@ -472,7 +540,7 @@ export default function Exam() {
   const isStudy = mode === 'study'
   const chosen = ans[idx]
 
-  const cbtPaper = isCbtMode(mode)
+  const cbtPaper = isCbtMode(mode) || mode === 'centre'   // tutorial tests get the same exam-hall rules
   const noCopy = (e: any) => { if (cbtPaper) e.preventDefault() }
 
   return (
@@ -490,7 +558,7 @@ export default function Exam() {
         <div className="max-w-5xl mx-auto flex justify-between items-center">
           <button onClick={exit} className="font-bold text-sm">← Exit</button>
           <div className="text-center">
-            <p className="font-bold text-sm">{mode === 'monthly' ? 'MONTHLY ASSESSMENT' : `${mode.toUpperCase()} EXAM`}</p>
+            <p className="font-bold text-sm">{mode === 'monthly' ? 'MONTHLY ASSESSMENT' : mode === 'centre' ? String(custom?.title || 'Tutorial test').toUpperCase() : `${mode.toUpperCase()} EXAM`}</p>
             <p className="text-[11px] text-white/70">{cur.subject} {cur.topic ? `• ${cur.topic}` : ''} - Q{idx + 1}/{qs.length}</p>
           </div>
           <div className={`font-black px-3 py-1 rounded-lg ${time < 300 ? 'bg-red-600 animate-pulse' : 'bg-[#D4AF37] text-[#0A2463]'}`}>{fmt(time)}</div>
@@ -551,7 +619,7 @@ export default function Exam() {
           {isStudy && chosen !== undefined && (
             <div className={`mt-4 p-3 rounded-xl text-sm font-bold ${chosen === cur.correct ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'}`}>
               {chosen === cur.correct ? '✅ Correct!' : <>❌ Wrong. Correct: <MathText text={cur.options[cur.correct]} /></>}
-              <p className="text-xs font-normal mt-1 text-gray-700">💡 <MathText text={cur.explanation} /></p>
+              <p className="text-xs font-normal mt-1 text-gray-700 whitespace-pre-line">💡 <MathText text={cur.explanation} /></p>
             </div>
           )}
 

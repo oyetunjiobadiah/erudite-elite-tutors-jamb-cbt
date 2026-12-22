@@ -8,6 +8,7 @@
 // app/api/notify/push; section 22) when the push keys are set on Netlify.
 import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
+import './offlineAuth'   // keeps students logged in when offline
 import { pushConfigured, pushItem, PushKeyMaker } from './pwa'
 
 const pushNote = (r) => !r ? ' 📲 Phones: not sent (check your internet, then use "📲 Send to phones").'

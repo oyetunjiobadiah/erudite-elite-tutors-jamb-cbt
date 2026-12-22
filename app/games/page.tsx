@@ -8,6 +8,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import MathText from '../components/MathText'
 import { SUBJECTS } from '../data/topics'
 import { withContent } from '../components/contentStore'

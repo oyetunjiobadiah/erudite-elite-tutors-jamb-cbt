@@ -91,7 +91,7 @@ Go to **Site configuration > Environment variables > Add a variable** for each l
 
 ## 7. Test on a phone AND a computer
 
-- [ ] Sign up a new test student, with phone, state and a tutorial access key. Check you get the 7-day free trial banner.
+- [ ] Sign up a new test student, with phone, state and a tutorial access key. Check you get the 1-month free trial banner.
 - [ ] Log in and log out. Try a second account on the same phone: each account should see only its own history.
 - [ ] Dashboard: Question of the Day, Word of the Day (🔊 button), My Progress, and Exam History with corrections.
 - [ ] One paper in each mode:

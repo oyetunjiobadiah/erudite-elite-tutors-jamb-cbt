@@ -1,0 +1,21 @@
+ERUDITE TESTHUB - CATCH-UP UPDATE (22 Dec)
+Your GitHub repo stopped at 18 Dec ("Instant menu, offline mode") and some files from that update were never copied in.
+This zip brings your project fully up to date. It was build-tested on top of YOUR repo (npm ci + next build: success).
+
+WHAT IT ADDS / FIXES
+- 5 XP per question (was still 2 on GitHub)
+- Challenge a Friend: up to 1,000 players, questions on every screen at the same moment, 10 / 7.5 / 5 points
+- 1-month free trial for new accounts (was 7 days)
+- My Tutorial > Open classroom: assignments, tutor mock tests, leaderboard, overview
+- Play Store version: Premium buttons hidden; delete-account; offline login; logo-upload fix (parts were missing)
+- Explanations shown line by line + "Revise this topic" button in corrections
+- Missing questions: Astronomical Chemistry, Biotechnology, Commodity Exchange, General Literary Terms (100 each)
+- Path of Lucas practice was empty: the app looks for path-of-lucas-the-journey-he-endured.json (added)
+- Browser tab title: "Erudite TestHub" (one word)
+
+STEPS
+1. Unzip into your project folder (C:\Users\ADMIN\.vscode\jamb-cbt) and choose "Replace" for every file.
+2. Supabase > SQL Editor > New query > paste the WHOLE supabase-setup.sql > Run. (Safe to run again; tested twice.)
+3. git add .  then  git commit -m "Catch-up 22 Dec"  then  git push   (Netlify deploys by itself.)
+4. Open the app, pull down to refresh once (the app's offline cache updates to version eet-v5).
+You can delete public/questions/path-of-lucas.json afterwards (it is the same file under the old name).

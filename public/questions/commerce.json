@@ -29014,5 +29014,1205 @@
     ],
     "correct": 1,
     "explanation": "Consumer education."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A commodity exchange is",
+    "options": [
+      "a bank that lends to farmers",
+      "a market for second-hand shares only",
+      "an organised market where buyers and sellers trade standardised raw materials and primary products or contracts on them",
+      "a shop that sells consumer goods by retail"
+    ],
+    "correct": 2,
+    "explanation": "Meaning."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodities traded on a commodity exchange are mainly",
+    "options": [
+      "raw materials and primary products such as grains, metals and crude oil",
+      "company shares",
+      "services such as banking",
+      "finished goods such as cars and phones"
+    ],
+    "correct": 0,
+    "explanation": "Commodities."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The three broad types of tradable commodities named in the syllabus are agricultural produce, solid minerals and",
+    "options": [
+      "foreign currencies only",
+      "oil and gas",
+      "government bonds",
+      "manufactured goods"
+    ],
+    "correct": 1,
+    "explanation": "Types."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Which of these is an agricultural commodity that may be traded on an exchange?",
+    "options": [
+      "Gold",
+      "Maize",
+      "Tin",
+      "Crude oil"
+    ],
+    "correct": 1,
+    "explanation": "Agricultural produce."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Which of these is a solid mineral commodity?",
+    "options": [
+      "Tin ore",
+      "Soya beans",
+      "Sesame seed",
+      "Cocoa"
+    ],
+    "correct": 0,
+    "explanation": "Solid minerals."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Crude oil and natural gas traded on exchanges are classified as",
+    "options": [
+      "agricultural commodities",
+      "energy commodities",
+      "soft commodities",
+      "financial securities"
+    ],
+    "correct": 1,
+    "explanation": "Oil and gas."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Agricultural commodities such as cocoa, coffee and sugar are often called",
+    "options": [
+      "hard commodities",
+      "equities",
+      "precious metals",
+      "soft commodities"
+    ],
+    "correct": 3,
+    "explanation": "Softs: grown."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Metals and minerals that are mined, such as gold and copper, are called",
+    "options": [
+      "hard commodities",
+      "bonds",
+      "soft commodities",
+      "perishables"
+    ],
+    "correct": 0,
+    "explanation": "Hard commodities."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A commodity exchange differs from a stock exchange in that a commodity exchange deals in",
+    "options": [
+      "foreign currencies only",
+      "insurance policies",
+      "shares only",
+      "commodities and contracts on them, while a stock exchange deals in shares and bonds"
+    ],
+    "correct": 3,
+    "explanation": "Comparison."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Nigeria's government-owned commodity exchange, based in Abuja, is the",
+    "options": [
+      "Nigerian Exchange Group",
+      "Nigeria Commodity Exchange (NCX)",
+      "Lagos Chamber of Commerce",
+      "Central Bank of Nigeria"
+    ],
+    "correct": 1,
+    "explanation": "NCX."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The Nigeria Commodity Exchange began as the",
+    "options": [
+      "Nigerian Port Authority",
+      "Cocoa Marketing Board",
+      "Lagos Stock Exchange",
+      "Abuja Stock Exchange, later converted to the Abuja Securities and Commodity Exchange"
+    ],
+    "correct": 3,
+    "explanation": "History of NCX."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The Abuja Securities and Commodity Exchange was renamed the Nigeria Commodity Exchange in",
+    "options": [
+      "1977",
+      "1960",
+      "1999",
+      "2013"
+    ],
+    "correct": 3,
+    "explanation": "Renamed 2013."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A privately owned commodity exchange in Nigeria that trades grains such as maize and sorghum is",
+    "options": [
+      "NNPC",
+      "Bank of Industry",
+      "AFEX Commodities Exchange",
+      "Nigerian Exchange Group"
+    ],
+    "correct": 2,
+    "explanation": "AFEX."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "One of the oldest commodity exchanges in the world, founded in 1848, is the",
+    "options": [
+      "Chicago Board of Trade",
+      "Nigeria Commodity Exchange",
+      "Ethiopia Commodity Exchange",
+      "London Stock Exchange"
+    ],
+    "correct": 0,
+    "explanation": "CBOT."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The London Metal Exchange specialises in trading",
+    "options": [
+      "crude oil only",
+      "grains",
+      "non-ferrous metals such as copper, aluminium and zinc",
+      "livestock"
+    ],
+    "correct": 2,
+    "explanation": "LME."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "An African commodity exchange that became a model for agricultural trading, set up in 2008, is the",
+    "options": [
+      "Johannesburg Stock Exchange",
+      "Nairobi Securities Exchange",
+      "Ethiopia Commodity Exchange",
+      "Ghana Stock Exchange"
+    ],
+    "correct": 2,
+    "explanation": "ECX."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A grading system in commodity trading is",
+    "options": [
+      "the ranking of exchanges by size",
+      "the rating of banks",
+      "the classification of commodities into quality grades according to agreed standards",
+      "the payment of farmers' school fees"
+    ],
+    "correct": 2,
+    "explanation": "Grading."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Grading is a requirement for trading on a commodity exchange because",
+    "options": [
+      "buyers can trade without inspecting each lot when the quality is known",
+      "it makes goods perishable",
+      "it removes the need for money",
+      "it increases the weight of goods"
+    ],
+    "correct": 0,
+    "explanation": "Trust in quality."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Standardisation in commodity trading means",
+    "options": [
+      "fixing uniform specifications for quality, quantity, packaging and delivery in each contract",
+      "using any measure the seller likes",
+      "producing only one commodity",
+      "selling goods at any size"
+    ],
+    "correct": 0,
+    "explanation": "Standard contracts."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Standardised contracts make commodities",
+    "options": [
+      "illegal",
+      "easily interchangeable and tradable without negotiation of every detail",
+      "more perishable",
+      "harder to sell"
+    ],
+    "correct": 1,
+    "explanation": "Fungibility."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Warehousing is a requirement for commodity trading because",
+    "options": [
+      "commodities must be stored safely in certified warehouses before delivery",
+      "exchanges sell only services",
+      "warehouses register companies",
+      "warehouses fix prices"
+    ],
+    "correct": 0,
+    "explanation": "Warehousing."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A warehouse receipt is",
+    "options": [
+      "a bank statement",
+      "a document issued by a certified warehouse showing the quantity and grade of a commodity deposited",
+      "a tax receipt",
+      "an invoice for retail goods"
+    ],
+    "correct": 1,
+    "explanation": "Warehouse receipt system."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Farmers can use warehouse receipts to",
+    "options": [
+      "buy shares",
+      "avoid paying for storage",
+      "pay school fees directly",
+      "obtain loans from banks, using the stored commodity as security"
+    ],
+    "correct": 3,
+    "explanation": "Financing."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A clearing system in a commodity exchange",
+    "options": [
+      "grades the produce",
+      "advertises the commodities",
+      "cleans the warehouse",
+      "confirms, settles and guarantees trades between buyers and sellers"
+    ],
+    "correct": 3,
+    "explanation": "Clearing."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A clearing house reduces the risk of default because it",
+    "options": [
+      "fixes prices",
+      "lends money to farmers",
+      "stands between buyer and seller and ensures that each party fulfils its obligations",
+      "inspects every crop"
+    ],
+    "correct": 2,
+    "explanation": "Central counterparty."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Margin in futures trading is",
+    "options": [
+      "a deposit traders must keep to guarantee they can meet their obligations",
+      "the price of a warehouse",
+      "the profit of a retailer",
+      "a type of tax"
+    ],
+    "correct": 0,
+    "explanation": "Initial and maintenance margin."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The two main methods of trading on commodity exchanges are open outcry and",
+    "options": [
+      "barter",
+      "electronic trading",
+      "hawking",
+      "auction by post"
+    ],
+    "correct": 1,
+    "explanation": "Methods."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Open outcry is a method of trading in which",
+    "options": [
+      "goods are sold door to door",
+      "traders on the trading floor shout and use hand signals to make offers and bids",
+      "buyers write sealed bids",
+      "orders are sent by letter only"
+    ],
+    "correct": 1,
+    "explanation": "Pit trading."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Electronic trading on a commodity exchange involves",
+    "options": [
+      "selling only on credit",
+      "trading by shouting in a pit",
+      "matching buy and sell orders through a computer platform",
+      "exchanging goods for goods"
+    ],
+    "correct": 2,
+    "explanation": "Electronic mechanism."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "An advantage of electronic trading over open outcry is that it",
+    "options": [
+      "needs a large trading floor",
+      "requires shouting",
+      "is faster, cheaper and allows traders to participate from distant places",
+      "prevents record keeping"
+    ],
+    "correct": 2,
+    "explanation": "Comparison."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A spot (cash) transaction on a commodity exchange is one in which",
+    "options": [
+      "delivery takes place many months later at a price fixed now",
+      "no commodity is ever delivered",
+      "only shares are traded",
+      "the commodity is bought and delivered at once at the current price"
+    ],
+    "correct": 3,
+    "explanation": "Spot market."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A forward contract is",
+    "options": [
+      "a contract for immediate delivery",
+      "a type of share",
+      "an insurance policy",
+      "a private agreement to buy or sell a commodity at a future date at a price agreed now"
+    ],
+    "correct": 3,
+    "explanation": "Forwards."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A futures contract differs from a forward contract mainly in that a futures contract",
+    "options": [
+      "is standardised and traded on an organised exchange",
+      "has no fixed price",
+      "cannot be resold",
+      "is a private agreement"
+    ],
+    "correct": 0,
+    "explanation": "Futures."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "An option contract gives the holder",
+    "options": [
+      "ownership of a company",
+      "the right, but not the obligation, to buy or sell a commodity at a fixed price within a period",
+      "a guaranteed profit",
+      "an obligation to buy at any price"
+    ],
+    "correct": 1,
+    "explanation": "Options."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Hedging on a commodity exchange means",
+    "options": [
+      "planting hedges around farms",
+      "refusing to sell",
+      "using contracts to protect oneself against unfavourable price changes",
+      "hiding goods from buyers"
+    ],
+    "correct": 2,
+    "explanation": "Hedging."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A cocoa farmer who sells a futures contract now to fix his price for next season's harvest is",
+    "options": [
+      "speculating for a rise in price",
+      "hoarding",
+      "dumping",
+      "hedging against a fall in price"
+    ],
+    "correct": 3,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A flour miller who buys wheat futures to fix the cost of future supplies is",
+    "options": [
+      "hedging against a fall in price",
+      "smuggling",
+      "dumping",
+      "hedging against a rise in price"
+    ],
+    "correct": 3,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A speculator on a commodity exchange",
+    "options": [
+      "grades the commodity",
+      "buys or sells contracts hoping to profit from price changes",
+      "stores the commodity for the farmer",
+      "produces the commodity"
+    ],
+    "correct": 1,
+    "explanation": "Speculation."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Speculators are useful to a commodity exchange because they",
+    "options": [
+      "fix prices by law",
+      "store the goods",
+      "produce the goods",
+      "provide liquidity and take on risk that hedgers wish to avoid"
+    ],
+    "correct": 3,
+    "explanation": "Role of speculators."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Arbitrage in commodity markets means",
+    "options": [
+      "settling disputes by a court",
+      "buying in one market and selling in another to profit from price differences",
+      "insuring warehouses",
+      "grading commodities"
+    ],
+    "correct": 1,
+    "explanation": "Arbitrage."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A broker on a commodity exchange",
+    "options": [
+      "produces the goods",
+      "owns the exchange",
+      "buys and sells on behalf of clients for a commission",
+      "regulates the exchange"
+    ],
+    "correct": 2,
+    "explanation": "Brokers."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Price discovery as a benefit of commodity exchanges means that",
+    "options": [
+      "prices never change",
+      "prices are determined openly by the interaction of many buyers and sellers",
+      "prices are kept secret",
+      "the government fixes all prices"
+    ],
+    "correct": 1,
+    "explanation": "Price discovery."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges benefit farmers by",
+    "options": [
+      "forcing them to sell at fixed low prices",
+      "giving them access to fair prices and wider markets",
+      "removing their land",
+      "lowering the quality of their produce"
+    ],
+    "correct": 1,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges help to reduce post-harvest losses because",
+    "options": [
+      "certified warehousing allows produce to be stored safely until sold",
+      "they ban storage",
+      "they destroy surplus",
+      "they buy all produce at once"
+    ],
+    "correct": 0,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Another benefit of commodity exchanges is",
+    "options": [
+      "higher transport costs",
+      "increase in smuggling",
+      "reduction of exploitation by middlemen through transparent trading",
+      "less information for farmers"
+    ],
+    "correct": 2,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges promote quality improvement because",
+    "options": [
+      "quality is ignored",
+      "all produce is sold at one price",
+      "buyers never inspect goods",
+      "graded produce attracts better prices"
+    ],
+    "correct": 3,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges contribute to a nation's economy by",
+    "options": [
+      "stopping trade",
+      "discouraging production",
+      "increasing exports, foreign exchange earnings and investment in agriculture and mining",
+      "reducing government revenue"
+    ],
+    "correct": 2,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges help to stabilise prices because",
+    "options": [
+      "the government bans price changes",
+      "trading is secret",
+      "futures trading spreads supply decisions over time and allows hedging",
+      "goods cannot be stored"
+    ],
+    "correct": 2,
+    "explanation": "Price stability."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges help the government by",
+    "options": [
+      "collecting personal income tax",
+      "issuing currency",
+      "fixing all prices",
+      "providing reliable price and output information for planning"
+    ],
+    "correct": 3,
+    "explanation": "Information."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A constraint to commodity trading in Nigeria is",
+    "options": [
+      "excessive grading",
+      "too many warehouses",
+      "too much transparency",
+      "inadequate storage and certified warehouse facilities"
+    ],
+    "correct": 3,
+    "explanation": "Constraints."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Poor road and rail networks constrain commodity trading because",
+    "options": [
+      "they raise the cost and time of moving produce to warehouses and markets",
+      "they replace warehouses",
+      "they reduce prices",
+      "they increase quality"
+    ],
+    "correct": 0,
+    "explanation": "Infrastructure."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Low literacy and awareness among farmers constrain commodity exchanges because",
+    "options": [
+      "farmers dislike money",
+      "many farmers do not understand how the exchange and contracts work",
+      "farmers own the exchange",
+      "farmers have too much information"
+    ],
+    "correct": 1,
+    "explanation": "Awareness."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Small-scale, scattered farming constrains commodity trading because",
+    "options": [
+      "produce is always standard",
+      "it is difficult to gather enough produce of uniform quality to meet contract sizes",
+      "farmers refuse to plant",
+      "farms are too large"
+    ],
+    "correct": 1,
+    "explanation": "Fragmented production."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Lack of standard grading for many Nigerian crops is a constraint because",
+    "options": [
+      "it reduces risk",
+      "it increases trust",
+      "it makes produce too uniform",
+      "buyers cannot be sure of quality without inspection"
+    ],
+    "correct": 3,
+    "explanation": "Standards."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Insecurity in farming areas constrains commodity trading by",
+    "options": [
+      "reducing production and making storage and transport risky",
+      "increasing output",
+      "improving grading",
+      "lowering costs"
+    ],
+    "correct": 0,
+    "explanation": "Insecurity."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Inadequate ICT facilities constrain electronic commodity trading because",
+    "options": [
+      "there are too many computers",
+      "it removes warehouses",
+      "electronic trading is banned",
+      "many traders cannot connect reliably to trading platforms"
+    ],
+    "correct": 3,
+    "explanation": "ICT."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Price volatility in world markets can affect Nigerian commodity traders by",
+    "options": [
+      "abolishing trade",
+      "guaranteeing profits",
+      "fixing prices permanently",
+      "causing sudden losses when prices fall"
+    ],
+    "correct": 3,
+    "explanation": "Volatility."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Government policies such as sudden export bans can constrain commodity trading because they",
+    "options": [
+      "lower risk",
+      "standardise grades",
+      "create uncertainty for traders and investors",
+      "increase confidence"
+    ],
+    "correct": 2,
+    "explanation": "Policy risk."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Inadequate funding and credit for farmers constrain commodity trading because",
+    "options": [
+      "farmers cannot afford inputs, storage or margins",
+      "warehouses are free",
+      "credit is too cheap",
+      "banks lend too much"
+    ],
+    "correct": 0,
+    "explanation": "Finance."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Marketing boards, which bought produce at fixed prices before 1986, differ from commodity exchanges because exchanges",
+    "options": [
+      "allow prices to be set by market forces",
+      "ban exports",
+      "buy all produce compulsorily",
+      "fix prices by decree"
+    ],
+    "correct": 0,
+    "explanation": "Marketing boards vs exchanges."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges link commerce with production because they",
+    "options": [
+      "connect producers of raw materials with processors, manufacturers and exporters",
+      "only sell retail goods",
+      "replace factories",
+      "only deal in services"
+    ],
+    "correct": 0,
+    "explanation": "Role in commerce."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A contract specification on a commodity exchange states",
+    "options": [
+      "the farmer's name and age",
+      "the broker's salary",
+      "the quality, quantity, delivery place and delivery date of the commodity",
+      "the colour of the warehouse"
+    ],
+    "correct": 2,
+    "explanation": "Contract specs."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The standard quantity of a commodity in one exchange contract is called the",
+    "options": [
+      "lot (contract size)",
+      "premium",
+      "margin",
+      "grade"
+    ],
+    "correct": 0,
+    "explanation": "Lot."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Delivery in commodity trading refers to",
+    "options": [
+      "the delivery of a baby",
+      "the delivery of letters",
+      "the sending of advertisements",
+      "the transfer of the physical commodity from seller to buyer at settlement"
+    ],
+    "correct": 3,
+    "explanation": "Delivery."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Most futures contracts are closed out before maturity, which means",
+    "options": [
+      "farmers are not paid",
+      "the exchange closes",
+      "traders take an opposite position instead of making physical delivery",
+      "the goods are destroyed"
+    ],
+    "correct": 2,
+    "explanation": "Offsetting."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges in developing countries often start with agricultural products because",
+    "options": [
+      "oil is not a commodity",
+      "agriculture employs most people and price risks are high",
+      "minerals cannot be traded",
+      "farmers are rich"
+    ],
+    "correct": 1,
+    "explanation": "Rationale."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Crude oil from Nigeria is priced in world markets with reference to benchmarks such as",
+    "options": [
+      "the Nigerian stock index",
+      "the price of cocoa",
+      "Brent crude",
+      "the naira exchange rate only"
+    ],
+    "correct": 2,
+    "explanation": "Brent benchmark."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Gold is often traded on commodity exchanges because it",
+    "options": [
+      "is perishable",
+      "is durable, valuable and easily standardised by purity",
+      "has no value",
+      "cannot be stored"
+    ],
+    "correct": 1,
+    "explanation": "Precious metals."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Which of these is NOT a requirement for trading on a commodity exchange?",
+    "options": [
+      "Grading of the commodity",
+      "A clearing and settlement system",
+      "Certified warehousing",
+      "Selling only to relatives"
+    ],
+    "correct": 3,
+    "explanation": "Requirements."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Which of these is NOT a benefit of a commodity exchange?",
+    "options": [
+      "Access to finance through warehouse receipts",
+      "Better quality standards",
+      "Increased exploitation of farmers by middlemen",
+      "Price discovery"
+    ],
+    "correct": 2,
+    "explanation": "Benefits."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Which of these is NOT a constraint to commodity trading in Nigeria?",
+    "options": [
+      "Adequate storage facilities everywhere",
+      "Insecurity in rural areas",
+      "Low farmer awareness",
+      "Poor road networks"
+    ],
+    "correct": 0,
+    "explanation": "Constraints."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A trader who buys sesame seed now for immediate delivery at today's price is trading on the",
+    "options": [
+      "futures market",
+      "forward market only",
+      "options market",
+      "spot market"
+    ],
+    "correct": 3,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A trader who agrees on the exchange today to buy 10 tonnes of maize to be delivered in six months at a fixed price has bought a",
+    "options": [
+      "warehouse receipt",
+      "share certificate",
+      "spot contract",
+      "futures contract"
+    ],
+    "correct": 3,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A farmer who deposits 50 bags of graded sorghum in a certified warehouse and receives a document is holding a",
+    "options": [
+      "share certificate",
+      "insurance policy",
+      "warehouse receipt",
+      "bill of lading"
+    ],
+    "correct": 2,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A farmer who uses his warehouse receipt to obtain a bank loan is benefiting from",
+    "options": [
+      "arbitrage",
+      "access to finance through the commodity exchange system",
+      "hedging",
+      "speculation"
+    ],
+    "correct": 1,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "If a trader buys ginger cheaply in Kaduna and sells it at a higher price on another market at the same time, he is engaged in",
+    "options": [
+      "arbitrage",
+      "warehousing",
+      "grading",
+      "hedging"
+    ],
+    "correct": 0,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A commodity exchange in which the price of maize rises because of a poor harvest shows the role of",
+    "options": [
+      "government price fixing",
+      "grading",
+      "supply and demand in price discovery",
+      "warehousing"
+    ],
+    "correct": 2,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The body that ensures that warehouses used for exchange trading meet standards is usually",
+    "options": [
+      "the Nigeria Police",
+      "INEC",
+      "the exchange itself or a warehouse certification agency",
+      "the National Assembly"
+    ],
+    "correct": 2,
+    "explanation": "Certification."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The Nigerian Export Promotion Council (NEPC) supports commodity trade by",
+    "options": [
+      "promoting non-oil exports such as cocoa, sesame and cashew",
+      "registering companies",
+      "regulating banks",
+      "printing money"
+    ],
+    "correct": 0,
+    "explanation": "NEPC."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Insurance supports commodity trading by",
+    "options": [
+      "replacing warehouses",
+      "grading crops",
+      "protecting stored and transported commodities against loss",
+      "fixing prices"
+    ],
+    "correct": 2,
+    "explanation": "Insurance."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Banks support commodity trading by",
+    "options": [
+      "fixing world prices",
+      "planting crops",
+      "providing credit, settlement services and financing against warehouse receipts",
+      "grading produce"
+    ],
+    "correct": 2,
+    "explanation": "Banking."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Transport supports commodity exchanges by",
+    "options": [
+      "moving produce from farms to warehouses and buyers",
+      "fixing prices",
+      "issuing receipts",
+      "grading goods"
+    ],
+    "correct": 0,
+    "explanation": "Transport."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A commodity that loses value quickly, such as fresh tomatoes, is less suitable for exchange trading because it",
+    "options": [
+      "has a fixed price",
+      "is a mineral",
+      "is too valuable",
+      "cannot easily be stored and standardised for long periods"
+    ],
+    "correct": 3,
+    "explanation": "Perishables."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Non-perishable crops such as maize, sorghum, cocoa beans and sesame are suitable for exchange trading because they",
+    "options": [
+      "cannot be graded",
+      "are perishable",
+      "have no buyers",
+      "can be dried, graded and stored for long periods"
+    ],
+    "correct": 3,
+    "explanation": "Storability."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The main difference between a commodity exchange and a produce market such as Bodija in Ibadan is that a commodity exchange",
+    "options": [
+      "uses standard contracts, grading, warehousing and clearing",
+      "has no buyers",
+      "sells only retail goods",
+      "is unregulated"
+    ],
+    "correct": 0,
+    "explanation": "Comparison."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges help to diversify the Nigerian economy away from oil by",
+    "options": [
+      "promoting trade and investment in agriculture and solid minerals",
+      "increasing oil dependence",
+      "banning exports",
+      "closing farms"
+    ],
+    "correct": 0,
+    "explanation": "Diversification."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The Investments and Securities Act gives the SEC power over commodity exchanges because",
+    "options": [
+      "farmers are civil servants",
+      "commodity futures and other derivative contracts are treated as securities-type investments",
+      "commodities are banks",
+      "exchanges are churches"
+    ],
+    "correct": 1,
+    "explanation": "Legal basis."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A rise in the world price of cocoa benefits Nigerian cocoa farmers mainly if",
+    "options": [
+      "they hoard the cocoa for ever",
+      "they can sell at market-determined prices",
+      "the government fixes a low price",
+      "they stop production"
+    ],
+    "correct": 1,
+    "explanation": "Application."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Commodity exchanges give investors an opportunity to",
+    "options": [
+      "avoid all risk",
+      "print currency",
+      "own companies",
+      "invest in commodities without owning farms or mines"
+    ],
+    "correct": 3,
+    "explanation": "Investment."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The New York Mercantile Exchange (NYMEX) is best known for trading",
+    "options": [
+      "energy products such as crude oil and natural gas",
+      "company shares",
+      "cocoa only",
+      "foreign currency only"
+    ],
+    "correct": 0,
+    "explanation": "NYMEX."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Which method of trading on the Nigeria Commodity Exchange is most common today?",
+    "options": [
+      "Barter",
+      "Hawking",
+      "Electronic trading",
+      "Open outcry in a pit"
+    ],
+    "correct": 2,
+    "explanation": "Modern exchanges trade electronically."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The main purpose of grading, warehousing, clearing and standardisation together is to",
+    "options": [
+      "reduce quality",
+      "slow down trade",
+      "raise smuggling",
+      "build trust so that commodities can be traded quickly and safely"
+    ],
+    "correct": 3,
+    "explanation": "Summary."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A commodity exchange in Nigeria would most help a small farmer who",
+    "options": [
+      "hides his produce",
+      "joins a cooperative to bulk and grade produce for sale",
+      "sells alone at the farm gate",
+      "refuses storage"
+    ],
+    "correct": 1,
+    "explanation": "Aggregation through cooperatives."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Aggregation in commodity trading means",
+    "options": [
+      "lending money",
+      "destroying surplus",
+      "gathering produce from many small farmers into larger lots",
+      "dividing produce into small bags"
+    ],
+    "correct": 2,
+    "explanation": "Aggregation."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Members of a commodity exchange who are licensed to trade directly on it are often called",
+    "options": [
+      "shareholders of the Central Bank",
+      "dealing members or brokers",
+      "civil servants",
+      "consumers"
+    ],
+    "correct": 1,
+    "explanation": "Exchange membership."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The settlement of a commodity trade means",
+    "options": [
+      "the advertisement of goods",
+      "the final transfer of money and commodity (or cash difference) between the parties",
+      "the grading of the goods",
+      "the planting of crops"
+    ],
+    "correct": 1,
+    "explanation": "Settlement."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A commodity exchange reduces counterparty risk mainly through",
+    "options": [
+      "barter",
+      "the clearing house and margin requirements",
+      "price control",
+      "advertising"
+    ],
+    "correct": 1,
+    "explanation": "Risk control."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "The prices published daily by a commodity exchange are useful to farmers because they",
+    "options": [
+      "help farmers decide what to plant and when to sell",
+      "fix the price for ever",
+      "are secret",
+      "replace weather forecasts"
+    ],
+    "correct": 0,
+    "explanation": "Market information."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "Trading a futures contract does not usually require paying the full value at once because",
+    "options": [
+      "traders deposit only a margin",
+      "the government pays",
+      "futures are free",
+      "warehouses pay"
+    ],
+    "correct": 0,
+    "explanation": "Leverage."
+  },
+  {
+    "topic": "Commodity Exchange",
+    "question": "A weakness of speculation on commodity exchanges is that excessive speculation may",
+    "options": [
+      "always lower prices",
+      "cause sharp price swings that do not reflect real supply and demand",
+      "end all trading",
+      "increase grading"
+    ],
+    "correct": 1,
+    "explanation": "Risk of speculation."
   }
 ]

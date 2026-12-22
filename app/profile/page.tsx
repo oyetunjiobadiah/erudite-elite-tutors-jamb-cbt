@@ -6,11 +6,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { useProfile, premiumActive } from '../components/useProfile'
 import { NIGERIAN_STATES } from '../components/AccountPopups'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { PushToggle, PwaSetup } from '../components/pwa'
 import { SchoolParentCard, InviteCard, StreakAlertsToggle } from '../components/Engage'
+import DeleteAccount from '../components/DeleteAccount'
 
 const ROLE_LABEL: Record<string, string> = { student: 'Student', teacher: 'Teacher', admin: 'Admin', super_admin: 'Super Admin' }
 const fmtDate = (d: any) => d ? new Date(d).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) : ''
@@ -162,7 +164,8 @@ export default function ProfilePage() {
           )) : <p className="text-xs text-gray-500 mt-1">You have not joined a tutorial yet.</p>}
           <button onClick={() => router.push('/tutorial')} className="mt-3 text-xs font-bold text-[#0A2463] underline">Open My Tutorial ›</button>
         </div>
-        <p className="text-center text-[11px] text-gray-500"><a href="/privacy" className="underline">Privacy Policy</a> <span className="text-gray-300">•</span> <a href="/terms" className="underline">Terms of Use</a> <span className="text-gray-300">•</span> To delete your account or get a copy of your data, contact Erudite Elite Tutors.</p>
+        <p className="text-center text-[11px] text-gray-500"><a href="/privacy" className="underline">Privacy Policy</a> <span className="text-gray-300">•</span> <a href="/terms" className="underline">Terms of Use</a> <span className="text-gray-300">•</span> <a href="/delete-account" className="underline">Delete account</a> <span className="text-gray-300">•</span> To get a copy of your data, contact Erudite Elite Tutors.</p>
+        <DeleteAccount user={user} compact />
       </div>
     </div>
   )

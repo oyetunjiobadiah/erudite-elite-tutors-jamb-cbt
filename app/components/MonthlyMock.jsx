@@ -5,6 +5,7 @@
 // (so the attempt is used even if they leave), and the score is filled in when the paper is submitted.
 import { useEffect, useState, useCallback } from 'react'
 import { supabase } from '../../lib/supabase'
+import './offlineAuth'   // keeps students logged in when offline
 
 export const monthInfo = (now = new Date()) => {
   const y = now.getFullYear(), m = now.getMonth()

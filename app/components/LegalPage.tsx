@@ -3,6 +3,7 @@
 //   NEXT_PUBLIC_SUPPORT_EMAIL  e.g. support@yourdomain.com
 //   NEXT_PUBLIC_SUPPORT_PHONE  e.g. 0803 123 4567 (WhatsApp)
 import Link from 'next/link'
+import type React from 'react'
 import { FONT_CLASSES, DISPLAY } from './fonts'
 
 export const LEGAL_UPDATED = '13 December 2026'
@@ -18,7 +19,7 @@ export function contactLine() {
 
 export type LegalSection = { h: string; p?: string[]; list?: string[] }
 
-export default function LegalPage({ title, intro, sections, other }: { title: string; intro: string; sections: LegalSection[]; other: { href: string; label: string } }) {
+export default function LegalPage({ title, intro, sections, other, children }: { title: string; intro: string; sections: LegalSection[]; other: { href: string; label: string }; children?: React.ReactNode }) {
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-[#F5F7FF] text-gray-800`}>
       <div className="bg-[#0A2463] text-white px-4 py-4 sticky top-0 z-10 shadow">
@@ -38,6 +39,7 @@ export default function LegalPage({ title, intro, sections, other }: { title: st
               {s.list && <ul className="list-disc pl-5 mt-2 space-y-1.5 text-sm text-gray-700 leading-relaxed">{s.list.map((t, k) => <li key={k}>{t}</li>)}</ul>}
             </section>
           ))}
+          {children && <div className="mt-6">{children}</div>}
           <div className="mt-8 pt-4 border-t text-sm flex flex-wrap gap-3 items-center">
             <Link href={other.href} className="font-bold text-[#0A2463] underline">{other.label}</Link>
             <span className="text-gray-300">•</span>

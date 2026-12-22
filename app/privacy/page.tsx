@@ -46,7 +46,7 @@ const sections: LegalSection[] = [
     'Some of these providers store data on servers outside Nigeria. When this happens we rely on the safeguards allowed by the NDPA, such as the providers\' data protection agreements and security standards.',
   ] },
   { h: 'How long we keep it', list: [
-    'Account and learning data: for as long as your account is open. If you ask us to delete your account, we delete it within 30 days.',
+    'Account and learning data: for as long as your account is open. You can delete your account yourself at any time on My Profile or at /delete-account (deleted at once); if you ask us to delete it, we do so within 30 days.',
     'Payment records: as long as Nigerian tax and accounting law requires (usually 6 years).',
     'Progress saved on your own phone or computer (for offline use) stays there until you log out on a shared phone, clear the browser data or another account takes over that device.',
   ] },

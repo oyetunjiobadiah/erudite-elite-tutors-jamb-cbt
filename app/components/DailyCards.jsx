@@ -105,7 +105,7 @@ export function QuestionOfTheDay({ subjects = /** @type {any[]} */ ([]), onPract
               <p className={`font-black text-sm ${state.correct ? 'text-green-700' : 'text-red-600'}`}>
                 {state.correct ? '🎉 Correct! Well done.' : `Not quite. The answer is ${L[q.correct]}.`}
               </p>
-              {q.explanation && <div className="mt-2 bg-[#FFF8DC] border border-[#D4AF37] rounded-lg p-3 text-xs text-gray-800 leading-relaxed"><MathText text={q.explanation} /></div>}
+              {q.explanation && <div className="mt-2 bg-[#FFF8DC] border border-[#D4AF37] rounded-lg p-3 text-xs text-gray-800 leading-relaxed whitespace-pre-line"><MathText text={q.explanation} /></div>}
               <p className="text-[11px] text-gray-500 mt-2">Come back tomorrow for a new question and keep your 🔥 streak going.{state.total ? ` You have answered ${state.right}/${state.total} correctly so far.` : ''}</p>
             </div>}
           </>}

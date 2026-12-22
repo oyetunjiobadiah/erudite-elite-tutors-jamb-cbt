@@ -1,7 +1,9 @@
 'use client'
 // CHALLENGE A FRIEND (Dec 17) at /challenge
 // A student creates a live race (Trivia or an Academic sprint), chooses HOW MANY QUESTIONS and seconds per question,
-// gets a 6-letter CODE and shares it (WhatsApp). Friends enter the code to join the lobby (up to 50 players).
+// gets a 6-letter CODE and shares it (WhatsApp). Friends enter the code to join the lobby (up to 1,000 players).
+// Dec 19: questions arrive by BROADCAST (topic challenge:<room>) 1.5 s early with their start time, so every phone shows
+// them at the same moment (server-clock offset). Scoring: 4+ players 10 / 7.5 / 5 for the first three correct, 2-3 players 10 for the first.
 // When the host presses Start the room locks (nobody new can join). Everyone gets the same question at the same
 // time; the FIRST correct answer wins the round (1 point) and ends it for everybody. One try per question.
 // Server side: supabase-setup.sql section 29 (create/join/start/answer/tick/challenge_state, challenge_leaderboard).
@@ -9,9 +11,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
+import '../components/offlineAuth'   // keeps students logged in when offline
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { markActive, useProfile } from '../components/useProfile'
 import { useFreeLimits } from '../components/freeLimits'
+import { usePlayApp } from '../components/playApp'
 import { SUBJECTS, TOPICS } from '../data/topics'
 import { withContent } from '../components/contentStore'
 import MathText from '../components/MathText'
@@ -23,12 +27,13 @@ const ACAD_SECS = [15, 20, 30, 45, 60]
 const L = ['A', 'B', 'C', 'D', 'E']
 const shuffle = <T,>(arr: T[]) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
 const fileOf = (s: string) => s.toLowerCase()
-const pts = (n: number) => `${n || 0} pt${n === 1 ? '' : 's'}`
+const pts = (n: any) => { const v = Number(n) || 0; return `${v} pt${v === 1 ? '' : 's'}` }
 const errMsg = (e: any) => String(e?.message || e || 'Something went wrong').replace(/^.*?ERROR:\s*/, '')
 
 type View = 'home' | 'create' | 'room' | 'board'
 
 function Shell({ view, msg, onBack, children }: { view: string; msg: string; onBack: () => void; children: any }) {
+  const play = usePlayApp()   // Play Store app: no buy button (Google Play rule)
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-gradient-to-b from-[#0A2463] via-[#1E3A8A] to-[#3B0764] text-white`}>
       <div className="max-w-2xl mx-auto px-4 py-4">
@@ -42,7 +47,7 @@ function Shell({ view, msg, onBack, children }: { view: string; msg: string; onB
               <p className="text-3xl">🔒</p>
               <p className="font-black mt-1">You've used today's free challenge</p>
               <p className="text-sm text-gray-600 mt-1">{msg.replace('FREE_LIMIT:', '').trim()}</p>
-              <a href="/payment" className="block w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-3">⭐ Get Premium</a>
+              {!play && <a href="/payment" className="block w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-3">⭐ Get Premium</a>}
             </div>
           : <p className="mt-3 bg-red-500/90 rounded-xl px-3 py-2 text-sm font-bold" role="alert">{msg}</p>)}
         {children}
@@ -86,6 +91,9 @@ export default function ChallengePage() {
   const [copied, setCopied] = useState(false)
   const [board, setBoard] = useState<any[] | null>(null)
   const offset = useRef(0)              // server clock minus phone clock (ms)
+  const bestRtt = useRef(1e9)           // round trip of the best clock reading
+  const live = useRef(false)            // broadcast channel connected
+  const tickDelay = useRef(3000 + Math.random() * 3000)   // other phones step in only if the host's phone is late
   const lastTick = useRef('')
   const loadingState = useRef(false)
   const doneMarked = useRef('')
@@ -126,21 +134,54 @@ export default function ChallengePage() {
     loadingState.current = false
     if (error) { setMsg(errMsg(error)); setRoomId(''); setSt(null); setView('home'); return }
     const t1 = Date.now()
-    offset.current = new Date(data.now).getTime() - (t0 + t1) / 2
+    // keep the best (shortest round trip) clock reading: questions must start at the same moment on every phone
+    const rtt = t1 - t0
+    if (rtt <= bestRtt.current + 150) { offset.current = new Date(data.now).getTime() - (t0 + t1) / 2; bestRtt.current = Math.min(bestRtt.current, rtt) }
     const old = stRef.current
+    // a broadcast may already have moved us to a newer question: never go backwards
+    if (old && old.id === data.id && old.status === 'live' && data.status === 'live' && (old.cur > data.cur || (old.cur === data.cur && old.phase === 'reveal' && data.phase === 'question'))) return
     if (!old || old.id !== data.id || old.cur !== data.cur || old.status !== data.status) { setPicked(data.mine ? data.mine.choice : null); setFeedback(null) }
+    if (old && old.id === data.id && old.cur === data.cur && !data.item && old.item) data.item = old.item
     stRef.current = data
     setSt(data)
   }
+  // merge a broadcast (q = next question, reveal = answer + top 10, finish = game over) into the screen
+  const applyPush = (ev: string, p: any) => {
+    const old = stRef.current
+    if (!old || old.id !== p.room) return
+    if (ev === 'q') {
+      if (old.status === 'live' && p.cur < old.cur) return
+      if (old.cur !== p.cur || old.status !== 'live') { setPicked(null); setFeedback(null) }
+      const next = { ...old, status: 'live', cur: p.cur, phase: 'question', reveal: null, reveal_at: null, q_started_at: p.q_started_at, item: p.item, answered: 0, mine: null, ...(p.places ? { places: p.places } : {}), ...(p.count ? { count: p.count } : {}) }
+      stRef.current = next; setSt(next)
+    } else if (ev === 'reveal') {
+      if (p.cur !== old.cur) return
+      const next = { ...old, phase: 'reveal', reveal: p.reveal, reveal_at: p.reveal_at, answered: p.answered, players: p.top || old.players }
+      stRef.current = next; setSt(next)
+    } else if (ev === 'finish') {
+      setTimeout(refresh, Math.random() * 3000)   // spread 1,000 phones over 3 s
+    }
+  }
   useEffect(() => {
     if (!roomId) return
+    bestRtt.current = 1e9
     refresh()
-    const ch = supabase.channel('challenge-' + roomId)
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'challenge_rooms', filter: `id=eq.${roomId}` }, () => refresh())
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'challenge_players', filter: `room_id=eq.${roomId}` }, () => refresh())
-      .subscribe()
-    const iv = setInterval(refresh, 2000)
-    return () => { clearInterval(iv); supabase.removeChannel(ch) }
+    // one broadcast channel for the room (no per-row change feeds: they do not scale to 1,000 players)
+    const ch = supabase.channel('challenge:' + roomId)
+      .on('broadcast', { event: 'q' }, (m: any) => applyPush('q', m.payload))
+      .on('broadcast', { event: 'reveal' }, (m: any) => applyPush('reveal', m.payload))
+      .on('broadcast', { event: 'finish' }, (m: any) => applyPush('finish', m.payload))
+      .subscribe((status: string) => { live.current = status === 'SUBSCRIBED' })
+    // light refresh: often while broadcasts are not connected, rarely when they are; random gaps so 1,000 phones never ask together
+    let stop = false, to: any
+    const loop = () => {
+      if (stop) return
+      const s = stRef.current, big = (s?.count || 0) > 100
+      const base = !live.current ? 2500 : s?.status === 'live' ? 9000 : big ? 6000 : 3000
+      to = setTimeout(async () => { await refresh(); loop() }, base + Math.random() * 2000)
+    }
+    loop()
+    return () => { stop = true; clearTimeout(to); live.current = false; supabase.removeChannel(ch) }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [roomId])
 
@@ -150,13 +191,14 @@ export default function ChallengePage() {
       const t = Date.now() + offset.current
       setNow(t)
       if (!st || st.status !== 'live') return
+      const late = st.host ? 0 : tickDelay.current
       const due = st.phase === 'question'
-        ? t > new Date(st.q_started_at).getTime() + (st.secs + 1.2) * 1000
-        : t > new Date(st.reveal_at).getTime() + 4200
+        ? t > new Date(st.q_started_at).getTime() + (st.secs + 1.2) * 1000 + late
+        : t > new Date(st.reveal_at).getTime() + 4200 + late
       const key = st.cur + st.phase
       if (due && lastTick.current !== key + Math.floor(t / 1500)) {
         lastTick.current = key + Math.floor(t / 1500)
-        supabase.rpc('tick_challenge', { p_room: st.id, p_q: st.cur }).then(() => refresh(), () => {})
+        supabase.rpc('tick_challenge', { p_room: st.id, p_q: st.cur }).then(() => { if (st.host || !live.current) refresh() }, () => {})
       }
     }, 250)
     return () => clearInterval(iv)
@@ -233,7 +275,8 @@ export default function ChallengePage() {
     const { data, error } = await supabase.rpc('answer_challenge', { p_room: st.id, p_q: st.cur, p_choice: i })
     if (error) { setMsg(errMsg(error)); return }
     setFeedback(data)
-    refresh()
+    if (data && data.score != null && stRef.current) { const next = { ...stRef.current, me_row: { ...(stRef.current.me_row || {}), score: data.score } }; stRef.current = next; setSt(next) }
+    if (!live.current) refresh()
   }
   const shareLink = () => (typeof window !== 'undefined' ? window.location.origin : '') + '/challenge?code=' + (st?.code || '')
   const whatsapp = () => {
@@ -258,7 +301,7 @@ export default function ChallengePage() {
       <div className="mt-5 rounded-3xl p-5 bg-white/10 border border-white/15">
         <p className="text-4xl">⚔️🏆</p>
         <h1 className="text-2xl font-black mt-2" style={DISPLAY}>Race your friends, live</h1>
-        <p className="text-sm text-white/75 mt-1">Same question, same time. The first correct answer wins the point. Up to 50 players with one code.</p>
+        <p className="text-sm text-white/75 mt-1">Same question, same time, up to 1,000 players with one code. 4+ players: the first three correct answers score 10, 7.5 and 5. 2-3 players: the first correct answer scores 10.</p>
       </div>
       <div className="mt-4 bg-white text-[#0A2463] rounded-2xl p-4">
         <p className="font-black">Got a code?</p>
@@ -341,7 +384,10 @@ export default function ChallengePage() {
   // ROOM
   if (!st) return <Shell view={view} msg={msg} onBack={goBack}><p className="mt-10 text-center text-white/70">Opening the challenge…</p></Shell>
   const players: any[] = st.players || []
-  const meRank = players.findIndex(p => p.id === st.me) + 1
+  const nPlayers: number = st.count || players.length
+  const meRank: number = st.me_row?.rank || players.findIndex(p => p.id === st.me) + 1
+  const myScore = st.me_row?.score ?? players.find(p => p.id === st.me)?.score ?? 0
+  const places: number = st.places || (nPlayers >= 4 ? 3 : 1)
 
   const left = st.expires_at && now ? Math.max(0, Math.floor((new Date(st.expires_at).getTime() - now) / 1000)) : null
   const expired = st.status === 'expired' || (st.status === 'lobby' && left === 0)
@@ -363,12 +409,14 @@ export default function ChallengePage() {
           <button onClick={whatsapp} className="w-full mt-3 bg-[#25D366] text-white font-black rounded-xl py-3">Share on WhatsApp</button>
         </div>
         <div className="mt-4 bg-white/10 rounded-2xl p-4">
-          <p className="font-black">Players ({players.length}/{st.max})</p>
-          <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 mt-3">{players.map(p => (
+          <p className="font-black">Players ({nPlayers.toLocaleString()}/{Number(st.max || 1000).toLocaleString()})</p>
+          <p className="text-[11px] text-white/60">{nPlayers >= 4 ? 'Points: 1st correct 10 · 2nd 7.5 · 3rd 5' : 'Points: first correct answer 10 (with 4+ players: 10 · 7.5 · 5)'}</p>
+          <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 mt-3">{players.slice(0, 60).map(p => (
             <div key={p.id} className="text-center"><div className="flex justify-center"><Avatar p={p} size={48} /></div><p className="text-xs font-bold mt-1 truncate">{p.name}{p.host ? ' 👑' : ''}</p></div>))}</div>
+          {nPlayers > 60 && <p className="text-xs text-white/70 text-center mt-3">…and {(nPlayers - Math.min(60, players.length)).toLocaleString()} more</p>}
         </div>
         {st.host
-          ? <button onClick={start} disabled={busy || players.length < 2} className="w-full mt-4 bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-4 text-lg disabled:opacity-50">{players.length < 2 ? 'Waiting for friends to join…' : `Start now (${players.length} players)`}</button>
+          ? <button onClick={start} disabled={busy || nPlayers < 2} className="w-full mt-4 bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-4 text-lg disabled:opacity-50">{nPlayers < 2 ? 'Waiting for friends to join…' : `Start now (${nPlayers.toLocaleString()} players)`}</button>
           : <p className="mt-4 text-center text-white/80 animate-pulse">Waiting for {st.host_name} to start…</p>}
         <p className="text-center text-[11px] text-white/50 mt-2">Once the game starts, nobody else can join. Codes last 30 minutes.</p>
       </>}
@@ -378,7 +426,7 @@ export default function ChallengePage() {
   if (st.status === 'finished') {
     const top = players.slice(0, 3)
     const shareRes = () => {
-      const text = `⚔️ ${st.title}: I finished ${meRank}${['st', 'nd', 'rd'][meRank - 1] || 'th'} of ${players.length} with ${pts(players[meRank - 1]?.score)} on Erudite Elite CBT! Think you can beat me?`
+      const text = `⚔️ ${st.title}: I finished ${meRank}${['st', 'nd', 'rd'][meRank - 1] || 'th'} of ${nPlayers} with ${pts(myScore)} on Erudite TestHub! Think you can beat me?`
       window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank')
     }
     return (
@@ -386,7 +434,7 @@ export default function ChallengePage() {
         <div className="mt-4 text-center">
           <p className="text-5xl">🏆</p>
           <h2 className="text-2xl font-black" style={DISPLAY}>{players[0]?.id === st.me ? 'You won!' : `${players[0]?.name || ''} wins!`}</h2>
-          <p className="text-sm text-white/70">{st.title} · you came {meRank} of {players.length}</p>
+          <p className="text-sm text-white/70">{st.title} · you came {meRank} of {nPlayers.toLocaleString()} · {pts(myScore)}</p>
         </div>
         <div className="flex items-end justify-center gap-3 mt-5">{[1, 0, 2].map(i => top[i] && (
           <div key={i} className="text-center w-24">
@@ -400,6 +448,7 @@ export default function ChallengePage() {
             <span className="flex-1 min-w-0 truncate font-bold">{p.name}{p.id === st.me ? ' (you)' : ''}</span>
             <span className="text-sm font-black">{pts(p.score)}</span>
           </li>))}</ol>
+        {meRank > players.length && <p className="mt-2 text-center text-sm text-[#F5D76E] font-bold">You: #{meRank} of {nPlayers.toLocaleString()} with {pts(myScore)}</p>}
         <div className="grid grid-cols-2 gap-2 mt-4">
           <button onClick={shareRes} className="bg-[#25D366] font-black rounded-xl py-3">Share result</button>
           <button onClick={() => { setRoomId(''); setSt(null); setView('create') }} className="bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-3">New challenge</button>
@@ -420,7 +469,7 @@ export default function ChallengePage() {
     <Shell view={view} msg={msg} onBack={goBack}>
       <div className="mt-3 flex items-center justify-between text-xs font-bold text-white/80">
         <span>Question {st.cur + 1} of {st.n}</span>
-        <span>{meRank ? `You: ${pts(players[meRank - 1]?.score)} · #${meRank}` : ''}</span>
+        <span>{meRank ? `You: ${pts(myScore)} · #${meRank}` : ''}</span>
       </div>
       {waiting || !item ? (
         <div className="mt-16 text-center"><p className="text-white/70 font-bold">Get ready…</p><p className="text-7xl font-black mt-2" style={DISPLAY}>{Math.max(1, Math.ceil((startMs - now) / 1000)) || ''}</p></div>
@@ -442,14 +491,17 @@ export default function ChallengePage() {
         <div className="mt-3 min-h-[3rem] text-center">
           {rv ? (
             <div className="bg-white/10 rounded-2xl p-3">
-              <p className="font-black text-lg">{rv.winner ? (rv.winner_id === st.me ? '⚡ You got it first! +1' : `⚡ ${rv.winner} got it first (${((rv.ms || 0) / 1000).toFixed(1)}s)`) : rv.timeout ? "⏰ Time up! Nobody got it." : '😬 Nobody got it right.'}</p>
+              {Array.isArray(rv.winners) && rv.winners.length > 1 ? (
+                <div className="space-y-0.5">{rv.winners.map((w: any, i: number) => (
+                  <p key={w.id} className={`font-black ${i === 0 ? 'text-lg' : 'text-sm'} ${w.id === st.me ? 'text-[#F5D76E]' : ''}`}>{['🥇', '🥈', '🥉'][i]} {w.id === st.me ? 'You' : w.name} +{Number(w.pts)} <span className="font-bold text-white/60 text-xs">({((w.ms || 0) / 1000).toFixed(1)}s)</span></p>))}</div>
+              ) : <p className="font-black text-lg">{rv.winner ? (rv.winner_id === st.me ? `⚡ You got it first! +${Number(rv.winners?.[0]?.pts) || 10}` : `⚡ ${rv.winner} got it first (${((rv.ms || 0) / 1000).toFixed(1)}s)`) : rv.timeout ? "⏰ Time up! Nobody got it." : '😬 Nobody got it right.'}</p>}
               {rv.e && <div className="text-sm text-white/80 mt-1">{st.kind === 'academic' ? <MathText text={String(rv.e)} /> : String(rv.e)}</div>}
               <p className="text-[11px] text-white/50 mt-1">{st.cur + 1 < st.n ? 'Next question coming…' : 'Final results coming…'}</p>
             </div>
           ) : picked !== null ? (
-            <p className="font-bold text-white/80">{feedback && feedback.ok === false ? '❌ Wrong! Watch the others race…' : 'Checking…'}</p>
+            <p className="font-bold text-white/80">{!feedback ? 'Checking…' : feedback.late ? '⏱️ Too late, this round has ended.' : feedback.ok === false ? '❌ Wrong! Watch the others race…' : Number(feedback.pts) > 0 ? `✅ Correct! You came ${['1st', '2nd', '3rd'][feedback.rank - 1] || ''}: +${Number(feedback.pts)}` : `✅ Correct, but ${places} ${places === 1 ? 'person was' : 'people were'} faster.`}</p>
           ) : <p className="text-3xl font-black">{Math.ceil(leftMs / 1000)}s</p>}
-          <p className="text-[11px] text-white/50 mt-1">{st.answered}/{players.length} answered</p>
+          <p className="text-[11px] text-white/50 mt-1">{(st.answered || 0).toLocaleString()}/{nPlayers.toLocaleString()} answered{places === 3 ? ' · 10 · 7.5 · 5 points' : ''}</p>
         </div>
       </>)}
       <div className="mt-3 bg-white/10 rounded-2xl p-3">
@@ -457,9 +509,9 @@ export default function ChallengePage() {
         {players.slice(0, 5).map((p, i) => (
           <div key={p.id} className={`flex items-center gap-2 py-1 ${p.id === st.me ? 'text-[#F5D76E]' : ''}`}>
             <span className="w-5 text-xs font-black">{i + 1}</span><Avatar p={p} size={24} />
-            <span className="flex-1 min-w-0 truncate text-sm font-bold">{p.name}</span><span className="text-sm font-black">{p.score}</span>
+            <span className="flex-1 min-w-0 truncate text-sm font-bold">{p.name}</span><span className="text-sm font-black">{Number(p.score)}</span>
           </div>))}
-        {meRank > 5 && <p className="text-xs text-[#F5D76E] mt-1">You are #{meRank} with {pts(players[meRank - 1]?.score)}</p>}
+        {meRank > 5 && <p className="text-xs text-[#F5D76E] mt-1">You are #{meRank} of {nPlayers.toLocaleString()} with {pts(myScore)}</p>}
       </div>
     </Shell>
   )

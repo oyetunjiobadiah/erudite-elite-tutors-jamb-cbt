@@ -5,11 +5,13 @@
 // Only subjects with formulas have the tab (FORMULA_SUBJECTS). Free plan: the first 20% of topics; Premium: all.
 import { useEffect, useMemo, useState } from 'react'
 import MathText from './MathText'
+import { usePlayApp } from './playApp'
 
 export const FORMULA_SUBJECTS = ['Mathematics', 'Physics', 'Chemistry', 'Biology', 'Economics', 'Accounting', 'Commerce', 'Geography']
 export const hasFormulaBook = (s) => FORMULA_SUBJECTS.includes(s)
 
 export default function FormulaBook({ subject, premium, onOpenTopic, onPremium }) {
+  const play = usePlayApp()   // Play Store app: no buy button (Google Play rule)
   const [data, setData] = useState(null)
   const [err, setErr] = useState('')
   const [q, setQ] = useState('')
@@ -64,7 +66,7 @@ export default function FormulaBook({ subject, premium, onOpenTopic, onPremium }
                     <p className="text-3xl">🔒</p>
                     <p className="font-black text-[#0A2463] mt-1">{s.items.length} Premium formulas</p>
                     <p className="text-xs text-gray-500 mt-1">The free plan opens the first {freeN} topic{freeN > 1 ? 's' : ''} of every formula book. Premium opens all of them.</p>
-                    {onPremium && <button onClick={onPremium} className="mt-3 bg-[#D4AF37] text-[#0A2463] font-black text-sm px-4 py-2 rounded-xl">⭐ Get Premium</button>}
+                    {onPremium && !play && <button onClick={onPremium} className="mt-3 bg-[#D4AF37] text-[#0A2463] font-black text-sm px-4 py-2 rounded-xl">⭐ Get Premium</button>}
                   </div>
                 : <div className="grid grid-cols-1 md:grid-cols-2 gap-3 p-3 min-w-0">
                     {s.items.map((it, k) => (

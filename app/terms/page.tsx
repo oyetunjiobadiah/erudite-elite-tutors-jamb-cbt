@@ -21,7 +21,7 @@ const sections: LegalSection[] = [
   ] },
   { h: 'Free use, free trial and Premium', list: [
     'Free accounts can use part of the lessons and flashcards and the practice tools shown as free.',
-    'New student accounts get a 7-day free Premium trial. When it ends, the account goes back to free unless Premium is bought.',
+    'New student accounts get a 1-month (30-day) free Premium trial. When it ends, the account goes back to free unless Premium is bought.',
     `Premium is a yearly plan (currently ${price}). It lasts one year from the day it starts. Paying again before it ends adds another year after the current end date. It does NOT renew or charge you automatically.`,
     'Students of an active, paid-up tutorial centre on the app get Premium while that centre\'s yearly plan is active.',
     'Prices may change for future payments; a price change never affects time you have already paid for.',

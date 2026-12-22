@@ -8,6 +8,7 @@
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { supabase } from '../../lib/supabase'
+import { usePlayApp } from './playApp'
 
 export const FREE_GAME_PLAYS = 3
 export const FREE_CHALLENGES = 1
@@ -62,6 +63,7 @@ export function PlaysLeft({ lim, game, dark = false }) {
 
 // pop-up when the free plays are used up
 export function LimitModal({ game, onClose, onPremium }) {
+  const play = usePlayApp()   // Play Store app: no buy button (Google Play rule)
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
   if (!game || !mounted) return null
@@ -77,7 +79,7 @@ export function LimitModal({ game, onClose, onPremium }) {
         <div className="p-5 text-sm text-gray-600 space-y-2">
           <p>On the free plan you get <b>{FREE_GAME_PLAYS} plays of each game</b> and <b>{FREE_CHALLENGES} Challenge a Friend game</b> every day.</p>
           <p><b className="text-[#0A2463]">Premium</b> unlocks unlimited games, unlimited challenges and every lesson, flashcard and feature in the app.</p>
-          <button onClick={onPremium} className="w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-3">⭐ Get Premium</button>
+          {!play && onPremium && <button onClick={onPremium} className="w-full mt-3 bg-[#D4AF37] text-[#0A2463] font-black rounded-xl py-3">⭐ Get Premium</button>}
           <button onClick={onClose} className="w-full bg-[#F5F7FF] text-[#0A2463] font-bold rounded-xl py-3">Come back tomorrow</button>
         </div>
       </div>
