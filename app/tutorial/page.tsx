@@ -6,15 +6,16 @@
 //  Teachers of a centre: see the key and the member list.
 //  Logos (SQL section 18): a logo is REQUIRED to register; students pick their tutorial from a searchable list with logos.
 //  Classroom (SQL section 33, Dec 22): "🏫 Open classroom" -> /tutorial/class (assignments, mock tests, leaderboard, overview).
+//  Dec 24 (section 37): this page is now a HUB. With tutorials it lists them (each opens its own space at /tutorial/class,
+//  where Students, Settings, keys, plan, announcements, live classes and recordings live). Join / Register only show on
+//  ?add=join / ?add=register, or when the account has no tutorial yet. Join handles PENDING (manual approval) and TUTOR keys.
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
 import '../components/offlineAuth'   // keeps students logged in when offline
 import { useProfile } from '../components/useProfile'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
-import { startPayment } from '../components/payments'
-import { usePlayApp } from '../components/playApp'
-import AnnouncementsAdmin from '../components/AnnouncementsAdmin'
+import { brandOf, textOn, shade } from '../components/CentreManage'
 import CentrePicker, { CentreLogo, uploadCentreLogo } from '../components/CentrePicker'
 
 const FEE = process.env.NEXT_PUBLIC_CENTRE_FEE || 'N100,000'   // only used if the plans table (SQL section 10) is missing
@@ -35,118 +36,6 @@ function statusOf(c: any) {
   return { t: `✅ Active${c.paid_until ? ` until ${fmtDate(c.paid_until)}` : ''}`, cls: 'bg-green-100 text-green-800' }
 }
 
-function ManageCentre({ c, me, plans, onChanged }: { c: any, me: string, plans: any[], onChanged?: () => void }) {
-  const play = usePlayApp()   // Play Store app: centre fees are not paid here (Google Play rule)
-  const plan = plans.find(p => p.code === c.plan)
-  const fee = plan?.price_naira ? `${naira(plan.price_naira)} for the ${plan.name} plan` : FEE
-  const free = plan && Number(plan.price_naira) === 0
-  const director = c.role === 'director'
-  const [key, setKey] = useState('')
-  const [members, setMembers] = useState<any[]>([])
-  const [email, setEmail] = useState('')
-  const [msg, setMsg] = useState('')
-  const [busy, setBusy] = useState(false)
-  const [showAnn, setShowAnn] = useState(false)
-  const load = async () => {
-    const k = await supabase.from('centre_keys').select('access_key').eq('centre_id', c.centre_id).maybeSingle()
-    setKey(k.data?.access_key || '')
-    const m = await supabase.from('centre_members').select('*').eq('centre_id', c.centre_id).limit(5000)
-    const rows = m.data || []
-    const ids = rows.map((r: any) => r.user_id)
-    let byId: Record<string, any> = {}
-    if (ids.length) {
-      const p = await supabase.from('profiles').select('id, full_name, email').in('id', ids)
-      ;(p.data || []).forEach((x: any) => { byId[x.id] = x })
-    }
-    const order: Record<string, number> = { director: 0, teacher: 1, student: 2 }
-    setMembers(rows.map((r: any) => ({ ...r, ...byId[r.user_id] })).sort((a: any, b: any) => (order[a.role] - order[b.role]) || String(a.full_name || a.email).localeCompare(String(b.full_name || b.email))))
-  }
-  useEffect(() => { load() }, [c.centre_id])
-  const run = async (fn: () => PromiseLike<any>, ok: string) => {
-    setBusy(true); setMsg('')
-    try { const r = await fn(); if (r?.error) throw r.error; setMsg(ok); await load() } catch (e) { setMsg('❌ ' + errText(e)) }
-    setBusy(false)
-  }
-  const newKey = () => { if (confirm('Make a new access key? The old key will stop working for new students (students who already joined stay).')) run(() => supabase.rpc('reset_centre_key', { p_centre: c.centre_id }), '✅ New key made. Share it only with your students.') }
-  const addTeacher = () => email.trim() && run(async () => { const r = await supabase.rpc('add_centre_teacher', { p_centre: c.centre_id, p_email: email.trim() }); if (!r.error) setEmail(''); return r }, '✅ Tutor added. They can now host live classes for your students.')
-  const demote = (m: any) => confirm(`Make ${m.full_name || m.email} a student again?`) && run(() => supabase.rpc('demote_centre_teacher', { p_centre: c.centre_id, p_user: m.user_id }), '✅ Changed to student.')
-  const remove = (m: any) => confirm(`Remove ${m.full_name || m.email} from ${c.name}?`) && run(() => supabase.from('centre_members').delete().eq('centre_id', c.centre_id).eq('user_id', m.user_id), '✅ Removed.')
-  const copy = () => { try { navigator.clipboard.writeText(key); setMsg('✅ Key copied.') } catch {} }
-  const counts = { teachers: members.filter(m => m.role !== 'student').length, students: members.filter(m => m.role === 'student').length }
-  const changeLogo = async (e: any) => {
-    const file = e.target.files?.[0]; e.target.value = ''
-    if (!file) return
-    await run(async () => { const url = await uploadCentreLogo(file, me); return supabase.rpc('set_centre_logo', { p_centre: c.centre_id, p_logo: url }) }, '✅ Logo changed. Students see it in the list of tutorials.')
-    onChanged?.()
-  }
-
-  return (
-    <div className="mt-3 border-t pt-3">
-      {director && (
-        <label className="mb-3 flex items-center gap-3 bg-[#F5F7FF] rounded-xl p-2.5 cursor-pointer">
-          <CentreLogo url={c.logo_url} name={c.name} size={44} />
-          <span className="flex-1 text-xs"><b className="text-[#0A2463]">Tutorial logo</b><br /><span className="text-gray-500">{c.logo_url ? 'Students see it next to your name in the list.' : 'Add your logo so students can find you.'}</span></span>
-          <span className="text-xs font-bold border rounded-lg px-3 py-1.5 bg-white">{busy ? '…' : c.logo_url ? 'Change' : 'Upload'}</span>
-          <input type="file" accept="image/*" className="hidden" disabled={busy} onChange={changeLogo} />
-        </label>)}
-      {c.status !== 'active' ? <p className="text-xs text-gray-600">{c.status === 'pending' && free
-        ? 'Your tutorial is registered on the free Basic plan. Erudite Elite Tutors will check and activate it; its access key then appears here.'
-        : c.status === 'pending'
-        ? `Your tutorial is registered. Pay the yearly fee (${fee}) online with Paystack below and it is activated at once, with its access key shown here. (Paying by transfer instead? Erudite Elite Tutors activates it once the payment is confirmed.)`
-        : 'This tutorial is suspended. Please contact Erudite Elite Tutors.'}</p> : (
-        <>
-          <div className="bg-[#0A2463] text-white rounded-xl p-3 flex items-center gap-3 flex-wrap">
-            <div className="flex-1 min-w-[150px]"><p className="text-[10px] font-black tracking-widest text-[#D4AF37]">STUDENT ACCESS KEY</p>
-              <p className="font-mono font-black text-xl tracking-wider">{key || '—'}</p>
-              <p className="text-[10px] text-white/70">Share it ONLY with your own students. They enter it under My Tutorial.</p></div>
-            <button onClick={copy} className="bg-white/15 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">Copy</button>
-            {director && <button disabled={busy} onClick={newKey} className="bg-[#D4AF37] text-[#0A2463] px-3 py-1.5 rounded-lg text-xs font-black disabled:opacity-50">New key</button>}
-          </div>
-          {!c.active && <p className="text-xs font-bold text-red-600 mt-2">The yearly subscription has expired: students lose Premium and you cannot start live classes until it is renewed.</p>}
-        </>
-      )}
-      {director && plan && !free && c.status !== 'suspended' && !play && (
-        <div className="mt-3 bg-[#FFF8DC] border border-[#D4AF37] rounded-xl p-3 flex items-center gap-3 flex-wrap">
-          <p className="flex-1 min-w-[180px] text-xs text-[#0A2463]"><b>{c.status === 'pending' ? 'Activate your tutorial' : 'Renew your plan'}</b> · {plan.name} plan · {naira(plan.price_naira)} a year{c.status === 'active' && c.paid_until ? ` · the new year is added after ${fmtDate(c.paid_until)}` : ''}</p>
-          <button disabled={busy} onClick={async () => { setBusy(true); setMsg(''); const err = await startPayment('centre', { centre_id: c.centre_id, plan: c.plan }); if (err) { setMsg('❌ ' + err); setBusy(false) } }} className="bg-[#0A2463] text-white px-4 py-2 rounded-lg text-xs font-black disabled:opacity-50">💳 Pay {naira(plan.price_naira)} with Paystack</button>
-        </div>
-      )}
-      {director && c.status === 'active' && (
-        <div className="mt-3">
-          <p className="text-xs font-bold text-[#0A2463]">Add a tutor (they must have signed up in the app first)</p>
-          <div className="flex gap-2 mt-1">
-            <input value={email} onChange={e => setEmail(e.target.value)} placeholder="tutor's email" className="flex-1 min-w-0 border rounded-lg px-3 py-2 text-sm" />
-            <button disabled={busy || !email.trim()} onClick={addTeacher} className="bg-[#0A2463] text-white px-3 rounded-lg text-xs font-bold disabled:opacity-40">Add tutor</button>
-          </div>
-        </div>
-      )}
-      {msg && <p className="text-xs font-bold mt-2 text-[#0A2463]">{msg}</p>}
-      {c.active && (c.role === 'director' || c.role === 'teacher') && (
-        <div className="mt-3">
-          <button onClick={() => setShowAnn(v => !v)} className="text-xs font-black bg-[#D4AF37] text-[#0A2463] rounded-lg px-3 py-2">{showAnn ? 'Hide announcements' : '📢 Post an announcement to your students'}</button>
-          {showAnn && <div className="mt-3"><AnnouncementsAdmin centreId={c.centre_id} centreName={c.name} /></div>}
-        </div>
-      )}
-      {c.status === 'active' && (
-        <div className="mt-3">
-          <p className="text-xs font-black text-gray-500">MEMBERS · {counts.teachers} staff (director + tutors) · {counts.students} students</p>
-          <div className="mt-1 max-h-80 overflow-y-auto divide-y border rounded-lg">
-            {members.map(m => (
-              <div key={m.user_id} className="p-2 flex items-center gap-2">
-                <div className="flex-1 min-w-0"><p className="text-sm font-bold break-words">{m.full_name || '(no name)'} <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-gray-100">{ROLE_LABEL[m.role]}</span></p>
-                  <p className="text-[11px] text-gray-500 truncate">{m.email}</p></div>
-                {director && m.role === 'teacher' && <button disabled={busy} onClick={() => demote(m)} className="text-[11px] font-bold px-2 py-1 border rounded">Make student</button>}
-                {director && m.user_id !== me && m.role !== 'director' && <button disabled={busy} onClick={() => remove(m)} className="text-[11px] font-bold px-2 py-1 text-red-600 border border-red-200 rounded">Remove</button>}
-              </div>
-            ))}
-            {!members.length && <p className="p-3 text-xs text-gray-500">No members yet. Share the access key with your students.</p>}
-          </div>
-        </div>
-      )}
-    </div>
-  )
-}
-
 export default function TutorialPage() {
   const router = useRouter()
   const [user, setUser] = useState<any>(null)
@@ -155,7 +44,8 @@ export default function TutorialPage() {
   const [pick, setPick] = useState<any>(null)
   const [msg, setMsg] = useState('')
   const [busy, setBusy] = useState(false)
-  const [open, setOpen] = useState<string>('')
+  const [add, setAdd] = useState<'' | 'join' | 'register'>('')
+  const [requests, setRequests] = useState<any[]>([])
   const [showReg, setShowReg] = useState(false)
   const [reg, setReg] = useState({ name: '', city: '', address: '', phone: '', email: '', plan: 'basic' })
   const [logo, setLogo] = useState('')
@@ -165,6 +55,7 @@ export default function TutorialPage() {
   const [plans, setPlans] = useState<any[]>([])
 
   useEffect(() => {
+    try { const a = new URLSearchParams(window.location.search).get('add'); if (a === 'join' || a === 'register') { setAdd(a); if (a === 'register') setShowReg(true) } } catch {}
     supabase.auth.getSession().then(({ data }) => {
       const u = data.session?.user
       if (!u) { router.push('/'); return }
@@ -175,7 +66,15 @@ export default function TutorialPage() {
     if (!user) return
     supabase.rpc('my_centres').then((r: any) => setSetupMissing(!!r.error), () => setSetupMissing(true))
     supabase.from('centre_plans').select('*').order('sort').then((r: any) => setPlans(!r.error && Array.isArray(r.data) ? r.data : []), () => {})
+    loadRequests()
   }, [user])
+  const loadRequests = () => supabase.rpc('my_join_requests').then((r: any) => setRequests(!r.error && Array.isArray(r.data) ? r.data : []), () => {})
+  const goAdd = (a: '' | 'join' | 'register') => { setAdd(a); if (a === 'register') setShowReg(true); try { window.history.pushState(null, '', a ? `/tutorial?add=${a}` : '/tutorial'); window.scrollTo(0, 0) } catch {} }
+  useEffect(() => { const back = () => { const a = new URLSearchParams(window.location.search).get('add'); setAdd(a === 'join' || a === 'register' ? a : '') }; window.addEventListener('popstate', back); return () => window.removeEventListener('popstate', back) }, [])
+  const cancelRequest = async (r: any) => {
+    if (!confirm(`Cancel your request to join ${r.name}?`)) return
+    await supabase.from('centre_join_requests').delete().eq('centre_id', r.centre_id).eq('user_id', user.id); loadRequests()
+  }
 
   const join = async () => {
     if (!key.trim() || !pick) return
@@ -183,8 +82,10 @@ export default function TutorialPage() {
     try {
       const { data, error } = await supabase.rpc('join_centre', { p_key: key.trim(), p_centre: pick.id })
       if (error) throw error
-      setMsg(`🎉 You joined ${data}! You now have Premium while ${data} is subscribed, and you will see its live classes.`)
-      setKey(''); setPick(null); prof.reload()
+      const res = String(data || ''), id = pick.id
+      setKey(''); setPick(null); prof.reload(); loadRequests()
+      if (res.startsWith('PENDING:')) setMsg(`⏳ Request sent to ${res.slice(8)}. You will see "Awaiting approval" until the tutorial approves you.`)
+      else { setMsg(`🎉 ${res.startsWith('TUTOR:') ? 'You are now a tutor at ' + res.slice(6) : 'You joined ' + res}! Opening its space…`); setTimeout(() => router.push(`/tutorial/class?c=${id}`), 900) }
     } catch (e) { setMsg('❌ ' + errText(e)) }
     setBusy(false)
   }
@@ -204,9 +105,9 @@ export default function TutorialPage() {
       const { error } = await supabase.rpc('register_centre', args)
       if (error) throw error
       const pl = plans.find(p => p.code === reg.plan)
-      if (pl && Number(pl.price_naira) === 0) setRegMsg(`✅ ${reg.name} is registered on the free Basic plan. Erudite Elite Tutors will check and activate it; your student access key then appears on this page.`)
-      else setRegMsg(`✅ ${reg.name} is registered and waiting for approval. Pay the yearly fee (${pl?.price_naira ? `${naira(pl.price_naira)}, ${pl.name} plan` : FEE}) to Erudite Elite Tutors; once payment is confirmed your tutorial is activated and its student access key appears on this page.`)
-      setReg(r => ({ ...r, name: '', city: '', address: '', phone: '', plan: 'basic' })); setLogo(''); setShowReg(false); prof.reload()
+      if (pl && Number(pl.price_naira) === 0) setRegMsg(`✅ ${reg.name} is registered on the free Basic plan. Erudite Elite Tutors will check and activate it; open it from My Tutorial: its keys and payment are under Settings.`)
+      else setRegMsg(`✅ ${reg.name} is registered and waiting for approval. Pay the yearly fee (${pl?.price_naira ? `${naira(pl.price_naira)}, ${pl.name} plan` : FEE}) to Erudite Elite Tutors; or pay online from your tutorial's Settings. Once paid, it is activated and its access keys appear there.`)
+      setReg(r => ({ ...r, name: '', city: '', address: '', phone: '', plan: 'basic' })); setLogo(''); setShowReg(false); prof.reload(); setTimeout(() => goAdd(''), 2500)
     } catch (e) { setRegMsg('❌ ' + errText(e)) }
     setBusy(false)
   }
@@ -221,47 +122,60 @@ export default function TutorialPage() {
 
   if (!user || !prof.loaded) return <div className="min-h-screen flex items-center justify-center text-[#0A2463] font-bold">Loading…</div>
   const mine = prof.centres || []
+  const hasAny = mine.length > 0 || requests.length > 0
+  const showJoin = add === 'join' || !hasAny, showRegister = add === 'register' || !hasAny
 
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-[#F5F7FF] pb-16`}>
       <div className="bg-[#0A2463] text-white px-4 py-4 sticky top-0 z-20 shadow-lg">
         <div className="max-w-3xl mx-auto flex items-center justify-between gap-2">
-          <div><p className="font-black text-lg" style={DISPLAY}>🏫 My Tutorial</p><p className="text-[11px] text-[#D4AF37] font-bold">Join the tutorial you attend, or register your own</p></div>
-          <button onClick={() => router.push('/dashboard')} className="bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">← Dashboard</button>
+          <div><p className="font-black text-lg" style={DISPLAY}>🏫 {add === 'join' ? 'Join a tutorial' : add === 'register' ? 'Register a tutorial' : 'My Tutorial'}</p><p className="text-[11px] text-[#D4AF37] font-bold">{add ? 'Erudite TestHub tutorials' : 'Your tutorials and classrooms'}</p></div>
+          <button onClick={() => (add && hasAny) ? goAdd('') : router.push('/dashboard')} className="bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">← {add && hasAny ? 'My tutorials' : 'Dashboard'}</button>
         </div>
       </div>
       <div className="max-w-3xl mx-auto px-4 mt-4 space-y-4">
         {setupMissing && <p className="bg-yellow-50 border border-yellow-200 text-yellow-800 text-xs font-bold rounded-lg p-3">Tutorials are not switched on yet: the app owner needs to run the latest supabase-setup.sql (section 8).</p>}
 
-        <div className="bg-white rounded-2xl border p-4">
-          <p className="font-black text-[#0A2463] text-lg" style={DISPLAY}>My tutorials</p>
-          {!mine.length && <p className="text-xs text-gray-500 mt-1">You have not joined a tutorial yet. You still see Erudite Elite Tutors' own live classes.</p>}
-          <div className="space-y-3 mt-2">
+        {!add && hasAny && (
+          <>
             {mine.map((c: any) => {
-              const st = statusOf(c)
+              const st = statusOf(c), brand = brandOf(c), ink = textOn(brand)
               const staffHere = c.role === 'director' || c.role === 'teacher'
+              const canEnter = c.active || staffHere
               return (
-                <div key={c.centre_id} className="border rounded-xl p-3">
-                  <div className="flex items-start gap-2 flex-wrap">
-                    <CentreLogo url={c.logo_url} name={c.name} size={44} />
-                    <div className="flex-1 min-w-[140px]"><p className="font-black text-[#0A2463]">{c.name}</p><p className="text-[11px] text-gray-500">{[c.city, ROLE_LABEL[c.role]].filter(Boolean).join(' · ')}</p>
-                      {c.role !== 'student' && usage(c) && <p className="text-[11px] font-bold text-[#0A2463]">{usage(c)}</p>}</div>
+                <div key={c.centre_id} className="rounded-2xl overflow-hidden shadow-sm border bg-white">
+                  <button disabled={!canEnter} onClick={() => router.push(`/tutorial/class?c=${c.centre_id}`)} className="w-full text-left p-4 flex items-center gap-3 disabled:opacity-80" style={{ background: `linear-gradient(120deg, ${brand}, ${shade(brand)})`, color: ink }}>
+                    <CentreLogo url={c.logo_url} name={c.name} size={52} />
+                    <span className="flex-1 min-w-0"><span className="block font-black text-lg break-words" style={DISPLAY}>{c.name}</span>
+                      <span className="block text-[11px] font-bold opacity-80">{[ROLE_LABEL[c.role], c.city].filter(Boolean).join(' · ')}</span></span>
+                    {canEnter && <span className="font-black text-sm whitespace-nowrap">Enter →</span>}
+                  </button>
+                  <div className="px-4 py-2.5 flex items-center gap-2 flex-wrap">
                     <span className={`text-[10px] font-bold px-2 py-1 rounded-full ${st.cls}`}>{st.t}</span>
+                    {staffHere && usage(c) && <span className="text-[11px] font-bold text-[#0A2463]">{usage(c)}</span>}
+                    {staffHere && c.waiting > 0 && <span className="text-[10px] font-black px-2 py-1 rounded-full bg-red-600 text-white">🙋 {c.waiting} waiting</span>}
+                    <span className="flex-1" />
+                    {c.role === 'student' && <button onClick={() => leave(c)} className="text-[11px] font-bold text-red-600">Leave</button>}
                   </div>
-                  <div className="flex gap-2 mt-2 flex-wrap">
-                    {(c.active || (staffHere && c.status === 'active')) && <button onClick={() => router.push(`/tutorial/class?c=${c.centre_id}`)} className="px-3 py-1.5 rounded-lg text-xs font-black bg-[#D4AF37] text-[#0A2463]">🏫 Open classroom</button>}
-                    {staffHere && <button onClick={() => setOpen(open === c.centre_id ? '' : c.centre_id)} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#0A2463] text-white">{open === c.centre_id ? 'Close' : '⚙️ Manage'}</button>}
-                    {staffHere && c.active && <button onClick={() => router.push('/admin')} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-white border">📊 Student reports</button>}
-                    {c.role === 'student' && <button onClick={() => leave(c)} className="px-3 py-1.5 rounded-lg text-xs font-bold text-red-600 border border-red-200">Leave</button>}
-                  </div>
-                  {staffHere && open === c.centre_id && <ManageCentre c={c} me={user.id} plans={plans} onChanged={prof.reload} />}
                 </div>
               )
             })}
-          </div>
-        </div>
+            {requests.map((r: any) => (
+              <div key={r.centre_id} className="rounded-2xl border-2 border-dashed border-[#D4AF37] bg-[#FFFDF5] p-4 flex items-center gap-3 flex-wrap">
+                <CentreLogo url={r.logo_url} name={r.name} size={48} />
+                <div className="flex-1 min-w-[160px]"><p className="font-black text-[#0A2463] break-words">{r.name}</p><p className="text-xs font-bold text-[#B8860B]">⏳ Awaiting approval</p><p className="text-[11px] text-gray-500">The tutorial checks that you are their student. You get its classes and Premium once approved.</p></div>
+                <button onClick={() => cancelRequest(r)} className="text-[11px] font-bold text-red-600 border border-red-200 rounded-lg px-2 py-1">Cancel request</button>
+              </div>))}
+            <div className="flex gap-2 flex-wrap pt-1">
+              <button onClick={() => goAdd('join')} className="flex-1 min-w-[150px] bg-white border rounded-xl py-3 text-xs font-black text-[#0A2463]">＋ Join another tutorial</button>
+              <button onClick={() => goAdd('register')} className="flex-1 min-w-[150px] bg-white border rounded-xl py-3 text-xs font-black text-[#0A2463]">🏫 Register a tutorial</button>
+            </div>
+            {msg && <p className="text-xs font-bold text-[#0A2463]">{msg}</p>}
+          </>
+        )}
 
-        <div className="bg-white rounded-2xl border p-4">
+        {!hasAny && !add && <p className="text-xs text-gray-600 px-1">You have not joined a tutorial yet. You still see Erudite Elite Tutors' own live classes. Join the tutorial you attend below, or register your own.</p>}
+        {showJoin && <div className="bg-white rounded-2xl border p-4">
           <p className="font-black text-[#0A2463] text-lg" style={DISPLAY}>Join a tutorial</p>
           <p className="text-xs text-gray-500 mt-1">Find the tutorial you attend in the list, then type the student access key it gave you. Students of a subscribed tutorial get Premium and its live classes.</p>
           <div className="mt-2"><CentrePicker value={pick} onChange={(c: any) => { setPick(c); setKey(''); setMsg('') }} /></div>
@@ -270,9 +184,10 @@ export default function TutorialPage() {
             <button disabled={busy || !key.trim()} onClick={join} className="bg-[#D4AF37] text-[#0A2463] px-4 rounded-lg text-sm font-black disabled:opacity-40">Join</button>
           </div>}
           {msg && <p className="text-xs font-bold mt-2 text-[#0A2463]">{msg}</p>}
-        </div>
+          <p className="text-[11px] text-gray-500 mt-2">Tutors: your director can give you a tutor key. Type it here the same way to join as a tutor.</p>
+        </div>}
 
-        <div className="bg-white rounded-2xl border p-4">
+        {showRegister && <div className="bg-white rounded-2xl border p-4">
           <div className="flex items-center justify-between gap-2">
             <div><p className="font-black text-[#0A2463] text-lg" style={DISPLAY}>Own a tutorial? Register it</p>
               <p className="text-xs text-gray-500 mt-1">Get your own space: your teachers host live classes only your students see, you follow every student's results, and your students get Premium. {plans.some(p => p.active && p.price_naira) ? `${plans.some(p => p.active && Number(p.price_naira) === 0) ? 'Free Basic plan; paid' : 'Yearly'} plans from ${naira(Math.min(...plans.filter(p => p.active && p.price_naira).map(p => p.price_naira)))} a year.` : `Yearly fee: ${FEE}.`}</p></div>
@@ -330,7 +245,7 @@ export default function TutorialPage() {
             </div>
           )}
           {regMsg && <p className="text-xs font-bold mt-2 text-[#0A2463]">{regMsg}</p>}
-        </div>
+        </div>}
       </div>
     </div>
   )

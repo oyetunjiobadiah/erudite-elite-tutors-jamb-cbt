@@ -36,7 +36,7 @@ function Receipt({ p, name, onClose }: { p: any; name: string; onClose: () => vo
             ['Receipt no.', p.reference],
             ['Name', name],
             ['Email', p.email || ''],
-            ['For', p.purpose === 'centre' ? `Tutorial plan${p.plan ? ' (' + p.plan + ')' : ''} - 1 year` : 'Premium - 1 year'],
+            ['For', p.purpose === 'upgrade' ? `Tutorial plan upgrade${p.plan ? ' to ' + p.plan : ''} (rest of the current year)` : p.purpose === 'centre' ? `Tutorial plan${p.plan ? ' (' + p.plan + ')' : ''} - 1 year` : 'Premium - 1 year'],
             ['Amount', naira(Math.round(Number(p.amount_kobo ?? (p.amount_naira || 0) * 100) / 100))],
             ['Paid on', fmtDate(p.paid_at || p.created_at)],
             ['Paid by', p.provider === 'manual' ? 'Cash / transfer (recorded by admin)' : 'Paystack' + (p.channel ? ` (${p.channel})` : '')],
@@ -194,7 +194,7 @@ export default function PaymentPage() {
             : <ul className="mt-3 divide-y">{paid.map(p => (
               <li key={p.reference} className="py-3 flex items-center justify-between gap-3">
                 <div className="min-w-0">
-                  <p className="font-bold text-sm">{p.purpose === 'centre' ? 'Tutorial plan' : 'Premium'} • {naira(p.amount_kobo / 100)}</p>
+                  <p className="font-bold text-sm">{p.purpose === 'upgrade' ? 'Plan upgrade' : p.purpose === 'centre' ? 'Tutorial plan' : 'Premium'} • {naira(p.amount_kobo / 100)}</p>
                   <p className="text-[11px] text-gray-500 break-all">{fmtDate(p.paid_at)} • {p.reference}</p>
                 </div>
                 <button onClick={() => setReceipt(p)} className="shrink-0 text-xs font-bold border rounded-lg px-3 py-1.5">Receipt</button>

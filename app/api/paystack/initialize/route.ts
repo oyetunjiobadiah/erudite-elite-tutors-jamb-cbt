@@ -1,5 +1,5 @@
 // Phase H: start a Paystack payment. The PRICE IS DECIDED HERE ON THE SERVER, never by the browser.
-// POST { purpose: 'premium' }  or  { purpose: 'centre', centre_id, plan? }   (header Authorization: Bearer <supabase access token>)
+// POST { purpose: 'premium' }  or  { purpose: 'centre', centre_id, plan? }  or  { purpose: 'upgrade', centre_id, plan }   (header Authorization: Bearer <supabase access token>)
 // -> { authorization_url, reference }   (the browser then goes to Paystack's payment page)
 import { NextResponse } from 'next/server'
 import { serverDb, paystack, userFromRequest, PREMIUM_PRICE_NAIRA } from '../_lib'
@@ -29,6 +29,18 @@ export async function POST(req: Request) {
       if (!p || !p.active) return fail('That plan is not available.')
       if (!p.price_naira || p.price_naira <= 0) return fail('The free plan is not paid for online; the admin approves it.')
       amountNaira = p.price_naira; centreId = c.id
+    } else if (body.purpose === 'upgrade') {
+      // Dec 24: move a running tutorial to a bigger plan, paying only the difference for the time left (SQL section 37)
+      const { data: c } = await db.from('centres').select('id, director_id, status').eq('id', String(body.centre_id || '')).maybeSingle()
+      if (!c) return fail('Tutorial not found.')
+      const { data: m } = await db.from('centre_members').select('role').eq('centre_id', c.id).eq('user_id', user.id).maybeSingle()
+      if (c.director_id !== user.id && m?.role !== 'director') return fail('Only the director of this tutorial can upgrade its plan.', 403)
+      if (c.status === 'suspended') return fail('This tutorial is suspended. Please contact the admin.')
+      const { data: q, error: qe } = await db.rpc('centre_upgrade_quote', { p_centre: c.id, p_plan: String(body.plan || '') })
+      if (qe || !q) return fail(String(qe?.message || 'Could not work out the upgrade price.').replace(/^.*?ERROR:\s*/, ''))
+      amountNaira = Math.round(Number(q.amount_naira) || 0); plan = String(q.to); centreId = c.id
+      if (q.mode === 'renew') body.purpose = 'centre'   // plan not running: a full year of the new plan
+      if (amountNaira <= 0) return fail('Nothing to pay for this change.')
     } else return fail('Unknown payment type.')
 
     const reference = 'EE-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 8).toUpperCase()

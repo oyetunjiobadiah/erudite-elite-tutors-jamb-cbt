@@ -115,7 +115,7 @@ export default function PaymentsAdmin({ people = /** @type {any[]} */ ([]), cent
             <li key={r.id} className="py-3 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 text-sm">
               <div className="flex-1 min-w-0">
                 <p className="font-bold [overflow-wrap:anywhere]">{byId[r.user_id]?.full_name || r.email || '—'} <span className="font-normal text-gray-500">{r.email}</span></p>
-                <p className="text-[11px] text-gray-500 break-all">{fmtDate(r.paid_at || r.created_at)} • {r.purpose === 'centre' ? `Tutorial: ${centreName(r.centre_id)} (${r.plan || ''})` : 'Premium'} • {r.provider === 'manual' ? 'Manual' : r.provider === 'play' ? 'Google Play' : 'Paystack'}{r.channel ? ` (${r.channel})` : ''} • {r.reference}{r.note ? ` • ${r.note}` : ''}</p>
+                <p className="text-[11px] text-gray-500 break-all">{fmtDate(r.paid_at || r.created_at)} • {r.purpose === 'centre' ? `Tutorial: ${centreName(r.centre_id)} (${r.plan || ''})` : r.purpose === 'upgrade' ? `Upgrade: ${centreName(r.centre_id)} → ${r.plan || ''}` : 'Premium'} • {r.provider === 'manual' ? 'Manual' : r.provider === 'play' ? 'Google Play' : 'Paystack'}{r.channel ? ` (${r.channel})` : ''} • {r.reference}{r.note ? ` • ${r.note}` : ''}</p>
               </div>
               <p className="font-black text-[#0A2463]">{naira(r.amount_kobo / 100)}</p>
               <span className={`text-[11px] font-bold px-2 py-0.5 rounded-full self-start sm:self-auto ${STATUS[r.status] || ''}`}>{r.status === 'success' ? `Paid${r.valid_until ? ' • to ' + fmtDate(r.valid_until) : ''}` : r.status}</span>

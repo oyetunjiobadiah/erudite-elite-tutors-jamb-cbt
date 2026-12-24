@@ -35,10 +35,10 @@ function Verify() {
           <>
             <p className="text-5xl">🎉</p>
             <h1 className="font-black text-2xl text-[#0A2463] mt-2" style={DISPLAY}>Payment successful!</h1>
-            <p className="text-sm text-gray-700 mt-2">{p?.purpose === 'centre' ? 'Your tutorial plan is active' : 'Your Premium is active'} until <b>{fmtDate(p?.valid_until)}</b>.</p>
+            <p className="text-sm text-gray-700 mt-2">{p?.purpose === 'upgrade' ? 'Your tutorial is now on the bigger plan' : p?.purpose === 'centre' ? 'Your tutorial plan is active' : 'Your Premium is active'} until <b>{fmtDate(p?.valid_until)}</b>.</p>
             <p className="text-xs text-gray-500 mt-1">{naira(p?.amount_naira)} • Ref {p?.reference}</p>
             <div className="flex flex-col gap-2 mt-5">
-              <button onClick={() => router.replace(p?.purpose === 'centre' ? '/tutorial' : '/learn')} className="bg-[#0A2463] text-white font-black py-3 rounded-xl">{p?.purpose === 'centre' ? '🏫 Go to My Tutorial' : '🎓 Open the Learning Portal'}</button>
+              <button onClick={() => router.replace(p?.purpose === 'centre' || p?.purpose === 'upgrade' ? '/tutorial' : '/learn')} className="bg-[#0A2463] text-white font-black py-3 rounded-xl">{p?.purpose === 'centre' || p?.purpose === 'upgrade' ? '🏫 Go to My Tutorial' : '🎓 Open the Learning Portal'}</button>
               <button onClick={() => router.replace('/payment')} className="border font-bold py-2.5 rounded-xl text-sm">🧾 See my receipt</button>
             </div>
           </>

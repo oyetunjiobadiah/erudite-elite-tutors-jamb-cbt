@@ -16,6 +16,9 @@ import { CentreLogo } from '../../components/CentrePicker'
 import { SUBJECTS, TOPICS } from '../../data/topics'
 import { withContent } from '../../components/contentStore'
 import MathText from '../../components/MathText'
+import ClassVideos from '../../components/ClassVideos'
+import { StudentsPanel, SettingsPanel, brandOf, textOn, shade } from '../../components/CentreManage'
+import { pushItem } from '../../components/pwa'
 
 const errText = (e: any) => String(e?.message || e || 'Something went wrong').replace(/^.*?ERROR:\s*/, '')
 const when = (d: any) => d ? new Date(d).toLocaleString([], { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''
@@ -26,7 +29,8 @@ const num = (n: any) => Number(n || 0).toLocaleString()
 const pct = (s: any, t: any) => t ? Math.round((Number(s) / Number(t)) * 100) : 0
 const SUBJECT_NAMES = SUBJECTS.map(s => s.name)
 const L = ['A', 'B', 'C', 'D', 'E']
-const TABS: [string, string][] = [['overview', '🏠 Overview'], ['work', '📝 Assignments'], ['tests', '🧪 Mock tests'], ['board', '🏆 Leaderboard']]
+const TABS: [string, string][] = [['overview', '🏠 Overview'], ['live', '🎥 Live classes'], ['videos', '📼 Recordings'], ['work', '📝 Assignments'], ['tests', '🧪 Mock tests'], ['board', '🏆 Leaderboard']]
+const STAFF_TABS: [string, string][] = [['students', '👥 Students'], ['settings', '⚙️ Settings']]
 const MODES: Record<string, { label: string, sub: string }> = {
   exam: { label: '⏱️ Exam mode', sub: '35 minutes' },
   cbt: { label: '🖥️ Full JAMB CBT', sub: '2 hours' },
@@ -65,45 +69,136 @@ export default function ClassroomPage() {
   const [user, setUser] = useState<any>(null)
   const [cid, setCid] = useState('')
   const [tab, setTab] = useState('overview')
+  const [plans, setPlans] = useState<any[]>([])
   const prof = useProfile(user)
   useEffect(() => {
     const p = new URLSearchParams(window.location.search)
     setCid(p.get('c') || '')
     const t = p.get('tab') || ''
-    if (TABS.some(([k]) => k === t)) setTab(t)
+    if ([...TABS, ...STAFF_TABS].some(([k]) => k === t)) setTab(t)
     supabase.auth.getSession().then(({ data }: any) => { if (!data.session?.user) router.push('/'); else setUser(data.session.user) })
+    supabase.from('centre_plans').select('*').order('sort').then((r: any) => setPlans(!r.error && Array.isArray(r.data) ? r.data : []), () => {})
   }, [router])
   const centre: any = ((prof.centres || []) as any[]).find((c: any) => c.centre_id === cid)
   const staff = !!centre && (centre.role === 'director' || centre.role === 'teacher')
-  const go = (t: string) => { setTab(t); try { window.history.replaceState(null, '', `/tutorial/class?c=${cid}&tab=${t}`) } catch {} }
+  const running = !!centre && centre.status === 'active'
+  // a tutorial that is not active yet (pending / suspended): staff manage it from Settings only
+  const tabs = !centre ? [] : running ? [...TABS, ...(staff ? STAFF_TABS : [])] : staff ? STAFF_TABS : []
+  const cur = tabs.some(([k]) => k === tab) ? tab : (tabs[0]?.[0] || 'overview')
+  const go = (t: string) => { setTab(t); try { window.history.replaceState(null, '', `/tutorial/class?c=${cid}&tab=${t}`); window.scrollTo(0, 0) } catch {} }
+  const brand = brandOf(centre), ink = textOn(brand)
 
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-[#F5F7FF] pb-16`}>
-      <div className="bg-[#0A2463] text-white px-4 pt-4 pb-2 sticky top-0 z-20 shadow-lg">
+      <div className="px-4 pt-4 pb-2 sticky top-0 z-20 shadow-lg" style={{ background: `linear-gradient(120deg, ${brand}, ${shade(brand)})`, color: ink }}>
         <div className="max-w-3xl mx-auto flex items-center gap-3">
-          {centre && <CentreLogo url={centre.logo_url} name={centre.name} size={40} />}
+          {centre && <CentreLogo url={centre.logo_url} name={centre.name} size={44} />}
           <div className="flex-1 min-w-0">
-            <p className="font-black text-lg truncate" style={DISPLAY}>{centre ? centre.name : 'Classroom'}</p>
-            <p className="text-[11px] text-[#D4AF37] font-bold">{centre ? (staff ? (centre.role === 'director' ? 'Director' : 'Tutor') + ' · Classroom' : 'Student · Classroom') : ' '}</p>
+            <p className="font-black text-lg truncate" style={DISPLAY}>{centre ? centre.name : 'Tutorial'}</p>
+            <p className="text-[11px] font-bold opacity-80">{centre ? (staff ? (centre.role === 'director' ? 'Director' : 'Tutor') : 'Student') + (centre.city ? ' · ' + centre.city : '') : ' '}</p>
           </div>
-          <button onClick={() => router.push('/tutorial')} className="bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap">← My Tutorial</button>
+          <button onClick={() => router.push('/tutorial')} className="border px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap" style={{ borderColor: ink + '55', background: ink + '18' }}>← My tutorials</button>
         </div>
-        {centre && <div className="max-w-3xl mx-auto grid grid-cols-4 gap-1 mt-3">
-          {TABS.map(([k, label]) => { const [icon, ...words] = label.split(' '); return (
-            <button key={k} onClick={() => go(k)} className={`px-1 py-1.5 rounded-t-lg font-black leading-tight ${tab === k ? 'bg-[#F5F7FF] text-[#0A2463]' : 'text-white/80'}`}>
-              <span className="block text-base">{icon}</span><span className="block text-[10px] sm:text-xs">{words.join(' ')}</span></button>) })}
+        {tabs.length > 0 && <div className="max-w-3xl mx-auto flex gap-1 mt-3 overflow-x-auto [scrollbar-width:none]">
+          {tabs.map(([k, label]) => { const [icon, ...words] = label.split(' '); const on = cur === k; return (
+            <button key={k} onClick={() => go(k)} className="relative shrink-0 min-w-[74px] px-2 py-1.5 rounded-t-lg font-black leading-tight" style={on ? { background: '#F5F7FF', color: brand } : { color: ink, opacity: 0.85 }}>
+              <span className="block text-base">{icon}</span><span className="block text-[10px] sm:text-xs whitespace-nowrap">{words.join(' ')}</span>
+              {k === 'students' && centre?.waiting > 0 && <span className="absolute top-0.5 right-1 bg-red-600 text-white text-[9px] font-black rounded-full px-1.5">{centre.waiting}</span>}
+            </button>) })}
         </div>}
       </div>
       <div className="max-w-3xl mx-auto px-4 mt-4 space-y-4">
-        {!prof.loaded || !user ? <p className="text-center text-sm text-gray-500 mt-10">Opening your classroom…</p>
-          : !centre ? <Card><p className="font-black text-[#0A2463]">This classroom is not available</p><p className="text-xs text-gray-500 mt-1">You are not a member of this tutorial. Join it with its access key under My Tutorial.</p><Btn className="mt-3" onClick={() => router.push('/tutorial')}>Go to My Tutorial</Btn></Card>
-          : !centre.active && !staff ? <Card><p className="font-black text-[#0A2463]">Your tutorial's subscription has ended</p><p className="text-xs text-gray-500 mt-1">The classroom opens again when {centre.name} renews its plan.</p></Card>
-          : tab === 'overview' ? <Overview cid={cid} staff={staff} go={go} centre={centre} />
-          : tab === 'work' ? <Assignments cid={cid} staff={staff} me={user.id} canPost={staff && centre.active} />
-          : tab === 'tests' ? <Tests cid={cid} staff={staff} canPost={staff && centre.active} />
-          : <Board cid={cid} />}
+        {!prof.loaded || !user ? <p className="text-center text-sm text-gray-500 mt-10">Opening your tutorial…</p>
+          : !centre ? <Card><p className="font-black text-[#0A2463]">This tutorial is not available</p><p className="text-xs text-gray-500 mt-1">You are not a member of this tutorial (or you are still waiting for approval). Join it with its access key under My Tutorial.</p><Btn className="mt-3" onClick={() => router.push('/tutorial')}>Go to My Tutorial</Btn></Card>
+          : !running && !staff ? <Card><p className="font-black text-[#0A2463]">This tutorial is not open right now</p><p className="text-xs text-gray-500 mt-1">{centre.status === 'pending' ? 'It is waiting to be activated.' : 'It is suspended.'}</p></Card>
+          : !centre.active && !staff ? <Card><p className="font-black text-[#0A2463]">Your tutorial's subscription has ended</p><p className="text-xs text-gray-500 mt-1">The space opens again when {centre.name} renews its plan.</p></Card>
+          : cur === 'overview' ? <Overview cid={cid} staff={staff} go={go} centre={centre} />
+          : cur === 'live' ? <CentreLive centre={centre} staff={staff} me={user.id} />
+          : cur === 'videos' ? <ClassVideos premium canAll={false} centres={staff && centre.active ? [centre] : []} centreNames={{ [centre.centre_id]: centre.name }} centreOnly={centre.centre_id} />
+          : cur === 'work' ? <Assignments cid={cid} staff={staff} me={user.id} canPost={staff && centre.active} />
+          : cur === 'tests' ? <Tests cid={cid} staff={staff} canPost={staff && centre.active} />
+          : cur === 'board' ? <Board cid={cid} />
+          : cur === 'students' ? <StudentsPanel c={centre} me={user.id} onChanged={prof.reload} />
+          : <SettingsPanel c={centre} me={user.id} plans={plans} onChanged={prof.reload} />}
       </div>
     </div>
+  )
+}
+
+// ---------------- LIVE CLASSES (this tutorial only) ----------------
+// Several classes can run at the same time (e.g. Biology and Literature at 6 pm): each has its own Join button.
+const LIVE_HOURS = 6
+const isLiveNow = (c: any) => !c.ends_at && new Date(c.starts_at).getTime() <= Date.now() && Date.now() - new Date(c.starts_at).getTime() < LIVE_HOURS * 3600e3
+function CentreLive({ centre, staff, me }: any) {
+  const [rows, setRows] = useState<any[] | null>(null)
+  const [f, setF] = useState({ title: '', subject: '', topic: '', url: '', at: '' })
+  const [msg, setMsg] = useState('')
+  const [busy, setBusy] = useState(false)
+  const load = async () => {
+    const since = new Date(Date.now() - LIVE_HOURS * 3600e3).toISOString()
+    const { data } = await supabase.from('live_classes').select('*').eq('centre_id', centre.centre_id).is('ends_at', null).gte('starts_at', since).order('starts_at').limit(100)
+    setRows(data || [])
+  }
+  useEffect(() => { load(); const t = setInterval(load, 30000); try { const u = localStorage.getItem('eet_last_meeting'); if (u) setF(x => ({ ...x, url: u })) } catch {}; return () => clearInterval(t) }, [centre.centre_id])
+  const save = async (now: boolean) => {
+    setMsg('')
+    if (!/^https:\/\/\S+$/i.test(f.url.trim())) { setMsg('Paste the full meeting link (Zoom, Google Meet…), starting with https://'); return }
+    if (!f.title.trim()) { setMsg('Give the class a title, e.g. Biology: Genetics'); return }
+    const w = now ? window.open(f.url.trim(), '_blank', 'noopener') : null
+    setBusy(true)
+    try {
+      const row: any = { title: f.title.trim(), subject: f.subject || null, topic: f.topic || null, meeting_url: f.url.trim(), starts_at: (now || !f.at ? new Date() : new Date(f.at)).toISOString(), created_by: me, centre_id: centre.centre_id }
+      try { if (crypto?.randomUUID) row.id = crypto.randomUUID() } catch {}
+      const { error } = await supabase.from('live_classes').insert(row)
+      if (error) throw error
+      if (row.id) pushItem('live', row.id)
+      try { localStorage.setItem('eet_last_meeting', f.url.trim()) } catch {}
+      setF(x => ({ ...x, title: '', topic: '', at: '' })); setMsg(now ? '✅ Class is LIVE. Your students see it now.' : '✅ Class scheduled. Students get a reminder before it starts.')
+      await load()
+    } catch (e) { setMsg('❌ ' + errText(e)); w?.close() }
+    setBusy(false)
+  }
+  const end = async (c: any) => { if (!confirm(`End “${c.title}”?`)) return; await supabase.from('live_classes').update({ ends_at: new Date().toISOString() }).eq('id', c.id); load() }
+  const live = (rows || []).filter(isLiveNow), soon = (rows || []).filter(c => !isLiveNow(c) && new Date(c.starts_at).getTime() > Date.now())
+  return (
+    <>
+      <Card>
+        <p className="font-black text-[#0A2463] text-lg" style={DISPLAY}>🎥 Live classes</p>
+        <p className="text-[11px] text-gray-500">Only {centre.name}'s students see these classes. Several can run at the same time.</p>
+        {rows === null ? <p className="text-xs text-gray-500 mt-3">Loading…</p> : !live.length && !soon.length ? <p className="text-sm text-gray-500 mt-3">No live or upcoming classes right now.</p> : null}
+        <div className="space-y-2 mt-3">
+          {live.map(c => (
+            <div key={c.id} className="border-2 border-red-300 bg-red-50 rounded-xl p-3 flex items-center gap-3 flex-wrap">
+              <div className="flex-1 min-w-[160px]"><p className="text-[10px] font-black text-red-600 tracking-widest">● LIVE NOW</p><p className="font-black text-[#0A2463] break-words">{c.title}</p><p className="text-[11px] text-gray-500">{[c.subject, c.topic].filter(Boolean).join(' • ')} • started {when(c.starts_at)}</p></div>
+              <a href={c.meeting_url} target="_blank" rel="noreferrer" className="bg-red-600 text-white font-black px-4 py-2 rounded-lg text-sm">🎥 Join</a>
+              {staff && <Btn kind="line" onClick={() => end(c)}>End</Btn>}
+            </div>))}
+          {soon.map(c => (
+            <div key={c.id} className="border rounded-xl p-3 flex items-center gap-3 flex-wrap">
+              <div className="flex-1 min-w-[160px]"><p className="text-[10px] font-black text-[#B8860B] tracking-widest">UPCOMING • {when(c.starts_at)}</p><p className="font-bold text-[#0A2463] break-words">{c.title}</p><p className="text-[11px] text-gray-500">{[c.subject, c.topic].filter(Boolean).join(' • ')}</p></div>
+              {staff && <Btn kind="red" onClick={() => end(c)}>Cancel</Btn>}
+            </div>))}
+        </div>
+      </Card>
+      {staff && centre.active && (
+        <Card className="space-y-2">
+          <p className="font-black text-[#0A2463]">Start or schedule a class</p>
+          <p className="text-[11px] text-gray-500">Create the meeting in Zoom or Google Meet first (screen sharing works there), then paste its link.</p>
+          <input value={f.title} onChange={e => setF({ ...f, title: e.target.value })} placeholder="Class title, e.g. Biology: Genetics" className="w-full border rounded-lg px-3 py-2 text-sm" />
+          <div className="grid grid-cols-2 gap-2">
+            <select value={f.subject} onChange={e => setF({ ...f, subject: e.target.value })} aria-label="Subject" className="border rounded-lg px-2 py-2 text-sm min-w-0"><option value="">Subject</option>{SUBJECT_NAMES.map(s => <option key={s}>{s}</option>)}</select>
+            <input value={f.topic} onChange={e => setF({ ...f, topic: e.target.value })} placeholder="Topic" className="border rounded-lg px-3 py-2 text-sm min-w-0" />
+          </div>
+          <input value={f.url} onChange={e => setF({ ...f, url: e.target.value })} placeholder="https://zoom.us/j/… or https://meet.google.com/…" className="w-full border rounded-lg px-3 py-2 text-sm" />
+          <label className="text-[11px] font-bold text-gray-500 block">Schedule for later (leave empty to start now)<input type="datetime-local" value={f.at} onChange={e => setF({ ...f, at: e.target.value })} className="w-full border rounded-lg px-2 py-2 text-sm font-normal text-black" /></label>
+          {msg && <p className="text-xs font-bold text-[#0A2463]">{msg}</p>}
+          <div className="flex gap-2 flex-wrap">
+            <Btn kind="gold" className="py-3 px-5 text-sm" disabled={busy} onClick={() => save(true)}>🔴 Start now</Btn>
+            <Btn kind="line" disabled={busy || !f.at} onClick={() => save(false)}>Schedule</Btn>
+          </div>
+        </Card>
+      )}
+    </>
   )
 }
 
@@ -132,9 +227,11 @@ function Overview({ cid, staff, go, centre }: any) {
           <Btn onClick={() => go('work')}>📝 Post an assignment</Btn>
           <Btn onClick={() => go('tests')}>🧪 Set a mock test</Btn>
           <Btn kind="line" onClick={() => go('board')}>🏆 Leaderboard</Btn>
-          <Btn kind="line" onClick={() => router.push('/tutorial')}>📢 Announcement / members</Btn>
-          <Btn kind="line" onClick={() => router.push('/admin')}>📊 Student reports</Btn>
-          <Btn kind="line" onClick={() => router.push('/learn')}>🎬 Upload class videos</Btn>
+          <Btn kind="line" onClick={() => go('live')}>🎥 Start a live class</Btn>
+          <Btn kind="line" onClick={() => go('students')}>👥 Students{centre.waiting ? ` (${centre.waiting} waiting)` : ''}</Btn>
+          <Btn kind="line" onClick={() => go('settings')}>📢 Announcements &amp; settings</Btn>
+          <Btn kind="line" onClick={() => router.push(`/admin?centre=${cid}`)}>📊 Student reports</Btn>
+          <Btn kind="line" onClick={() => go('videos')}>📼 Add class recordings</Btn>
         </div>
       </Card>
       <Card>
@@ -164,7 +261,8 @@ function Overview({ cid, staff, go, centre }: any) {
       </Card>}
       <div className="grid grid-cols-2 gap-2">
         <Btn kind="line" className="py-3" onClick={() => go('board')}>🏆 Where do I stand?</Btn>
-        <Btn kind="line" className="py-3" onClick={() => router.push('/learn')}>🎬 Class videos & notes</Btn>
+        <Btn kind="line" className="py-3" onClick={() => go('live')}>🎥 Live classes</Btn>
+        <Btn kind="line" className="py-3" onClick={() => go('videos')}>📼 Class recordings</Btn>
       </div>
     </>
   )

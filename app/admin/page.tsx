@@ -54,6 +54,8 @@ export default function AdminPage() {
   const [members, setMembers] = useState<any[]>([])
   const [keys, setKeys] = useState<Record<string, string>>({})
   const [centreF, setCentreF] = useState('')
+  // opened from My Tutorial (/admin?centre=<id>): show only that tutorial's members
+  useEffect(() => { try { const c = new URLSearchParams(window.location.search).get('centre'); if (c) { setCentreF(c); setTab('users') } } catch {} }, [])
   const [newC, setNewC] = useState({ name: '', city: '', email: '', years: 1, plan: 'basic', logo: '' })
   const [plans, setPlans] = useState<any[]>([])
   const [cMsg, setCMsg] = useState('')

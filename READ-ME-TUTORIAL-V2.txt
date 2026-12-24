@@ -1,0 +1,5 @@
+TUTORIAL UPDATE (24 Dec) - how to install
+1. Extract this zip into your project folder (C:\Users\ADMIN\.vscode\jamb-cbt) and allow it to replace files.
+2. Supabase > SQL Editor > New query: paste ALL of TUTORIAL-V2.sql and press Run. (supabase-setup.sql in the zip also contains it as section 37.)
+3. Push to GitHub as usual:  git add .   then   git commit -m "Tutorial v2, dictionary, speed subjects"   then   git push
+Netlify deploys by itself. No new environment variables are needed.

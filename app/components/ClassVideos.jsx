@@ -96,8 +96,9 @@ function Editor({ v, subject, centres, canAll, onClose, onSaved }) {
     </div>, document.body)
 }
 
-/** @param {{ subject?: string, premium?: boolean, canAll?: boolean, centres?: any[], centreNames?: Record<string, string>, onPremium?: () => void }} props */
-export default function ClassVideos({ subject = '', premium = false, canAll = false, centres = [], centreNames = {}, onPremium }) {
+/** @param {{ subject?: string, premium?: boolean, canAll?: boolean, centres?: any[], centreNames?: Record<string, string>, onPremium?: () => void, centreOnly?: string }} props */
+// centreOnly: a tutorial's own space shows only that tutorial's recordings (and new ones go to it)
+export default function ClassVideos({ subject = '', premium = false, canAll = false, centres = [], centreNames = {}, onPremium, centreOnly = '' }) {
   const [list, setList] = useState(null)
   const [err, setErr] = useState('')
   const [tick, setTick] = useState(0)
@@ -114,9 +115,10 @@ export default function ClassVideos({ subject = '', premium = false, canAll = fa
     setErr('')
     let qy = supabase.from('class_videos').select('*').order('class_date', { ascending: false }).order('created_at', { ascending: false }).limit(500)
     if (subject) qy = qy.eq('subject', subject)
+    if (centreOnly) qy = qy.eq('centre_id', centreOnly)
     qy.then(({ data, error }) => { if (!live) return; if (error) { setErr('Class recordings are not set up yet (run the class-videos SQL in Supabase).'); setList([]) } else setList(data || []) }, () => live && setList([]))
     return () => { live = false }
-  }, [subject, tick])
+  }, [subject, tick, centreOnly])
 
   // free plan: the newest recording of each subject
   const freeIds = useMemo(() => { const seen = new Set(), ids = new Set(); for (const v of list || []) { const k = v.subject || '-'; if (!seen.has(k)) { seen.add(k); ids.add(v.id) } } return ids }, [list])

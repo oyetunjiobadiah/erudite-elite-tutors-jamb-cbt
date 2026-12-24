@@ -206,6 +206,7 @@ export function WordOfTheDay() {
               <p className="text-sm text-gray-600 mt-0.5"><span className="tracking-wide">{w.ipa}</span> · <span className="italic">{w.pos}</span></p>
               <p className="text-[11px] text-gray-500">Stress: <span className="font-bold text-[#0A2463] tracking-wide">{w.stress}</span></p>
             </div>
+            <a href={`/dictionary?w=${encodeURIComponent(w.word)}`} title="Open in the dictionary" className="shrink-0 w-10 h-10 rounded-full bg-[#F5F7FF] border border-[#0A2463]/20 text-lg flex items-center justify-center">📖</a>
             {canSpeak && <button type="button" onClick={() => speak(w.word)} aria-label={`Hear how to say ${w.word}`} className="shrink-0 w-10 h-10 rounded-full bg-[#F5F7FF] border border-[#0A2463]/20 text-lg">🔊</button>}
           </div>
 
@@ -230,7 +231,7 @@ export function WordOfTheDay() {
               <p className="text-gray-700 italic border-l-4 border-[#D4AF37] pl-3">“{w.example}”</p>
               <div className="flex flex-wrap gap-1.5 items-center">
                 <span className="text-[11px] font-bold text-gray-600 mr-1">Synonyms</span>
-                {w.synonyms.map(s => <span key={s} className="text-[11px] bg-green-50 text-green-800 border border-green-200 rounded-full px-2 py-0.5">{s}</span>)}
+                {w.synonyms.map(s => <a key={s} href={`/dictionary?w=${encodeURIComponent(s)}`} className="text-[11px] bg-green-50 text-green-800 border border-green-200 rounded-full px-2 py-0.5">{s}</a>)}
               </div>
               <div className="flex flex-wrap gap-1.5 items-center">
                 <span className="text-[11px] font-bold text-gray-600 mr-1">Antonyms</span>

@@ -32,7 +32,7 @@ export function useLiveClasses() {
   const load = useCallback(async () => {
     try {
       const since = new Date(Date.now() - LIVE_HOURS * 3600e3).toISOString()
-      const q = sel => supabase.from('live_classes').select(sel).is('ends_at', null).gte('starts_at', since).order('starts_at', { ascending: true }).limit(20)
+      const q = sel => supabase.from('live_classes').select(sel).is('ends_at', null).gte('starts_at', since).order('starts_at', { ascending: true }).limit(100)
       let { data, error } = await q('*, centres(name)')
       if (error) ({ data, error } = await q('*'))   // centres table not set up yet: old behaviour
       if (!error && Array.isArray(data)) setClasses(data)
@@ -42,20 +42,30 @@ export function useLiveClasses() {
   return { classes, live: classes.filter(isLive), upcoming: classes.filter(c => !isLive(c) && new Date(c.starts_at).getTime() > Date.now()), reload: load }
 }
 
-// Pulsing banner shown while a class is live
+// Pulsing banner shown while classes are live. Several classes can run at the same time (e.g. Biology and
+// Literature at 6 pm, in one tutorial or many): each live class the student may see gets its own Join button.
 export function LiveBanner({ live = /** @type {any[]} */ ([]), onOpen = /** @type {any} */ (undefined) }) {
   if (!live.length) return null
-  const c = live[0]
+  const shown = live.slice(0, 4)
   return (
-    <div className="mt-4 rounded-2xl p-4 text-white shadow-xl flex flex-wrap items-center gap-3 border-2 border-white/30" style={{ background: 'linear-gradient(120deg,#DC2626,#9333EA 60%,#0A2463)' }}>
-      <span className="relative flex h-3.5 w-3.5"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" /><span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-white" /></span>
-      <div className="flex-1 min-w-[180px]">
-        <p className="text-[11px] font-black tracking-widest">LIVE CLASS NOW</p>
-        <p className="font-black">{c.title}</p>
-        <p className="text-[11px] text-white/80">{[c.centres?.name, c.subject, c.topic].filter(Boolean).join(' • ')}</p>
+    <div className="mt-4 rounded-2xl p-4 text-white shadow-xl border-2 border-white/30" style={{ background: 'linear-gradient(120deg,#DC2626,#9333EA 60%,#0A2463)' }}>
+      <div className="flex items-center gap-2">
+        <span className="relative flex h-3.5 w-3.5"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" /><span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-white" /></span>
+        <p className="text-[11px] font-black tracking-widest flex-1">{live.length > 1 ? `${live.length} LIVE CLASSES NOW` : 'LIVE CLASS NOW'}</p>
+        {onOpen && <button onClick={onOpen} className="text-[11px] font-bold underline">All classes</button>}
       </div>
-      <a href={c.meeting_url} target="_blank" rel="noreferrer" className="bg-white text-[#DC2626] font-black px-5 py-2.5 rounded-xl text-sm shadow-lg hover:scale-105 transition-transform">🎥 Join Class</a>
-      {onOpen && live.length + 0 > 0 && <button onClick={onOpen} className="text-[11px] font-bold underline">All classes</button>}
+      <div className="mt-2 space-y-2">
+        {shown.map(c => (
+          <div key={c.id || c.meeting_url} className="flex flex-wrap items-center gap-3 bg-white/10 rounded-xl p-2.5">
+            <div className="flex-1 min-w-[160px]">
+              <p className="font-black break-words">{c.title}</p>
+              <p className="text-[11px] text-white/80 break-words">{[c.centres?.name, c.subject, c.topic].filter(Boolean).join(' • ')}</p>
+            </div>
+            <a href={c.meeting_url} target="_blank" rel="noreferrer" className="bg-white text-[#DC2626] font-black px-4 py-2 rounded-xl text-sm shadow-lg hover:scale-105 transition-transform">🎥 Join</a>
+          </div>
+        ))}
+        {live.length > shown.length && onOpen && <button onClick={onOpen} className="text-xs font-bold underline">+{live.length - shown.length} more live classes</button>}
+      </div>
     </div>
   )
 }
