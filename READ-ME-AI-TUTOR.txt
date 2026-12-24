@@ -1,0 +1,7 @@
+AI TUTOR + HELP & SUPPORT CHAT (24 Dec) - this zip ALSO contains everything else from today (tutorial v2, dictionary, Speed CBT, live classes fix).
+1. Extract into C:\Users\ADMIN\.vscode\jamb-cbt and replace files (package.json + package-lock.json are included: they add @anthropic-ai/sdk).
+2. In the project folder run:  npm install
+3. Supabase > SQL Editor: run AI-TUTOR-SUPPORT.sql (TUTORIAL-V2.sql only if you have not run it yet).
+4. Netlify > Project configuration > Environment variables: add ANTHROPIC_API_KEY (from platform.claude.com > API keys).
+   Optional: AI_TUTOR_MODEL (default claude-haiku-5-5), AI_TUTOR_EFFORT (default low).
+5. git add .   git commit -m "AI tutor and support chat"   git push

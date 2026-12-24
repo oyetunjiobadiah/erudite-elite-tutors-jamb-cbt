@@ -173,6 +173,13 @@ function Corrections() {
             const t = list.filter(x => String(cur.topic || '').toLowerCase().includes(x.toLowerCase())).sort((a, b) => b.length - a.length)[0]
             return t ? <a href={`/learn?subject=${encodeURIComponent(cur.subject)}&topic=${encodeURIComponent(t)}`} className="inline-block mt-3 text-xs font-black text-[#0A2463] bg-white border-2 border-[#0A2463] rounded-lg px-3 py-2">📘 Revise this topic: {t}</a> : null
           })()}
+          {(() => {   // 🤖 ask the AI tutor about this question (SQL section 38 / app/tutor)
+            const L = 'ABCDE', opts: string[] = cur.options || []
+            const ctx = [`Subject: ${cur.subject}${cur.topic ? ' - ' + cur.topic : ''}`, `Question: ${cur.question}`, ...opts.map((o, k) => `${L[k]}. ${o}`),
+              typeof cur.correct === 'number' && cur.correct >= 0 ? `Correct answer: ${L[cur.correct]}` : '', typeof ans[idx] === 'number' ? `I chose: ${L[ans[idx]]}` : 'I did not answer it.',
+              cur.explanation ? `App explanation: ${cur.explanation}` : ''].filter(Boolean).join('\n').slice(0, 2800)
+            return <a href={`/tutor?ctx=${encodeURIComponent(ctx)}`} className="inline-block mt-3 ml-2 text-xs font-black text-white rounded-lg px-3 py-2" style={{ background: 'linear-gradient(120deg,#4338CA,#7C3AED)' }}>🤖 Ask Erudite AI about this</a>
+          })()}
         </div>
 
         <div className="flex gap-2 mt-4">

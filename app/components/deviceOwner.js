@@ -6,7 +6,7 @@
 // packed away under "eet_u_<their id>" and the new account gets back its own data (or a clean sheet).
 // Key "eet_owner" remembers which account the live keys belong to.
 export const PER_USER_KEYS = [
-  'eet_results', 'eet_last_result', 'eet_combo', 'eet_novel', 'eet_game_best', 'eet_game_subject',
+  'eet_tutor_chat', 'eet_results', 'eet_last_result', 'eet_combo', 'eet_novel', 'eet_game_best', 'eet_game_subject',
   'eet_session', 'eet_time', 'eet_ans', 'eet_marked', 'eet_ended', 'eet_pending',
   'eet_subjects', 'eet_mode', 'eet_custom', 'eet_quick_pref', 'eet_practice_pref',
   'eet_qotd', 'eet_wotd', 'eet_trivia', 'eet_trivia_best', 'eet_plan_rang', 'eet_wrapped_seen', 'eet_days', 'eet_plays',
