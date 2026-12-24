@@ -5,6 +5,9 @@
 // Words come from the free Free Dictionary API (api.dictionaryapi.dev, no key needed). Looked-up words are kept on the
 // phone (localStorage eet_dict, newest 300) so they open again offline, and the 366 Word of the Day words
 // (public/words.json) always work offline.
+// BROWSE (user, Dec 24): the page opens on the full A-Z word list (public/dict/<letter>.json, 41,762 headwords from
+// SCOWL size 60, english + british, plurals/-ed/-ing folded in; licence public/dict/COPYRIGHT.txt). Typing filters the
+// list as you type (words starting with what you typed); tap a word or press Search to open its meaning.
 import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
@@ -21,6 +24,13 @@ const saveCache = (w: string, e: Entry) => {
     const keys = Object.keys(all); if (keys.length > 300) keys.slice(0, keys.length - 300).forEach(k => delete all[k])
     localStorage.setItem('eet_dict', JSON.stringify(all))
   } catch {}
+}
+const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('')
+const PAGE = 300
+const letterCache: Record<string, string[]> = {}
+async function loadLetter(l: string): Promise<string[]> {
+  if (letterCache[l]) return letterCache[l]
+  try { const r = await fetch(`/dict/${l}.json`); const d = r.ok ? await r.json() : []; letterCache[l] = Array.isArray(d) ? d : []; return letterCache[l] } catch { return [] }
 }
 const readRecent = (): string[] => { try { return JSON.parse(localStorage.getItem('eet_dict_recent') || '[]') } catch { return [] } }
 
@@ -141,10 +151,52 @@ export default function Dictionary() {
                   <button onClick={() => { setRecent([]); try { localStorage.removeItem('eet_dict_recent') } catch {} }} className="text-[11px] font-bold text-gray-500">Clear</button></div>
                 <div className="flex flex-wrap gap-2 mt-2">{recent.map(w => <button key={w} onClick={() => look(w)} className="text-sm font-bold px-3 py-1.5 rounded-full bg-[#F5F7FF] border text-[#0A2463]">{w}</button>)}</div>
               </div>)}
-            <p className="text-xs text-gray-500 px-1">Tip: tap a synonym or antonym to look it up. Words you open stay on your phone for offline use.</p>
+            <WordBrowser typed={q} onPick={look} />
+            <p className="text-[10px] text-gray-400 px-1">Word list: SCOWL (Kevin Atkinson). Meanings: Free Dictionary API (Wiktionary).</p>
           </>
         )}
       </div>
+    </div>
+  )
+}
+
+// full word list: A-Z bar + list that grows as you scroll; filters by what is typed in the search box
+function WordBrowser({ typed, onPick }: { typed: string, onPick: (w: string) => void }) {
+  const [letter, setLetter] = useState('a')
+  const [words, setWords] = useState<string[] | null>(null)
+  const [shown, setShown] = useState(PAGE)
+  const [total, setTotal] = useState(0)
+  const more = useRef<HTMLDivElement>(null)
+  const top = useRef<HTMLDivElement>(null)
+  const prefix = clean(typed).replace(/[ ']/g, '')
+  const active = /^[a-z]/.test(prefix) ? prefix[0] : letter
+  useEffect(() => { fetch('/dict/index.json').then(r => r.json()).then(d => setTotal(d.total || 0), () => {}) }, [])
+  useEffect(() => { let a = true; setWords(null); loadLetter(active).then(w => { if (a) { setWords(w); setShown(PAGE) } }); return () => { a = false } }, [active])
+  const list = (words || []).filter(w => !prefix || w.startsWith(prefix))
+  useEffect(() => {
+    const el = more.current; if (!el) return
+    const io = new IntersectionObserver(e => { if (e[0].isIntersecting) setShown(n => n + PAGE) }, { rootMargin: '600px' })
+    io.observe(el); return () => io.disconnect()
+  }, [words, prefix])
+  const pick = (l: string) => { setLetter(l); setShown(PAGE); try { top.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }) } catch {} }
+  return (
+    <div ref={top} className="bg-white rounded-2xl border scroll-mt-36">
+      <div className="sticky top-[116px] z-10 bg-white rounded-t-2xl border-b px-2 py-2">
+        <div className="flex flex-wrap justify-center gap-1">
+          {LETTERS.map(l => <button key={l} onClick={() => pick(l)} disabled={!!prefix}
+            className={`w-8 h-8 rounded-lg text-sm font-black uppercase ${active === l ? 'bg-[#0A2463] text-white' : 'bg-[#F5F7FF] text-[#0A2463]'} disabled:opacity-60`}>{l}</button>)}
+        </div>
+      </div>
+      <div className="px-4 pt-3 flex items-baseline gap-2">
+        <p className="font-black text-[#0A2463] text-2xl uppercase" style={DISPLAY}>{prefix ? `“${prefix}…”` : active}</p>
+        <p className="text-xs text-gray-500">{words ? `${list.length.toLocaleString()} word${list.length === 1 ? '' : 's'}` : 'Loading…'}{!prefix && total ? ` · ${total.toLocaleString()} in the dictionary` : ''}</p>
+      </div>
+      {words && !list.length && <p className="px-4 py-4 text-sm text-gray-500">No word in the list starts with “{prefix}”. Press Search to look it up anyway.</p>}
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-2 px-2 pb-3 pt-1">
+        {list.slice(0, shown).map(w => <button key={w} onClick={() => onPick(w)} className="text-left px-2 py-2 rounded-lg text-[15px] text-[#14213D] hover:bg-[#F5F7FF] active:bg-[#EEF2FF] break-words">{w}</button>)}
+      </div>
+      {list.length > shown && <div ref={more} className="text-center pb-4"><button onClick={() => setShown(n => n + PAGE)} className="text-xs font-bold text-[#0A2463] border rounded-lg px-4 py-2">Show more</button></div>}
+      {words && list.length > 0 && list.length <= shown && !prefix && active !== 'z' && <div className="text-center pb-4"><button onClick={() => pick(LETTERS[LETTERS.indexOf(active) + 1])} className="text-xs font-black text-white bg-[#0A2463] rounded-lg px-4 py-2">Next: {LETTERS[LETTERS.indexOf(active) + 1].toUpperCase()} →</button></div>}
     </div>
   )
 }

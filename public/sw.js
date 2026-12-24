@@ -6,7 +6,7 @@
       - /api/* (payments, Monthly Assessment, emails...) and Supabase are NEVER cached
    2. Shows PHONE PUSH NOTIFICATIONS sent by the server (app/api/notify/_push.ts) and opens the app when tapped.
    On localhost (npm run dev) nothing is cached, so code you are editing is never stale. */
-const VERSION = 'eet-v5'
+const VERSION = 'eet-v6'
 const STATIC = VERSION + '-static', DATA = VERSION + '-data', PAGES = VERSION + '-pages'
 const LOCAL = ['localhost', '127.0.0.1', '[::1]'].includes(self.location.hostname)
 
@@ -107,7 +107,7 @@ self.addEventListener('fetch', (e) => {
   if (p.startsWith('/api/') || req.headers.has('range')) return
   if (req.headers.get('RSC') || url.searchParams.has('_rsc')) return
   if (p.startsWith('/_next/static/')) return e.respondWith(cacheFirst(STATIC, req))
-  if (p.startsWith('/questions/') || p.startsWith('/notes/') || p.startsWith('/formulas/') || p === '/words.json') return e.respondWith(staleWhileRevalidate(DATA, req, e))
+  if (p.startsWith('/questions/') || p.startsWith('/notes/') || p.startsWith('/formulas/') || p.startsWith('/dict/') || p === '/words.json') return e.respondWith(staleWhileRevalidate(DATA, req, e))
   if (/\.(png|jpe?g|webp|gif|svg|ico|woff2?|ttf)$/i.test(p)) return e.respondWith(cacheFirst(STATIC, req))
   if (req.mode === 'navigate') return e.respondWith(networkFirstPage(req, e))
 })
