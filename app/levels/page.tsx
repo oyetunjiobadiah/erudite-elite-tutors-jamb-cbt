@@ -50,11 +50,11 @@ export default function LevelsPage() {
                 <div key={l.name} className={`flex items-center gap-3 rounded-xl p-3 border ${here ? 'border-[#D4AF37] bg-[#FFFBEA] ring-2 ring-[#D4AF37]/40' : done ? 'border-green-200 bg-green-50' : 'border-gray-100 bg-gray-50'}`}>
                   <span className={`w-12 h-12 rounded-2xl flex items-center justify-center text-2xl shrink-0 ${done || here ? 'bg-white shadow' : 'bg-gray-200 grayscale opacity-60'}`}>{l.icon}</span>
                   <div className="flex-1 min-w-0">
-                    <p className={`font-black ${done || here ? 'text-[#0A2463]' : 'text-gray-500'}`}>Level {i + 1}: {l.name}</p>
+                    <p className={`font-black break-words ${done || here ? 'text-[#0A2463]' : 'text-gray-500'}`}>Level {i + 1}: {l.name}</p>
                     <p className="text-[11px] text-gray-500">{l.tag}</p>
                     <p className="text-[11px] font-bold text-gray-600">{l.xp.toLocaleString()} XP</p>
                   </div>
-                  <span className={`text-[10px] font-black rounded-full px-2 py-1 whitespace-nowrap ${here ? 'bg-[#D4AF37] text-[#0A2463]' : done ? 'bg-green-600 text-white' : 'bg-gray-200 text-gray-600'}`}>
+                  <span className={`shrink-0 max-w-[6.5rem] text-center leading-tight text-[10px] font-black rounded-full px-2 py-1 ${here ? 'bg-[#D4AF37] text-[#0A2463]' : done ? 'bg-green-600 text-white' : 'bg-gray-200 text-gray-600'}`}>
                     {here ? 'YOU ARE HERE' : done ? '✓ Reached' : `🔒 ${need.toLocaleString()} XP to go`}
                   </span>
                 </div>

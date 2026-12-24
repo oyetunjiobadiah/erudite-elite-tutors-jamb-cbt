@@ -240,6 +240,13 @@ export default function Exam() {
           // Literature set-text topics (e.g. "Drama Texts - African"): the questions of the books in that group
           const setGroup = setTextGroup(sub, topic)
           if (setGroup) pool = [...pool, ...(await setTextQuestions(setGroup))]
+          // English topic "Wounds to Wings" (Study Mode / Practice by Topic / Learning Portal): the text's own bank
+          if (sub === 'English' && topic && topic.toLowerCase() === USE_OF_ENGLISH_TEXT.toLowerCase()) {
+            for (const f of novelFiles(USE_OF_ENGLISH_TEXT)) {
+              const tq = await fetchQuestions(f)
+              if (tq.length) { pool = [...pool, ...tq.map((q: any) => ({ ...q, topic: q.topic ? `${USE_OF_ENGLISH_TEXT} - ${q.topic}` : USE_OF_ENGLISH_TEXT, novel: USE_OF_ENGLISH_TEXT }))]; break }
+            }
+          }
           // "Practise my weak topics" (My Progress): only the listed topics of this subject, "Subject|Topic"
           if (Array.isArray(c?.topics) && c.topics.length) {
             const mine = c.topics.filter((t: string) => t.startsWith(sub + '|')).map((t: string) => t.slice(sub.length + 1).toLowerCase())

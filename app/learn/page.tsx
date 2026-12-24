@@ -35,7 +35,7 @@ import TopicResources from '../components/TopicResources'
 import { PREMIUM_PRICE, naira } from '../components/payments'
 import FormulaBook, { hasFormulaBook } from '../components/FormulaBook'
 import ClassVideos from '../components/ClassVideos'
-import { usePlayApp } from '../components/playApp'
+import { useNoBuy } from '../components/playApp'
 
 const file = (subject: string) => subject.toLowerCase()
 const getJSON = async (path: string): Promise<any[]> => {
@@ -46,7 +46,7 @@ const L = ['A', 'B', 'C', 'D', 'E']
 
 export default function Learn() {
   const router = useRouter()
-  const play = usePlayApp()   // Play Store app: no buy buttons (Google Play rule); locked items just say they are Premium
+  const play = useNoBuy()   // Play Store app: no buy buttons (Google Play rule); locked items just say they are Premium
   const goPremium = () => { if (play) alert('This is part of Premium. Premium cannot be bought in this app.'); else router.push('/payment') }
   const [subject, setSubject] = useState('')
   const [topic, setTopic] = useState('')
@@ -94,7 +94,11 @@ export default function Learn() {
     if (!subject) return
     setSubTab(t => (t === 'formulas' && !hasFormulaBook(subject) ? 'topics' : t))
     setLoading(true); setTopic(''); setNotes({}); setBank([])
-    Promise.all([getJSON(`/notes/${file(subject)}.json`), getJSON(`/questions/${file(subject)}.json`)]).then(([n, b]) => {
+    // English also gets the Use of English text's own bank (wounds-to-wings.json), tagged with its topic name, for flashcards
+    const textBank = subject === 'English'
+      ? getJSON('/questions/wounds-to-wings.json').then(t => t.map((q: any) => ({ ...q, topic: q.topic ? `Wounds to Wings - ${q.topic}` : 'Wounds to Wings' })))
+      : Promise.resolve([] as any[])
+    Promise.all([getJSON(`/notes/${file(subject)}.json`), getJSON(`/questions/${file(subject)}.json`).then(async q => [...(Array.isArray(q) ? q : []), ...(await textBank)])]).then(([n, b]) => {
       const map: Record<string, any> = {}
       n.forEach((x: any) => { if (x?.topic) map[x.topic] = x })
       setNotes(map); setBank(b); setLoading(false)

@@ -10,7 +10,8 @@ import '../components/offlineAuth'   // keeps students logged in when offline
 import { useProfile, premiumActive } from '../components/useProfile'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { PREMIUM_PRICE, naira, fmtDate, daysLeft, startPayment } from '../components/payments'
-import { usePlayApp } from '../components/playApp'
+import { usePlayApp, canPlayBill } from '../components/playApp'
+import { playPrice, buyWithPlay, restorePlayPurchases } from '../components/playBilling'
 
 const PERKS = [
   'Full lesson notes for every topic in all 13 subjects (not just the first 20%)',
@@ -60,6 +61,10 @@ export default function PaymentPage() {
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState('')
   const [receipt, setReceipt] = useState<any>(null)
+  // Google Play Billing (Play Store app built with Play Billing on): Premium is bought through Google Play
+  const [playBill, setPlayBill] = useState(false)
+  const [gPrice, setGPrice] = useState<string | null>(null)
+  const [refresh, setRefresh] = useState(0)
 
   useEffect(() => {
     supabase.auth.getSession().then(({ data }) => {
@@ -73,7 +78,24 @@ export default function PaymentPage() {
     if (!user?.id) return
     supabase.from('payments').select('*').eq('user_id', user.id).order('created_at', { ascending: false })
       .then(({ data, error }: any) => setHistory(error ? [] : (data || [])), () => setHistory([]))
+  }, [user?.id, refresh])
+
+  // Play app: show Google's price and finish any purchase that was paid but not confirmed
+  useEffect(() => {
+    if (!user?.id || !canPlayBill()) return
+    setPlayBill(true)
+    playPrice().then(setGPrice)
+    restorePlayPurchases().then(n => { if (n) { prof.reload?.(); setRefresh(x => x + 1); setMsg('✅ Your Google Play payment has been confirmed. Premium is on.') } })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user?.id])
+
+  const payPlay = async () => {
+    setBusy(true); setMsg('')
+    const r: any = await buyWithPlay()
+    setBusy(false)
+    if (r.ok) { prof.reload?.(); setRefresh(x => x + 1); setMsg('✅ Payment confirmed. Premium is on for another year. Thank you!') }
+    else if (r.message) setMsg(r.message)
+  }
 
   const pay = async () => {
     setBusy(true); setMsg('')
@@ -125,7 +147,23 @@ export default function PaymentPage() {
         )}
 
         {/* plan card (not in the Play Store app) */}
-        {play ? (
+        {playBill ? (
+          <div className="rounded-2xl overflow-hidden shadow-lg bg-white border-4 border-[#D4AF37]">
+            <div className="p-5 text-white text-center" style={{ background: 'linear-gradient(135deg,#0A2463,#6D28D9)' }}>
+              <p className="text-xs font-bold text-[#D4AF37] tracking-widest">STUDENT PREMIUM</p>
+              <p className="text-4xl font-black mt-1" style={DISPLAY}>{gPrice || '…'}</p>
+              <p className="text-sm text-white/80">for 1 year</p>
+            </div>
+            <div className="p-5">
+              <ul className="space-y-2 text-sm">{PERKS.map(t => <li key={t} className="flex gap-2"><span className="text-green-600 font-black">✓</span><span>{t}</span></li>)}</ul>
+              {msg && <p className={`mt-4 text-sm font-bold rounded-lg p-3 border ${msg.startsWith('✅') ? 'text-green-800 bg-green-50 border-green-200' : 'text-red-700 bg-red-50 border-red-200'}`}>{msg}</p>}
+              <button onClick={payPlay} disabled={busy || !user} className="mt-5 w-full bg-[#D4AF37] text-[#0A2463] font-black py-3.5 rounded-xl shadow disabled:opacity-50">
+                {busy ? 'Opening Google Play…' : own && !trial ? '🔁 Renew for 1 more year with Google Play' : '⭐ Get Premium with Google Play'}
+              </button>
+              <p className="text-[11px] text-gray-500 text-center mt-2">🔒 Paid securely through Google Play. Premium starts as soon as Google confirms the payment, and works wherever you log in.</p>
+            </div>
+          </div>
+        ) : play ? (
           <div className="rounded-2xl shadow bg-white border-2 border-[#E5E9F5] p-5 text-center">
             <p className="text-3xl">⭐</p>
             <p className="font-black text-[#0A2463] mt-1">Premium cannot be bought in this app.</p>

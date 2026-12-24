@@ -8,7 +8,7 @@
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { supabase } from '../../lib/supabase'
-import { usePlayApp } from './playApp'
+import { useNoBuy } from './playApp'
 
 export const FREE_GAME_PLAYS = 3
 export const FREE_CHALLENGES = 1
@@ -63,7 +63,7 @@ export function PlaysLeft({ lim, game, dark = false }) {
 
 // pop-up when the free plays are used up
 export function LimitModal({ game, onClose, onPremium }) {
-  const play = usePlayApp()   // Play Store app: no buy button (Google Play rule)
+  const play = useNoBuy()   // Play Store app: no buy button (Google Play rule)
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
   if (!game || !mounted) return null

@@ -102,7 +102,7 @@ export default function OfflinePack() {
           <p className="text-xs font-bold text-[#0A2463] mt-1">Downloading… {pct}% (keep this page open)</p>
         </div>
       ) : (
-        <div className="grid sm:grid-cols-2 gap-2 mt-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-3">
           <button onClick={() => run(subs)} className="bg-[#0A2463] text-white font-black text-sm py-3 rounded-xl">My subjects (about {sizeOf(subs)} MB)<span className="block text-[10px] font-normal opacity-80">{subs.join(', ')}</span></button>
           <button onClick={() => run(all)} className="border-2 border-[#0A2463] text-[#0A2463] font-black text-sm py-3 rounded-xl">All 13 subjects (about {sizeOf(all)} MB)<span className="block text-[10px] font-normal opacity-70">Best on Wi-Fi</span></button>
         </div>

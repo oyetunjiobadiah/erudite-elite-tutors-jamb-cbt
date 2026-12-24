@@ -7,6 +7,9 @@
 //   - the first page opened by the Play app has a referrer "android-app://<package id>", or
 //   - the start address has ?src=play (set this as the Start URL in PWABuilder: /dashboard?src=play).
 // The answer is kept in sessionStorage: it lasts while the Play app is open and never leaks into Chrome tabs.
+// GOOGLE PLAY BILLING (Dec 23): when the Play app was built with Play Billing on (PWABuilder: "Enable Play Billing"),
+// Chrome gives it window.getDigitalGoodsService. Then Premium IS sold in the Play app, through Google Play
+// (components/playBilling.js), and the buy buttons show again. Websites in a browser keep using Paystack.
 import { useEffect, useState } from 'react'
 
 const KEY = 'eet_play_app'
@@ -32,4 +35,17 @@ export function usePlayApp() {
   const [play, setPlay] = useState(false)
   useEffect(() => { setPlay(detectPlayApp()) }, [])
   return play
+}
+
+// true when this is the Play app AND Google Play Billing is available in it
+export function canPlayBill() {
+  if (typeof window === 'undefined') return false
+  return detectPlayApp() && typeof window.getDigitalGoodsService === 'function' && typeof window.PaymentRequest === 'function'
+}
+
+// React hook for buy buttons: true = hide them (Play app without Play Billing). Website and Play-with-billing = false.
+export function useNoBuy() {
+  const [v, setV] = useState(false)
+  useEffect(() => { setV(detectPlayApp() && !canPlayBill()) }, [])
+  return v
 }

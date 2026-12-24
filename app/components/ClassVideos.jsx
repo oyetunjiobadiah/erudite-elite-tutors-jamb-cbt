@@ -154,7 +154,7 @@ export default function ClassVideos({ subject = '', premium = false, canAll = fa
       {err && <p className="text-xs text-gray-500 bg-white rounded-xl p-3 mt-3">{err}</p>}
       {list === null ? <p className="text-center text-sm text-gray-500 py-10">Loading recordings…</p>
         : !shown.length ? <div className="bg-white rounded-2xl p-8 text-center mt-3"><p className="text-4xl">🎥</p><p className="font-black text-[#0A2463] mt-2">No recordings yet</p><p className="text-xs text-gray-500 mt-1">{canPost ? 'Add the recording of your last class with “＋ Add recording”.' : 'Recordings of your classes will appear here after each class.'}</p></div>
-        : <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">
+        : <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">
             {shown.map(v => {
               const locked = !premium && !freeIds.has(v.id), y = ytId(v.url), seen = watched.includes(v.id)
               return (

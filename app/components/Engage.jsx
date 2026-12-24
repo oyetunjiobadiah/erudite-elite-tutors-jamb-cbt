@@ -337,7 +337,7 @@ export function SchoolParentCard({ profile = /** @type {any} */ (null), results 
         <input list="eet-schools" value={f.school} maxLength={80} onChange={e => setF({ ...f, school: e.target.value })} placeholder="e.g. Kings College, Lagos" className="w-full border rounded-lg px-3 py-2.5 mt-1 text-sm font-normal" />
         <datalist id="eet-schools">{schools.map(s => <option key={s.name} value={s.name} />)}</datalist></label>
       <p className="text-[11px] text-gray-500 -mt-1">Pick your school from the list when it shows, so everyone from your school is counted together.</p>
-      <div className="grid sm:grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <label className="block text-xs font-bold text-gray-600">Parent's email
           <input type="email" value={f.email} onChange={e => setF({ ...f, email: e.target.value })} placeholder="parent@email.com" className="w-full border rounded-lg px-3 py-2.5 mt-1 text-sm font-normal" /></label>
         <label className="block text-xs font-bold text-gray-600">Parent's WhatsApp number

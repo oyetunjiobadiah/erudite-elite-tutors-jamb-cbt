@@ -266,10 +266,10 @@ export default function AdminPage() {
                 return (
                   <div key={p.id} className="bg-white rounded-xl border p-3 flex flex-col md:flex-row md:items-center gap-2">
                     <div className="flex-1 min-w-0">
-                      <p className="font-bold text-sm text-[#0A2463] truncate">{p.full_name || '(no name)'} <span className={`ml-1 text-[10px] px-2 py-0.5 rounded-full ${ROLE_STYLE[role]}`}>{ROLE_LABEL[role]}</span></p>
-                      <p className="text-xs text-gray-500 truncate">{p.email}</p>
+                      <p className="font-bold text-sm text-[#0A2463] [overflow-wrap:anywhere]">{p.full_name || '(no name)'} <span className={`ml-1 inline-block whitespace-nowrap text-[10px] px-2 py-0.5 rounded-full ${ROLE_STYLE[role]}`}>{ROLE_LABEL[role]}</span></p>
+                      <p className="text-xs text-gray-500 [overflow-wrap:anywhere]">{p.email}</p>
                       {(p.phone || p.state) && <p className="text-[11px] text-gray-500 truncate">{[p.phone && `📞 ${p.phone}`, p.state && `📍 ${p.state}`].filter(Boolean).join(' · ')}</p>}
-                      {(centresOf[p.id] || []).length > 0 && <p className="text-[11px] text-[#0A2463] font-bold truncate">🏫 {centresOf[p.id].join(', ')}</p>}
+                      {(centresOf[p.id] || []).length > 0 && <p className="text-[11px] text-[#0A2463] font-bold [overflow-wrap:anywhere]">🏫 {centresOf[p.id].join(', ')}</p>}
                       <p className={`text-[11px] font-bold mt-0.5 ${prem ? 'text-green-700' : 'text-gray-400'}`}>{prem ? `⭐ ${p.trial_until && new Date(p.trial_until).getTime() === new Date(p.premium_until).getTime() ? 'Free trial' : 'Premium'} until ${fmtDate(p.premium_until)}` : p.premium_until ? `Premium expired ${fmtDate(p.premium_until)}` : 'Free plan'}</p>
                     </div>
                     <div className="flex gap-2 flex-wrap">
@@ -302,7 +302,7 @@ export default function AdminPage() {
             <div className="bg-white rounded-xl border p-4">
               <p className="font-black text-[#0A2463]">➕ Create a tutorial centre</p>
               <p className="text-[11px] text-gray-500">For a tutorial that has paid you. The director must have signed up in the app first (leave the email empty to set it later). Tutorials can also register themselves under My Tutorial; they appear below as pending.</p>
-              <div className="grid md:grid-cols-4 gap-2 mt-2">
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-2 mt-2 [&>*]:min-w-0">
                 <input value={newC.name} onChange={e => setNewC({ ...newC, name: e.target.value })} placeholder="Tutorial name" className="border rounded-lg px-3 py-2 text-sm md:col-span-2" />
                 <input value={newC.city} onChange={e => setNewC({ ...newC, city: e.target.value })} placeholder="City" className="border rounded-lg px-3 py-2 text-sm" />
                 <select value={newC.years} onChange={e => setNewC({ ...newC, years: Number(e.target.value) })} className="border rounded-lg px-3 py-2 text-sm font-bold">
@@ -334,7 +334,7 @@ export default function AdminPage() {
                   <div className="flex-1 min-w-0">
                     <p className="font-black text-[#0A2463] text-sm">{c.name} <span className={`ml-1 text-[10px] px-2 py-0.5 rounded-full ${st === 'active' ? 'bg-green-100 text-green-800' : st === 'pending' ? 'bg-yellow-100 text-yellow-800' : 'bg-red-100 text-red-700'}`}>{st === 'active' ? `Active until ${fmtDate(c.paid_until)}` : st === 'expired' ? `Expired ${fmtDate(c.paid_until)}` : st === 'pending' ? 'Waiting for approval' : 'Suspended'}</span></p>
                     <p className="text-[11px] text-gray-500">{[c.city, c.phone, c.contact_email].filter(Boolean).join(' · ')}</p>
-                    <p className="text-[11px] text-gray-600">Director: {dir ? `${dir.full_name || ''} (${dir.email})` : c.director_id ? '…' : 'not set'} · {mem.filter(m => m.role === 'teacher').length}{plan ? `/${plan.max_staff ?? '∞'}` : ''} tutors · {mem.filter(m => m.role === 'student').length}{plan ? `/${plan.max_students ?? '∞'}` : ''} students</p>
+                    <p className="text-[11px] text-gray-600 [overflow-wrap:anywhere]">Director: {dir ? `${dir.full_name || ''} (${dir.email})` : c.director_id ? '…' : 'not set'} · {mem.filter(m => m.role === 'teacher').length}{plan ? `/${plan.max_staff ?? '∞'}` : ''} tutors · {mem.filter(m => m.role === 'student').length}{plan ? `/${plan.max_students ?? '∞'}` : ''} students</p>
                     {keys[c.id] && <p className="text-[11px] font-mono font-bold text-[#0A2463]">Key: {keys[c.id]}</p>}
                     {!c.logo_url && <p className="text-[11px] font-bold text-amber-700">⚠️ No logo{c.status === 'pending' ? ': check the tutorial is real before approving' : ''}</p>}
                     {c.logo_url && c.status === 'pending' && <p className="text-[11px] font-bold text-[#0A2463]">🔍 Tap the logo to check it before approving.</p>}
@@ -370,7 +370,7 @@ export default function AdminPage() {
               : resLoading ? <p className="text-center text-sm text-gray-500 py-8">Loading results…</p>
               : !report ? <p className="text-center text-sm text-gray-500 py-8">No online results yet for {student.full_name || student.email}. Results are saved online from now on, each time they finish an exam while signed in.</p>
               : (
-                <div className="grid md:grid-cols-2 gap-3 mt-3">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
                   <div className="bg-white rounded-xl border p-4">
                     <p className="font-black text-[#0A2463]">{student.full_name || student.email}</p>
                     <div className="grid grid-cols-3 gap-2 mt-3 text-center">

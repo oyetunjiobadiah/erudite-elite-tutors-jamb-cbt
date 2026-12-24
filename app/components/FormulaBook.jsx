@@ -5,13 +5,13 @@
 // Only subjects with formulas have the tab (FORMULA_SUBJECTS). Free plan: the first 20% of topics; Premium: all.
 import { useEffect, useMemo, useState } from 'react'
 import MathText from './MathText'
-import { usePlayApp } from './playApp'
+import { useNoBuy } from './playApp'
 
 export const FORMULA_SUBJECTS = ['Mathematics', 'Physics', 'Chemistry', 'Biology', 'Economics', 'Accounting', 'Commerce', 'Geography']
 export const hasFormulaBook = (s) => FORMULA_SUBJECTS.includes(s)
 
 export default function FormulaBook({ subject, premium, onOpenTopic, onPremium }) {
-  const play = usePlayApp()   // Play Store app: no buy button (Google Play rule)
+  const play = useNoBuy()   // Play Store app: no buy button (Google Play rule)
   const [data, setData] = useState(null)
   const [err, setErr] = useState('')
   const [q, setQ] = useState('')

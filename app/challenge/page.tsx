@@ -15,7 +15,7 @@ import '../components/offlineAuth'   // keeps students logged in when offline
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { markActive, useProfile } from '../components/useProfile'
 import { useFreeLimits } from '../components/freeLimits'
-import { usePlayApp } from '../components/playApp'
+import { useNoBuy } from '../components/playApp'
 import { SUBJECTS, TOPICS } from '../data/topics'
 import { withContent } from '../components/contentStore'
 import MathText from '../components/MathText'
@@ -33,7 +33,7 @@ const errMsg = (e: any) => String(e?.message || e || 'Something went wrong').rep
 type View = 'home' | 'create' | 'room' | 'board'
 
 function Shell({ view, msg, onBack, children }: { view: string; msg: string; onBack: () => void; children: any }) {
-  const play = usePlayApp()   // Play Store app: no buy button (Google Play rule)
+  const play = useNoBuy()   // Play Store app: no buy button (Google Play rule)
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-gradient-to-b from-[#0A2463] via-[#1E3A8A] to-[#3B0764] text-white`}>
       <div className="max-w-2xl mx-auto px-4 py-4">

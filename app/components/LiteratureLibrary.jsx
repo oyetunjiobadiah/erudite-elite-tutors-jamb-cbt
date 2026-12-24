@@ -11,6 +11,7 @@ import { supabase } from '../../lib/supabase'
 export const LIT_BUCKET = process.env.NEXT_PUBLIC_LITERATURE_BUCKET || 'literature'
 
 export const LIT_TEXTS = [
+  { group: 'Use of English', title: 'Wounds to Wings', author: 'Samuel Adekoya', keys: ['wounds'] },
   { group: 'Drama - African', title: 'The Marriage of Anansewa', author: 'Efua Sutherland', keys: ['anansewa'] },
   { group: 'Drama - African', title: 'Once Upon an Elephant', author: 'Bosede Ademilua-Afolayan', keys: ['elephant'] },
   { group: 'Drama - Non-African', title: 'A Man for All Seasons', author: 'Robert Bolt', keys: ['all seasons', 'all-seasons', 'man for all'] },
@@ -33,7 +34,7 @@ export const LIT_TEXTS = [
   { group: 'Poetry - Non-African', title: 'Digging', author: 'Seamus Heaney', keys: ['digging'] },
   { group: 'Poetry - Non-African', title: 'Still I Rise', author: 'Maya Angelou', keys: ['still i rise', 'still-i-rise'] },
 ]
-const GROUPS = ['Drama - African', 'Drama - Non-African', 'Prose - African', 'Prose - Non-African', 'Poetry - African', 'Poetry - Non-African']
+const GROUPS = ['Use of English', 'Drama - African', 'Drama - Non-African', 'Prose - African', 'Prose - Non-African', 'Poetry - African', 'Poetry - Non-African']
 
 const norm = s => s.toLowerCase().replace(/[_]+/g, ' ')
 // longer / more specific keys first, so "night" never grabs another file before Soyinka's poem is checked
@@ -85,7 +86,7 @@ export default function LiteratureLibrary({ onPractice }) {
       {msg && <p className="mt-3 text-xs font-bold text-amber-700 bg-amber-50 border border-amber-200 rounded-xl p-3">{msg}</p>}
       {GROUPS.map(g => (
         <div key={g} className="mt-4">
-          <h3 className="font-black text-[#0A2463] text-sm">{g.startsWith('Poetry') ? '🖋️' : g.startsWith('Drama') ? '🎭' : '📘'} {g}</h3>
+          <h3 className="font-black text-[#0A2463] text-sm">{g === 'Use of English' ? '✍️ Use of English text (compulsory for all candidates)' : <>{g.startsWith('Poetry') ? '🖋️' : g.startsWith('Drama') ? '🎭' : '📘'} {g}</>}</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
             {LIT_TEXTS.filter(t => t.group === g).map(t => {
               const has = files && findFile(t, files)
@@ -93,7 +94,7 @@ export default function LiteratureLibrary({ onPractice }) {
                 <div key={t.title} className="bg-white rounded-xl p-4 shadow-sm border">
                   <p className="font-bold text-sm">{t.title}</p>
                   <p className="text-xs text-gray-500">{t.author}</p>
-                  <span className="inline-block mt-2 text-[10px] bg-[#FFF8DC] text-[#0A2463] font-bold px-2 py-0.5 rounded-full border border-[#D4AF37]">JAMB 2026–2030</span>
+                  <span className="inline-block mt-2 text-[10px] bg-[#FFF8DC] text-[#0A2463] font-bold px-2 py-0.5 rounded-full border border-[#D4AF37]">{t.group === 'Use of English' ? 'OFFICIAL JAMB TEXT' : 'JAMB 2026–2030'}</span>
                   <div className="flex gap-2 mt-3">
                     <button onClick={() => read(t)} disabled={files === null} className={`flex-1 py-2 rounded-lg text-xs font-bold ${has ? 'bg-[#0A2463] text-white' : 'bg-gray-100 text-gray-500'}`}>{files === null ? 'Loading…' : has ? '📖 Read Now' : 'Not uploaded yet'}</button>
                     <button onClick={() => onPractice(t.title)} className="flex-1 bg-[#D4AF37] text-[#0A2463] py-2 rounded-lg text-xs font-bold">Practice Questions</button>

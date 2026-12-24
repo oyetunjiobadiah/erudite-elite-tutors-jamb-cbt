@@ -133,7 +133,7 @@ export default function ProfilePage() {
             <input value={f.name} onChange={e => setF({ ...f, name: e.target.value })} className="w-full border rounded-lg px-3 py-2.5 mt-1 text-sm font-normal" /></label>
           <label className="block text-xs font-bold text-gray-600">Nickname <span className="font-normal text-gray-400">(shown on your dashboard, optional)</span>
             <input value={f.nickname} maxLength={30} onChange={e => setF({ ...f, nickname: e.target.value })} placeholder="e.g. Tunji" className="w-full border rounded-lg px-3 py-2.5 mt-1 text-sm font-normal" /></label>
-          <div className="grid sm:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <label className="block text-xs font-bold text-gray-600">Phone number (WhatsApp)
               <input value={f.phone} inputMode="tel" onChange={e => setF({ ...f, phone: e.target.value })} placeholder="0803 123 4567" className="w-full border rounded-lg px-3 py-2.5 mt-1 text-sm font-normal" /></label>
             <label className="block text-xs font-bold text-gray-600">State

@@ -140,7 +140,7 @@ export default function AboutEET() {
           <p className="text-sm text-gray-600 mt-3 leading-relaxed">Erudite Elite Tutors is dedicated to the academic fortification of students, particularly JAMBITES and university aspirants. We provide structured WAEC, JAMB and Post-UTME tutorials, CBT preparation, admission guidance and academic consultation for students across Nigeria.</p>
           <p className="text-sm text-gray-600 mt-2 leading-relaxed">We are your trusted space for everything JAMB, O'LEVEL (WASSCE / NECO / GCE), POST-UTME, admission processing and academic guidance.</p>
           <p className="font-bold text-sm text-[#0A2463] mt-4">We keep you updated with:</p>
-          <ul className="mt-2 grid sm:grid-cols-2 gap-1.5">{UPDATES.map(u => <li key={u} className="text-xs text-gray-700 flex gap-2"><LuCheck className="w-4 h-4 shrink-0 text-green-600" aria-hidden="true" />{u}</li>)}</ul>
+          <ul className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-1.5">{UPDATES.map(u => <li key={u} className="text-xs text-gray-700 flex gap-2"><LuCheck className="w-4 h-4 shrink-0 text-green-600" aria-hidden="true" />{u}</li>)}</ul>
         </div>
       </div>
 
@@ -165,7 +165,7 @@ export default function AboutEET() {
           <div className="flex flex-wrap gap-1.5 mt-3">{DEPTS[dept][2].map(s => <span key={s} className="inline-flex items-center gap-1 text-[11px] font-bold bg-white/15 rounded-full px-2.5 py-1"><LuCheck className="w-3 h-3" aria-hidden="true" />{s}</span>)}</div>
           <a href={enroll} {...ext} className={`${btn} mt-4 px-4 py-2 rounded-xl text-xs font-black text-[#0A2463]`} style={{ background: GOLD }}>Enroll for JAMB classes<Out /></a>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">
           {CLASSES.map(([Icon, t, d]) => (
             <div key={t} className="rounded-2xl p-4 border-2 border-[#F3E7B5] bg-gradient-to-br from-white to-[#FFFBEA] flex flex-col">
               <span className="w-10 h-10 rounded-xl flex items-center justify-center bg-[#0A2463] text-[#D4AF37]"><Icon className="w-5 h-5" aria-hidden="true" /></span><p className="font-black text-[#0A2463] text-sm mt-2">{t}</p><p className="text-[11px] text-gray-600 mt-1 flex-1">{d}</p>
@@ -211,7 +211,7 @@ export default function AboutEET() {
       <div className="rounded-3xl p-5 md:p-6 text-white shadow-xl" style={{ background: 'linear-gradient(135deg,#0A2463,#050f2e)' }}>
         <h3 className="text-xl font-black" style={DISPLAY}>Contact us</h3>
         <p className="text-xs text-white/70">Questions? Reach us on any of these.</p>
-        <div className="grid md:grid-cols-2 gap-3 mt-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
           <div className="rounded-2xl p-4 bg-white/10 border border-white/15">
             <p className="text-xs font-black text-[#D4AF37] inline-flex items-center gap-1.5"><LuPhone className="w-3.5 h-3.5" aria-hidden="true" />CALL OR WHATSAPP</p>
             {PHONES.map(([t, n]) => <a key={n} href={`tel:${n}`} className="block text-sm font-bold mt-1.5 hover:text-[#D4AF37]">{t}</a>)}

@@ -12,15 +12,17 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* Dark mode switched off (Dec 24): every page of the app is designed light (white cards, navy text).
+   With this block on, phones in dark mode turned text light grey on white cards, which was hard to read. */
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ---- Erudite TestHub: keep every page inside the phone screen (Dec 24) ---- */
+html, body { max-width: 100%; overflow-x: clip; }   /* nothing can make the page slide sideways */
+body { overflow-wrap: break-word; }                   /* very long words/emails wrap instead of pushing out */
+input, select, textarea { max-width: 100%; }          /* long option text can't widen a form */
+img, video, iframe, canvas { max-width: 100%; }

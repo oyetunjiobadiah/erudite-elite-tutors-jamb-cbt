@@ -75,7 +75,7 @@ export default function GrowthAdmin() {
     g.avgJamb != null ? `• Average JAMB-style score ${g.avgJamb}/400; ${pct(g.pass200)} of papers at 200+, ${pct(g.pass250)} at 250+` : '',
     `• ${n0(g.premium)} students with Premium access, ${n0(g.paying)} paying in the last 12 months; revenue ${naira(g.revenueAll)} to date`,
     `• ${n0(g.centres)} partner tutorial centres on the platform; ${n0(g.referrals)} students joined through friend invites`,
-    '• 13 JAMB subjects, 38,000+ practice questions, full lesson notes for every syllabus topic',
+    '• 13 JAMB subjects, 30,000+ practice questions, full lesson notes for every syllabus topic',
   ].filter(Boolean).join('\n') : '', [g])
   const copy = async () => { try { await navigator.clipboard.writeText(summary); setCopied(true); setTimeout(() => setCopied(false), 2000) } catch {} }
 
@@ -112,13 +112,13 @@ export default function GrowthAdmin() {
             <tbody>{[...series].reverse().map(d => <tr key={d.day} className="border-t"><td className="py-1">{short(d.day)}</td><td className="text-right font-bold">{d.active}</td><td className="text-right">{d.signups}</td></tr>)}</tbody></table>
         </div>
       ) : (
-        <div className="grid lg:grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
           <DayChart title="Active students per day" series={series} field="active" kind="line" />
           <DayChart title="New sign-ups per day" series={series} field="signups" kind="bar" />
         </div>
       )}
 
-      <div className="grid lg:grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
         <div className="bg-white rounded-2xl border p-4">
           <p className="font-black text-[#0A2463] text-sm inline-flex items-center gap-2"><LuTrophy className="w-4 h-4" aria-hidden="true" />Results ({g.days} days)</p>
           {[['200 and above', g.pass200], ['250 and above', g.pass250], ['300 and above', g.pass300]].map(([l, v]) => (
