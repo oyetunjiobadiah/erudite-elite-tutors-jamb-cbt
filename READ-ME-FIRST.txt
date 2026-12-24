@@ -1,22 +1,10 @@
-ERUDITE TEST HUB - UPDATE OF 17 DECEMBER (everything in one go)
+UPDATE 24 DECEMBER: reader, text practice, prizes
 
-This zip contains every file from today's work:
-  - Free plan limits (1 Challenge a Friend game a day, 3 plays of each game a day)
-  - Challenge codes that expire after 30 minutes
-  - Formula Book for 8 subjects (Learning Portal > subject > Formula Book)
-  - Class Videos (Learning Portal > subject > Class Videos, and "All class recordings")
-  - New logo, app icons and the name "Erudite Test Hub"
+1. Extract this zip into your project folder (it replaces the files it contains).
+2. In the project folder run:   npm install
+   (this adds the PDF reader package pdfjs-dist 4.10.38; package.json and package-lock.json are already updated)
+3. Supabase > SQL Editor > New query: paste PRIZES.sql > Run.
+4. git add .   then   git commit -m "Reader, text practice, prizes"   then   git push
 
-STEP 1 - FILES
-  Extract this zip INTO your project folder (the folder that has package.json).
-  When Windows asks, choose "Replace the files in the destination".
-
-STEP 2 - DATABASE (one time)
-  Open Supabase > SQL Editor > New query.
-  Open RUN-THIS-IN-SUPABASE.sql (inside this zip), copy ALL of it, paste, click Run.
-  It is safe to run again later; it never deletes your data.
-  It should end with "Success. No rows returned".
-
-STEP 3 - TEST AND UPLOAD
-  npm run dev   -> check the app on http://localhost:3000
-  Then commit + push to GitHub; Netlify deploys by itself.
+New pages: /read (chapter-by-chapter reader), /text-practice (choose the number of questions), /prize (prizes + bank details).
+Admin: new tab "Prizes". Tutorial classroom: prizes on mock tests.

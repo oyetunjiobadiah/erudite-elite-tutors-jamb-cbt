@@ -1,0 +1,20 @@
+{
+  "_about": "Chapter start pages for the in-app reader (/read). Key = text slug. 'pages' = page count of the PDF (or of all its parts together) these numbers belong to; if the uploaded PDF has a different page count, the reader finds chapters by itself instead. 'p' = PDF page where the chapter starts (1 = first page).",
+  "wounds-to-wings": {
+    "pages": 66,
+    "chapters": [
+      { "t": "Front pages and contents", "p": 1 },
+      { "t": "Chapter 1: Reality Check", "p": 5 },
+      { "t": "Chapter 2: Fragility", "p": 13 },
+      { "t": "Chapter 3: Through the Tides", "p": 17 },
+      { "t": "Chapter 4: Reasons and Reality", "p": 24 },
+      { "t": "Chapter 5: Through the Milestone", "p": 32 },
+      { "t": "Chapter 6: Gratitude", "p": 38 },
+      { "t": "Chapter 7: The Verdict", "p": 42 },
+      { "t": "Chapter 8: The Written Words", "p": 46 },
+      { "t": "Chapter 9: The Four Letters of 'Love'", "p": 50 },
+      { "t": "Chapter 10: The Cost of Freedom", "p": 56 },
+      { "t": "Chapter 11: Collision", "p": 62 }
+    ]
+  }
+}

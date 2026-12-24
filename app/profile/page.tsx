@@ -156,6 +156,11 @@ export default function ProfilePage() {
 
         <SchoolParentCard profile={prof.profile} results={myResults} onSaved={() => prof.reload()} />
         <InviteCard />
+        <a href="/prize" className="mt-4 flex items-center gap-3 bg-white rounded-2xl p-4 shadow-sm border hover:border-[#D4AF37]">
+          <span className="text-2xl">🏆</span>
+          <span className="flex-1 min-w-0"><span className="block font-black text-[#0A2463] text-sm">My prizes</span><span className="block text-[11px] text-gray-500">Prizes you have won and your bank details for payment</span></span>
+          <span className="text-[#0A2463] font-black">›</span>
+        </a>
 
         <div className="bg-white rounded-2xl border p-5">
           <p className="font-black text-[#0A2463] text-lg" style={DISPLAY}>My tutorials</p>

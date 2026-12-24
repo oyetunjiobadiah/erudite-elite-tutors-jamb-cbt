@@ -27,7 +27,7 @@ const sections: LegalSection[] = [
     'Prices may change for future payments; a price change never affects time you have already paid for.',
   ] },
   { h: 'Payments', p: [
-    'Payments are made through Paystack. Premium starts automatically when Paystack confirms the payment. You get a receipt in the app (and by email when emails are set up). If you paid but Premium did not start, contact us with your payment reference.',
+    'On the website, payments are made through Paystack; in the Google Play app, through Google Play. Premium starts automatically when the payment is confirmed. You get a receipt in the app (and by email when emails are set up). If you paid but Premium did not start, contact us with your payment reference.',
   ] },
   { h: 'Refunds', list: [
     'If you were charged twice or by mistake, tell us within 14 days and we will refund the extra payment.',
@@ -43,6 +43,14 @@ const sections: LegalSection[] = [
     'Do not copy, download in bulk, share, sell or publish our questions, lesson notes or other content.',
     'Do not try to break, overload or get around the app\'s security.',
     'Be respectful in live classes and announcements. No bullying, hate, or sharing of other people\'s private details.',
+  ] },
+  { h: 'Prizes', list: [
+    'Monthly Assessment cash prizes: the paper is open to every student, but only Premium members (paid Premium, or students of an active tutorial centre on the app) compete for the cash prizes. You must be Premium when you start the paper. The free trial does not count unless we announce otherwise.',
+    'The prize amounts for each month are shown in the app before the paper opens. Winners are the highest JAMB scores among eligible students; equal scores are decided by the shorter time used, then the earlier submission.',
+    'Winners are told in the app after the month ends and must give bank details (in their own name or a parent\'s or guardian\'s name) within 30 days, or the prize may be cancelled. We may ask for proof of identity before paying.',
+    'Staff, tutors and their close family cannot win. Cheating, sharing answers, using more than one account or any attempt to change a score cancels the prize, and we may close the account.',
+    'Prizes on tutorial tests are offered and paid by that tutorial centre, not by Erudite Elite Tutors. The centre is responsible for paying its winners.',
+    'Prizes are won by skill (exam scores), not by chance. We may change or stop prizes for future months; prizes already confirmed will still be paid.',
   ] },
   { h: 'Our content', p: [
     'The questions, explanations, lesson notes, diagrams and design of the app belong to Erudite Elite Tutors (or are used with permission). You may use them for your own study only. Literature set texts and other works remain the property of their authors and publishers.',

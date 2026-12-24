@@ -6,7 +6,7 @@
 //    35-minute Exam mode, 2-hour full CBT or a custom time; open / close times; results + CSV), Leaderboard.
 //  Students: what is due, assignments (read, attach work, see the mark + feedback), mock tests (one attempt in the real
 //    exam screen, mode "centre" in app/exam/page.tsx), corrections, and where they stand in their tutorial.
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../../lib/supabase'
 import '../../components/offlineAuth'   // keeps students logged in when offline
@@ -421,6 +421,14 @@ function Tests({ cid, staff, canPost }: any) {
               </div>
               <span className={`text-[10px] font-black px-2 py-1 rounded-full whitespace-nowrap ${t.state === 'open' ? 'bg-green-100 text-green-800' : t.state === 'soon' ? 'bg-yellow-100 text-yellow-800' : 'bg-gray-100 text-gray-500'}`}>{t.state === 'open' ? 'OPEN' : t.state === 'soon' ? 'SOON' : 'CLOSED'}</span>
             </div>
+            {(t.prizes || []).length > 0 && (
+              <div className="mt-2 bg-[#FFF8DC] border border-[#D4AF37] rounded-lg px-3 py-2 text-[11px] text-[#0A2463]">
+                <p className="font-black">💰 Prizes: {(t.prizes || []).map((a: number, i: number) => `${['1st', '2nd', '3rd'][i] || i + 1 + 'th'} ₦${Number(a).toLocaleString()}`).join(' · ')}</p>
+                {t.prize_note && <p className="mt-0.5 break-words">{t.prize_note}</p>}
+                {(t.winners || []).length > 0 && <p className="mt-1 font-bold break-words">Winners: {t.winners.map((w: any) => `${['🥇', '🥈', '🥉'][w.rank - 1] || w.rank} ${w.name}${w.me ? ' (you)' : ''}`).join('  ')}</p>}
+                {(t.winners || []).some((w: any) => w.me && w.status !== 'paid') && <a href="/prize" className="inline-block mt-1 font-black underline">You won! Send your bank details ›</a>}
+              </div>
+            )}
             {staff ? <>
               <p className="text-xs font-bold text-[#0A2463] mt-2">{num(t.sat)}/{num(t.students)} students sat it{t.avg != null ? ` · average ${t.avg}%` : ''}</p>
               <div className="flex gap-2 flex-wrap mt-2">
@@ -465,6 +473,9 @@ function TestBuilder({ cid, onDone }: any) {
   const [opens, setOpens] = useState(toLocalInput(new Date()))
   const [closes, setCloses] = useState('')
   const [reveal, setReveal] = useState<'submit' | 'close'>('submit')
+  const [usePrize, setUsePrize] = useState(false)
+  const [prizes, setPrizes] = useState<string[]>(['20000', '10000', '5000'])
+  const [prizeNote, setPrizeNote] = useState('')
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState('')
   const jambLayout = () => {
@@ -512,12 +523,17 @@ function TestBuilder({ cid, onDone }: any) {
         items.push({ subject: q.subject || 'General', topic: 'Set by your tutor', question: q.question.trim(), options: kept.map(x => x.o), correct: kept.findIndex(x => x.i === q.correct), explanation: q.explanation.trim() })
       }
       if (short.length && !confirm(`Some topics have fewer questions than you asked for:\n${short.join('\n')}\n\nCreate the test with ${items.length} questions?`)) { setBusy(false); return }
-      const { error } = await supabase.rpc('save_centre_mock', {
+      const { data: newId, error } = await supabase.rpc('save_centre_mock', {
         p_centre: cid, p_title: title.trim(), p_mode: mode, p_minutes: Number(minutes) || 30, p_items: items,
         p_source: useBank && ownReady.length ? 'mixed' : useBank ? 'bank' : 'manual',
         p_opens: fromLocalInput(opens), p_closes: fromLocalInput(closes), p_reveal: closes ? reveal : 'submit',
       })
       if (error) throw error
+      const amts = usePrize ? prizes.map(x => Math.round(Number(String(x).replace(/[^\d.]/g, '')))).filter(x => x > 0) : []
+      if (newId && amts.length) {
+        const { error: pe } = await supabase.rpc('set_centre_mock_prizes', { p_mock: newId, p_amounts: amts, p_note: prizeNote })
+        if (pe) alert('The test was created, but the prizes were not saved: ' + errText(pe) + '\nOpen the test results to add them again.')
+      }
       onDone(true)
     } catch (e) { setMsg('❌ ' + errText(e)) }
     setBusy(false)
@@ -588,6 +604,17 @@ function TestBuilder({ cid, onDone }: any) {
         </div>}
       </div>
 
+      <div>
+        <p className="text-xs font-black text-gray-500">4. PRIZES (OPTIONAL)</p>
+        <label className="flex items-center gap-2 text-sm mt-1"><input type="checkbox" checked={usePrize} onChange={e => setUsePrize(e.target.checked)} /> Give cash prizes to the top students (e.g. weekly test)</label>
+        {usePrize && <div className="mt-2 space-y-2">
+          <div className="grid grid-cols-3 gap-2">{prizes.map((v, i) => (
+            <label key={i} className="text-[11px] font-bold text-gray-500 min-w-0">{['1st', '2nd', '3rd'][i]} (₦)<input value={v} onChange={e => setPrizes(prizes.map((x, j) => j === i ? e.target.value.replace(/[^\d]/g, '') : x))} inputMode="numeric" className="w-full border rounded-lg px-2 py-2 text-sm font-normal text-black" /></label>))}</div>
+          <input value={prizeNote} onChange={e => setPrizeNote(e.target.value)} placeholder="Note for students (optional), e.g. Paid every Friday after class" className="w-full border rounded-lg px-2 py-2 text-sm" />
+          <p className="text-[10px] text-gray-500">Leave a box empty for no prize in that place. Your tutorial pays the winners. After the test closes, open Results and tap “Confirm winners”; winners then send their bank details in the app.</p>
+        </div>}
+      </div>
+
       <div className="bg-[#0A2463] text-white rounded-xl p-3 text-sm"><b>{total}</b> question{total === 1 ? '' : 's'} · <b>{mode === 'exam' ? 35 : mode === 'cbt' ? 120 : minutes}</b> minutes · one attempt per student · answers kept on the server until they submit</div>
       {msg && <p className="text-xs font-bold text-red-600">{msg}</p>}
       <div className="flex gap-2">
@@ -595,6 +622,49 @@ function TestBuilder({ cid, onDone }: any) {
         <Btn kind="line" disabled={busy} onClick={() => onDone(false)}>Cancel</Btn>
       </div>
     </Card>
+  )
+}
+
+// staff: prizes of one test (set / change before winners are confirmed, confirm winners, bank details, mark paid)
+function PrizePanel({ id }: any) {
+  const [p, setP] = useState<any>(null)
+  const [edit, setEdit] = useState(false)
+  const [amts, setAmts] = useState<string[]>(['', '', ''])
+  const [note, setNote] = useState('')
+  const [refs, setRefs] = useState<Record<string, string>>({})
+  const [msg, setMsg] = useState('')
+  const load = useCallback(() => { supabase.rpc('centre_mock_prizes', { p_mock: id }).then(({ data, error }: any) => { if (error) setMsg(errText(error)); else { setP(data); const a = (data?.prizes || []).map(String); setAmts([a[0] || '', a[1] || '', a[2] || '']); setNote(data?.note || '') } }, () => {}) }, [id])
+  useEffect(() => { load() }, [load])
+  const run = async (fn: () => any, ok: string) => { setMsg(''); const { error } = await fn(); if (error) setMsg('❌ ' + errText(error)); else { setMsg(ok); setEdit(false); load() } }
+  if (!p) return null
+  const has = (p.prizes || []).length > 0
+  const naira = (n: number) => '₦' + Number(n || 0).toLocaleString()
+  return (
+    <div className="mt-3 bg-[#FFF8DC] border border-[#D4AF37] rounded-xl p-3 text-sm">
+      <div className="flex items-center gap-2 flex-wrap">
+        <p className="font-black text-[#0A2463] flex-1 min-w-0">💰 {has ? 'Prizes: ' + p.prizes.map((a: number, i: number) => `${['1st', '2nd', '3rd'][i] || i + 1 + 'th'} ${naira(a)}`).join(' · ') : 'No prizes on this test'}</p>
+        {!p.settled && <Btn kind="line" onClick={() => setEdit(!edit)}>{has ? 'Change' : 'Add prizes'}</Btn>}
+        {!p.settled && has && <Btn kind="gold" onClick={() => confirm('Confirm the winners now? They are told straight away and the prizes can no longer be changed.') && run(() => supabase.rpc('settle_centre_mock_prizes', { p_mock: id }), 'Winners confirmed and told.')}>Confirm winners</Btn>}
+      </div>
+      {edit && <div className="mt-2 space-y-2">
+        <div className="grid grid-cols-3 gap-2">{amts.map((v, i) => <label key={i} className="text-[11px] font-bold text-gray-500 min-w-0">{['1st', '2nd', '3rd'][i]} (₦)<input value={v} onChange={e => setAmts(amts.map((x, j) => j === i ? e.target.value.replace(/[^\d]/g, '') : x))} inputMode="numeric" className="w-full border rounded-lg px-2 py-1.5 text-sm bg-white" /></label>)}</div>
+        <input value={note} onChange={e => setNote(e.target.value)} placeholder="Note for students (optional)" className="w-full border rounded-lg px-2 py-1.5 text-sm bg-white" />
+        <Btn onClick={() => run(() => supabase.rpc('set_centre_mock_prizes', { p_mock: id, p_amounts: amts.map(Number).filter(x => x > 0), p_note: note }), 'Prizes saved and students told.')}>Save prizes</Btn>
+      </div>}
+      {msg && <p className="text-xs font-bold text-[#0A2463] mt-2">{msg}</p>}
+      {(p.rows || []).map((w: any) => (
+        <div key={w.id} className="bg-white rounded-lg p-2 mt-2">
+          <div className="flex items-start justify-between gap-2 flex-wrap">
+            <p className="font-bold min-w-0 break-words">{['🥇', '🥈', '🥉'][w.rank - 1] || w.rank} {w.username} <span className="text-gray-500 font-normal">· {w.jamb_score}%</span></p>
+            <p className="font-black text-green-700 whitespace-nowrap">{naira(w.amount)} <span className="text-[10px] font-bold text-gray-500">{w.status}</span></p>
+          </div>
+          <p className="text-[11px] text-gray-600 [overflow-wrap:anywhere]">{w.account_number ? `${w.bank_name} · ${w.account_number} · ${w.account_name} · ${w.phone || ''}` : 'Waiting for bank details'}</p>
+          {w.status !== 'paid' && w.account_number && <div className="flex gap-2 mt-1 flex-wrap">
+            <input value={refs[w.id] || ''} onChange={e => setRefs({ ...refs, [w.id]: e.target.value })} placeholder="Reference / 'cash'" className="border rounded-lg px-2 py-1 text-xs flex-1 min-w-[120px]" />
+            <Btn onClick={() => run(() => supabase.rpc('mark_prize_paid', { p_id: w.id, p_ref: refs[w.id] || '', p_status: 'paid' }), `Marked ${w.username} as paid.`)}>Mark paid</Btn>
+          </div>}
+        </div>))}
+    </div>
   )
 }
 
@@ -618,6 +688,7 @@ function Results({ id, onBack }: any) {
   return (
     <Card>
       <div className="flex items-center gap-2 flex-wrap"><Btn kind="line" onClick={onBack}>← Tests</Btn><p className="font-black text-[#0A2463] flex-1 min-w-0 truncate" style={DISPLAY}>{r.title}</p><Btn onClick={csv}>⬇ CSV</Btn></div>
+      <PrizePanel id={id} />
       <div className="grid grid-cols-3 gap-2 mt-3 text-center">
         <div className="bg-[#F5F7FF] rounded-xl p-2"><p className="font-black text-xl text-[#0A2463]">{done.length}</p><p className="text-[10px] text-gray-500">submitted</p></div>
         <div className="bg-[#F5F7FF] rounded-xl p-2"><p className="font-black text-xl text-[#0A2463]">{avg != null ? avg + '%' : '—'}</p><p className="text-[10px] text-gray-500">average</p></div>

@@ -108,6 +108,8 @@ export default function Exam() {
         : isGame ? (c?.time || 5) * 60
         // Study Mode / Practice by Topic: the student picks the time on the dashboard (0 = untimed)
         : (m === 'study' || m === 'topic') ? (c?.time ? c.time * 60 : (m === 'study' || c?.time === 0 ? 999999 : 7200))
+        // Literature / reading-text practice set up on /text-practice (time 0 = untimed); older launches keep 2 hours
+        : (m === 'novel' && typeof c?.time === 'number') ? (c.time ? c.time * 60 : 999999)
         : 7200
 
       // Resume only if the saved session is for exactly this exam setup.
@@ -214,6 +216,8 @@ export default function Exam() {
             pool.push(...p.filter((q: any) => (q.novel || '').toLowerCase() === topic.toLowerCase()))
           }
         }
+        // /text-practice can narrow the book to one part (Plot, Characterisation, Themes, ...)
+        if (c?.part) { const part = String(c.part).toLowerCase(); const only = pool.filter((q: any) => (q.topic || '').toLowerCase() === part); if (only.length) pool = only }
         pool = [...pool].sort(() => Math.random() - 0.5)
         all = pool.slice(0, c?.count || 20).map((q: any) => ({
           subject: topic, topic: q.topic || '', novel: topic,
