@@ -240,7 +240,7 @@ export default function AdminPage() {
           {prof.admin && <button onClick={() => setTab('growth')} className={`px-4 py-2 rounded-lg text-sm font-bold ${tab === 'growth' ? 'bg-[#0A2463] text-white' : 'bg-white border'}`}>📈 Growth</button>}
           {prof.admin && <button onClick={() => setTab('payments')} className={`px-4 py-2 rounded-lg text-sm font-bold ${tab === 'payments' ? 'bg-[#0A2463] text-white' : 'bg-white border'}`}>💳 Payments</button>}
           {prof.admin && <button onClick={() => setTab('prizes')} className={`px-4 py-2 rounded-lg text-sm font-bold ${tab === 'prizes' ? 'bg-[#0A2463] text-white' : 'bg-white border'}`}>🏆 Prizes</button>}
-          {prof.globalStaff && <button onClick={() => setTab('support')} className={`px-4 py-2 rounded-lg text-sm font-bold ${tab === 'support' ? 'bg-[#0A2463] text-white' : 'bg-white border'}`}>💬 Support</button>}
+          {prof.globalStaff && <button onClick={() => setTab('support')} className={`px-4 py-2 rounded-lg text-sm font-bold ${tab === 'support' ? 'bg-[#0A2463] text-white' : 'bg-white border'}`}>💬 Support & AI</button>}
           {prof.globalStaff && <button onClick={() => setTab('announce')} className={`px-4 py-2 rounded-lg text-sm font-bold ${tab === 'announce' ? 'bg-[#0A2463] text-white' : 'bg-white border'}`}>📢 Announcements</button>}
           <button onClick={exportCsv} disabled={busy === 'csv'} className="px-4 py-2 rounded-lg text-sm font-bold bg-green-600 text-white disabled:opacity-50">{busy === 'csv' ? 'Exporting…' : '⬇ Export results (CSV)'}</button>
         </div>
@@ -302,7 +302,7 @@ export default function AdminPage() {
         {tab === 'announce' && prof.globalStaff && <AnnouncementsAdmin isAdmin={prof.admin} centres={centreList} showKeys={prof.superAdmin} />}
         {tab === 'growth' && prof.admin && <GrowthAdmin />}
         {tab === 'prizes' && prof.admin && <PrizesAdmin />}
-        {tab === 'support' && prof.globalStaff && <SupportAdmin />}
+        {tab === 'support' && prof.globalStaff && <SupportAdmin isAdmin={prof.admin} />}
         {tab === 'payments' && prof.admin && <PaymentsAdmin people={people} centres={centreList} plans={plans} onChanged={() => { loadPeople(); loadCentres() }} />}
 
         {tab === 'centres' && prof.admin && (
