@@ -66,6 +66,7 @@ export default function TutorPage() {
         setCtx('')
       }
     } catch { put('⚠️ You seem to be offline. The AI tutor needs internet.') }
+    loadLim()   // a failed answer gives the question back: show the true count
     setBusy(false); setTimeout(() => box.current?.focus(), 50)
   }
   const clear = () => { if (confirm('Clear this chat?')) { setMsgs([]); setCtx('') } }
@@ -76,12 +77,27 @@ export default function TutorPage() {
         <div className="max-w-3xl mx-auto flex items-center gap-3">
           <button onClick={() => router.push('/dashboard')} className="font-bold text-sm">←</button>
           <div className="flex-1 min-w-0"><p className="font-black text-lg" style={DISPLAY}>🤖 Erudite AI Tutor</p>
-            <p className="text-[11px] text-white/80">{lim ? (lim.staff ? 'Staff: unlimited' : `${lim.left} of ${lim.limit} questions left today${lim.premium ? ' (Premium)' : ''}`) : 'Ask anything about your JAMB subjects'}</p></div>
-          {msgs.length > 0 && <button onClick={clear} className="text-xs font-bold bg-white/15 border border-white/30 rounded-lg px-2.5 py-1.5">Clear</button>}
+            <p className="text-[11px] text-white/80">{lim?.active === false ? 'Coming soon' : lim ? (lim.staff ? 'Staff: unlimited' : `${lim.left} of ${lim.limit} questions left today${lim.premium ? ' (Premium)' : ''}`) : 'Ask anything about your JAMB subjects'}</p></div>
+          {msgs.length > 0 && lim?.active !== false && <button onClick={clear} className="text-xs font-bold bg-white/15 border border-white/30 rounded-lg px-2.5 py-1.5">Clear</button>}
           <button onClick={() => router.push('/support')} className="text-xs font-black bg-[#D4AF37] text-[#0A2463] rounded-lg px-2.5 py-1.5 whitespace-nowrap">💬 Human</button>
         </div>
       </div>
 
+      {lim && lim.active === false ? (
+        // COMING SOON (user, Dec 24): shown while app_meta ai_rules.active = false (switch it on in Supabase, no redeploy)
+        <div className="flex-1 max-w-3xl w-full mx-auto px-4 py-10 flex flex-col items-center text-center">
+          <div className="w-24 h-24 rounded-3xl flex items-center justify-center text-5xl shadow-xl" style={{ background: 'linear-gradient(135deg,#4338CA,#7C3AED)' }}>🤖</div>
+          <span className="mt-6 inline-block text-xs font-black tracking-widest bg-[#D4AF37] text-[#0A2463] px-3 py-1 rounded-full">COMING SOON</span>
+          <h1 className="mt-3 text-2xl sm:text-3xl font-black text-[#0A2463]" style={DISPLAY}>Erudite AI Tutor is almost here</h1>
+          <p className="mt-3 text-sm sm:text-base text-gray-600 max-w-md">Soon you can ask any JAMB question and get a clear, step-by-step explanation in seconds, any time of day. We'll let you know as soon as it's ready.</p>
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 w-full max-w-xl text-left">
+            {[['🧮', 'Step-by-step working', 'Maths, Physics, Chemistry and more'], ['💡', 'Explain any question', 'Straight from your corrections'], ['⚡', 'Answers in seconds', 'Day or night']].map(([i, t, d]) => (
+              <div key={t} className="bg-white border rounded-2xl p-3"><p className="text-xl">{i}</p><p className="font-black text-sm text-[#0A2463] mt-1">{t}</p><p className="text-[11px] text-gray-500">{d}</p></div>))}
+          </div>
+          <p className="mt-8 text-sm text-gray-600">Need help right now?</p>
+          <button onClick={() => router.push('/support')} className="mt-2 bg-[#0A2463] text-white font-black px-5 py-3 rounded-xl">💬 Talk to a human</button>
+        </div>
+      ) : (<>
       <div className="flex-1 max-w-3xl w-full mx-auto px-3 py-4 space-y-3">
         {msgs.length === 0 && (
           <div className="bg-white rounded-2xl border p-5">
@@ -122,6 +138,7 @@ export default function TutorPage() {
           <button onClick={() => send()} disabled={busy || out || !text.trim()} className="bg-[#0A2463] text-white font-black px-4 py-2.5 rounded-xl disabled:opacity-40">{busy ? '…' : 'Send'}</button>
         </div>
       </div>
+      </>)}
     </div>
   )
 }

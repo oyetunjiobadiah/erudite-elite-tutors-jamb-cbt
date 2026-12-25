@@ -17,6 +17,7 @@ export default function FloatingHelp({ userId }) {
   const [ready, setReady] = useState(false)
   const [open, setOpen] = useState(false)
   const [unread, setUnread] = useState(0)
+  const [soon, setSoon] = useState(false)   // AI tutor switched off -> 'Coming soon' tag
   const [pos, setPos] = useState({ side: 'left', y: 0 })        // resting place
   const [drag, setDrag] = useState(null)                         // {x, y} while dragging
   const start = useRef(null)
@@ -34,6 +35,7 @@ export default function FloatingHelp({ userId }) {
     if (!userId) return
     supabase.from('support_threads').select('user_unread').eq('user_id', userId).maybeSingle()
       .then(({ data }) => setUnread(data?.user_unread || 0), () => {})
+    supabase.rpc('my_ai_limits').then(({ data }) => setSoon(data?.active === false), () => {})
   }, [userId])
   useEffect(() => { ['/tutor', '/support'].forEach(p => { try { router.prefetch(p) } catch {} }) }, [router])
   if (!ready || typeof document === 'undefined') return null
@@ -70,7 +72,7 @@ export default function FloatingHelp({ userId }) {
         <div className="fixed z-[57] w-64 bg-white rounded-2xl shadow-2xl border overflow-hidden"
           style={{ [pos.side]: GAP, ...(above ? { bottom: window.innerHeight - top + 8 } : { top: top + SIZE + 8 }) }}>
           <button onClick={() => go('/tutor')} className="w-full text-left px-4 py-3 flex items-center gap-3 hover:bg-[#F5F7FF]">
-            <span className="text-2xl">🤖</span><span><span className="block font-black text-sm text-[#0A2463]">Ask Erudite AI</span><span className="block text-[11px] text-gray-500">Explain a topic or solve a question</span></span>
+            <span className="text-2xl">🤖</span><span><span className="block font-black text-sm text-[#0A2463]">Ask Erudite AI {soon && <span className="ml-1 align-middle text-[9px] font-black tracking-wider bg-[#D4AF37] text-[#0A2463] px-1.5 py-0.5 rounded-full">COMING SOON</span>}</span><span className="block text-[11px] text-gray-500">Explain a topic or solve a question</span></span>
           </button>
           <button onClick={() => go('/support')} className="w-full text-left px-4 py-3 flex items-center gap-3 border-t hover:bg-[#F5F7FF]">
             <span className="text-2xl">💬</span><span className="flex-1"><span className="block font-black text-sm text-[#0A2463]">Talk to a human</span><span className="block text-[11px] text-gray-500">Payments, account, anything else</span></span>

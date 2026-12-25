@@ -80,8 +80,13 @@ export async function POST(req: Request) {
         else if (final.stop_reason === 'max_tokens') controller.enqueue(enc.encode('\n\n(That answer was long, so it stopped here. Ask "continue" to see the rest.)'))
       } catch (e: any) {
         if (!wrote) await db.rpc('ai_refund', { p_user: user.id })
-        const msg = e instanceof Anthropic.RateLimitError ? 'The AI tutor is very busy right now. Please try again in a minute.'
-          : e instanceof Anthropic.AuthenticationError ? 'The AI tutor is not set up correctly yet. Please tell the Erudite team.'
+        // the real reason goes to the Netlify function log (Logs > Functions) so the owner can see it
+        console.error('[ai-tutor] Claude request failed:', e?.status ?? '', e?.message ?? e)
+        const billing = /credit|billing|balance|payment/i.test(String(e?.message || ''))
+        const msg = billing ? 'The AI tutor has run out of credit. Please tell the Erudite team (they need to add funds on the Claude platform).'
+          : e instanceof Anthropic.RateLimitError ? 'The AI tutor is very busy right now. Please try again in a minute.'
+          : e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ? 'The AI tutor is not set up correctly yet. Please tell the Erudite team.'
+          : e instanceof Anthropic.NotFoundError ? 'The AI tutor model setting is wrong. Please tell the Erudite team.'
           : e instanceof Anthropic.APIError ? 'The AI tutor could not answer just now. Please try again.'
           : wrote ? '' : 'The AI tutor could not answer just now. Please try again.'
         if (msg) controller.enqueue(enc.encode((wrote ? '\n\n' : '') + '⚠️ ' + msg))
