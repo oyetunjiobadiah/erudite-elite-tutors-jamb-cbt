@@ -7,6 +7,9 @@
 // - Reading screen: the pages of one chapter, drawn by pdf.js inside the app (works on phones, no download needed),
 //   zoom, previous / next chapter, and the app remembers where the student stopped (localStorage eet_read).
 // - Download PDF button for every part.
+// - TEXT MODE (Dec 28): when the book is typed out in Supabase (SQL section 39, book_chapters), Contents lists the
+//   text chapters and each one opens on its own page /read/chapter (clean text, no scans). The scanned pages are
+//   still there behind "View original scans". Books not typed out yet work exactly as before.
 // Needs: npm install pdfjs-dist@4.10.38   and the worker file public/pdfjs/pdf.worker.min.js (same version).
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -88,6 +91,18 @@ export default function Reader() {
   const [wrapW, setWrapW] = useState(0)
   const wrap = useRef<HTMLDivElement>(null)
   const key = slug(title)
+  const [toc, setToc] = useState<{ no: number; title: string; words: number }[] | null>(null)   // null = still checking
+  const [scans, setScans] = useState(false)                                                    // student chose the scanned pages
+  const textMode = !!toc?.length && !scans
+  const wantPdf = toc !== null && !textMode
+  const textMem = useMemo(() => { try { return JSON.parse(localStorage.getItem('eet_read_text') || '{}')[key] } catch { return null } }, [key])
+  useEffect(() => {
+    if (!key) return
+    let alive = true
+    supabase.rpc('book_toc', { p_slug: key }).then(({ data, error }: any) => { if (alive) setToc(!error && Array.isArray(data) ? data : []) }, () => alive && setToc([]))
+    return () => { alive = false }
+  }, [key])
+  const openText = (n: number, resume = false) => router.push(`/read/chapter?text=${encodeURIComponent(title)}&ch=${n}${resume ? '&resume=1' : ''}`)
   const info: any = LIT_TEXTS.find((x: any) => x.title === title) || {}
 
   // 1) which text, and its files + signed links
@@ -116,7 +131,7 @@ export default function Reader() {
 
   // 2) open the PDFs with pdf.js
   useEffect(() => {
-    if (!parts.length) return
+    if (!parts.length || !wantPdf || docs.length) return
     let alive = true
     ;(async () => {
       try {
@@ -130,7 +145,7 @@ export default function Reader() {
       } catch { if (alive) setErr('PDF') }
     })()
     return () => { alive = false }
-  }, [parts])
+  }, [parts, wantPdf, docs.length])
 
   // 3) chapters: saved list -> headings in the text -> groups of 10 pages
   useEffect(() => {
@@ -241,8 +256,8 @@ export default function Reader() {
       </div>
 
       <div ref={wrap} className="max-w-4xl mx-auto px-3 mt-4">
-        {err && err !== 'PDF' && <div className="bg-white rounded-2xl p-5 shadow-sm border text-sm text-gray-700">{err}</div>}
-        {err === 'PDF' && (
+        {err && err !== 'PDF' && !textMode && <div className="bg-white rounded-2xl p-5 shadow-sm border text-sm text-gray-700">{err}</div>}
+        {err === 'PDF' && !textMode && (
           <div className="bg-white rounded-2xl p-5 shadow-sm border text-sm text-gray-700">
             <p className="font-bold">This phone could not show the book inside the app.</p>
             <p className="text-xs text-gray-500 mt-1">You can open it in your phone's PDF viewer or download it instead.</p>
@@ -251,21 +266,43 @@ export default function Reader() {
           </div>
         )}
 
-        {!err && cur === null && (
+        {(!err || textMode) && cur === null && (
           <>
             <div className="bg-gradient-to-r from-[#0A2463] to-[#1E4DB5] text-white rounded-2xl p-5 border-b-4 border-[#D4AF37]">
               <p className="text-[#D4AF37] text-xs font-bold tracking-widest">{info.group === 'Use of English' ? 'USE OF ENGLISH • JAMB READING TEXT' : (info.group || 'LITERATURE').toUpperCase()}</p>
               <h1 className="text-xl font-black mt-1 break-words">{title}</h1>
               {info.author && <p className="text-white/80 text-xs mt-0.5">by {info.author}</p>}
-              <p className="text-white/70 text-xs mt-2">{pages.length ? `${pages.length} pages` : 'Opening the book…'}</p>
+              <p className="text-white/70 text-xs mt-2">{textMode ? `${toc!.filter(c => /^chapter/i.test(c.title)).length || toc!.length} chapters · about ${Math.max(1, Math.round(toc!.reduce((a, c) => a + c.words, 0) / 200))} minutes of reading` : pages.length ? `${pages.length} pages` : 'Opening the book…'}</p>
               <div className="flex flex-wrap gap-2 mt-3">
-                {mem && chapters && chapters[mem.c] && <button onClick={() => open(mem.c)} className="text-xs font-bold bg-white text-[#0A2463] px-3 py-2 rounded-lg">▶ Continue: {chapters[mem.c].t}</button>}
+                {textMode && textMem && toc!.some(c => c.no === textMem.c) && <button onClick={() => openText(textMem.c, true)} className="text-xs font-bold bg-white text-[#0A2463] px-3 py-2 rounded-lg">▶ Continue: {toc!.find(c => c.no === textMem.c)!.title}</button>}
+                {textMode && !textMem && <button onClick={() => openText(toc![0].no)} className="text-xs font-bold bg-white text-[#0A2463] px-3 py-2 rounded-lg">▶ Start reading</button>}
+                {!textMode && mem && chapters && chapters[mem.c] && <button onClick={() => open(mem.c)} className="text-xs font-bold bg-white text-[#0A2463] px-3 py-2 rounded-lg">▶ Continue: {chapters[mem.c].t}</button>}
                 <button onClick={() => router.push(`/text-practice?text=${encodeURIComponent(title)}`)} className="text-xs font-bold bg-white/15 px-3 py-2 rounded-lg">🎯 Practice questions</button>
               </div>
               {parts.length > 0 && <Download />}
             </div>
 
-            <div className="bg-white rounded-2xl p-4 mt-4 shadow-sm border">
+            {textMode && (
+              <div className="bg-white rounded-2xl p-4 mt-4 shadow-sm border">
+                <p className="font-black text-[#0A2463] text-sm">Contents</p>
+                <div className="mt-2 divide-y">
+                  {toc!.map(c => {
+                    const isCh = /^chapter/i.test(c.title)
+                    const m = c.title.match(/^chapter\s+(\d+):\s*(.*)$/i)
+                    return (
+                      <button key={c.no} onClick={() => openText(c.no)} className="w-full text-left py-3 flex items-center gap-3 hover:bg-[#F5F7FF] rounded-lg px-2">
+                        <span className={`w-8 h-8 shrink-0 rounded-full text-xs font-black flex items-center justify-center ${isCh ? 'bg-[#FFF8DC] border border-[#D4AF37] text-[#0A2463]' : 'bg-gray-100 text-gray-500'}`}>{m ? m[1] : '📄'}</span>
+                        <span className="flex-1 min-w-0"><span className="block font-bold text-sm break-words">{m ? m[2] : c.title}</span><span className="block text-[11px] text-gray-500">{m ? `Chapter ${m[1]} · ` : ''}{Math.max(1, Math.round(c.words / 200))} min read{textMem?.c === c.no ? ' · 📍 you stopped here' : ''}</span></span>
+                        <span className="text-[#0A2463] font-black">›</span>
+                      </button>
+                    )
+                  })}
+                </div>
+                {parts.length > 0 && <button onClick={() => { setScans(true); window.scrollTo(0, 0) }} className="mt-3 text-[11px] font-bold text-[#0A2463] underline">View the original scanned pages instead</button>}
+              </div>
+            )}
+
+            {!textMode && <div className="bg-white rounded-2xl p-4 mt-4 shadow-sm border">
               <p className="font-black text-[#0A2463] text-sm">Contents</p>
               {!chapters && <p className="text-xs text-gray-500 mt-2">Loading the chapters…</p>}
               {finding && <p className="text-[11px] text-gray-500 mt-1">Looking for the chapter headings in the book…</p>}
@@ -281,7 +318,8 @@ export default function Reader() {
                   )
                 })}
               </div>
-            </div>
+              {toc && toc.length > 0 && <button onClick={() => { setScans(false); window.scrollTo(0, 0) }} className="mt-3 text-[11px] font-bold text-[#0A2463] underline">← Back to the typed text (easier to read)</button>}
+            </div>}
           </>
         )}
 
