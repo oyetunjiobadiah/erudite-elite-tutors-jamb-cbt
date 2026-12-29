@@ -105,7 +105,7 @@ export default function ChapterPage() {
     window.history.pushState(null, '', `/read/chapter?text=${encodeURIComponent(title)}&ch=${n}`)
     setNo(n); window.scrollTo(0, 0)
   }, [title])
-  const paras = useMemo(() => (ch?.body || '').split(/\n{2,}/).map(s => s.trim()).filter(Boolean), [ch])
+  const paras = useMemo(() => (ch?.body || '').replace(/\r\n?/g, '\n').split(/\n[ \t]*\n/).map(s => s.trim()).filter(Boolean), [ch])
   const block = (e: any) => e.preventDefault()
 
   return (
