@@ -20,6 +20,15 @@ const THEMES: Record<string, { bg: string; card: string; ink: string; sub: strin
   dark: { bg: '#0B1220', card: '#111A2E', ink: '#E5E7EB', sub: '#9CA3AF', name: 'Night' },
 }
 type Toc = { no: number; title: string; words: number }
+// the book's contents and the chapters already read, kept on the phone (localStorage eet_book_<slug>)
+const readBook = (k: string): any => { try { return JSON.parse(localStorage.getItem('eet_book_' + k) || '{}') || {} } catch { return {} } }
+const saveBook = (k: string, f: (b: any) => void) => { try { const b = readBook(k); f(b); localStorage.setItem('eet_book_' + k, JSON.stringify(b)) } catch {} }
+async function fetchChapter(k: string, n: number): Promise<{ title: string; body: string } | null> {
+  const { data, error } = await supabase.from('book_chapters').select('title, body').eq('slug', k).eq('no', n).maybeSingle()
+  if (error) throw error
+  if (data) saveBook(k, b => { b.ch = b.ch || {}; b.ch[n] = { title: data.title, body: data.body } })
+  return data
+}
 
 export default function ChapterPage() {
   const router = useRouter()
@@ -52,21 +61,23 @@ export default function ChapterPage() {
   // contents (for titles + previous / next)
   useEffect(() => {
     if (!key) return
-    supabase.rpc('book_toc', { p_slug: key }).then(({ data, error }: any) => { if (!error && Array.isArray(data)) setToc(data) }, () => {})
+    try { const c = JSON.parse(localStorage.getItem('eet_book_' + key) || 'null'); if (Array.isArray(c?.toc)) setToc(c.toc) } catch {}
+    supabase.rpc('book_toc', { p_slug: key }).then(({ data, error }: any) => { if (!error && Array.isArray(data)) { setToc(data); saveBook(key, b => { b.toc = data }) } }, () => {})
   }, [key])
 
   // the chapter text
   useEffect(() => {
     if (!key || no === null) return
     let alive = true
-    setCh(null); setErr('')
-    supabase.from('book_chapters').select('title, body').eq('slug', key).eq('no', no).maybeSingle()
-      .then(({ data, error }: any) => {
-        if (!alive) return
-        if (error) setErr('Could not open this chapter. Check your internet connection and try again.')
-        else if (!data) setErr('This chapter is not available yet.')
-        else setCh(data)
-      }, () => alive && setErr('Could not open this chapter. Check your internet connection and try again.'))
+    setErr('')
+    // SPEED (Dec 29): a chapter read before opens at once from the phone (also offline); the server copy refreshes it
+    const saved = readBook(key).ch?.[no]
+    setCh(saved || null)
+    fetchChapter(key, no).then(data => {
+      if (!alive) return
+      if (data) setCh(c => (c && c.body === data.body && c.title === data.title) ? c : data)
+      else if (!saved) setErr('This chapter is not available yet.')
+    }, () => { if (alive && !saved) setErr('Could not open this chapter. Check your internet connection and try again.') })
     return () => { alive = false }
   }, [key, no])
 
@@ -98,6 +109,13 @@ export default function ChapterPage() {
   }, [ch, key, no])
 
   const idx = toc.findIndex(x => x.no === no)
+  useEffect(() => {
+    if (!ch || idx < 0 || !toc[idx + 1]) return
+    const n = toc[idx + 1].no
+    if (readBook(key).ch?.[n]) return
+    const t = setTimeout(() => { fetchChapter(key, n).catch(() => {}) }, 1200)
+    return () => clearTimeout(t)
+  }, [ch, idx, toc, key])
   const prev = idx > 0 ? toc[idx - 1] : null
   const next = idx >= 0 && idx < toc.length - 1 ? toc[idx + 1] : null
   // back to the contents page WITHOUT adding a new page to the history (so Back there leaves the book, no loop)
