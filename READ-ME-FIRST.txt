@@ -4,7 +4,7 @@ UPDATE 24 DECEMBER: reader, text practice, prizes
 2. In the project folder run:   npm install
    (this adds the PDF reader package pdfjs-dist 4.10.38; package.json and package-lock.json are already updated)
 3. Supabase > SQL Editor > New query: paste PRIZES.sql > Run.
-4. git add .   then   git commit -m "Reader, text practice, prizes"   then   git push
+4. git add .   then       then   git push
 
 New pages: /read (chapter-by-chapter reader), /text-practice (choose the number of questions), /prize (prizes + bank details).
 Admin: new tab "Prizes". Tutorial classroom: prizes on mock tests.
