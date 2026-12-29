@@ -17,7 +17,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
 import '../components/offlineAuth'
-import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles } from '../components/LiteratureLibrary'
+import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles, canRead } from '../components/LiteratureLibrary'
 import { FONT_CLASSES } from '../components/fonts'
 import { useProfile } from '../components/useProfile'
 import { usePresence } from '../components/presence'
@@ -98,7 +98,8 @@ export default function Reader() {
   usePresence(title ? `Reading ${title} 📖`.slice(0, 60) : '')
   const [user, setUser] = useState<any>(null)
   useEffect(() => { supabase.auth.getSession().then(({ data }: any) => setUser(data.session?.user || null), () => {}) }, [])
-  const canDownload = useProfile(user).staff
+  const prof2 = useProfile(user)
+  const canDownload = prof2.staff
   const [toc, setToc] = useState<{ no: number; title: string; words: number }[] | null>(null)   // null = still checking
   const textMode = !!toc?.length
   const wantPdf = toc !== null && !textMode
@@ -161,7 +162,7 @@ export default function Reader() {
 
   // 2) open the PDFs with pdf.js
   useEffect(() => {
-    if (!parts.length || !wantPdf || docs.length) return
+    if (!parts.length || !wantPdf || docs.length || !(canRead(title) || canDownload)) return
     let alive = true
     ;(async () => {
       try {
@@ -176,7 +177,7 @@ export default function Reader() {
       } catch { if (alive) setErr('PDF') }
     })()
     return () => { alive = false }
-  }, [parts, wantPdf, docs.length])
+  }, [parts, wantPdf, docs.length, title, canDownload])
 
   // 3) chapters: saved list -> headings in the text -> groups of 10 pages
   useEffect(() => {
@@ -271,6 +272,24 @@ export default function Reader() {
       ))}
     </div>
   )
+
+  // COMING SOON (Dec 29): full texts without a publisher's licence are closed to students (staff can still check them)
+  if (title && !canRead(title) && prof2.loaded && !prof2.staff) {
+    return (
+      <div className={`${FONT_CLASSES} min-h-screen bg-[#F5F7FF] flex items-center justify-center p-4`}>
+        <div className="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 text-center border-t-4 border-[#D4AF37]">
+          <p className="text-5xl">📖</p>
+          <h1 className="font-black text-xl text-[#0A2463] mt-2">{title}: full text coming soon</h1>
+          <p className="text-sm text-gray-600 mt-2">We are getting permission from the publisher to put the full text in the app. Meanwhile, the study guide covers the whole story, the characters, themes and key quotations.</p>
+          <div className="flex flex-col gap-2 mt-5">
+            <button onClick={() => router.push(`/summary?text=${encodeURIComponent(title)}`)} className="bg-[#7C3AED] text-white font-black py-3 rounded-xl">📝 Read the summary</button>
+            <button onClick={() => router.push(`/text-practice?text=${encodeURIComponent(title)}`)} className="bg-[#D4AF37] text-[#0A2463] font-black py-3 rounded-xl">🎯 Practice questions</button>
+            <button onClick={() => router.push('/literature')} className="border font-bold py-2.5 rounded-xl text-sm">← Back to Literature</button>
+          </div>
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-[#EEF1F8] pb-16`}>
