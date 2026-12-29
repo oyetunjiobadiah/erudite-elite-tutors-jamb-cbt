@@ -5,7 +5,7 @@
 // Words come from the free Free Dictionary API (api.dictionaryapi.dev, no key needed). Looked-up words are kept on the
 // phone (localStorage eet_dict, newest 300) so they open again offline, and the 366 Word of the Day words
 // (public/words.json) always work offline.
-// BROWSE (user, Dec 24): the page opens on the full A-Z word list (public/dict/<letter>.json, 41,762 headwords from
+// BROWSE (user, Dec 24): the page opens on the full A-Z word list (public/dict/<letter>.json, 39,813 headwords from
 // SCOWL size 60, english + british, plurals/-ed/-ing folded in; licence public/dict/COPYRIGHT.txt). Typing filters the
 // list as you type (words starting with what you typed); tap a word or press Search to open its meaning.
 import { useEffect, useRef, useState } from 'react'
@@ -31,6 +31,47 @@ const letterCache: Record<string, string[]> = {}
 async function loadLetter(l: string): Promise<string[]> {
   if (letterCache[l]) return letterCache[l]
   try { const r = await fetch(`/dict/${l}.json`); const d = r.ok ? await r.json() : []; letterCache[l] = Array.isArray(d) ? d : []; return letterCache[l] } catch { return [] }
+}
+// OFFLINE MEANINGS (Dec 29): every word in the A-Z list has its own entry in public/dict/def/<first 2 letters>.json
+// (WordNet meanings, synonyms, antonyms, examples + a British IPA guide), so a meaning always shows, even offline.
+const defCache: Record<string, Record<string, any>> = {}
+const defKey = (w: string) => { const k = w.toLowerCase().replace(/[^a-z]/g, '').slice(0, 2); return k ? (k + '_').slice(0, 2) : '__' }
+async function offlineEntry(w: string): Promise<Entry | null> {
+  const k = defKey(w)
+  try {
+    if (!defCache[k]) { const r = await fetch(`/dict/def/${k}.json`); defCache[k] = r.ok ? await r.json() : {} }
+    const d = defCache[k] || {}
+    const e = d[w] || d[Object.keys(d).find(x => x.toLowerCase() === w.toLowerCase()) || '']
+    if (!e) return null
+    const syn: string[] = e.syn || [], ant: string[] = e.ant || []
+    return { word: w, phonetic: e.ipa || '', meanings: (e.m || []).map((m: any, i: number) => ({ pos: m.p, senses: (m.d || []).map((x: string, j: number) => ({ definition: x, example: j === 0 ? m.e : undefined })), synonyms: i === 0 ? syn : [], antonyms: i === 0 ? ant : [] })), source: 'Erudite TestHub Dictionary (WordNet 3.0, Princeton University)' }
+  } catch { return null }
+}
+// SPEAK (Dec 29): the recorded sound when there is one; if it is missing or fails to play, the phone's own voice
+// reads the word (before, a failed recording left the button silent).
+function sayWord(word: string, audio?: string) {
+  const tts = () => {
+    try {
+      const synth = window.speechSynthesis; if (!synth) return
+      synth.cancel()
+      const u = new SpeechSynthesisUtterance(word)
+      const vs = synth.getVoices()
+      const v = vs.find(x => /en[-_]GB/i.test(x.lang)) || vs.find(x => /en[-_](NG|US|AU|IN)/i.test(x.lang)) || vs.find(x => /^en/i.test(x.lang))
+      if (v) u.voice = v
+      u.lang = v?.lang || 'en-GB'; u.rate = 0.9
+      synth.speak(u)
+    } catch {}
+  }
+  if (!audio) return tts()
+  try {
+    const a = new Audio(audio.startsWith('//') ? 'https:' + audio : audio)
+    let done = false
+    const fail = () => { if (!done) { done = true; tts() } }
+    a.onerror = fail
+    a.onplaying = () => { done = true }
+    const p = a.play(); if (p && typeof p.catch === 'function') p.catch(fail)
+    setTimeout(() => { if (!done && a.paused) fail() }, 2500)
+  } catch { tts() }
 }
 const readRecent = (): string[] => { try { return JSON.parse(localStorage.getItem('eet_dict_recent') || '[]') } catch { return [] } }
 
@@ -75,6 +116,17 @@ export default function Dictionary() {
     try { localStorage.setItem('eet_dict_recent', JSON.stringify(r)) } catch {}
     const cached = readCache()[w]
     if (cached) { setEntry(cached); setState('idle'); return }
+    // 1) our own dictionary (instant, offline); then add the recorded pronunciation from the online one if it has it
+    const off = await offlineEntry(w)
+    if (off) {
+      setEntry(off); setState('idle'); window.scrollTo(0, 0)
+      fetch(API + encodeURIComponent(w)).then(r => r.ok ? r.json() : null).then(j => {
+        if (!j) return
+        const on = fromApi(j)
+        setEntry(cur => cur && cur.word === off.word ? { ...cur, audio: on.audio || undefined, phonetic: cur.phonetic || on.phonetic } : cur)
+      }, () => {})
+      return
+    }
     try {
       const res = await fetch(API + encodeURIComponent(w))
       if (res.status === 404) throw new Error('none')
@@ -87,10 +139,8 @@ export default function Dictionary() {
     }
     window.scrollTo(0, 0)
   }
-  const speak = () => {
-    if (entry?.audio) { try { new Audio(entry.audio).play(); return } catch {} }
-    try { const u = new SpeechSynthesisUtterance(entry?.word || ''); u.lang = 'en-GB'; window.speechSynthesis.cancel(); window.speechSynthesis.speak(u) } catch {}
-  }
+  const speak = () => sayWord(entry?.word || '', entry?.audio)
+  useEffect(() => { try { window.speechSynthesis?.getVoices() } catch {} }, [])   // loads the phone's voices early
   const Chip = ({ w, kind }: { w: string, kind: 'syn' | 'ant' }) => <button onClick={() => look(w)} className={`text-xs font-bold px-2.5 py-1 rounded-full border ${kind === 'syn' ? 'bg-[#ECFDF5] border-[#A7F3D0] text-[#065F46]' : 'bg-[#FEF2F2] border-[#FECACA] text-[#991B1B]'}`}>{w}</button>
   const today = wotd.length ? wotd[Math.floor((Date.now() + 3600e3) / 864e5) % wotd.length] : null
 
