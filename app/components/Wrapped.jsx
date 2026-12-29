@@ -117,3 +117,71 @@ export function buildWrapped({ rows, streak, xp, level, badges, communityAnswers
   }
 }
 export const hourLabel = h => { const s = h % 12 || 12; return `${s}${h < 12 ? 'am' : 'pm'}` }
+
+// ---------------- MONTHLY WRAPPED (user, Dec 29) ----------------
+// /wrapped?month=YYYY-MM : the same story for one calendar month (Lagos time). A month's Wrapped unlocks when the
+// month ends (00:00 on the 1st of the next month); the dashboard card counts down to it and opens last month's.
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+const lagosParts = (ms) => { const d = new Date(ms + 3600e3); return { y: d.getUTCFullYear(), m: d.getUTCMonth() } }
+export const monthKeyOf = (ms) => { const { y, m } = lagosParts(ms); return `${y}-${String(m + 1).padStart(2, '0')}` }
+export function monthPeriod(key) {
+  const m = /^(\d{4})-(\d{2})$/.exec(key || ''); if (!m) return null
+  const y = Number(m[1]), mo = Number(m[2]) - 1; if (mo < 0 || mo > 11) return null
+  const start = Date.UTC(y, mo, 1) - 3600e3, end = Date.UTC(y, mo + 1, 1) - 3600e3   // midnight in Lagos (UTC+1)
+  return { key, y, m: mo, start, end, short: MONTHS[mo], label: `${MONTHS[mo]} ${y}`, next: MONTHS[(mo + 1) % 12] }
+}
+export const prevMonthKey = (ms) => { const { y, m } = lagosParts(ms); return m ? `${y}-${String(m).padStart(2, '0')}` : `${y - 1}-12` }
+// study days and best streak inside one month, from the practice sessions
+export function monthStreak(rows) {
+  const days = [...new Set(rows.filter(r => r.at).map(r => new Date(r.at + 3600e3).toISOString().slice(0, 10)))].sort()
+  let best = 0, run = 0, prev = null
+  for (const d of days) { const t = Date.parse(d); run = prev !== null && t - prev === 864e5 ? run + 1 : 1; best = Math.max(best, run); prev = t }
+  return { total: days.length, best }
+}
+export function practisedToday() {
+  try {
+    const t = new Date(Date.now() + 3600e3).toISOString().slice(0, 10)
+    const days = JSON.parse(localStorage.getItem('eet_days') || '[]')
+    return Array.isArray(days) && days.includes(t)
+  } catch { return false }
+}
+
+export function MonthlyWrappedCard({ onOpen }) {
+  const now = useNow(1000)
+  const [soFar, setSoFar] = useState(null)
+  useEffect(() => {
+    if (!now) return
+    try {
+      const p = monthPeriod(monthKeyOf(Date.now()))
+      const rows = normaliseLocal(JSON.parse(localStorage.getItem('eet_results') || '[]')).filter(r => r.at >= p.start && r.at < p.end)
+      setSoFar({ q: rows.reduce((a, r) => a + r.total, 0), days: monthStreak(rows).total, today: practisedToday() })
+    } catch { setSoFar({ q: 0, days: 0, today: false }) }
+  }, [now > 0])  // eslint-disable-line react-hooks/exhaustive-deps
+  if (!now) return null
+  const cur = monthPeriod(monthKeyOf(now)), last = monthPeriod(prevMonthKey(now))
+  const c = countdownParts(cur.end - now)
+  return (
+    <div className="mt-3 rounded-2xl overflow-hidden shadow-xl text-white relative" style={{ background: 'linear-gradient(135deg,#F97316 0%,#DB2777 50%,#7C3AED 100%)' }}>
+      <div className="absolute -left-6 -bottom-8 w-28 h-28 rounded-full bg-white/10" aria-hidden="true" />
+      <div className="relative p-5">
+        <div className="flex items-center gap-4 flex-wrap">
+          <span className="text-5xl">📅</span>
+          <div className="flex-1 min-w-[180px]">
+            <p className="text-[10px] font-black tracking-widest text-[#FDE68A]">MONTHLY WRAPPED</p>
+            <p className="font-black text-xl leading-tight" style={DISPLAY}>Your {cur.short} Wrapped unlocks in</p>
+            <p className="text-xs text-white/85 mt-0.5">{soFar ? `So far this month: ${soFar.q.toLocaleString()} questions on ${soFar.days} day${soFar.days === 1 ? '' : 's'}.` : ' '} {soFar && !soFar.today ? 'You have not practised today yet: every question makes it bigger!' : soFar ? 'Great, you practised today! 🔥' : ''}</p>
+          </div>
+          <div className="flex gap-1.5" aria-label="Countdown">
+            {[['d', 'days'], ['h', 'hrs'], ['m', 'min'], ['s', 'sec']].map(([k, l]) => (
+              <div key={k} className="bg-black/25 rounded-xl px-2.5 py-1.5 text-center min-w-[52px]">
+                <p className="font-black text-xl tabular-nums leading-none">{String(c[k]).padStart(2, '0')}</p>
+                <p className="text-[9px] text-white/75 mt-0.5">{l}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <button onClick={() => onOpen(last.key)} className="mt-3 w-full bg-white text-[#9D174D] font-black rounded-xl py-2.5 text-sm shadow">🎁 Open my {last.label} Wrapped ▶</button>
+      </div>
+    </div>
+  )
+}

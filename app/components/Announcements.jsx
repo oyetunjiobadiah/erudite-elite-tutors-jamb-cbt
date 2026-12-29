@@ -14,6 +14,7 @@ import { PushToggle } from './pwa'
 import { premiumActive } from './useProfile'
 import { monthInfo } from './MonthlyMock'
 import { isPlayApp } from './playApp'
+import { monthPeriod, monthKeyOf, practisedToday } from './Wrapped'
 
 const DISPLAY = { fontFamily: 'var(--font-display), Georgia, serif' }
 const ago = (d) => {
@@ -40,6 +41,14 @@ export function computeReminders({ prof, live = /** @type {any[]} */ ([]), upcom
   live.slice(0, 2).forEach(c => out.push({ key: 'live-' + c.id, icon: '🔴', title: `Live class now: ${c.title}`, body: [c.centres?.name, c.subject, c.topic].filter(Boolean).join(' • '), url: c.meeting_url }))
   upcoming.filter(c => new Date(c.starts_at).getTime() - Date.now() < 24 * 3600e3).slice(0, 2)
     .forEach(c => out.push({ key: 'soon-' + c.id, icon: '🗓️', title: `Class at ${timeOf(c.starts_at)}: ${c.title}`, body: [c.centres?.name, c.subject, c.topic].filter(Boolean).join(' • ') }))
+  // MONTHLY WRAPPED nudge (Dec 29): not practised today yet -> one reminder a day
+  try {
+    if (!prof?.staff && !practisedToday()) {
+      const p = monthPeriod(monthKeyOf(Date.now()))
+      const left = Math.max(1, Math.ceil((p.end - Date.now()) / 864e5))
+      out.push({ key: 'mwrap-' + new Date(Date.now() + 3600e3).toISOString().slice(0, 10), icon: '📅', title: `Practise today to grow your ${p.short} Wrapped`, body: `${left} day${left === 1 ? '' : 's'} left before it unlocks. Every question counts!`, go: '/practice' })
+    }
+  } catch {}
   const pu = prof?.profile?.premium_until
   if (pu && !prof?.staff) {
     const days = Math.ceil((new Date(pu).getTime() - Date.now()) / 86400000)
