@@ -13,6 +13,7 @@ import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { StreakAlertsToggle } from '../components/Engage'
 import { PushToggle, PwaSetup } from '../components/pwa'
 import { SUBJECTS, TOPICS } from '../data/topics'
+import { usePresence } from '../components/presence'
 
 type Item = { id: string; title: string; subject: string | null; topic: string | null; note: string | null; starts_at: string; minutes: number; repeat: string; remind_before: number; done_on: string | null }
 
@@ -60,6 +61,7 @@ const blank = () => {
 
 export default function StudyPlanPage() {
   const router = useRouter()
+  usePresence('Planning studies')
   const [user, setUser] = useState<any>(null)
   const [items, setItems] = useState<Item[] | null>(null)
   const [err, setErr] = useState('')

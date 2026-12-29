@@ -9,7 +9,9 @@
 // - Download PDF button for every part.
 // - TEXT MODE (Dec 28): when the book is typed out in Supabase (SQL section 39, book_chapters), Contents lists the
 //   text chapters and each one opens on its own page /read/chapter (clean text, no scans). The scanned pages are
-//   still there behind "View original scans". Books not typed out yet work exactly as before.
+//   are NOT offered once a book has text (user, Dec 29). Books not typed out yet work exactly as before.
+// - DOWNLOADS (Dec 29): only staff (super admin, admin, tutors/teachers, tutorial directors and teachers) see
+//   Download PDF / Open PDF. Students can read in the app but get no download link.
 // Needs: npm install pdfjs-dist@4.10.38   and the worker file public/pdfjs/pdf.worker.min.js (same version).
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -17,6 +19,8 @@ import { supabase } from '../../lib/supabase'
 import '../components/offlineAuth'
 import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles } from '../components/LiteratureLibrary'
 import { FONT_CLASSES } from '../components/fonts'
+import { useProfile } from '../components/useProfile'
+import { usePresence } from '../components/presence'
 
 type Ch = { t: string; p: number }          // p = first page (1-based, across all parts)
 type PageRef = { d: number; n: number }      // document index + page number inside that document
@@ -91,15 +95,27 @@ export default function Reader() {
   const [wrapW, setWrapW] = useState(0)
   const wrap = useRef<HTMLDivElement>(null)
   const key = slug(title)
+  usePresence(title ? `Reading ${title} 📖`.slice(0, 60) : '')
+  const [user, setUser] = useState<any>(null)
+  useEffect(() => { supabase.auth.getSession().then(({ data }: any) => setUser(data.session?.user || null), () => {}) }, [])
+  const canDownload = useProfile(user).staff
   const [toc, setToc] = useState<{ no: number; title: string; words: number }[] | null>(null)   // null = still checking
-  const [scans, setScans] = useState(false)                                                    // student chose the scanned pages
-  const textMode = !!toc?.length && !scans
+  const textMode = !!toc?.length
   const wantPdf = toc !== null && !textMode
   const textMem = useMemo(() => { try { return JSON.parse(localStorage.getItem('eet_read_text') || '{}')[key] } catch { return null } }, [key])
   useEffect(() => {
     if (!key) return
     let alive = true
-    supabase.rpc('book_toc', { p_slug: key }).then(({ data, error }: any) => { if (alive) setToc(!error && Array.isArray(data) ? data : []) }, () => alive && setToc([]))
+    // SPEED (Dec 29): the contents from the last visit show at once; the fresh list replaces them when it arrives
+    let had = false
+    try { const c = JSON.parse(localStorage.getItem('eet_book_' + key) || 'null'); if (Array.isArray(c?.toc) && c.toc.length) { setToc(c.toc); had = true } } catch {}
+    supabase.rpc('book_toc', { p_slug: key }).then(({ data, error }: any) => {
+      if (!alive) return
+      if (!error && Array.isArray(data)) {
+        setToc(data)
+        try { const c = JSON.parse(localStorage.getItem('eet_book_' + key) || '{}') || {}; c.toc = data; localStorage.setItem('eet_book_' + key, JSON.stringify(c)) } catch {}
+      } else if (!had) setToc([])
+    }, () => { if (alive && !had) setToc([]) })
     return () => { alive = false }
   }, [key])
   const openText = (n: number, resume = false) => { try { sessionStorage.setItem('eet_toc_open', title) } catch {} ; router.push(`/read/chapter?text=${encodeURIComponent(title)}&ch=${n}${resume ? '&resume=1' : ''}`) }
@@ -117,14 +133,28 @@ export default function Reader() {
         const names = findFiles(book, await listLitFiles())
         if (!names.length) { setErr(`"${t}" has not been uploaded to the library yet.`); return }
         const store = supabase.storage.from(LIT_BUCKET)
-        const out = []
-        for (const name of names) {
-          const { data } = await store.createSignedUrl(name, 60 * 60 * 6)
-          const { data: d2 } = await store.createSignedUrl(name, 60 * 60 * 6, { download: name.split('/').pop() })
+        // SPEED (Dec 29): links are kept on the phone for 5 hours (they last 6). The same link also lets the
+        // browser reuse the parts of the PDF it already downloaded.
+        let saved: Record<string, any> = {}
+        try { saved = JSON.parse(localStorage.getItem('eet_lit_urls') || '{}') } catch {}
+        const out = await Promise.all(names.map(async (name: string) => {
+          const c = saved[name]
+          if (c && c.exp > Date.now() + 60 * 60e3) return { name, url: c.url, dl: c.dl || c.url }
+          const [{ data }, { data: d2 }] = await Promise.all([
+            store.createSignedUrl(name, 60 * 60 * 6),
+            store.createSignedUrl(name, 60 * 60 * 6, { download: name.split('/').pop() }),
+          ])
           const url = data?.signedUrl || store.getPublicUrl(name).data.publicUrl
-          out.push({ name, url, dl: d2?.signedUrl || url })
-        }
+          saved[name] = { url, dl: d2?.signedUrl || url, exp: Date.now() + 6 * 60 * 60e3 }
+          return { name, url, dl: d2?.signedUrl || url }
+        }))
+        try { localStorage.setItem('eet_lit_urls', JSON.stringify(saved)) } catch {}
         setParts(out)
+        // page counts from the last visit: the contents can show before the PDF has opened
+        try {
+          const pc = JSON.parse(localStorage.getItem('eet_lit_pages') || '{}')[names.join('|')]
+          if (Array.isArray(pc) && pc.length === out.length) { const pg: PageRef[] = []; pc.forEach((n: number, i: number) => { for (let k = 1; k <= n; k++) pg.push({ d: i, n: k }) }); setPages(p => p.length ? p : pg) }
+        } catch {}
       } catch { setErr('Could not open the library. Check your internet connection and try again.') }
     })()
   }, [router])
@@ -136,11 +166,12 @@ export default function Reader() {
     ;(async () => {
       try {
         const pdfjs = await loadPdfjs()
-        const ds = []
-        for (const p of parts) ds.push(await pdfjs.getDocument({ url: p.url }).promise)
+        // SPEED (Dec 29): pdf.js asks only for the bytes of the pages being shown (range requests), not the whole book
+        const ds = await Promise.all(parts.map(p => pdfjs.getDocument({ url: p.url, disableAutoFetch: true, rangeChunkSize: 262144 }).promise))
         if (!alive) return
         const pg: PageRef[] = []
         ds.forEach((d, i) => { for (let n = 1; n <= d.numPages; n++) pg.push({ d: i, n }) })
+        try { const all = JSON.parse(localStorage.getItem('eet_lit_pages') || '{}'); all[parts.map(p => p.name).join('|')] = ds.map(d => d.numPages); localStorage.setItem('eet_lit_pages', JSON.stringify(all)) } catch {}
         setDocs(ds); setPages(pg)
       } catch { if (alive) setErr('PDF') }
     })()
@@ -166,7 +197,8 @@ export default function Reader() {
       const cacheKey = `eet_chap_${key}_${pages.length}`
       try { const c = JSON.parse(localStorage.getItem(cacheKey) || 'null'); if (Array.isArray(c) && c.length) { if (alive) setChapters(c); return } } catch {}
       if (pages.length <= 12) { setChapters(groups()); return }
-      setChapters(groups()); setFinding(true)
+      if (!docs.length) return            // the PDF is still opening (pages came from the last visit)
+      setChapters(c => c || groups()); setFinding(true)
       let found: Ch[] = []
       let textPages = 0, lastAct = ''
       for (let i = 0; i < pages.length && alive; i++) {
@@ -232,7 +264,7 @@ export default function Reader() {
   const range = cur !== null && chapters ? [chapters[cur].p, (chapters[cur + 1]?.p || pages.length + 1) - 1] : [0, -1]
   const shown = pages.slice(Math.max(0, range[0] - 1), Math.max(0, range[1]))
 
-  const Download = ({ small }: { small?: boolean }) => (
+  const Download = ({ small }: { small?: boolean }) => !canDownload ? null : (
     <div className={`flex flex-wrap gap-2 ${small ? '' : 'mt-3'}`}>
       {parts.map((p, i) => (
         <a key={p.name} href={p.dl} download className={`${small ? 'text-[11px] px-2.5 py-1.5' : 'text-xs px-3 py-2'} font-bold bg-[#D4AF37] text-[#0A2463] rounded-lg`}>⬇ Download PDF{parts.length > 1 ? ` (part ${i + 1})` : ''}</a>
@@ -260,8 +292,8 @@ export default function Reader() {
         {err === 'PDF' && !textMode && (
           <div className="bg-white rounded-2xl p-5 shadow-sm border text-sm text-gray-700">
             <p className="font-bold">This phone could not show the book inside the app.</p>
-            <p className="text-xs text-gray-500 mt-1">You can open it in your phone's PDF viewer or download it instead.</p>
-            <div className="flex flex-wrap gap-2 mt-3">{parts.map((p, i) => <a key={p.name} href={p.url} target="_blank" rel="noreferrer" className="text-xs font-bold bg-[#0A2463] text-white px-3 py-2 rounded-lg">Open PDF{parts.length > 1 ? ` (part ${i + 1})` : ''}</a>)}</div>
+            <p className="text-xs text-gray-500 mt-1">{canDownload ? "You can open it in your phone's PDF viewer or download it instead." : 'Please update Chrome (or open the app in Chrome) and try again.'}</p>
+            <div className="flex flex-wrap gap-2 mt-3">{canDownload && parts.map((p, i) => <a key={p.name} href={p.url} target="_blank" rel="noreferrer" className="text-xs font-bold bg-[#0A2463] text-white px-3 py-2 rounded-lg">Open PDF{parts.length > 1 ? ` (part ${i + 1})` : ''}</a>)}</div>
             <Download />
           </div>
         )}
@@ -298,7 +330,6 @@ export default function Reader() {
                     )
                   })}
                 </div>
-                {parts.length > 0 && <button onClick={() => { setScans(true); window.scrollTo(0, 0) }} className="mt-3 text-[11px] font-bold text-[#0A2463] underline">View the original scanned pages instead</button>}
               </div>
             )}
 
@@ -318,7 +349,6 @@ export default function Reader() {
                   )
                 })}
               </div>
-              {toc && toc.length > 0 && <button onClick={() => { setScans(false); window.scrollTo(0, 0) }} className="mt-3 text-[11px] font-bold text-[#0A2463] underline">← Back to the typed text (easier to read)</button>}
             </div>}
           </>
         )}

@@ -14,6 +14,7 @@ import { SUBJECTS } from '../data/topics'
 import { withContent } from '../components/contentStore'
 import { useProfile } from '../components/useProfile'
 import { claimPlay, useFreeLimits, PlaysLeft, LimitModal } from '../components/freeLimits'
+import { usePresence, logGame } from '../components/presence'
 
 const GAMES: Record<string, { title: string, icon: string, desc: string }> = {
   blitz: { title: 'True or False Blitz', icon: '⚡', desc: 'A question and ONE suggested answer. Is it right? Beat the 60-second clock. Streaks multiply your points.' },
@@ -27,6 +28,7 @@ const setBest = (k: string, v: number) => { try { const b = JSON.parse(localStor
 
 export default function Games() {
   const router = useRouter()
+  usePresence('Playing in the Games Zone')
   const [game, setGame] = useState('')
   const [subject, setSubject] = useState('Mathematics')
   const [bank, setBank] = useState<any[]>([])
@@ -52,6 +54,7 @@ export default function Games() {
     supabase.auth.getSession().then(({ data }: any) => { if (!data.session?.user) router.push('/'); else setUser(data.session.user) })
     const q = new URLSearchParams(window.location.search)
     const g = q.get('g') || ''; setGame(GAMES[g] ? g : 'blitz')
+    logGame(GAMES[g] ? g : 'blitz', 'visit')
     try { const s = JSON.parse(localStorage.getItem('eet_game_subject') || 'null'); if (s) setSubject(s) } catch {}
   }, [router])
   useEffect(() => {

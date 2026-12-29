@@ -36,6 +36,7 @@ import { PREMIUM_PRICE, naira } from '../components/payments'
 import FormulaBook, { hasFormulaBook } from '../components/FormulaBook'
 import ClassVideos from '../components/ClassVideos'
 import { useNoBuy } from '../components/playApp'
+import { usePresence } from '../components/presence'
 
 const file = (subject: string) => subject.toLowerCase()
 const getJSON = async (path: string): Promise<any[]> => {
@@ -65,6 +66,7 @@ export default function Learn() {
   const [showLive, setShowLive] = useState(false)
   // subject page tabs (user, Dec 17): topics | formula book | recorded classes; allVideos = recordings of every subject
   const [subTab, setSubTab] = useState<'topics' | 'formulas' | 'videos'>('topics')
+  usePresence(topic ? `Studying ${subject}: ${topic}`.slice(0, 60) : subject ? `Studying ${subject} 📘` : 'In the Learning Portal')
   const [allVideos, setAllVideos] = useState(false)
   const { classes, live, reload } = useLiveClasses()
   // Roles + Premium come from the profiles table (managed at /admin); the old app_metadata / email checks still work.
@@ -146,6 +148,30 @@ export default function Learn() {
     try { if (on && !document.fullscreenElement) await document.documentElement.requestFullscreen(); if (!on && document.fullscreenElement) await document.exitFullscreen() } catch {}
   }
   useEffect(() => { const h = () => { if (!document.fullscreenElement) setTeach(false) }; document.addEventListener('fullscreenchange', h); return () => document.removeEventListener('fullscreenchange', h) }, [])
+
+  // PHONE BACK BUTTON (Dec 29): every step (subject -> topic) is a page in the phone's history, so the phone's own
+  // Back / swipe-back goes topic -> topics list -> all subjects -> dashboard, the same as the buttons in the app.
+  const depth = topic ? 2 : (subject || allVideos) ? 1 : 0
+  useEffect(() => {
+    const cur = Number(window.history.state?.learn || 0)
+    for (let d = cur + 1; d <= depth; d++) window.history.pushState({ ...(window.history.state || {}), learn: d }, '')
+  }, [depth])
+  useEffect(() => {
+    const pop = (e: PopStateEvent) => {
+      const d = Number(e.state?.learn || 0)
+      if (d < 2) { setTopic(''); setTeach(false); try { if (document.fullscreenElement) document.exitFullscreen() } catch {} }
+      if (d < 1) { setSubject(''); setAllVideos(false) }
+      window.scrollTo({ top: 0 })
+    }
+    window.addEventListener('popstate', pop)
+    return () => window.removeEventListener('popstate', pop)
+  }, [])
+  // the in-app back buttons go through the history too, so both kinds of Back stay in step
+  const backTo = (d: number) => {
+    const cur = Number(window.history.state?.learn || 0)
+    if (cur > d) window.history.go(d - cur)
+    else { if (d < 2) setTopic(''); if (d < 1) { setSubject(''); setAllVideos(false) } }
+  }
 
   // Keyboard: ← → move through sections (Teach Mode) or flashcards; Space / F flips a card; Esc leaves Teach Mode
   const key = useCallback((e: KeyboardEvent) => {
@@ -274,7 +300,7 @@ export default function Learn() {
               <p className="text-white/70 text-xs mt-1">Every JAMB topic has its own lesson: notes, worked examples, key terms, exam tips and flashcards. Use Teach Mode when sharing your screen in a class.</p>
               <div className="flex gap-2 flex-wrap mt-3">
                 <button onClick={() => router.push('/challenge')} className="bg-[#D4AF37] text-[#0A2463] font-black text-xs px-3 py-2 rounded-lg">⚔️ Challenge a friend: live academic race</button>
-                <button onClick={() => setAllVideos(v => !v)} className={`font-black text-xs px-3 py-2 rounded-lg ${allVideos ? 'bg-white text-[#0A2463]' : 'bg-white/15 text-white border border-white/40'}`}>{allVideos ? '← Back to subjects' : '🎬 All class recordings'}</button>
+                <button onClick={() => allVideos ? backTo(0) : setAllVideos(true)} className={`font-black text-xs px-3 py-2 rounded-lg ${allVideos ? 'bg-white text-[#0A2463]' : 'bg-white/15 text-white border border-white/40'}`}>{allVideos ? '← Back to subjects' : '🎬 All class recordings'}</button>
               </div>
             </div>
             {allVideos && <ClassVideos premium={premium} canAll={teacherAll} centres={prof.centreStaff} centreNames={centreNames} onPremium={goPremium} />}
@@ -294,7 +320,7 @@ export default function Learn() {
         {subject && !topic && (
           <div className="mt-4">
             <div className="flex items-center gap-2 flex-wrap">
-              <button onClick={() => setSubject('')} className="bg-white border px-3 py-1.5 rounded-lg text-xs font-bold">← All subjects</button>
+              <button onClick={() => backTo(0)} className="bg-white border px-3 py-1.5 rounded-lg text-xs font-bold">← All subjects</button>
               <button onClick={() => router.push(`/challenge?new=academic&subject=${encodeURIComponent(subject)}`)} className="bg-[#7C3AED] text-white px-3 py-1.5 rounded-lg text-xs font-bold">⚔️ Challenge a friend</button>
               <h1 className="font-black text-[#0A2463] text-lg">{SUBJECTS.find(s => s.name === subject)?.icon} {subject}</h1>
               {subTab === 'topics' && <input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search topics..." className="ml-auto border rounded-lg px-3 py-1.5 text-sm w-full md:w-60" />}
@@ -329,7 +355,7 @@ export default function Learn() {
         {subject && topic && (
           <div className="mt-4">
             <div className={`flex items-center gap-2 flex-wrap ${teach ? 'pt-2' : ''}`}>
-              {!teach && <button onClick={() => setTopic('')} className="bg-white border px-3 py-1.5 rounded-lg text-xs font-bold">← {subject} topics</button>}
+              {!teach && <button onClick={() => backTo(1)} className="bg-white border px-3 py-1.5 rounded-lg text-xs font-bold">← {subject} topics</button>}
               <div className="flex-1 min-w-[200px]">
                 <p className="text-[11px] font-bold text-[#D4AF37]">{subject.toUpperCase()}</p>
                 <h1 className="font-black text-[#0A2463]" style={{ fontSize: `${1.4 * zoom}rem` }}>{topic}</h1>

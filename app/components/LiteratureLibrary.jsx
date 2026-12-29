@@ -53,7 +53,17 @@ export const findFiles = (t, names) => {
   return []
 }
 // all PDF names in the literature bucket (root + one level of folders)
+// SPEED (Dec 29): the list is kept for 30 minutes (memory + phone storage), so opening a book does not wait for it
+let litMem = null
 export async function listLitFiles() {
+  if (litMem && Date.now() - litMem.at < 30 * 60e3) return litMem.names
+  try { const c = JSON.parse(localStorage.getItem('eet_lit_files') || 'null'); if (c && Date.now() - c.at < 30 * 60e3 && Array.isArray(c.names)) { litMem = c; return c.names } } catch {}
+  const names = await listLitFilesFresh()
+  litMem = { at: Date.now(), names }
+  try { localStorage.setItem('eet_lit_files', JSON.stringify(litMem)) } catch {}
+  return names
+}
+async function listLitFilesFresh() {
   const store = supabase.storage.from(LIT_BUCKET)
   const { data: root, error } = await store.list('', { limit: 500 })
   if (error) throw error

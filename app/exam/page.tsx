@@ -10,7 +10,9 @@ import { withContent } from '../components/contentStore'
 import { setTextGroup, setTextQuestions } from '../components/setTexts'
 import { monthlyApi } from '../components/MonthlyMock'
 import { supabase } from '../../lib/supabase'
+import { usePresence } from '../components/presence'
 
+const MAX_LEAVES = 3, MAX_AWAY_S = 60   // anti-cheat: auto-submit on the 3rd exit or after 60 s away
 const FALLBACK: any = {
   English: [{ q: 'Choose antonym of ANCIENT:', o: ['old', 'modern', 'past', 'aged'], c: 1, t: 'Vocabulary', e: 'Ancient = old, opposite = modern' }],
   Mathematics: [{ q: 'Solve: x+5=12', o: ['5', '7', '17', '6'], c: 1, t: 'Number & Numeration', e: 'x=7' }]
@@ -58,6 +60,7 @@ const isEnded = (id: string) => { try { return !!id && JSON.parse(localStorage.g
 
 export default function Exam() {
   const router = useRouter()
+  usePresence('Writing a CBT practice paper')
   const [subjects, setSubjects] = useState<string[]>(['English', 'Mathematics'])
   const [mode, setMode] = useState('mock')
   const [custom, setCustom] = useState<any>(null)
@@ -76,6 +79,7 @@ export default function Exam() {
   // CBT papers (mock / exam / monthly): how many times the student left the exam screen (other tab / app)
   const [leaves, setLeaves] = useState(0)
   const [leftNotice, setLeftNotice] = useState(false)
+  const [autoMsg, setAutoMsg] = useState('')
   const timeRef = useRef(time)
   timeRef.current = time
 
@@ -451,12 +455,27 @@ export default function Exam() {
 
   // CBT papers: count every time the student leaves the exam screen and warn them when they come back
   // (in the real JAMB hall there are no other tabs). The count is kept with the result in Exam History.
+  // ANTI-CHEAT (Dec 29): a browser cannot stop anyone minimising or switching tabs, so the paper is SUBMITTED
+  // automatically on the 3rd time the student leaves it, or when they stay away for more than 60 seconds at once.
+  const hiddenAt = useRef(0)
+  const submitRef = useRef(submit); submitRef.current = submit
+  const leavesRef = useRef(leaves); leavesRef.current = leaves
   useEffect(() => {
     if (loading || finished || !qs.length || !(isCbtMode(mode) || mode === 'centre')) return
+    const auto = (why: string) => { setAutoMsg(why); setLeftNotice(false); submitRef.current() }
     const onVis = () => {
-      if (document.visibilityState !== 'hidden') return
-      setLeaves(n => { const v = n + 1; try { localStorage.setItem('eet_leaves', String(v)) } catch {}; return v })
-      setLeftNotice(true)
+      if (document.visibilityState === 'hidden') {
+        hiddenAt.current = Date.now()
+        const v = leavesRef.current + 1
+        leavesRef.current = v; setLeaves(v)
+        try { localStorage.setItem('eet_leaves', String(v)) } catch {}
+        setLeftNotice(true)
+        if (v >= MAX_LEAVES) auto(`You left the exam screen ${v} times, so your paper was submitted automatically.`)
+        return
+      }
+      const away = hiddenAt.current ? (Date.now() - hiddenAt.current) / 1000 : 0
+      hiddenAt.current = 0
+      if (away > MAX_AWAY_S) auto(`You were away from the exam screen for ${Math.round(away)} seconds, so your paper was submitted automatically.`)
     }
     document.addEventListener('visibilitychange', onVis)
     return () => document.removeEventListener('visibilitychange', onVis)
@@ -527,7 +546,7 @@ export default function Exam() {
           {cbt
             ? <><p className="text-5xl font-black text-[#D4AF37] mt-4">{jamb}/400</p>
                 <p className="font-bold">JAMB score • {sc.score} of {sc.total} correct ({pct}%)</p>
-                {sc.leaves > 0 && <p className="text-xs font-bold text-red-700 mt-1">⚠️ You left the exam screen {sc.leaves} time{sc.leaves > 1 ? 's' : ''}. Stay on the paper in the real exam.</p>}</>
+                {autoMsg && <p className="text-xs font-black text-red-700 mt-1">🚫 {autoMsg}</p>}{sc.leaves > 0 && <p className="text-xs font-bold text-red-700 mt-1">⚠️ You left the exam screen {sc.leaves} time{sc.leaves > 1 ? 's' : ''}. Stay on the paper in the real exam.</p>}</>
             : <><p className="text-5xl font-black text-[#D4AF37] mt-4">{sc.score}/{sc.total}</p>
                 <p className="font-bold">{pct}% - JAMB Equivalent: {jamb}/400</p></>}
           <div className="text-left mt-4 space-y-2">
@@ -561,6 +580,7 @@ export default function Exam() {
           <div className="max-w-md mx-auto bg-red-600 text-white rounded-xl shadow-lg p-3 text-sm">
             <p className="font-black">⚠️ You left the exam screen ({leaves} time{leaves > 1 ? 's' : ''})</p>
             <p className="text-xs mt-1 text-white/90">Your time kept running. In the real JAMB hall you cannot leave the paper, so stay on this screen.</p>
+            <p className="text-xs mt-1 font-black">{leaves >= MAX_LEAVES - 1 ? `Last warning: leave once more and your paper will be submitted.` : `After ${MAX_LEAVES} times (or ${MAX_AWAY_S} seconds away), your paper is submitted automatically.`}</p>
             <button onClick={() => setLeftNotice(false)} className="mt-2 bg-white text-red-700 font-black text-xs px-3 py-1.5 rounded-lg">Back to my paper</button>
           </div>
         </div>

@@ -13,6 +13,8 @@ import '../components/offlineAuth'   // keeps students logged in when offline
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { useProfile } from '../components/useProfile'
 import { SUBJECTS } from '../data/topics'
+import { usePresence } from '../components/presence'
+import OnlineNow from '../components/OnlineNow'
 
 type Post = { id: string; user_id: string; subject: string; title: string; body: string; author_name: string; author_state: string | null; author_avatar: string | null; author_role: string; answer_count: number; report_count: number; solved: boolean; pinned: boolean; hidden: boolean; hidden_reason: string | null; last_activity: string; created_at: string }
 type Ans = { id: string; post_id: string; user_id: string; body: string; author_name: string; author_state: string | null; author_avatar: string | null; author_role: string; helpful: number; report_count: number; best: boolean; hidden: boolean; hidden_reason: string | null; created_at: string }
@@ -42,10 +44,11 @@ function Who({ name, state, role, when }: { name: string; state: string | null; 
 
 export default function CommunityPage() {
   const router = useRouter()
+  usePresence('In the Community')
   const [user, setUser] = useState<any>(null)
   const prof = useProfile(user)
   const mod = ['teacher', 'admin', 'super_admin'].includes(prof.role)
-  const [tab, setTab] = useState<'latest' | 'open' | 'mine' | 'mod'>('latest')
+  const [tab, setTab] = useState<'latest' | 'open' | 'mine' | 'mod' | 'online'>('latest')
   const [subject, setSubject] = useState('')
   const [search, setSearch] = useState('')
   const [posts, setPosts] = useState<Post[] | null>(null)
@@ -86,7 +89,7 @@ export default function CommunityPage() {
     if (error) { setErr(/community_posts/.test(error.message) ? 'The Community is not switched on yet: the admin needs to run the latest supabase-setup.sql (section 26).' : errText(error)); setPosts([]); return }
     setErr(''); setPosts(data || [])
   }
-  useEffect(() => { if (tab !== 'mod') loadPosts() }, [user, tab, subject]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (tab !== 'mod' && tab !== 'online') loadPosts() }, [user, tab, subject]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { const t = setTimeout(() => { if (tab !== 'mod') loadPosts() }, 400); return () => clearTimeout(t) }, [search]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!user) return
@@ -258,12 +261,13 @@ export default function CommunityPage() {
             {!myBan && <button onClick={() => { setErr(''); setAsk({ subject: subject || 'General', title: '', body: '' }) }} className="mt-4 w-full bg-white text-[#0A2463] font-black rounded-xl py-3 shadow">✍️ Ask a question</button>}
           </div>
           <div className="flex gap-1.5 overflow-x-auto pb-1">
-            {([['latest', '🕒 Latest'], ['open', '🙋 Unanswered'], ['mine', '👤 My questions'], ...(mod ? [['mod', '🛡️ Moderation']] : [])] as [string, string][]).map(([k, v]) => (
+            {([['latest', '🕒 Latest'], ['online', '🟢 Online'], ['open', '🙋 Unanswered'], ['mine', '👤 My questions'], ...(mod ? [['mod', '🛡️ Moderation']] : [])] as [string, string][]).map(([k, v]) => (
               <button key={k} onClick={() => { setTab(k as any); setErr('') }} className={`text-xs font-black rounded-full px-3 py-2 whitespace-nowrap border ${tab === k ? 'bg-[#0A2463] text-white border-[#0A2463]' : 'bg-white text-[#0A2463]'}`}>{v}</button>
             ))}
           </div>
 
-          {tab !== 'mod' && <>
+          {tab === 'online' && <OnlineNow />}
+          {tab !== 'mod' && tab !== 'online' && <>
             <div className="flex gap-2">
               <input value={search} onChange={e => setSearch(e.target.value)} placeholder="🔍 Search questions" className="flex-1 min-w-0 border rounded-xl px-3 py-2.5 text-sm bg-white outline-none focus:border-[#0A2463]" />
               <select value={subject} onChange={e => setSubject(e.target.value)} className="border rounded-xl px-2 py-2.5 text-sm bg-white max-w-[45%]">

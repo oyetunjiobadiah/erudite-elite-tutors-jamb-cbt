@@ -9,6 +9,7 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { supabase } from '../../lib/supabase'
 import { useNoBuy } from './playApp'
+import { logGame } from './presence'
 
 export const FREE_GAME_PLAYS = 3
 export const FREE_CHALLENGES = 1
@@ -22,6 +23,11 @@ const writeLocal = (v) => { try { localStorage.setItem('eet_plays', JSON.stringi
 
 // Call when a game STARTS. Returns { ok, left }. Premium -> always ok.
 export async function claimPlay(game, premium) {
+  const r = await claimPlayInner(game, premium)
+  if (r.ok) logGame(game, 'play')        // games activity report (section 40), Premium plays included
+  return r
+}
+async function claimPlayInner(game, premium) {
   if (premium) return { ok: true, left: 99 }
   try {
     const { data, error } = await supabase.rpc('claim_game_play', { p_game: game })

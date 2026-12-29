@@ -246,3 +246,19 @@ and Australian word list.  It is under the following copyright:
   LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
   OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
   SUCH DAMAGE.
+
+---------------------------------------------------------------------
+MEANINGS, SYNONYMS AND ANTONYMS (public/dict/def/*.json) - added Dec 2026
+---------------------------------------------------------------------
+Taken from WordNet 3.0. WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved.
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES,
+EXPRESS OR IMPLIED. Permission to use, copy, modify and distribute this software and database and its documentation
+for any purpose and without fee or royalty is hereby granted, provided that this copyright notice and these
+statements appear on all copies. The name of Princeton University or Princeton may not be used in advertising or
+publicity pertaining to distribution of the software and/or database. (https://wordnet.princeton.edu/license-and-commercial-use)
+Meanings of word forms that WordNet leaves out (e.g. -ness, -ly, -est, re-, un-) are written from the root word's
+WordNet meaning; about 210 everyday words (pronouns, conjunctions, informal words) were written by Erudite TestHub.
+
+PRONUNCIATIONS (the "ipa" field): converted to British-style IPA from the CMU Pronouncing Dictionary
+(Copyright (C) 1993-2015 Carnegie Mellon University, BSD licence), and for words not in it, predicted with g2p_en
+(Apache License 2.0). Pronunciations are a guide.
