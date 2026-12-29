@@ -193,7 +193,7 @@ Of better deeds tomorrow. Rest you happy!
 
 [Exeunt.]$bk$, 545)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 2, $bk$Act 1, Scene 2: Alexandria. Another Room in$bk$, $bk$[Enter Enobarbus, a Soothsayer, Charmian, Iras, Mardian and Alexas.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 2, $bk$Act 1, Scene 2: Alexandria. Another Room in Cleopatra's palace$bk$, $bk$[Enter Enobarbus, a Soothsayer, Charmian, Iras, Mardian and Alexas.]
 
 CHARMIAN
 Lord Alexas, sweet Alexas, most anything Alexas, almost most absolute Alexas,
@@ -596,7 +596,7 @@ I shall do't.
 
 [Exeunt.]$bk$, 1564)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 3, $bk$Act 1, Scene 3: Alexandria. A Room in Cleopatra's$bk$, $bk$[Enter Cleopatra, Charmian, Alexas and Iras.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 3, $bk$Act 1, Scene 3: Alexandria. A Room in Cleopatra's palace$bk$, $bk$[Enter Cleopatra, Charmian, Alexas and Iras.]
 
 CLEOPATRA
 Where is he?
@@ -809,7 +809,7 @@ Away!
 
 [Exeunt.]$bk$, 903)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 4, $bk$Act 1, Scene 4: Rome. An Apartment in Caesar's$bk$, $bk$[Enter Octavius [Caesar], Lepidus and their train.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 4, $bk$Act 1, Scene 4: Rome. An Apartment in Caesar's House$bk$, $bk$[Enter Octavius [Caesar], Lepidus and their train.]
 
 CAESAR
 You may see, Lepidus, and henceforth know,
@@ -938,7 +938,7 @@ I knew it for my bond.
 
 [Exeunt.]$bk$, 705)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 5, $bk$Act 1, Scene 5: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Mardian.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 5, $bk$Act 1, Scene 5: Alexandria. A Room in the Palace$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Mardian.]
 
 CLEOPATRA
 Charmian!
@@ -1192,7 +1192,7 @@ Come, Menas.
 
 [Exeunt.]$bk$, 437)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 7, $bk$Act 2, Scene 2: Rome. A Room in the House of$bk$, $bk$[Enter Enobarbus and Lepidus.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 7, $bk$Act 2, Scene 2: Rome. A Room in the House of Lepidus$bk$, $bk$[Enter Enobarbus and Lepidus.]
 
 LEPIDUS
 Good Enobarbus, 'tis a worthy deed,
@@ -1662,7 +1662,7 @@ Humbly, sir, I thank you.
 
 [Exeunt.]$bk$, 2024)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 8, $bk$Act 2, Scene 3: Rome. A Room in Caesar's$bk$, $bk$[Enter Antony, Caesar, Octavia between them.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 8, $bk$Act 2, Scene 3: Rome. A Room in Caesar's House$bk$, $bk$[Enter Antony, Caesar, Octavia between them.]
 
 ANTONY
 The world and my great office will sometimes
@@ -1785,7 +1785,7 @@ Farewell.
 
 [Exeunt.]$bk$, 84)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 10, $bk$Act 2, Scene 5: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras, Alexas.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 10, $bk$Act 2, Scene 5: Alexandria. A Room in the Palace$bk$, $bk$[Enter Cleopatra, Charmian, Iras, Alexas.]
 
 CLEOPATRA
 Give me some music—music, moody food
@@ -2377,7 +2377,7 @@ Come, let's away.
 
 [Exeunt.]$bk$, 1175)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 12, $bk$Act 2, Scene 7: On board Pompey's Galley, lying$bk$, $bk$[Music. Enter two or three Servants with a banquet.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 12, $bk$Act 2, Scene 7: On board Pompey's Galley, lying near Misenum$bk$, $bk$[Music. Enter two or three Servants with a banquet.]
 
 FIRST SERVANT
 Here they'll be, man. Some o' their plants are ill-rooted already; the least
@@ -2749,7 +2749,7 @@ We shall appear before him.—On there, pass along!
 
 [Exeunt.]$bk$, 320)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 14, $bk$Act 3, Scene 2: Rome. An Ante-chamber in Caesar's$bk$, $bk$[Enter Agrippa at one door, Enobarbus at another.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 14, $bk$Act 3, Scene 2: Rome. An Ante-chamber in Caesar's house$bk$, $bk$[Enter Agrippa at one door, Enobarbus at another.]
 
 AGRIPPA
 What, are the brothers parted?
@@ -2918,7 +2918,7 @@ Farewell!
 
 [Trumpets sound. Exeunt.]$bk$, 603)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 15, $bk$Act 3, Scene 3: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Alexas.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 15, $bk$Act 3, Scene 3: Alexandria. A Room in the Palace$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Alexas.]
 
 CLEOPATRA
 Where is the fellow?
@@ -3072,7 +3072,7 @@ I warrant you, madam.
 
 [Exeunt.]$bk$, 432)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 16, $bk$Act 3, Scene 4: Athens. A Room in Antony's$bk$, $bk$[Enter Antony and Octavia.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 16, $bk$Act 3, Scene 4: Athens. A Room in Antony's House$bk$, $bk$[Enter Antony and Octavia.]
 
 ANTONY
 Nay, nay, Octavia, not only that—
@@ -3127,7 +3127,7 @@ Your heart has mind to.
 
 [Exeunt.]$bk$, 307)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 17, $bk$Act 3, Scene 5: Athens. Another Room in Antony's$bk$, $bk$[Enter Enobarbus and Eros meeting.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 17, $bk$Act 3, Scene 5: Athens. Another Room in Antony's House$bk$, $bk$[Enter Enobarbus and Eros meeting.]
 
 ENOBARBUS
 How now, friend Eros?
@@ -3179,7 +3179,7 @@ Come, sir.
 
 [Exeunt.]$bk$, 191)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 18, $bk$Act 3, Scene 6: Rome. A Room in Caesar's$bk$, $bk$[Enter Agrippa, Maecenas and Caesar.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 18, $bk$Act 3, Scene 6: Rome. A Room in Caesar's House$bk$, $bk$[Enter Agrippa, Maecenas and Caesar.]
 
 CAESAR
 Contemning Rome, he has done all this, and more
@@ -3352,7 +3352,7 @@ Be ever known to patience. My dear'st sister!
 
 [Exeunt.]$bk$, 787)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 19, $bk$Act 3, Scene 7: Antony's Camp near the Promontory$bk$, $bk$[Enter Cleopatra and Enobarbus.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 19, $bk$Act 3, Scene 7: Antony's Camp near the Promontory of Actium$bk$, $bk$[Enter Cleopatra and Enobarbus.]
 
 CLEOPATRA
 I will be even with thee, doubt it not.
@@ -3657,7 +3657,7 @@ Sits in the wind against me.
 
 [Exeunt.]$bk$, 341)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 23, $bk$Act 3, Scene 11: Alexandria. A Room in the$bk$, $bk$[Enter Antony with attendants.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 23, $bk$Act 3, Scene 11: Alexandria. A Room in the Palace$bk$, $bk$[Enter Antony with attendants.]
 
 ANTONY
 Hark, the land bids me tread no more upon't.
@@ -3880,7 +3880,7 @@ Caesar, I shall.
 
 [Exeunt.]$bk$, 315)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 25, $bk$Act 3, Scene 13: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Enobarbus, Charmian and Iras.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 25, $bk$Act 3, Scene 13: Alexandria. A Room in the Palace$bk$, $bk$[Enter Cleopatra, Enobarbus, Charmian and Iras.]
 
 CLEOPATRA
 What shall we do, Enobarbus?
@@ -4311,7 +4311,7 @@ And they have earned the waste. Poor Antony!
 
 [Exeunt.]$bk$, 151)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 27, $bk$Act 4, Scene 2: Alexandria. A Room in the$bk$, $bk$[Enter Antony, Cleopatra, Enobarbus, Charmian, Iras, Alexas with others.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 27, $bk$Act 4, Scene 2: Alexandria. A Room in the Palace$bk$, $bk$[Enter Antony, Cleopatra, Enobarbus, Charmian, Iras, Alexas with others.]
 
 ANTONY
 He will not fight with me, Domitius?
@@ -4410,7 +4410,7 @@ And drown consideration.
 
 [Exeunt.]$bk$, 420)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 28, $bk$Act 4, Scene 3: Alexandria. Before the$bk$, $bk$[Enter a Company of Soldiers.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 28, $bk$Act 4, Scene 3: Alexandria. Before the Palace$bk$, $bk$[Enter a Company of Soldiers.]
 
 FIRST SOLDIER
 Brother, good night. Tomorrow is the day.
@@ -4503,7 +4503,7 @@ Content. 'Tis strange.
 
 [Exeunt.]$bk$, 243)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 29, $bk$Act 4, Scene 4: Alexandria. A Room in the$bk$, $bk$[Enter Antony and Cleopatra with others.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 29, $bk$Act 4, Scene 4: Alexandria. A Room in the Palace$bk$, $bk$[Enter Antony and Cleopatra with others.]
 
 ANTONY
 Eros! Mine armour, Eros!
@@ -4602,7 +4602,7 @@ Then Antony—but now—. Well, on.
 
 [Exeunt.]$bk$, 353)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 30, $bk$Act 4, Scene 5: Antony's camp near$bk$, $bk$[Trumpets sound. Enter Antony and Eros, a Soldier meeting them.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 30, $bk$Act 4, Scene 5: Antony's camp near Alexandria$bk$, $bk$[Trumpets sound. Enter Antony and Eros, a Soldier meeting them.]
 
 SOLDIER
 The gods make this a happy day to Antony!
@@ -4730,7 +4730,7 @@ My latter part of life.
 
 [Exit.]$bk$, 314)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 32, $bk$Act 4, Scene 7: Field of battle between the$bk$, $bk$[Alarum. Drums and Trumpets. Enter Agrippa and others.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 32, $bk$Act 4, Scene 7: Field of battle between the Camps$bk$, $bk$[Alarum. Drums and Trumpets. Enter Agrippa and others.]
 
 AGRIPPA
 Retire! We have engaged ourselves too far.
@@ -4783,7 +4783,7 @@ I'll halt after.
 
 [Exeunt.]$bk$, 163)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 33, $bk$Act 4, Scene 8: Under the Walls of$bk$, $bk$[Alarum. Enter Antony again in a march; Scarus with others.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 33, $bk$Act 4, Scene 8: Under the Walls of Alexandria$bk$, $bk$[Alarum. Enter Antony again in a march; Scarus with others.]
 
 ANTONY
 We have beat him to his camp. Run one before
@@ -4931,7 +4931,7 @@ Come on, then. He may recover yet.
 
 [Exeunt with the body.]$bk$, 300)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 35, $bk$Act 4, Scene 10: Ground between the two$bk$, $bk$[Enter Antony and Scarus with their army.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 35, $bk$Act 4, Scene 10: Ground between the two Camps$bk$, $bk$[Enter Antony and Scarus with their army.]
 
 ANTONY
 Their preparation is today by sea;
@@ -4951,7 +4951,7 @@ And look on their endeavour.
 
 [Exeunt.]$bk$, 82)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 36, $bk$Act 4, Scene 11: Another part of the$bk$, $bk$[Enter Caesar and his army.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 36, $bk$Act 4, Scene 11: Another part of the Ground$bk$, $bk$[Enter Caesar and his army.]
 
 CAESAR
 But being charged, we will be still by land,
@@ -4961,7 +4961,7 @@ And hold our best advantage.
 
 [Exeunt.]$bk$, 40)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 37, $bk$Act 4, Scene 12: Another part of the$bk$, $bk$[Alarum afar off, as at a sea fight. Enter Antony and Scarus.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 37, $bk$Act 4, Scene 12: Another part of the Ground$bk$, $bk$[Alarum afar off, as at a sea fight. Enter Antony and Scarus.]
 
 ANTONY
 Yet they are not joined. Where yond pine does stand
@@ -5044,7 +5044,7 @@ Under this plot. She dies for't.—Eros, ho!
 
 [Exit.]$bk$, 435)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 38, $bk$Act 4, Scene 13: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Mardian.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 38, $bk$Act 4, Scene 13: Alexandria. A Room in the Palace$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Mardian.]
 
 CLEOPATRA
 Help me, my women! O, he is more mad
@@ -5716,7 +5716,7 @@ What I can show in this.
 
 [Exeunt.]$bk$, 674)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 42, $bk$Act 5, Scene 2: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian and Iras.]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 42, $bk$Act 5, Scene 2: Alexandria. A Room in the Monument$bk$, $bk$[Enter Cleopatra, Charmian and Iras.]
 
 CLEOPATRA
 My desolation does begin to make
