@@ -237,7 +237,7 @@ export function InviteCard({ compact = false }) {
   const [copied, setCopied] = useState(false)
   useEffect(() => { supabase.rpc('my_referral').then(x => { if (x.error) setErr(errText(x.error)); else setR(x.data) }, e => setErr(errText(e))) }, [])
   const link = r?.code ? `${siteOrigin()}/?ref=${r.code}` : ''
-  const msg = `I'm preparing for JAMB on the Erudite Elite Tutors CBT app: real JAMB-style mocks, full lesson notes for all 13 subjects, and daily practice. Join me with my invite code ${r?.code || ''}: ${link}`
+  const msg = `I'm preparing for JAMB on the Erudite TestHub app: real JAMB-style mocks, full lesson notes for all 13 subjects, and daily practice. Join me with my invite code ${r?.code || ''}: ${link}`
   const copy = async () => { try { await navigator.clipboard.writeText(link); setCopied(true); setTimeout(() => setCopied(false), 2000) } catch {} }
   if (err && !r) { if (typeof console !== 'undefined') console.warn('Invite card hidden: ' + err + ' (run supabase-setup.sql section 24)'); return null }   // SQL not run yet: hide quietly
   return (
@@ -247,7 +247,7 @@ export function InviteCard({ compact = false }) {
         <span className="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center text-[#0A2463] shadow" style={{ background: `linear-gradient(135deg,#F5D76E,${GOLD})` }}><LuGift className="w-6 h-6" aria-hidden="true" /></span>
         <div className="min-w-0 flex-1">
           <p className="font-black text-lg leading-tight" style={DISPLAY}>Invite friends, earn free Premium</p>
-          <p className="text-xs text-white/80 mt-1">You get <b className="text-[#F5D76E]">7 free Premium days</b> for every friend who signs up with your code and finishes their first test.</p>
+          <p className="text-xs text-white/80 mt-1">You get <b className="text-[#F5D76E]">7 free Premium days</b> for every friend who signs up with your code and finishes their first test, and <b className="text-[#F5D76E]">20% cash commission</b> when they buy Premium.</p>
         </div>
       </div>
       <div className="relative mt-3 flex items-center gap-2 flex-wrap">
@@ -257,6 +257,7 @@ export function InviteCard({ compact = false }) {
         <button onClick={copy} disabled={!link} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-white/10 border border-white/25 hover:bg-white/20">
           {copied ? <LuCheck className="w-4 h-4" aria-hidden="true" /> : <LuCopy className="w-4 h-4" aria-hidden="true" />}{copied ? 'Copied' : 'Copy link'}</button>
       </div>
+      <a href="/referrals" className="relative mt-3 inline-block text-xs font-black text-[#F5D76E] underline">💰 See my friends and earnings →</a>
       {!compact && <p className="relative text-[11px] text-white/75 mt-3">{r ? `${r.invited} friend${r.invited === 1 ? '' : 's'} joined · ${r.rewarded} finished a test · ${r.days} free day${r.days === 1 ? '' : 's'} earned` : 'Loading…'} <span className="text-white/50">(up to 10 rewards a year)</span></p>}
     </div>
   )

@@ -4509,5 +4509,146 @@ revoke all on function public.admin_game_report(uuid, int) from public, anon;
 grant execute on function public.admin_game_report(uuid, int) to authenticated;
 delete from public.presence where seen_at < now() - interval '30 days';
 
+-- ---------- 41. REFER & EARN: 20% COMMISSION (user, Dec 29) ----------
+-- When a student who joined with someone's invite code buys Premium (Paystack or Google Play, both finish in
+-- apply_payment, which marks the payment 'success'), the inviter earns 20% of what was paid. Commissions are paid
+-- out by the admin to the bank account the inviter saves on /referrals (Admin > Referrals marks them paid).
+create table if not exists public.payout_accounts (
+  user_id        uuid primary key references auth.users(id) on delete cascade,
+  bank_name      text not null,
+  account_number text not null check (account_number ~ '^[0-9]{10}$'),
+  account_name   text not null,
+  updated_at     timestamptz not null default now()
+);
+alter table public.payout_accounts enable row level security;
+revoke all on public.payout_accounts from anon, authenticated;
+
+create table if not exists public.referral_commissions (
+  id            uuid primary key default gen_random_uuid(),
+  referrer_id   uuid references auth.users(id) on delete set null,
+  invitee_id    uuid references auth.users(id) on delete set null,
+  payment_id    uuid unique references public.payments(id) on delete set null,
+  paid_naira    int  not null,
+  rate          numeric not null default 0.20,
+  amount_naira  int  not null,
+  status        text not null default 'pending' check (status in ('pending','paid','cancelled')),
+  paid_at       timestamptz,
+  paid_ref      text,
+  created_at    timestamptz not null default now()
+);
+create index if not exists referral_commissions_referrer_idx on public.referral_commissions (referrer_id, created_at desc);
+alter table public.referral_commissions enable row level security;
+revoke all on public.referral_commissions from anon, authenticated;
+
+create or replace function public.referral_commission_rate() returns numeric language sql immutable as $$ select 0.20::numeric $$;
+
+create or replace function public.pay_referral_commission() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare ref uuid; who text; paid int; amt int;
+begin
+  if new.status <> 'success' or old.status = 'success' or new.purpose <> 'premium' or new.user_id is null then return new; end if;
+  select referred_by, coalesce(nullif(full_name, ''), 'Your friend') into ref, who from public.profiles where id = new.user_id;
+  if ref is null or ref = new.user_id then return new; end if;
+  paid := (new.amount_kobo / 100)::int;
+  amt := floor(paid * public.referral_commission_rate())::int;
+  if amt <= 0 then return new; end if;
+  insert into public.referral_commissions (referrer_id, invitee_id, payment_id, paid_naira, rate, amount_naira)
+  values (ref, new.user_id, new.id, paid, public.referral_commission_rate(), amt)
+  on conflict (payment_id) do nothing;
+  if found then
+    perform public.notify(ref, 'referral_commission', '💰 You earned ₦' || to_char(amt, 'FM999,999,990') || '!',
+      who || ' bought Premium with your invite, so you earned a ' || round(public.referral_commission_rate() * 100) || '% commission. '
+      || case when exists(select 1 from public.payout_accounts where user_id = ref) then 'We will pay it to your saved bank account.'
+              else 'Open Menu > Refer & Earn and add your bank account so we can pay you.' end);
+  end if;
+  return new;
+end $$;
+revoke all on function public.pay_referral_commission() from public, anon, authenticated;
+drop trigger if exists payments_referral_commission on public.payments;
+create trigger payments_referral_commission after update of status on public.payments
+  for each row execute function public.pay_referral_commission();
+
+-- the student's Refer & Earn page
+create or replace function public.my_referrals() returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare base jsonb;
+begin
+  if auth.uid() is null then raise exception 'Please sign in first'; end if;
+  base := public.my_referral();            -- makes the invite code if there is none yet
+  return base || jsonb_build_object(
+    'rate', public.referral_commission_rate(),
+    'earned',  coalesce((select sum(amount_naira) from public.referral_commissions where referrer_id = auth.uid() and status <> 'cancelled'), 0),
+    'pending', coalesce((select sum(amount_naira) from public.referral_commissions where referrer_id = auth.uid() and status = 'pending'), 0),
+    'paidOut', coalesce((select sum(amount_naira) from public.referral_commissions where referrer_id = auth.uid() and status = 'paid'), 0),
+    'account', (select jsonb_build_object('bank', bank_name, 'number', account_number, 'name', account_name) from public.payout_accounts where user_id = auth.uid()),
+    'invitees', coalesce((select jsonb_agg(x order by x.joined desc) from (
+        select coalesce(nullif(p.full_name, ''), 'Student') as name, p.created_at as joined, p.referral_rewarded as tested,
+               case when exists(select 1 from public.payments y where y.user_id = p.id and y.purpose = 'premium' and y.status = 'success' and y.valid_until > now()) then 'premium'
+                    when p.premium_until > now() then 'bonus' else 'free' end as plan,
+               p.premium_until,
+               coalesce((select sum(amount_naira) from public.referral_commissions c where c.invitee_id = p.id and c.referrer_id = auth.uid() and c.status <> 'cancelled'), 0) as earned
+        from public.profiles p where p.referred_by = auth.uid() limit 500) x), '[]'::jsonb),
+    'commissions', coalesce((select jsonb_agg(jsonb_build_object('amount', c.amount_naira, 'paid', c.paid_naira, 'status', c.status, 'at', c.created_at, 'paid_at', c.paid_at,
+                    'name', coalesce((select nullif(full_name, '') from public.profiles where id = c.invitee_id), 'Student')) order by c.created_at desc)
+                   from public.referral_commissions c where c.referrer_id = auth.uid()), '[]'::jsonb)
+  );
+end $$;
+revoke all on function public.my_referrals() from public, anon;
+grant execute on function public.my_referrals() to authenticated;
+
+create or replace function public.save_payout_account(p_bank text, p_account text, p_name text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then raise exception 'Please sign in first'; end if;
+  if coalesce(trim(p_bank), '') = '' or coalesce(trim(p_name), '') = '' or coalesce(p_account, '') !~ '^[0-9]{10}$' then
+    raise exception 'Enter your bank name, your 10-digit account number and the account name';
+  end if;
+  insert into public.payout_accounts (user_id, bank_name, account_number, account_name, updated_at)
+  values (auth.uid(), left(trim(p_bank), 80), p_account, left(trim(p_name), 120), now())
+  on conflict (user_id) do update set bank_name = excluded.bank_name, account_number = excluded.account_number, account_name = excluded.account_name, updated_at = now();
+end $$;
+revoke all on function public.save_payout_account(text, text, text) from public, anon;
+grant execute on function public.save_payout_account(text, text, text) to authenticated;
+
+-- admin: commissions with the referrer's bank details; mark paid / cancel
+create or replace function public.admin_referral_commissions(p_status text default null) returns jsonb
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.is_admin() then raise exception 'Admins only'; end if;
+  return jsonb_build_object(
+    'pending', coalesce((select sum(amount_naira) from public.referral_commissions where status = 'pending'), 0),
+    'paid',    coalesce((select sum(amount_naira) from public.referral_commissions where status = 'paid'), 0),
+    'rows', coalesce((select jsonb_agg(x order by x.created_at desc) from (
+      select c.id, c.amount_naira, c.paid_naira, c.status, c.created_at, c.paid_at, c.paid_ref,
+             r.full_name as referrer, r.email as referrer_email, i.full_name as invitee,
+             a.bank_name, a.account_number, a.account_name
+      from public.referral_commissions c
+      left join public.profiles r on r.id = c.referrer_id
+      left join public.profiles i on i.id = c.invitee_id
+      left join public.payout_accounts a on a.user_id = c.referrer_id
+      where p_status is null or c.status = p_status
+      limit 500) x), '[]'::jsonb));
+end $$;
+revoke all on function public.admin_referral_commissions(text) from public, anon;
+grant execute on function public.admin_referral_commissions(text) to authenticated;
+
+create or replace function public.admin_mark_commission(p_id uuid, p_status text, p_ref text default null) returns void
+language plpgsql security definer set search_path = public as $$
+declare c record;
+begin
+  if not public.is_admin() then raise exception 'Admins only'; end if;
+  if p_status not in ('pending','paid','cancelled') then raise exception 'Unknown status'; end if;
+  update public.referral_commissions set status = p_status, paid_ref = case when p_status = 'paid' then left(coalesce(p_ref, ''), 80) else paid_ref end,
+         paid_at = case when p_status = 'paid' then now() else null end
+   where id = p_id returning * into c;
+  if c.id is null then raise exception 'Commission not found'; end if;
+  if p_status = 'paid' then
+    perform public.notify(c.referrer_id, 'referral_commission', '✅ Commission paid: ₦' || to_char(c.amount_naira, 'FM999,999,990'),
+      'Your referral commission has been sent to your bank account' || coalesce(' (ref ' || nullif(p_ref, '') || ')', '') || '. Thank you for sharing Erudite TestHub!');
+  end if;
+end $$;
+revoke all on function public.admin_mark_commission(uuid, text, text) from public, anon;
+grant execute on function public.admin_mark_commission(uuid, text, text) to authenticated;
+
 
 notify pgrst, 'reload schema';
