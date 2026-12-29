@@ -9,9 +9,11 @@ import CountTimePicker, { fmtTime } from '../components/CountTimePicker'
 import { SUBJECTS, TOPICS } from '../data/topics'
 import { withContent } from '../components/contentStore'
 import { setTextGroup, setTextQuestions } from '../components/setTexts'
+import { usePresence } from '../components/presence'
 
 export default function Practice() {
   const router = useRouter()
+  usePresence('Practising questions')
   const [subject, setSubject] = useState('')
   const [topic, setTopic] = useState('')
   const [count, setCount] = useState(20)

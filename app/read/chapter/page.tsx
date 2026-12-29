@@ -11,6 +11,7 @@ import { supabase } from '../../../lib/supabase'
 import '../../components/offlineAuth'
 import { LIT_TEXTS } from '../../components/LiteratureLibrary'
 import { FONT_CLASSES } from '../../components/fonts'
+import { usePresence } from '../../components/presence'
 
 const slug = (t: string) => t.replace(/^\s*the\s+/i, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
 const SIZES = [15, 17, 19, 21, 24, 28]
@@ -42,6 +43,7 @@ export default function ChapterPage() {
   const [progress, setProgress] = useState(0)
   const restored = useRef(false)
   const key = slug(title)
+  usePresence(title ? `Reading ${title} 📖`.slice(0, 60) : '')
   const T = THEMES[theme] || THEMES.light
   const book: any = LIT_TEXTS.find((x: any) => x.title === title) || {}
 

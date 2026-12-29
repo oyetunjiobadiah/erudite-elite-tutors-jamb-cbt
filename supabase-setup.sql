@@ -4416,5 +4416,98 @@ language sql stable security invoker set search_path = public as $$
 revoke all on function public.book_toc(text) from public, anon;
 grant execute on function public.book_toc(text) to authenticated;
 
+-- ---------- 40. WHO IS ONLINE + GAMES ACTIVITY (user, Dec 29) ----------
+-- presence: the app says "I am here, doing X" about once a minute while it is open (ping_presence).
+-- Community > Online shows how many people are online now, the student first, then up to 100 others.
+create table if not exists public.presence (
+  user_id  uuid primary key references auth.users(id) on delete cascade,
+  activity text not null default '',
+  seen_at  timestamptz not null default now()
+);
+create index if not exists presence_seen_idx on public.presence (seen_at desc);
+alter table public.presence enable row level security;
+revoke all on public.presence from anon, authenticated;     -- read only through who_is_online()
+
+create or replace function public.ping_presence(p_activity text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then return; end if;
+  insert into public.presence (user_id, activity, seen_at) values (auth.uid(), left(coalesce(p_activity, ''), 60), now())
+  on conflict (user_id) do update set activity = excluded.activity, seen_at = now();
+end $$;
+revoke all on function public.ping_presence(text) from public, anon;
+grant execute on function public.ping_presence(text) to authenticated;
+
+-- online = seen in the last 2 minutes. Others seen in the last 24 hours are listed after them ("3 min ago").
+create or replace function public.who_is_online(p_limit int default 100) returns jsonb
+language sql stable security definer set search_path = public as $$
+  with p as (
+    select pr.user_id, pr.activity, pr.seen_at, coalesce(nullif(trim(f.full_name), ''), 'Student') as name,
+           f.role, (pr.seen_at > now() - interval '2 minutes') as online
+    from public.presence pr join public.profiles f on f.id = pr.user_id
+    where pr.seen_at > now() - interval '24 hours'
+  )
+  select jsonb_build_object(
+    'online', (select count(*) from p where online),
+    'me', (select to_jsonb(x) from (select user_id = auth.uid() as me, name, activity, seen_at, online, role from p where user_id = auth.uid()) x),
+    'people', coalesce((select jsonb_agg(to_jsonb(x) order by x.online desc, x.seen_at desc) from (
+        select name, activity, seen_at, online, role from p where user_id <> coalesce(auth.uid(), '00000000-0000-0000-0000-000000000000'::uuid)
+        order by online desc, seen_at desc limit greatest(1, least(coalesce(p_limit, 100), 200))) x), '[]'::jsonb)
+  ) where auth.uid() is not null $$;
+revoke all on function public.who_is_online(int) from public, anon;
+grant execute on function public.who_is_online(int) to authenticated;
+
+-- games activity: every visit and every play, Premium students too (game_plays only counts free plays)
+create table if not exists public.game_log (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  game    text not null,
+  day     date not null,
+  visits  int  not null default 0,
+  plays   int  not null default 0,
+  primary key (user_id, game, day)
+);
+create index if not exists game_log_day_idx on public.game_log (day);
+alter table public.game_log enable row level security;
+revoke all on public.game_log from anon, authenticated;
+
+create or replace function public.log_game(p_game text, p_kind text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null or p_kind not in ('visit', 'play') then return; end if;
+  if p_game !~ '^[a-z_-]{2,20}$' then return; end if;
+  insert into public.game_log as g (user_id, game, day, visits, plays)
+  values (auth.uid(), p_game, public.lagos_today(), (p_kind = 'visit')::int, (p_kind = 'play')::int)
+  on conflict (user_id, game, day) do update set visits = g.visits + (p_kind = 'visit')::int, plays = g.plays + (p_kind = 'play')::int;
+end $$;
+revoke all on function public.log_game(text, text) from public, anon;
+grant execute on function public.log_game(text, text) to authenticated;
+
+-- staff report: one student (p_user) or everybody (p_user null), last p_days days
+create or replace function public.admin_game_report(p_user uuid default null, p_days int default 30) returns jsonb
+language plpgsql stable security definer set search_path = public as $$
+declare n int := greatest(1, least(coalesce(p_days, 30), 365)); t date := public.lagos_today();
+begin
+  if not public.is_staff() then raise exception 'Staff only'; end if;
+  return (
+    with g as (select * from public.game_log where (p_user is null or user_id = p_user) and day > t - n)
+    select jsonb_build_object(
+      'days', n,
+      'visits', coalesce((select sum(visits) from g), 0),
+      'plays', coalesce((select sum(plays) from g), 0),
+      'players', (select count(distinct user_id) from g where plays > 0),
+      'daysPlayed', (select count(distinct day) from g where plays > 0),
+      'last', (select max(day) from g where plays > 0 or visits > 0),
+      'allTimePlays', coalesce((select sum(plays) from public.game_log where p_user is null or user_id = p_user), 0),
+      'games', coalesce((select jsonb_agg(x order by x.plays desc, x.visits desc) from (
+          select game, sum(visits) as visits, sum(plays) as plays, count(distinct user_id) as players, max(day) as last
+          from g group by game) x), '[]'::jsonb),
+      'series', (select jsonb_agg(jsonb_build_object('day', d::date, 'plays', coalesce((select sum(plays) from g where g.day = d::date), 0)) order by d)
+                 from generate_series(t - (least(n, 30) - 1), t, interval '1 day') d)
+    ));
+end $$;
+revoke all on function public.admin_game_report(uuid, int) from public, anon;
+grant execute on function public.admin_game_report(uuid, int) to authenticated;
+delete from public.presence where seen_at < now() - interval '30 days';
+
 
 notify pgrst, 'reload schema';

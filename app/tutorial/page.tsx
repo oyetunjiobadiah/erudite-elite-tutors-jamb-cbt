@@ -17,6 +17,7 @@ import { useProfile } from '../components/useProfile'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { brandOf, textOn, shade } from '../components/CentreManage'
 import CentrePicker, { CentreLogo, uploadCentreLogo } from '../components/CentrePicker'
+import { usePresence } from '../components/presence'
 
 const FEE = process.env.NEXT_PUBLIC_CENTRE_FEE || 'N100,000'   // only used if the plans table (SQL section 10) is missing
 const naira = (n: any) => n == null ? '' : 'N' + Number(n).toLocaleString()
@@ -38,6 +39,7 @@ function statusOf(c: any) {
 
 export default function TutorialPage() {
   const router = useRouter()
+  usePresence('In My Tutorial')
   const [user, setUser] = useState<any>(null)
   const prof = useProfile(user)
   const [key, setKey] = useState('')

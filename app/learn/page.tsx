@@ -36,6 +36,7 @@ import { PREMIUM_PRICE, naira } from '../components/payments'
 import FormulaBook, { hasFormulaBook } from '../components/FormulaBook'
 import ClassVideos from '../components/ClassVideos'
 import { useNoBuy } from '../components/playApp'
+import { usePresence } from '../components/presence'
 
 const file = (subject: string) => subject.toLowerCase()
 const getJSON = async (path: string): Promise<any[]> => {
@@ -65,6 +66,7 @@ export default function Learn() {
   const [showLive, setShowLive] = useState(false)
   // subject page tabs (user, Dec 17): topics | formula book | recorded classes; allVideos = recordings of every subject
   const [subTab, setSubTab] = useState<'topics' | 'formulas' | 'videos'>('topics')
+  usePresence(topic ? `Studying ${subject}: ${topic}`.slice(0, 60) : subject ? `Studying ${subject} 📘` : 'In the Learning Portal')
   const [allVideos, setAllVideos] = useState(false)
   const { classes, live, reload } = useLiveClasses()
   // Roles + Premium come from the profiles table (managed at /admin); the old app_metadata / email checks still work.

@@ -10,6 +10,7 @@ import '../components/offlineAuth'   // keeps students logged in when offline
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { markActive, useProfile } from '../components/useProfile'
 import { claimPlay, useFreeLimits, PlaysLeft, LimitModal } from '../components/freeLimits'
+import { usePresence, logGame } from '../components/presence'
 
 type Q = { id: number; c: number; q: string; o: string[]; a: number; f: string }
 type Index = { total: number; maxId: number; cats: string[]; counts: Record<string, number>; files: { f: string; ids: Record<string, number[]> }[] }
@@ -39,6 +40,8 @@ const pickRandom = <T,>(arr: T[], n: number) => { const a = [...arr]; for (let i
 
 export default function TriviaPage() {
   const router = useRouter()
+  useEffect(() => { logGame('trivia', 'visit') }, [])
+  usePresence('Playing Trivia Mania 🌍')
   const [user, setUser] = useState<any>(null)
   const [idx, setIdx] = useState<Index | null>(null)
   const [err, setErr] = useState('')

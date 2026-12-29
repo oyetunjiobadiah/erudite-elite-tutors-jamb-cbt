@@ -20,6 +20,7 @@ import '../components/offlineAuth'
 import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles } from '../components/LiteratureLibrary'
 import { FONT_CLASSES } from '../components/fonts'
 import { useProfile } from '../components/useProfile'
+import { usePresence } from '../components/presence'
 
 type Ch = { t: string; p: number }          // p = first page (1-based, across all parts)
 type PageRef = { d: number; n: number }      // document index + page number inside that document
@@ -94,6 +95,7 @@ export default function Reader() {
   const [wrapW, setWrapW] = useState(0)
   const wrap = useRef<HTMLDivElement>(null)
   const key = slug(title)
+  usePresence(title ? `Reading ${title} 📖`.slice(0, 60) : '')
   const [user, setUser] = useState<any>(null)
   useEffect(() => { supabase.auth.getSession().then(({ data }: any) => setUser(data.session?.user || null), () => {}) }, [])
   const canDownload = useProfile(user).staff

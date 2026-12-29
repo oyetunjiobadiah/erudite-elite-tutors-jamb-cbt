@@ -11,6 +11,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { FONT_CLASSES, DISPLAY } from '../components/fonts'
+import { usePresence } from '../components/presence'
 
 type Sense = { definition: string, example?: string, synonyms?: string[], antonyms?: string[] }
 type Entry = { word: string, phonetic?: string, audio?: string, meanings: { pos: string, senses: Sense[], synonyms: string[], antonyms: string[] }[], source: string }
@@ -92,6 +93,7 @@ function fromApi(list: any[]): Entry {
 
 export default function Dictionary() {
   const router = useRouter()
+  usePresence('Using the Dictionary 📖')
   const [q, setQ] = useState('')
   const [entry, setEntry] = useState<Entry | null>(null)
   const [state, setState] = useState<'idle' | 'loading' | 'none' | 'offline'>('idle')

@@ -20,6 +20,7 @@ import { SUBJECTS, TOPICS } from '../data/topics'
 import { withContent } from '../components/contentStore'
 import MathText from '../components/MathText'
 import Diagram from '../components/Diagram'
+import { usePresence, logGame } from '../components/presence'
 
 const COUNTS = [5, 10, 15, 20, 30, 40, 50]
 const TRIVIA_SECS = [10, 15, 20, 30]
@@ -66,6 +67,8 @@ function Chip({ on, children, onClick }: any) {
 
 export default function ChallengePage() {
   const router = useRouter()
+  useEffect(() => { logGame('challenge', 'visit') }, [])
+  usePresence('In a Challenge a Friend race ⚔️')
   const [user, setUser] = useState<any>(null)
   const prof = useProfile(user)
   const [view, setView] = useState<View>('home')
@@ -245,7 +248,7 @@ export default function ChallengePage() {
       if (b.items.length < 3) throw new Error('Not enough questions here yet. Choose another topic.')
       const { data, error } = await supabase.rpc('create_challenge', { p_kind: kind, p_title: b.title, p_items: b.items, p_answers: b.answers, p_secs: secs })
       if (error) throw error
-      setRoomId(data.id); setSt(null); setView('room')
+      setRoomId(data.id); setSt(null); setView('room'); logGame('challenge', 'play')
     } catch (e) { setMsg(errMsg(e)) }
     setBusy(false)
   }
@@ -256,7 +259,7 @@ export default function ChallengePage() {
     const { data, error } = await supabase.rpc('join_challenge', { p_code: k })
     setBusy(false)
     if (error) { setMsg(errMsg(error)); setView('home'); return }
-    setRoomId(data); setSt(null); setView('room')
+    setRoomId(data); setSt(null); setView('room'); logGame('challenge', 'play')
   }
   const start = async () => {
     setBusy(true); setMsg('')

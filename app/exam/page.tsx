@@ -10,6 +10,7 @@ import { withContent } from '../components/contentStore'
 import { setTextGroup, setTextQuestions } from '../components/setTexts'
 import { monthlyApi } from '../components/MonthlyMock'
 import { supabase } from '../../lib/supabase'
+import { usePresence } from '../components/presence'
 
 const MAX_LEAVES = 3, MAX_AWAY_S = 60   // anti-cheat: auto-submit on the 3rd exit or after 60 s away
 const FALLBACK: any = {
@@ -59,6 +60,7 @@ const isEnded = (id: string) => { try { return !!id && JSON.parse(localStorage.g
 
 export default function Exam() {
   const router = useRouter()
+  usePresence('Writing a CBT practice paper')
   const [subjects, setSubjects] = useState<string[]>(['English', 'Mathematics'])
   const [mode, setMode] = useState('mock')
   const [custom, setCustom] = useState<any>(null)

@@ -21,6 +21,7 @@ import PrizesAdmin from '../components/PrizesAdmin'
 import SupportAdmin from '../components/SupportAdmin'
 import AnnouncementsAdmin from '../components/AnnouncementsAdmin'
 import { CentreLogo, uploadCentreLogo } from '../components/CentrePicker'
+import GamesReport from '../components/GamesReport'
 
 const fmtDate = (d: any) => d ? new Date(d).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) : ''
 const pct = (s: number, t: number) => t ? Math.round(s / t * 100) : 0
@@ -374,6 +375,7 @@ export default function AdminPage() {
                 {people.map(p => <option key={p.id} value={p.id}>{p.full_name || p.email} ({p.email})</option>)}
               </select>
             </div>
+            {prof.globalStaff && <div className="mt-3"><GamesReport userId={student?.id} name={student?.full_name || student?.email} /></div>}
             {!student ? <p className="text-center text-sm text-gray-500 py-8">Choose a student, or tap 📊 Report on the Users tab.</p>
               : resLoading ? <p className="text-center text-sm text-gray-500 py-8">Loading results…</p>
               : !report ? <p className="text-center text-sm text-gray-500 py-8">No online results yet for {student.full_name || student.email}. Results are saved online from now on, each time they finish an exam while signed in.</p>
