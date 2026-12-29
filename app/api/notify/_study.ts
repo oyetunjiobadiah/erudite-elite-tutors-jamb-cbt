@@ -1,4 +1,5 @@
-// STUDY PLAN reminders (supabase-setup.sql section 25), sent by netlify/functions/study-reminders.mts every 5 minutes.
+// STUDY PLAN reminders (supabase-setup.sql section 25), sent by netlify/functions/study-reminders.mts every 15 minutes
+// (Dec 29: was 5; fewer runs use fewer Netlify credits). Reminders go out within about 7 minutes of their time.
 //  - "⏰ In 5 minutes: Read Sets" before the start (remind_before minutes; 0 = no early reminder)
 //  - "🔔 Time to study: Read Sets" at the start time
 // Each reminder is claimed in the database first, so it is sent once even if two runs overlap.
@@ -32,7 +33,7 @@ async function phonesOf(db: any, userIds: string[]) {
 
 export async function studyReminders(db: any, nowMs = Date.now()) {
   let sent = 0
-  const ahead = new Date(nowMs + 150e3).toISOString()          // runs are 5 minutes apart: send up to 2.5 min early
+  const HALF = 7.5 * 60e3                                          // runs are 15 minutes apart: send up to 7.5 min early
   const { data: rows } = await db.from('study_sessions')
     .select('id, user_id, title, subject, topic, starts_at, minutes, repeat, remind_before, done_on, soon_sent, start_sent')
     .is('start_sent', null)
@@ -47,7 +48,7 @@ export async function studyReminders(db: any, nowMs = Date.now()) {
     const doneThatDay = r.done_on && r.done_on === lagosDate(start)
     const what = [r.subject, r.topic].filter(Boolean).join(' • ')
     // 1. early reminder
-    if (!r.soon_sent && r.remind_before > 0 && !doneThatDay && start > nowMs && start - r.remind_before * 60e3 <= nowMs + 150e3) {
+    if (!r.soon_sent && r.remind_before > 0 && !doneThatDay && start > nowMs && start - r.remind_before * 60e3 <= nowMs + HALF) {
       const { data: c } = await db.from('study_sessions').update({ soon_sent: new Date(nowMs).toISOString() })
         .eq('id', r.id).eq('starts_at', r.starts_at).is('soon_sent', null).select('id')
       if (c?.length && phones[r.user_id]?.length) {
@@ -57,7 +58,7 @@ export async function studyReminders(db: any, nowMs = Date.now()) {
       }
     }
     // 2. start reminder (or a missed one: older than 20 minutes is skipped silently)
-    if (start <= nowMs + 150e3) {
+    if (start <= nowMs + HALF) {
       const late = start < nowMs - 20 * 60e3
       const next = nextStart(r.starts_at, r.repeat, Math.max(nowMs, start))
       const upd: any = next ? { starts_at: next, soon_sent: null, start_sent: null } : { start_sent: new Date(nowMs).toISOString() }
