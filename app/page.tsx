@@ -29,6 +29,16 @@ export default function Home() {
   const [isLogin, setIsLogin] = useState(true)
   const [message, setMessage] = useState('')
   const [loading, setLoading] = useState(false)
+  // FORGOT PASSWORD (Dec 30): Supabase emails a reset link that opens /reset-password, where a new password is set
+  const forgot = async () => {
+    const e = email.trim()
+    if (!/^\S+@\S+\.\S+$/.test(e)) return setMessage('Type your email address above first, then tap "Forgot password?" again.')
+    setLoading(true); setMessage('')
+    const site = (process.env.NEXT_PUBLIC_SITE_URL || window.location.origin).replace(/\/+$/, '')
+    const { error } = await supabase.auth.resetPasswordForEmail(e, { redirectTo: `${site}/reset-password` })
+    setLoading(false)
+    setMessage(error ? 'Error: ' + error.message : `📧 If ${e} has an account, a password reset link has been sent. Check your inbox (and spam folder), then open the link on this phone.`)
+  }
 
   const handleAuth = async () => {
     if (!email || !password) return setMessage('Please fill email and password')
@@ -92,6 +102,7 @@ export default function Home() {
             <PasswordInput value={password} onChange={(e: any) => setPassword(e.target.value)} onKeyDown={(e: any) => { if (e.key === 'Enter') handleAuth() }}
               autoComplete={isLogin ? 'current-password' : 'new-password'} placeholder="Password (min 6 characters)" className={`${field} focus:border-[#0A2463]`} />
           </div>
+          {isLogin && <div className="text-right -mt-2 mb-3"><button type="button" onClick={forgot} className="text-xs font-bold text-[#0A2463] underline">Forgot password?</button></div>}
 
           {!isLogin && (
             <>
