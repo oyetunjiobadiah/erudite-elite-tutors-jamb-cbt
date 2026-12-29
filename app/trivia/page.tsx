@@ -15,12 +15,13 @@ type Q = { id: number; c: number; q: string; o: string[]; a: number; f: string }
 type Index = { total: number; maxId: number; cats: string[]; counts: Record<string, number>; files: { f: string; ids: Record<string, number[]> }[] }
 type Prog = { seen: string; answered: number; correct: number; best_round: number; best_streak: number; rounds: number }
 
-const ROUND = 10, SECONDS = 20
+const ROUND = 10, SECONDS = 20          // Quick Play
+const COUNT_OPTS = [5, 10, 15, 20, 30, 50], TIME_OPTS = [10, 15, 20, 30, 45, 60]
 const L = ['A', 'B', 'C', 'D']
 const CAT_ICON: Record<string, string> = {
   'General Knowledge': '🌐', 'Science & Discoveries': '🔬', 'Nature & Animals': '🦁', 'Space & Universe': '🚀', 'Human Body & Health': '🫀',
   'History': '🏛️', 'Geography & World': '🗺️', 'Nigeria & Africa': '🇳🇬', 'Sports': '⚽', 'Arts, Music & Movies': '🎬',
-  'Technology & Inventions': '💡', 'Language & Words': '🔤', 'Food & Culture': '🍲', 'Mysteries & Wonders': '🗿', 'Fun Facts': '🤯', 'Current Affairs': '📰',
+  'Technology & Inventions': '💡', 'Language & Words': '🔤', 'Food & Culture': '🍲', 'Mysteries & Wonders': '🗿', 'Fun Facts': '🤯', 'Current Affairs': '📰', 'Brain Teasers': '🧩',
 }
 // ---- bitset helpers (base64) ----
 const toBits = (b64: string, max: number) => {
@@ -55,11 +56,33 @@ export default function TriviaPage() {
   const [hidden, setHidden] = useState<number[]>([])
   const [fiftyUsed, setFiftyUsed] = useState(false)
   const [newBest, setNewBest] = useState(false)
+  // round settings (Dec 29): Quick Play = 10 questions x 20 s; Custom = the student's own count and time
+  const [nQ, setNQ] = useState(ROUND)
+  const [secs, setSecs] = useState(SECONDS)
+  const [custom, setCustom] = useState(false)
+  useEffect(() => { try { const c = JSON.parse(localStorage.getItem('eet_trivia_setup') || '{}'); if (COUNT_OPTS.includes(c.n)) setNQ(c.n); if (TIME_OPTS.includes(c.s)) setSecs(c.s) } catch {} }, [])
+  // phone Back during / after a round returns to the Trivia menu (not the Games Zone)
+  useEffect(() => {
+    if (phase !== 'play' && phase !== 'over') return
+    if (!window.history.state?.trivia) window.history.pushState({ ...(window.history.state || {}), trivia: 1 }, '')
+    const back = () => {
+      if (phaseRef.current === 'play' && !skipAsk.current && !confirm('Leave this round? Questions already shown will not come back.')) {
+        window.history.pushState({ ...(window.history.state || {}), trivia: 1 }, ''); return
+      }
+      skipAsk.current = false; setPhase('menu')
+    }
+    window.addEventListener('popstate', back)
+    return () => window.removeEventListener('popstate', back)
+  }, [phase])
+  const toMenu = () => { if (window.history.state?.trivia) { skipAsk.current = true; window.history.back() } else setPhase('menu') }
   const prof = useProfile(user)
   const [limTick, setLimTick] = useState(0)
   const lim = useFreeLimits(prof.premium, limTick)
   const [limitOpen, setLimitOpen] = useState(false)
   const files = useRef<Record<string, Q[]>>({})
+  const roundSecs = useRef(SECONDS)
+  const phaseRef = useRef(phase); phaseRef.current = phase
+  const skipAsk = useRef(false)
   const deadline = useRef(0)
 
   useEffect(() => {
@@ -96,8 +119,11 @@ export default function TriviaPage() {
   const seenCount = idx ? idx.files.reduce((a, file) => a + Object.values(file.ids).flat().filter(id => has(bits, id)).length, 0) : 0
   const leftAll = idx ? idx.total - seenCount : 0
 
-  const start = async () => {
+  const start = async (quick?: boolean) => {
     if (!idx) return
+    const n = quick ? ROUND : nQ, sec = quick ? SECONDS : secs
+    roundSecs.current = sec
+    if (!quick) try { localStorage.setItem('eet_trivia_setup', JSON.stringify({ n: nQ, s: secs })) } catch {}
     const pool = unseenIn(cat)
     if (!pool.length) return
     // free plan: 3 rounds a day (Premium unlimited)
@@ -106,7 +132,7 @@ export default function TriviaPage() {
     const claim = await claimPlay('trivia', prof.premium)
     setLimTick(t => t + 1)
     if (!claim.ok) { setPhase(phase === 'over' ? 'over' : 'menu'); setLimitOpen(true); return }
-    const chosen = pickRandom(pool, ROUND)
+    const chosen = pickRandom(pool, n)
     try {
       for (const f of [...new Set(chosen.map(c => c.f))]) if (!files.current[f]) files.current[f] = await fetch('/trivia/' + f).then(r => r.json())
     } catch { setErr('Could not load the questions. Check your connection.'); setPhase('menu'); return }
@@ -115,7 +141,7 @@ export default function TriviaPage() {
     const u = toBits(prog.seen, idx.maxId); list.forEach(q => put(u, q.id))
     save({ ...prog, seen: fromBits(u) }, false)
     setQs(list); setI(0); setPicked(null); setScore(0); setStreak(0); setRoundBest(0); setRight(0); setHidden([]); setFiftyUsed(false)
-    deadline.current = Date.now() + SECONDS * 1000; setLeft(SECONDS)
+    deadline.current = Date.now() + sec * 1000; setLeft(sec)
     setPhase('play')
   }
 
@@ -147,7 +173,7 @@ export default function TriviaPage() {
       setNewBest(score > prog.best_round); save(p, true); markActive()
       setPhase('over'); return
     }
-    setI(i + 1); setPicked(null); setHidden([]); deadline.current = Date.now() + SECONDS * 1000; setLeft(SECONDS)
+    setI(i + 1); setPicked(null); setHidden([]); deadline.current = Date.now() + roundSecs.current * 1000; setLeft(roundSecs.current)
   }
   const fifty = () => {
     if (fiftyUsed || picked !== null) return
@@ -170,7 +196,7 @@ export default function TriviaPage() {
       <div className="px-4 py-4 text-white">
         <div className="max-w-xl mx-auto flex items-center justify-between gap-2">
           <p className="font-black text-lg" style={DISPLAY}>🌍 Trivia Mania</p>
-          <button onClick={() => phase === 'play' ? (confirm('Leave this round? Questions already shown will not come back.') && setPhase('menu')) : router.push('/games-zone')} className="bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">{phase === 'play' ? '✕ Quit round' : '← Games Zone'}</button>
+          <button onClick={() => phase === 'play' ? (confirm('Leave this round? Questions already shown will not come back.') && toMenu()) : phase === 'over' ? toMenu() : router.push('/games-zone')} className="bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">{phase === 'play' ? '✕ Quit round' : phase === 'over' ? '← Trivia Mania' : '← Games Zone'}</button>
         </div>
       </div>
       <div className="max-w-xl mx-auto px-4">
@@ -180,8 +206,8 @@ export default function TriviaPage() {
         {phase === 'menu' && <>
           <div className="rounded-3xl bg-white/10 border border-white/20 text-white p-5 backdrop-blur">
             <p className="text-[11px] font-black tracking-widest text-[#F5D76E]">{idx ? `${idx.total.toLocaleString()} QUESTIONS • NEVER REPEATED` : 'LOADING…'}</p>
-            <p className="font-black text-2xl mt-1 leading-tight" style={DISPLAY}>How much do you really know about the world?</p>
-            <p className="text-sm text-white/75 mt-1">Rounds of {ROUND}. {SECONDS} seconds each. Faster answers score more; streaks multiply your points. One 50:50 per round.</p>
+            <p className="font-black text-2xl mt-1 leading-tight" style={DISPLAY}>How much do you really know about the world? 🧩 Now with Brain Teasers!</p>
+            <p className="text-sm text-white/75 mt-1">Quick Play: {ROUND} questions, {SECONDS} seconds each, or set your own round. Faster answers score more; streaks multiply your points. One 50:50 per round.</p>
             <div className="grid grid-cols-4 gap-2 mt-4 text-center">
               <div className="bg-white/10 rounded-xl py-2"><p className="font-black">{prog.answered.toLocaleString()}</p><p className="text-[9px] text-white/70">answered</p></div>
               <div className="bg-white/10 rounded-xl py-2"><p className="font-black">{acc}%</p><p className="text-[9px] text-white/70">correct</p></div>
@@ -209,7 +235,18 @@ export default function TriviaPage() {
             })}
           </div>
           {idx && (pool > 0
-            ? <button onClick={start} className="w-full mt-5 bg-[#F5D76E] text-[#0A2463] font-black text-lg rounded-2xl py-4 shadow-xl active:scale-[0.98]">▶ Play {Math.min(ROUND, pool)} questions</button>
+            ? <div className="mt-5">
+                <button onClick={() => start(true)} className="w-full bg-[#F5D76E] text-[#0A2463] font-black text-lg rounded-2xl py-4 shadow-xl active:scale-[0.98]">⚡ Quick Play <span className="text-sm font-bold">({Math.min(ROUND, pool)} questions · {SECONDS}s)</span></button>
+                <button onClick={() => setCustom(c => !c)} className="w-full mt-2 bg-white/10 border border-white/30 text-white font-black rounded-2xl py-3 text-sm">⚙️ Set my own round {custom ? '▲' : '▼'}</button>
+                {custom && <div className="mt-2 rounded-2xl bg-white/10 border border-white/20 p-4 text-white">
+                  <p className="text-xs font-black text-[#F5D76E]">Number of questions</p>
+                  <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 mt-2">{COUNT_OPTS.map(n => <button key={n} onClick={() => setNQ(n)} className={`rounded-xl py-2 font-black text-sm ${nQ === n ? 'bg-[#F5D76E] text-[#0A2463]' : 'bg-white/10'}`}>{n}</button>)}</div>
+                  <p className="text-xs font-black text-[#F5D76E] mt-4">Time for each question</p>
+                  <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 mt-2">{TIME_OPTS.map(t => <button key={t} onClick={() => setSecs(t)} className={`rounded-xl py-2 font-black text-sm ${secs === t ? 'bg-[#F5D76E] text-[#0A2463]' : 'bg-white/10'}`}>{t}s</button>)}</div>
+                  <p className="text-[11px] text-white/70 mt-3">About {Math.ceil(Math.min(nQ, pool) * secs / 60)} min at most.</p>
+                  <button onClick={() => start(false)} className="w-full mt-3 bg-[#F5D76E] text-[#0A2463] font-black rounded-xl py-3">▶ Play {Math.min(nQ, pool)} questions · {secs}s each</button>
+                </div>}
+              </div>
             : <div className="mt-5 bg-white rounded-2xl p-4 text-center"><p className="font-black text-[#0A2463]">🎉 You have answered every question here!</p><p className="text-xs text-gray-600 mt-1">New questions are added often. Try another category, or start this one again.</p><button onClick={resetCat} className="mt-3 text-sm font-black bg-[#0A2463] text-white rounded-xl px-4 py-2">Start this category again</button></div>)}
           <div className="text-center"><PlaysLeft lim={lim} game="trivia" dark /></div>
           <button onClick={() => router.push('/challenge?new=trivia')} className="w-full mt-3 bg-white/10 border-2 border-[#F5D76E] text-[#F5D76E] font-black rounded-2xl py-3.5 active:scale-[0.98]">⚔️ Challenge a friend (live race, up to 1,000 players)</button>
@@ -224,7 +261,7 @@ export default function TriviaPage() {
               <span className="bg-white/10 rounded-full px-3 py-1">⭐ {score.toLocaleString()}</span>
               <span className={streak >= 3 ? 'text-[#F5D76E]' : ''}>🔥 {streak}{streak >= 6 ? ' ×3' : streak >= 3 ? ' ×2' : ''}</span>
             </div>
-            <div className="w-full h-2 rounded-full bg-white/15 mt-2 overflow-hidden"><div className={`h-2 rounded-full transition-all duration-300 ${left <= 5 ? 'bg-red-400' : 'bg-[#F5D76E]'}`} style={{ width: `${picked !== null ? 0 : left / SECONDS * 100}%` }} /></div>
+            <div className="w-full h-2 rounded-full bg-white/15 mt-2 overflow-hidden"><div className={`h-2 rounded-full transition-all duration-300 ${left <= 5 ? 'bg-red-400' : 'bg-[#F5D76E]'}`} style={{ width: `${picked !== null ? 0 : left / roundSecs.current * 100}%` }} /></div>
             <div className="bg-white text-[#0A2463] rounded-3xl p-5 mt-4 shadow-2xl">
               <p className="text-[11px] font-black text-[#B8860B]">{CAT_ICON[idx?.cats[q.c] || ''] || '❓'} {idx?.cats[q.c]}</p>
               <p className="font-black text-lg leading-snug mt-1">{q.q}</p>
@@ -251,14 +288,14 @@ export default function TriviaPage() {
 
         {phase === 'over' && (
           <div className="bg-white rounded-3xl p-6 text-center shadow-2xl">
-            <p className="text-5xl">{right >= 9 ? '🏆' : right >= 7 ? '🌟' : right >= 5 ? '👏' : '💪'}</p>
+            <p className="text-5xl">{right >= qs.length * 0.9 ? '🏆' : right >= qs.length * 0.7 ? '🌟' : right >= qs.length * 0.5 ? '👏' : '💪'}</p>
             <p className="font-black text-[#0A2463] text-2xl mt-2" style={DISPLAY}>{right}/{qs.length} correct</p>
             <p className="text-3xl font-black text-[#B8860B] mt-1">{score.toLocaleString()} pts</p>
             {newBest && <p className="text-xs font-black text-green-700 mt-1">🎉 New personal best!</p>}
             <p className="text-xs text-gray-500 mt-2">Best streak this round: {roundBest} • +{right} XP</p>
-            <button onClick={start} disabled={!pool} className="w-full mt-5 bg-[#0A2463] text-white font-black rounded-xl py-3 disabled:opacity-50">▶ Play another round</button>
+            <button onClick={() => start(qs.length === ROUND && roundSecs.current === SECONDS)} disabled={!pool} className="w-full mt-5 bg-[#0A2463] text-white font-black rounded-xl py-3 disabled:opacity-50">▶ Play another round</button>
             <PlaysLeft lim={lim} game="trivia" />
-            <button onClick={() => setPhase('menu')} className="w-full mt-2 text-sm font-bold text-gray-600 py-2">Change category</button>
+            <button onClick={toMenu} className="w-full mt-2 text-sm font-bold text-gray-600 py-2">← Back to Trivia Mania (change category or round)</button>
           </div>
         )}
       </div>

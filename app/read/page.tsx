@@ -9,7 +9,9 @@
 // - Download PDF button for every part.
 // - TEXT MODE (Dec 28): when the book is typed out in Supabase (SQL section 39, book_chapters), Contents lists the
 //   text chapters and each one opens on its own page /read/chapter (clean text, no scans). The scanned pages are
-//   still there behind "View original scans". Books not typed out yet work exactly as before.
+//   are NOT offered once a book has text (user, Dec 29). Books not typed out yet work exactly as before.
+// - DOWNLOADS (Dec 29): only staff (super admin, admin, tutors/teachers, tutorial directors and teachers) see
+//   Download PDF / Open PDF. Students can read in the app but get no download link.
 // Needs: npm install pdfjs-dist@4.10.38   and the worker file public/pdfjs/pdf.worker.min.js (same version).
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -17,6 +19,7 @@ import { supabase } from '../../lib/supabase'
 import '../components/offlineAuth'
 import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles } from '../components/LiteratureLibrary'
 import { FONT_CLASSES } from '../components/fonts'
+import { useProfile } from '../components/useProfile'
 
 type Ch = { t: string; p: number }          // p = first page (1-based, across all parts)
 type PageRef = { d: number; n: number }      // document index + page number inside that document
@@ -91,9 +94,11 @@ export default function Reader() {
   const [wrapW, setWrapW] = useState(0)
   const wrap = useRef<HTMLDivElement>(null)
   const key = slug(title)
+  const [user, setUser] = useState<any>(null)
+  useEffect(() => { supabase.auth.getSession().then(({ data }: any) => setUser(data.session?.user || null), () => {}) }, [])
+  const canDownload = useProfile(user).staff
   const [toc, setToc] = useState<{ no: number; title: string; words: number }[] | null>(null)   // null = still checking
-  const [scans, setScans] = useState(false)                                                    // student chose the scanned pages
-  const textMode = !!toc?.length && !scans
+  const textMode = !!toc?.length
   const wantPdf = toc !== null && !textMode
   const textMem = useMemo(() => { try { return JSON.parse(localStorage.getItem('eet_read_text') || '{}')[key] } catch { return null } }, [key])
   useEffect(() => {
@@ -232,7 +237,7 @@ export default function Reader() {
   const range = cur !== null && chapters ? [chapters[cur].p, (chapters[cur + 1]?.p || pages.length + 1) - 1] : [0, -1]
   const shown = pages.slice(Math.max(0, range[0] - 1), Math.max(0, range[1]))
 
-  const Download = ({ small }: { small?: boolean }) => (
+  const Download = ({ small }: { small?: boolean }) => !canDownload ? null : (
     <div className={`flex flex-wrap gap-2 ${small ? '' : 'mt-3'}`}>
       {parts.map((p, i) => (
         <a key={p.name} href={p.dl} download className={`${small ? 'text-[11px] px-2.5 py-1.5' : 'text-xs px-3 py-2'} font-bold bg-[#D4AF37] text-[#0A2463] rounded-lg`}>⬇ Download PDF{parts.length > 1 ? ` (part ${i + 1})` : ''}</a>
@@ -260,8 +265,8 @@ export default function Reader() {
         {err === 'PDF' && !textMode && (
           <div className="bg-white rounded-2xl p-5 shadow-sm border text-sm text-gray-700">
             <p className="font-bold">This phone could not show the book inside the app.</p>
-            <p className="text-xs text-gray-500 mt-1">You can open it in your phone's PDF viewer or download it instead.</p>
-            <div className="flex flex-wrap gap-2 mt-3">{parts.map((p, i) => <a key={p.name} href={p.url} target="_blank" rel="noreferrer" className="text-xs font-bold bg-[#0A2463] text-white px-3 py-2 rounded-lg">Open PDF{parts.length > 1 ? ` (part ${i + 1})` : ''}</a>)}</div>
+            <p className="text-xs text-gray-500 mt-1">{canDownload ? "You can open it in your phone's PDF viewer or download it instead." : 'Please update Chrome (or open the app in Chrome) and try again.'}</p>
+            <div className="flex flex-wrap gap-2 mt-3">{canDownload && parts.map((p, i) => <a key={p.name} href={p.url} target="_blank" rel="noreferrer" className="text-xs font-bold bg-[#0A2463] text-white px-3 py-2 rounded-lg">Open PDF{parts.length > 1 ? ` (part ${i + 1})` : ''}</a>)}</div>
             <Download />
           </div>
         )}
@@ -298,7 +303,6 @@ export default function Reader() {
                     )
                   })}
                 </div>
-                {parts.length > 0 && <button onClick={() => { setScans(true); window.scrollTo(0, 0) }} className="mt-3 text-[11px] font-bold text-[#0A2463] underline">View the original scanned pages instead</button>}
               </div>
             )}
 
@@ -318,7 +322,6 @@ export default function Reader() {
                   )
                 })}
               </div>
-              {toc && toc.length > 0 && <button onClick={() => { setScans(false); window.scrollTo(0, 0) }} className="mt-3 text-[11px] font-bold text-[#0A2463] underline">← Back to the typed text (easier to read)</button>}
             </div>}
           </>
         )}
