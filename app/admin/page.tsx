@@ -23,6 +23,7 @@ import AnnouncementsAdmin from '../components/AnnouncementsAdmin'
 import { CentreLogo, uploadCentreLogo } from '../components/CentrePicker'
 import GamesReport from '../components/GamesReport'
 import ReferralsAdmin from '../components/ReferralsAdmin'
+import EnrolmentsAdmin from '../components/EnrolmentsAdmin'
 
 const fmtDate = (d: any) => d ? new Date(d).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) : ''
 const pct = (s: number, t: number) => t ? Math.round(s / t * 100) : 0
@@ -308,6 +309,7 @@ export default function AdminPage() {
         {tab === 'referrals' && prof.admin && <ReferralsAdmin />}
         {tab === 'support' && prof.globalStaff && <SupportAdmin isAdmin={prof.admin} />}
         {tab === 'payments' && prof.admin && <PaymentsAdmin people={people} centres={centreList} plans={plans} onChanged={() => { loadPeople(); loadCentres() }} />}
+        {tab === 'payments' && prof.admin && <EnrolmentsAdmin />}
 
         {tab === 'centres' && prof.admin && (
           <div className="mt-4 space-y-3">

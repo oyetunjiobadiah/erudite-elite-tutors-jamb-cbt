@@ -1,5 +1,5 @@
 // Phase H: start a Paystack payment. The PRICE IS DECIDED HERE ON THE SERVER, never by the browser.
-// POST { purpose: 'premium' }  or  { purpose: 'centre', centre_id, plan? }  or  { purpose: 'upgrade', centre_id, plan }   (header Authorization: Bearer <supabase access token>)
+// POST { purpose: 'premium' }  or  { purpose: 'centre', centre_id, plan? }  or  { purpose: 'upgrade', centre_id, plan }  or  { purpose: 'enrol', centre_id }   (header Authorization: Bearer <supabase access token>)
 // -> { authorization_url, reference }   (the browser then goes to Paystack's payment page)
 import { NextResponse } from 'next/server'
 import { serverDb, paystack, userFromRequest, PREMIUM_PRICE_NAIRA } from '../_lib'
@@ -41,6 +41,23 @@ export async function POST(req: Request) {
       amountNaira = Math.round(Number(q.amount_naira) || 0); plan = String(q.to); centreId = c.id
       if (q.mode === 'renew') body.purpose = 'centre'   // plan not running: a full year of the new plan
       if (amountNaira <= 0) return fail('Nothing to pay for this change.')
+    } else if (body.purpose === 'enrol') {
+      // Dec 29: a student enrols themselves in a tutorial and pays the fee its director set (SQL section 42)
+      const { data: c } = await db.from('centres').select('id, name, status, plan, enrol_open, enrol_fee_naira').eq('id', String(body.centre_id || '')).maybeSingle()
+      if (!c) return fail('Tutorial not found.')
+      if (!c.enrol_open || !(Number(c.enrol_fee_naira) > 0)) return fail(`${c.name} is not taking self-enrolments at the moment. Ask the tutorial for its access key instead.`)
+      const { data: act } = await db.rpc('centre_active', { c: c.id })
+      if (act === false || c.status !== 'active') return fail(`${c.name} is not active on the app at the moment.`)
+      const { data: m } = await db.from('centre_members').select('role').eq('centre_id', c.id).eq('user_id', user.id).maybeSingle()
+      if (m) return fail(`You are already in ${c.name}.`)
+      const { data: ban } = await db.from('centre_bans').select('user_id').eq('centre_id', c.id).eq('user_id', user.id).maybeSingle()
+      if (ban) return fail(`You were removed from ${c.name}. Please speak to the tutorial.`)
+      const { data: pl } = await db.from('centre_plans').select('max_students').eq('code', c.plan).maybeSingle()
+      if (pl?.max_students != null) {
+        const { count } = await db.from('centre_members').select('user_id', { count: 'exact', head: true }).eq('centre_id', c.id).eq('role', 'student')
+        if ((count || 0) >= pl.max_students) return fail(`${c.name} is full at the moment. Please contact the tutorial.`)
+      }
+      amountNaira = Math.round(Number(c.enrol_fee_naira)); centreId = c.id
     } else return fail('Unknown payment type.')
 
     const reference = 'EE-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 8).toUpperCase()

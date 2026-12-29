@@ -18,6 +18,8 @@ import { FONT_CLASSES, DISPLAY } from '../components/fonts'
 import { brandOf, textOn, shade } from '../components/CentreManage'
 import CentrePicker, { CentreLogo, uploadCentreLogo } from '../components/CentrePicker'
 import { usePresence } from '../components/presence'
+import { startPayment, naira as nairaOf } from '../components/payments'
+import { useNoBuy } from '../components/playApp'
 
 const FEE = process.env.NEXT_PUBLIC_CENTRE_FEE || 'N100,000'   // only used if the plans table (SQL section 10) is missing
 const naira = (n: any) => n == null ? '' : 'N' + Number(n).toLocaleString()
@@ -55,6 +57,23 @@ export default function TutorialPage() {
   const [regMsg, setRegMsg] = useState('')
   const [setupMissing, setSetupMissing] = useState(false)
   const [plans, setPlans] = useState<any[]>([])
+  // SELF-ENROLMENT (Dec 29): after picking a tutorial, 'key' = I'm already a student, 'enrol' = enrol myself and pay
+  const [how, setHow] = useState<'key' | 'enrol'>('key')
+  const [enrol, setEnrol] = useState<any>(null)
+  const [paying, setPaying] = useState(false)
+  const noBuy = useNoBuy()
+  useEffect(() => {
+    setEnrol(null); setHow('key')
+    if (!pick?.id) return
+    supabase.rpc('centre_enrol_info', { p_centre: pick.id }).then(({ data, error }: any) => setEnrol(error ? null : data), () => {})
+  }, [pick?.id])
+  const payEnrol = async () => {
+    if (!pick || !enrol?.open) return
+    if (!confirm(`Enrol in ${pick.name} for ${nairaOf(enrol.fee)}? You will pay securely with Paystack and join the tutorial straight away.`)) return
+    setPaying(true); setMsg('')
+    const e = await startPayment('enrol', { centre_id: pick.id })
+    if (e) { setMsg('❌ ' + e); setPaying(false) }
+  }
 
   useEffect(() => {
     try { const a = new URLSearchParams(window.location.search).get('add'); if (a === 'join' || a === 'register') { setAdd(a); if (a === 'register') setShowReg(true) } } catch {}
@@ -181,7 +200,22 @@ export default function TutorialPage() {
           <p className="font-black text-[#0A2463] text-lg" style={DISPLAY}>Join a tutorial</p>
           <p className="text-xs text-gray-500 mt-1">Find the tutorial you attend in the list, then type the student access key it gave you. Students of a subscribed tutorial get Premium and its live classes.</p>
           <div className="mt-2"><CentrePicker value={pick} onChange={(c: any) => { setPick(c); setKey(''); setMsg('') }} /></div>
-          {pick && <div className="flex gap-2 mt-2">
+          {pick && enrol?.open && !enrol.member && <div className="grid grid-cols-2 gap-2 mt-3">
+            <button onClick={() => { setHow('key'); setMsg('') }} className={`rounded-xl border-2 p-3 text-left ${how === 'key' ? 'border-[#0A2463] bg-[#F5F7FF]' : 'border-gray-200'}`}>
+              <p className="font-black text-sm text-[#0A2463]">🔑 I'm already a student</p><p className="text-[11px] text-gray-500 mt-0.5">Type the access key {pick.name} gave you.</p></button>
+            <button onClick={() => { setHow('enrol'); setMsg('') }} className={`rounded-xl border-2 p-3 text-left ${how === 'enrol' ? 'border-[#D4AF37] bg-[#FFF8DC]' : 'border-gray-200'}`}>
+              <p className="font-black text-sm text-[#0A2463]">📝 Enrol myself</p><p className="text-[11px] text-gray-500 mt-0.5">New here? Pay the fee and join now.</p></button>
+          </div>}
+          {pick && how === 'enrol' && enrol?.open && <div className="mt-3 rounded-xl border border-[#F3D27A] bg-[#FFFBEA] p-4">
+            <p className="text-[11px] font-black tracking-widest text-[#B8860B]">ENROLMENT FEE</p>
+            <p className="text-3xl font-black text-[#0A2463]" style={DISPLAY}>{nairaOf(enrol.fee)}</p>
+            {enrol.note && <p className="text-sm text-gray-700 mt-1">{enrol.note}</p>}
+            <p className="text-[11px] text-gray-500 mt-2">You join {pick.name} as soon as the payment goes through: its live classes, recordings, tests and assignments, plus Premium while the tutorial's plan is active. No access key needed.</p>
+            {enrol.full ? <p className="text-sm font-bold text-red-700 mt-3">{pick.name} is full at the moment. Please contact the tutorial.</p>
+              : noBuy ? <p className="text-sm font-bold text-[#0A2463] mt-3">To enrol, open Erudite TestHub in your web browser (Chrome) and pay there. Then come back to this app.</p>
+              : <button disabled={paying} onClick={payEnrol} className="mt-3 w-full bg-[#0A2463] text-white font-black rounded-xl py-3 disabled:opacity-50">{paying ? 'Opening Paystack…' : `💳 Pay ${nairaOf(enrol.fee)} and enrol`}</button>}
+          </div>}
+          {pick && how === 'key' && <div className="flex gap-2 mt-2">
             <input value={key} onChange={e => setKey(e.target.value.toUpperCase())} onKeyDown={e => e.key === 'Enter' && join()} placeholder={`Access key of ${pick.name}`} aria-label={`Access key of ${pick.name}`} className="flex-1 min-w-0 border rounded-lg px-3 py-2 text-sm font-mono font-bold tracking-wider" />
             <button disabled={busy || !key.trim()} onClick={join} className="bg-[#D4AF37] text-[#0A2463] px-4 rounded-lg text-sm font-black disabled:opacity-40">Join</button>
           </div>}

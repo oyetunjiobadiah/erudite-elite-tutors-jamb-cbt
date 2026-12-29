@@ -156,6 +156,53 @@ export function StudentsPanel({ c, me, onChanged }) {
 }
 
 // ================= SETTINGS =================
+// ================= SELF-ENROLMENT (Dec 29, SQL section 42) =================
+// Director: let new students find the tutorial in the list and enrol themselves by paying the fee set here.
+// Erudite Elite Tutors receives the payment (Paystack) and sends it to the tutorial; the list shows who enrolled.
+export function EnrolmentCard({ c }) {
+  const director = c.role === 'director'
+  const [info, setInfo] = useState(null)
+  const [open, setOpen] = useState(false)
+  const [fee, setFee] = useState('')
+  const [note, setNote] = useState('')
+  const [list, setList] = useState([])
+  const load = useCallback(async () => {
+    const r = await supabase.rpc('centre_enrol_info', { p_centre: c.centre_id })
+    if (r.error) { setInfo({ missing: true }); return }
+    setInfo(r.data || {}); setOpen(!!r.data?.enabled); setFee(r.data?.fee ? String(r.data.fee) : ''); setNote(r.data?.note || '')
+    const l = await supabase.rpc('centre_enrolment_list', { p_centre: c.centre_id }); setList(l.error ? [] : l.data || [])
+  }, [c.centre_id])
+  useEffect(() => { load() }, [load])
+  const { busy, msg, run } = useRun(load)
+  if (!info) return null
+  if (info.missing) return <Card><p className="text-xs text-gray-500">Self-enrolment needs section 42 of supabase-setup.sql.</p></Card>
+  const owed = list.filter(x => x.payout === 'owed').reduce((a, x) => a + x.fee, 0)
+  return (
+    <Card className="space-y-3">
+      <div className="flex items-center justify-between gap-2 flex-wrap">
+        <p className="font-black text-[#0A2463]">📝 Self-enrolment (new students pay online)</p>
+        <span className={`text-[10px] font-black rounded-full px-2 py-0.5 ${info.open ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-500'}`}>{info.open ? 'OPEN' : 'CLOSED'}</span>
+      </div>
+      <p className="text-xs text-gray-600">Students who do not have your access key can pick {c.name} in the list, see your fee and pay with Paystack. They join at once (your plan's student limit still applies). Erudite Elite Tutors receives the money and sends it to you.</p>
+      {director ? <>
+        <label className="flex items-center gap-2 text-sm font-bold"><input type="checkbox" checked={open} onChange={e => setOpen(e.target.checked)} className="w-4 h-4" /> Let students enrol themselves</label>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <input value={fee} onChange={e => setFee(e.target.value.replace(/\D/g, '').slice(0, 7))} inputMode="numeric" placeholder="Fee in naira, e.g. 20000" className="border rounded-lg px-3 py-2 text-sm" />
+          <input value={note} onChange={e => setNote(e.target.value.slice(0, 300))} placeholder="What the fee covers, e.g. Full JAMB class, Jan to May, Saturdays" className="sm:col-span-2 border rounded-lg px-3 py-2 text-sm" />
+        </div>
+        <Btn disabled={busy} onClick={() => run(() => supabase.rpc('set_centre_enrolment', { p_centre: c.centre_id, p_open: open, p_fee: Number(fee) || 0, p_note: note }), open ? '✅ Self-enrolment is open.' : '✅ Saved. Self-enrolment is closed.')}>Save</Btn>
+      </> : <p className="text-xs text-gray-500">{info.open ? `Fee: N${Number(info.fee).toLocaleString()}.` : 'Closed.'} Only the director can change this.</p>}
+      {msg && <p className="text-xs font-bold text-[#0A2463]">{msg}</p>}
+      <div>
+        <p className="text-xs font-black text-gray-500">STUDENTS WHO ENROLLED THEMSELVES ({list.length}){owed ? ` · N${owed.toLocaleString()} on its way to you` : ''}</p>
+        {!list.length ? <p className="text-xs text-gray-500 mt-1">Nobody yet.</p> : <div className="divide-y mt-1">{list.map((x, i) => (
+          <div key={i} className="py-1.5 flex items-center gap-2 text-xs"><span className="flex-1 min-w-0 truncate font-bold">{x.name}</span><span>N{Number(x.fee).toLocaleString()}</span><span className="text-gray-400">{new Date(x.at).toLocaleDateString()}</span>
+            <span className={`text-[10px] font-black rounded-full px-2 py-0.5 ${x.payout === 'paid' ? 'bg-green-100 text-green-800' : x.payout === 'refunded' ? 'bg-gray-100 text-gray-500' : 'bg-yellow-100 text-yellow-800'}`}>{x.payout === 'paid' ? 'sent to you' : x.payout === 'refunded' ? 'refunded' : 'to be sent'}</span></div>))}</div>}
+      </div>
+    </Card>
+  )
+}
+
 export function SettingsPanel({ c, me, plans, onChanged }) {
   const play = usePlayApp()
   const director = c.role === 'director'
@@ -217,7 +264,9 @@ export function SettingsPanel({ c, me, plans, onChanged }) {
           {director && <p className="text-[11px] text-gray-500 -mt-1">{`Your plan allows ${c.max_staff ?? 'unlimited'} tutors besides you.`}</p>}
           {!c.active && <p className="text-xs font-bold text-red-600">The plan has expired: students lose Premium and you cannot start live classes until it is renewed.</p>}
         </Card>
-      ) : (
+      ) : null}
+      {c.status === 'active' && <EnrolmentCard c={c} />}
+      {c.status === 'active' ? null : (
         <Card><p className="text-sm text-gray-700">{c.status === 'pending' && free ? 'Your tutorial is registered on the free Basic plan. Erudite Elite Tutors will check and activate it; its keys then appear here.'
           : c.status === 'pending' ? 'Your tutorial is registered. Pay the yearly fee below and it is activated at once, with its access keys shown here. (Paying by transfer? Erudite Elite Tutors activates it once the payment is confirmed.)'
           : 'This tutorial is suspended. Please contact Erudite Elite Tutors.'}</p></Card>
