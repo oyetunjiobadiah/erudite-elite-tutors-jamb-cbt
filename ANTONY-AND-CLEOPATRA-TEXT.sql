@@ -1,273 +1,150 @@
 -- Erudite TestHub: ANTONY AND CLEOPATRA by William Shakespeare as readable text (43 parts).
 -- Run once in Supabase > SQL Editor (section 39 / BOOK-READER.sql must have been run before). Safe to run again.
--- Text: Shakespeare's play (public domain), Globe edition wording as digitised by the University of Virginia Electronic Text Center.
+-- Text: Shakespeare's play, a public-domain edition (no licence needed).
 
 insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 0, $bk$Characters$bk$, $bk$[The people of the play]
 
-Act 1
+MARK ANTONY, Triumvir
 
-Scene 1
+OCTAVIUS CAESAR, Triumvir
 
-Scene 2
+LEPIDUS, Triumvir
 
-Scene 3
+SEXTUS POMPEIUS,
 
-Scene 4
+DOMITIUS ENOBARBUS, friend to Antony
 
-Scene 5
+VENTIDIUS, friend to Antony
 
-Act 2
+EROS, friend to Antony
 
-Scene 1
+SCARUS, friend to Antony
 
-Scene 2
+DERCETUS, friend to Antony
 
-Scene 3
+DEMETRIUS, friend to Antony
 
-Scene 4
+PHILO, friend to Antony
 
-Scene 5
+MAECENAS, friend to Caesar
 
-Scene 6
+AGRIPPA, friend to Caesar
 
-Scene 7
+DOLABELLA, friend to Caesar
 
-Act 3
+PROCULEIUS, friend to Caesar
 
-Scene 1
+THIDIAS, friend to Caesar
 
-Scene 2
+GALLUS, friend to Caesar
 
-Scene 3
+MENAS, friend to Pompey
 
-Scene 4
+MENECRATES, friend to Pompey
 
-Scene 5
+VARRIUS, friend to Pompey
 
-Scene 6
+TAURUS, Lieutenant-General to Caesar
 
-Scene 7
+CANIDIUS, Lieutenant-General to Antony
 
-Scene 8
+SILIUS, an Officer in Ventidius's army
 
-Scene 9
+EUPHRONIUS, an Ambassador from Antony to Caesar
 
-Scene 10
+ALEXAS, attendant on Cleopatra
 
-Scene 11
+MARDIAN, attendant on Cleopatra
 
-Scene 12
+SELEUCUS, attendant on Cleopatra
 
-Scene 13
+DIOMEDES, attendant on Cleopatra
 
-Act 4
+A SOOTHSAYER
 
-Scene 1
+A CLOWN
 
-Scene 2
+CLEOPATRA, Queen of Egypt
 
-Scene 3
+OCTAVIA, sister to Caesar and wife to Antony
 
-Scene 4
+CHARMIAN, Attendant on Cleopatra
 
-Scene 5
+IRAS, Attendant on Cleopatra
 
-Scene 6
+Officers, Soldiers, Messengers, and other Attendants
 
-Scene 7
-
-Scene 8
-
-Scene 9
-
-Act 4
-
-Scene 10
-
-Scene 11
-
-Scene 12
-
-Scene 13
-
-Scene 14
-
-Scene 15
-
-Act 5
-
-Scene 1
-
-Scene 2
-
-Copyright 2000, by the Rector and Visitors of the University of Virginia.
-
-This text is made available for non-commercial use only. All forms of electronic or print re-sale or
-
-re-distribution are forbidden without written permission.
-
-To obtain a copy of this text, and many others, or to check our conditions of use, please visit us on the
-
-Web at http://etext.lib.virginia.edu/ebooks/
-
-This text was processed by the Electronic Text Center of the University of Virginia Library. Open since
-
-1992, the Etext Center includes an on-line archive of tens of thousands of electronic texts and images.
-
-Electronic Text Center
-
-Alderman Library
-
-University of Virginia
-
-Charlottesville, VA 22903
-
-USA
-
-Tel: 804-924-3230
-
-Dramatis Personae
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-MARK ANTONY, OCTAVIUS CAESAR, LEPIDUS } triumvirs.
-
-SEXTUS POMPEIUS, DOMITIUS ENOBARBUS, VENTIDIUS, EROS, SCARUS,
-
-DERCETAS, DEMETRIUS, PHILO, friends to Antony.
-
-MECAENAS, AGRIPPA, DOLABELLA, PROCULEIUS, THYREUS, GALLUS, MENAS
-
-} friends to Caesar.
-
-MENECRATES, VARRIUS } friends to Pompey.
-
-TAURUS lieutenant-general to Caesar.
-
-CANIDIUS lieutenant-general to Antony.
-
-SILIUS an officer in Ventidius's army.
-
-EUPHRONIUS an ambassador from Antony to Caesar.
-
-ALEXAS, SELEUCUS, DIOMEDES } attendants on Cleopatra.
-
-A Soothsayer.
-
-A Clown.
-
-CLEOPATRA queen of Egypt.
-
-OCTAVIA sister to Caesar and wife to Antony.
-
-CHARMIAN, IRAS } attendants on Cleopatra.
-
-Officers, Soldiers, Messengers, and other Attendants.
-
-[Scene: In several parts of the Roman empire.]$bk$, 266)
+[SCENE: Dispersed, in several parts of the Roman Empire.]$bk$, 158)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 1, $bk$Act 1, Scene 1: Alexandria. A room in Cleopatra's palace$bk$, $bk$[Enter DEMETRIUS and PHILO]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 1, $bk$Act 1, Scene 1: Alexandria. A Room in Cleopatra's palace$bk$, $bk$[Enter Demetrius and Philo.]
 
 PHILO
 Nay, but this dotage of our general's
-O'erflows the measure: those his goodly eyes,
+O'erflows the measure. Those his goodly eyes,
 That o'er the files and musters of the war
-Have glow'd like plated Mars, now bend, now turn,
+Have glowed like plated Mars, now bend, now turn
 The office and devotion of their view
-Upon a tawny front: his captain's heart,
+Upon a tawny front. His captain's heart,
 Which in the scuffles of great fights hath burst
-The buckles on his breast, reneges all temper,
+The buckles on his breast, reneges all temper
 And is become the bellows and the fan
 To cool a gipsy's lust.
 
-[Flourish. Enter ANTONY, CLEOPATRA, her Ladies, the Train, with Eunuchs fanning her]
+[Flourish. Enter Antony and Cleopatra, her Ladies, the Train, with Eunuchs fanning her.]
 
 PHILO
-Look, where they come:
-Take but good note, and you shall see in him.
+Look where they come:
+Take but good note, and you shall see in him
 The triple pillar of the world transform'd
-Into a strumpet's fool: behold and see.
+Into a strumpet's fool. Behold and see.
 
 CLEOPATRA
 If it be love indeed, tell me how much.
 
-MARK ANTONY
-There's beggary in the love that can be reckon'd.
+ANTONY
+There's beggary in the love that can be reckoned.
 
 CLEOPATRA
 I'll set a bourn how far to be beloved.
 
-MARK ANTONY
+ANTONY
 Then must thou needs find out new heaven, new earth.
 
-[Enter an Attendant]
+[Enter a Messenger.]
 
-MARK ANTONY
-Attendant
+MESSENGER
 News, my good lord, from Rome.
 
-MARK ANTONY
-Grates me: the sum.
+ANTONY
+Grates me, the sum.
 
 CLEOPATRA
-Nay, hear them, Antony:
-Fulvia perchance is angry; or, who knows
+Nay, hear them, Antony.
+Fulvia perchance is angry; or who knows
 If the scarce-bearded Caesar have not sent
-His powerful mandate to you, 'Do this, or this;
-Take in that kingdom, and enfranchise that;
-Perform 't, or else we damn thee.'
+His powerful mandate to you: “Do this or this;
+Take in that kingdom and enfranchise that.
+Perform't, or else we damn thee.”
 
-MARK ANTONY
-How, my love!
+ANTONY
+How, my love?
 
 CLEOPATRA
-Perchance! nay, and most like:
-You must not stay here longer, your dismission
+Perchance! Nay, and most like.
+You must not stay here longer; your dismission
 Is come from Caesar; therefore hear it, Antony.
-Where's Fulvia's process? Caesar's I would say? both?
+Where's Fulvia's process?—Caesar's I would say? Both?
 Call in the messengers. As I am Egypt's queen,
-Thou blushest, Antony; and that blood of thine
-Is Caesar's homager: else so thy cheek pays shame
+Thou blushest, Antony, and that blood of thine
+Is Caesar's homager; else so thy cheek pays shame
 When shrill-tongued Fulvia scolds. The messengers!
 
-MARK ANTONY
+ANTONY
 Let Rome in Tiber melt, and the wide arch
 Of the ranged empire fall! Here is my space.
-Kingdoms are clay: our dungy earth alike
-Feeds beast as man: the nobleness of life
-Is to do thus; when such a mutual pair
-
-[Embracing]
-
-MARK ANTONY
+Kingdoms are clay. Our dungy earth alike
+Feeds beast as man. The nobleness of life
+Is to do thus [Embracing]; when such a mutual pair
 And such a twain can do't, in which I bind,
 On pain of punishment, the world to weet
 We stand up peerless.
@@ -275,55 +152,53 @@ We stand up peerless.
 CLEOPATRA
 Excellent falsehood!
 Why did he marry Fulvia, and not love her?
-I'll seem the fool I am not; Antony
+I'll seem the fool I am not. Antony
 Will be himself.
 
-MARK ANTONY
-But stirr'd by Cleopatra.
+ANTONY
+But stirred by Cleopatra.
 Now, for the love of Love and her soft hours,
-Let's not confound the time with conference harsh:
+Let's not confound the time with conference harsh.
 There's not a minute of our lives should stretch
 Without some pleasure now. What sport tonight?
 
 CLEOPATRA
 Hear the ambassadors.
 
-MARK ANTONY
+ANTONY
 Fie, wrangling queen!
-Whom every thing becomes, to chide, to laugh,
+Whom everything becomes—to chide, to laugh,
 To weep; whose every passion fully strives
-To make itself, in thee, fair and admired!
-No messenger, but thine; and all alone
-To-night we'll wander through the streets and note
-The qualities of people. Come, my queen;
-Last night you did desire it: speak not to us.
+To make itself, in thee fair and admired!
+No messenger but thine, and all alone
+Tonight we'll wander through the streets and note
+The qualities of people. Come, my queen,
+Last night you did desire it. Speak not to us.
 
-[Exeunt MARK ANTONY and CLEOPATRA with their train]
+[Exeunt Antony and Cleopatra with the Train.]
 
 DEMETRIUS
 Is Caesar with Antonius prized so slight?
 
 PHILO
-Sir, sometimes, when he is not Antony,
+Sir, sometimes when he is not Antony,
 He comes too short of that great property
 Which still should go with Antony.
 
 DEMETRIUS
 I am full sorry
-That he approves the common liar, who
-Thus speaks of him at Rome: but I will hope
-Of better deeds to-morrow. Rest you happy!
+That he approves the common liar who
+Thus speaks of him at Rome, but I will hope
+Of better deeds tomorrow. Rest you happy!
 
-[Exeunt]$bk$, 561)
+[Exeunt.]$bk$, 545)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 2, $bk$Act 1, Scene 2: The same. Another room$bk$, $bk$[Enter CHARMIAN, IRAS, ALEXAS, and a Soothsayer]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 2, $bk$Act 1, Scene 2: Alexandria. Another Room in$bk$, $bk$[Enter Enobarbus, a Soothsayer, Charmian, Iras, Mardian and Alexas.]
 
 CHARMIAN
-Lord Alexas, sweet Alexas, most any thing Alexas,
-almost most absolute Alexas, where's the soothsayer
-that you praised so to the queen? O, that I knew
-this husband, which, you say, must charge his horns
-with garlands!
+Lord Alexas, sweet Alexas, most anything Alexas, almost most absolute Alexas,
+where's the soothsayer that you praised so to th' queen? O, that I knew this
+husband which you say must charge his horns with garlands!
 
 ALEXAS
 Soothsayer!
@@ -341,14 +216,12 @@ A little I can read.
 ALEXAS
 Show him your hand.
 
-[Enter DOMITIUS ENOBARBUS]
-
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Bring in the banquet quickly; wine enough
 Cleopatra's health to drink.
 
 CHARMIAN
-Good sir, give me good fortune.
+Good, sir, give me good fortune.
 
 SOOTHSAYER
 I make not, but foresee.
@@ -369,7 +242,7 @@ CHARMIAN
 Wrinkles forbid!
 
 ALEXAS
-Vex not his prescience; be attentive.
+Vex not his prescience. Be attentive.
 
 CHARMIAN
 Hush!
@@ -384,28 +257,27 @@ ALEXAS
 Nay, hear him.
 
 CHARMIAN
-Good now, some excellent fortune! Let me be married
-to three kings in a forenoon, and widow them all:
-let me have a child at fifty, to whom Herod of Jewry
-may do homage: find me to marry me with Octavius
-Caesar, and companion me with my mistress.
+Good now, some excellent fortune! Let me be married to three kings in a
+forenoon and widow them all. Let me have a child at fifty, to whom Herod of
+Jewry may do homage. Find me to marry me with Octavius Caesar, and companion me
+with my mistress.
 
 SOOTHSAYER
 You shall outlive the lady whom you serve.
 
 CHARMIAN
-O excellent! I love long life better than figs.
+O, excellent! I love long life better than figs.
 
 SOOTHSAYER
 You have seen and proved a fairer former fortune
 Than that which is to approach.
 
 CHARMIAN
-Then belike my children shall have no names:
-prithee, how many boys and wenches must I have?
+Then belike my children shall have no names. Prithee, how many boys and wenches
+must I have?
 
 SOOTHSAYER
-If every of your wishes had a womb.
+If every of your wishes had a womb,
 And fertile every wish, a million.
 
 CHARMIAN
@@ -420,9 +292,8 @@ Nay, come, tell Iras hers.
 ALEXAS
 We'll know all our fortunes.
 
-DOMITIUS ENOBARBUS
-Mine, and most of our fortunes, to-night, shall
-be--drunk to bed.
+ENOBARBUS
+Mine, and most of our fortunes tonight, shall be drunk to bed.
 
 IRAS
 There's a palm presages chastity, if nothing else.
@@ -434,9 +305,8 @@ IRAS
 Go, you wild bedfellow, you cannot soothsay.
 
 CHARMIAN
-Nay, if an oily palm be not a fruitful
-prognostication, I cannot scratch mine ear. Prithee,
-tell her but a worky-day fortune.
+Nay, if an oily palm be not a fruitful prognostication, I cannot scratch mine
+ear. Prithee, tell her but workaday fortune.
 
 SOOTHSAYER
 Your fortunes are alike.
@@ -451,49 +321,44 @@ IRAS
 Am I not an inch of fortune better than she?
 
 CHARMIAN
-Well, if you were but an inch of fortune better than
-I, where would you choose it?
+Well, if you were but an inch of fortune better than I, where would you choose
+it?
 
 IRAS
 Not in my husband's nose.
 
 CHARMIAN
-Our worser thoughts heavens mend! Alexas,--come,
-his fortune, his fortune! O, let him marry a woman
-that cannot go, sweet Isis, I beseech thee! and let
-her die too, and give him a worse! and let worst
-follow worse, till the worst of all follow him
-laughing to his grave, fifty-fold a cuckold! Good
-Isis, hear me this prayer, though thou deny me a
-matter of more weight; good Isis, I beseech thee!
+Our worser thoughts heavens mend! Alexas—come, his fortune! his fortune! O, let
+him marry a woman that cannot go, sweet Isis, I beseech thee, and let her die
+too, and give him a worse, and let worse follow worse, till the worst of all
+follow him laughing to his grave, fiftyfold a cuckold! Good Isis, hear me this
+prayer, though thou deny me a matter of more weight; good Isis, I beseech thee!
 
 IRAS
-Amen. Dear goddess, hear that prayer of the people!
-for, as it is a heartbreaking to see a handsome man
-loose-wived, so it is a deadly sorrow to behold a
-foul knave uncuckolded: therefore, dear Isis, keep
-decorum, and fortune him accordingly!
+Amen. Dear goddess, hear that prayer of the people! For, as it is a
+heartbreaking to see a handsome man loose-wived, so it is a deadly sorrow to
+behold a foul knave uncuckolded. Therefore, dear Isis, keep decorum and fortune
+him accordingly!
 
 CHARMIAN
 Amen.
 
 ALEXAS
-Lo, now, if it lay in their hands to make me a
-cuckold, they would make themselves whores, but
-they'ld do't!
+Lo now, if it lay in their hands to make me a cuckold, they would make
+themselves whores but they'd do't!
 
-DOMITIUS ENOBARBUS
-Hush! here comes Antony.
+[Enter Cleopatra.]
+
+ENOBARBUS
+Hush, Here comes Antony.
 
 CHARMIAN
-Not he; the queen.
-
-[Enter CLEOPATRA]
+Not he, the queen.
 
 CLEOPATRA
 Saw you my lord?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 No, lady.
 
 CLEOPATRA
@@ -506,227 +371,232 @@ CLEOPATRA
 He was disposed to mirth; but on the sudden
 A Roman thought hath struck him. Enobarbus!
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Madam?
 
 CLEOPATRA
-Seek him, and bring him hither.
-Where's Alexas?
+Seek him and bring him hither. Where's Alexas?
 
 ALEXAS
 Here, at your service. My lord approaches.
 
+[Enter Antony with a Messenger.]
+
 CLEOPATRA
-We will not look upon him: go with us.
+We will not look upon him. Go with us.
 
-[Exeunt]
-
-[Enter MARK ANTONY with a Messenger and Attendants]
+[Exeunt Cleopatra, Enobarbus, Charmian, Iras, Alexas and Soothsayer.]
 
 MESSENGER
 Fulvia thy wife first came into the field.
 
-MARK ANTONY
-Against my brother Lucius?
+ANTONY
+Against my brother Lucius.
 
 MESSENGER
-Ay:
+Ay.
 But soon that war had end, and the time's state
-Made friends of them, joining their force 'gainst Caesar;
-Whose better issue in the war, from Italy,
-Upon the first encounter, drave them.
+Made friends of them, jointing their force 'gainst Caesar,
+Whose better issue in the war from Italy
+Upon the first encounter drave them.
 
-MARK ANTONY
+ANTONY
 Well, what worst?
 
 MESSENGER
 The nature of bad news infects the teller.
 
-MARK ANTONY
-When it concerns the fool or coward. On:
+ANTONY
+When it concerns the fool or coward. On.
 Things that are past are done with me. 'Tis thus:
 Who tells me true, though in his tale lie death,
-I hear him as he flatter'd.
+I hear him as he flattered.
 
 MESSENGER
-Labienus-This is stiff news--hath, with his Parthian force,
-Extended Asia from Euphrates;
+Labienus—
+This is stiff news—hath with his Parthian force
+Extended Asia from Euphrates
 His conquering banner shook from Syria
-To Lydia and to Ionia; Whilst-MARK ANTONY
-Antony, thou wouldst say,-Messenger
+To Lydia and to Ionia,
+Whilst—
+
+ANTONY
+“Antony”, thou wouldst say—
+
+MESSENGER
 O, my lord!
 
-MARK ANTONY
-Speak to me home, mince not the general tongue:
-Name Cleopatra as she is call'd in Rome;
-Rail thou in Fulvia's phrase; and taunt my faults
+ANTONY
+Speak to me home; mince not the general tongue.
+Name Cleopatra as she is called in Rome;
+Rail thou in Fulvia's phrase, and taunt my faults
 With such full licence as both truth and malice
-Have power to utter. O, then we bring forth weeds,
-When our quick minds lie still; and our ills told us
+Have power to utter. O, then we bring forth weeds
+When our quick minds lie still, and our ills told us
 Is as our earing. Fare thee well awhile.
 
 MESSENGER
 At your noble pleasure.
 
-[Exit]
+[Exit Messenger.]
 
-MARK ANTONY
-From Sicyon, ho, the news! Speak there!
+[Enter another Messenger.]
 
-FIRST ATTENDANT
-The man from Sicyon,--is there such an one?
-Second Attendant
+ANTONY
+From Sicyon, ho, the news? Speak there!
+
+SECOND MESSENGER
+The man from Sicyon—
+
+ANTONY
+Is there such a one?
+
+SECOND MESSENGER
 He stays upon your will.
 
-MARK ANTONY
+ANTONY
 Let him appear.
+
+[Exit second Messenger.]
+
+ANTONY
 These strong Egyptian fetters I must break,
 Or lose myself in dotage.
 
-[Enter another Messenger]
+[Enter another Messenger with a letter.]
 
-MARK ANTONY
+ANTONY
 What are you?
-Second Messenger
+
+THIRD MESSENGER
 Fulvia thy wife is dead.
 
-MARK ANTONY
+ANTONY
 Where died she?
-Second Messenger
+
+THIRD MESSENGER
 In Sicyon:
 Her length of sickness, with what else more serious
 Importeth thee to know, this bears.
 
-[Gives a letter]
+[Gives a letter.]
 
-MARK ANTONY
+ANTONY
 Forbear me.
 
-[Exit Second Messenger]
+[Exit third Messenger.]
 
-MARK ANTONY
-There's a great spirit gone! Thus did I desire it:
-What our contempt doth often hurl from us,
-We wish it ours again; the present pleasure,
+ANTONY
+There's a great spirit gone! Thus did I desire it.
+What our contempts doth often hurl from us,
+We wish it ours again. The present pleasure,
 By revolution lowering, does become
-The opposite of itself: she's good, being gone;
+The opposite of itself. She's good, being gone.
 The hand could pluck her back that shoved her on.
-I must from this enchanting queen break off:
+I must from this enchanting queen break off.
 Ten thousand harms, more than the ills I know,
-My idleness doth hatch. How now! Enobarbus!
+My idleness doth hatch. How now, Enobarbus!
 
-[Re-enter DOMITIUS ENOBARBUS]
+[Enter Enobarbus.]
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 What's your pleasure, sir?
 
-MARK ANTONY
+ANTONY
 I must with haste from hence.
 
-DOMITIUS ENOBARBUS
-Why, then, we kill all our women:
-we see how mortal an unkindness is to them;
-if they suffer our departure, death's the word.
+ENOBARBUS
+Why then we kill all our women. We see how mortal an unkindness is to them. If
+they suffer our departure, death's the word.
 
-MARK ANTONY
+ANTONY
 I must be gone.
 
-DOMITIUS ENOBARBUS
-Under a compelling occasion, let women die; it were
-pity to cast them away for nothing; though, between
-them and a great cause, they should be esteemed
-nothing. Cleopatra, catching but the least noise of
-this, dies instantly; I have seen her die twenty
-times upon far poorer moment: I do think there is
-mettle in death, which commits some loving act upon
-her, she hath such a celerity in dying.
+ENOBARBUS
+Under a compelling occasion, let women die. It were pity to cast them away for
+nothing, though, between them and a great cause they should be esteemed
+nothing. Cleopatra, catching but the least noise of this, dies instantly. I
+have seen her die twenty times upon far poorer moment. I do think there is
+mettle in death which commits some loving act upon her, she hath such a
+celerity in dying.
 
-MARK ANTONY
+ANTONY
 She is cunning past man's thought.
 
-[Exit ALEXAS]
+ENOBARBUS
+Alack, sir, no; her passions are made of nothing but the finest part of pure
+love. We cannot call her winds and waters sighs and tears; they are greater
+storms and tempests than almanacs can report. This cannot be cunning in her; if
+it be, she makes a shower of rain as well as Jove.
 
-DOMITIUS ENOBARBUS
-Alack, sir, no; her passions are made of nothing but
-the finest part of pure love: we cannot call her
-winds and waters sighs and tears; they are greater
-storms and tempests than almanacs can report: this
-cannot be cunning in her; if it be, she makes a
-shower of rain as well as Jove.
+ANTONY
+Would I had never seen her!
 
-MARK ANTONY
-Would I had never seen her.
+ENOBARBUS
+O, sir, you had then left unseen a wonderful piece of work, which not to have
+been blest withal would have discredited your travel.
 
-DOMITIUS ENOBARBUS
-O, sir, you had then left unseen a wonderful piece
-of work; which not to have been blest withal would
-have discredited your travel.
-
-MARK ANTONY
+ANTONY
 Fulvia is dead.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Sir?
 
-MARK ANTONY
+ANTONY
 Fulvia is dead.
 
-DOMITIUS ENOBARBUS
-Fulvia!
+ENOBARBUS
+Fulvia?
 
-MARK ANTONY
+ANTONY
 Dead.
 
-DOMITIUS ENOBARBUS
-Why, sir, give the gods a thankful sacrifice. When
-it pleaseth their deities to take the wife of a man
-from him, it shows to man the tailors of the earth;
-comforting therein, that when old robes are worn
-out, there are members to make new. If there were
-no more women but Fulvia, then had you indeed a cut,
-and the case to be lamented: this grief is crowned
-with consolation; your old smock brings forth a new
-petticoat: and indeed the tears live in an onion
-that should water this sorrow.
+ENOBARBUS
+Why, sir, give the gods a thankful sacrifice. When it pleaseth their deities to
+take the wife of a man from him, it shows to man the tailors of the earth;
+comforting therein that when old robes are worn out, there are members to make
+new. If there were no more women but Fulvia, then had you indeed a cut, and the
+case to be lamented. This grief is crowned with consolation; your old smock
+brings forth a new petticoat: and indeed the tears live in an onion that should
+water this sorrow.
 
-MARK ANTONY
+ANTONY
 The business she hath broached in the state
 Cannot endure my absence.
 
-DOMITIUS ENOBARBUS
-And the business you have broached here cannot be
-without you; especially that of Cleopatra's, which
-wholly depends on your abode.
+ENOBARBUS
+And the business you have broached here cannot be without you, especially that
+of Cleopatra's, which wholly depends on your abode.
 
-MARK ANTONY
+ANTONY
 No more light answers. Let our officers
 Have notice what we purpose. I shall break
-The cause of our expedience to the queen,
+The cause of our expedience to the Queen,
 And get her leave to part. For not alone
 The death of Fulvia, with more urgent touches,
-Do strongly speak to us; but the letters too
+Do strongly speak to us, but the letters too
 Of many our contriving friends in Rome
-Petition us at home: Sextus Pompeius
+Petition us at home. Sextus Pompeius
 Hath given the dare to Caesar, and commands
-The empire of the sea: our slippery people,
-Whose love is never link'd to the deserver
+The empire of the sea. Our slippery people,
+Whose love is never linked to the deserver
 Till his deserts are past, begin to throw
 Pompey the Great and all his dignities
-Upon his son; who, high in name and power,
+Upon his son, who, high in name and power,
 Higher than both in blood and life, stands up
-For the main soldier: whose quality, going on,
-The sides o' the world may danger: much is breeding,
-Which, like the courser's hair, hath yet but life,
-And not a serpent's poison. Say, our pleasure,
+For the main soldier; whose quality, going on,
+The sides o' th' world may danger. Much is breeding
+Which, like the courser's hair, hath yet but life
+And not a serpent's poison. Say our pleasure
 To such whose place is under us, requires
 Our quick remove from hence.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I shall do't.
 
-[Exeunt]$bk$, 1593)
+[Exeunt.]$bk$, 1564)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 3, $bk$Act 1, Scene 3: The same. Another room$bk$, $bk$[Enter CLEOPATRA, CHARMIAN, IRAS, and ALEXAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 3, $bk$Act 1, Scene 3: Alexandria. A Room in Cleopatra's$bk$, $bk$[Enter Cleopatra, Charmian, Alexas and Iras.]
 
 CLEOPATRA
 Where is he?
@@ -735,12 +605,12 @@ CHARMIAN
 I did not see him since.
 
 CLEOPATRA
-See where he is, who's with him, what he does:
-I did not send you: if you find him sad,
+See where he is, who's with him, what he does.
+I did not send you. If you find him sad,
 Say I am dancing; if in mirth, report
-That I am sudden sick: quick, and return.
+That I am sudden sick. Quick, and return.
 
-[Exit ALEXAS]
+[Exit Alexas.]
 
 CHARMIAN
 Madam, methinks, if you did love him dearly,
@@ -748,125 +618,135 @@ You do not hold the method to enforce
 The like from him.
 
 CLEOPATRA
-What should I do, I do not?
+What should I do I do not?
 
 CHARMIAN
-In each thing give him way, cross him nothing.
+In each thing give him way; cross him in nothing.
 
 CLEOPATRA
-Thou teachest like a fool; the way to lose him.
+Thou teachest like a fool: the way to lose him.
 
 CHARMIAN
-Tempt him not so too far; I wish, forbear:
+Tempt him not so too far; I wish, forbear.
 In time we hate that which we often fear.
 But here comes Antony.
 
-[Enter MARK ANTONY]
+[Enter Antony.]
 
 CLEOPATRA
 I am sick and sullen.
 
-MARK ANTONY
-I am sorry to give breathing to my purpose,-CLEOPATRA
-Help me away, dear Charmian; I shall fall:
-It cannot be thus long, the sides of nature
+ANTONY
+I am sorry to give breathing to my purpose—
+
+CLEOPATRA
+Help me away, dear Charmian! I shall fall.
+It cannot be thus long; the sides of nature
 Will not sustain it.
 
-MARK ANTONY
-Now, my dearest queen,-CLEOPATRA
-Pray you, stand further from me.
+ANTONY
+Now, my dearest queen—
 
-MARK ANTONY
+CLEOPATRA
+Pray you, stand farther from me.
+
+ANTONY
 What's the matter?
 
 CLEOPATRA
-I know, by that same eye, there's some good news.
-What says the married woman? You may go:
+I know by that same eye there's some good news.
+What, says the married woman you may go?
 Would she had never given you leave to come!
-Let her not say 'tis I that keep you here:
+Let her not say 'tis I that keep you here.
 I have no power upon you; hers you are.
 
-MARK ANTONY
-The gods best know,-CLEOPATRA
+ANTONY
+The gods best know—
+
+CLEOPATRA
 O, never was there queen
-So mightily betray'd! yet at the first
+So mightily betrayed! Yet at the first
 I saw the treasons planted.
 
-MARK ANTONY
-Cleopatra,-CLEOPATRA
+ANTONY
+Cleopatra—
+
+CLEOPATRA
 Why should I think you can be mine and true,
 Though you in swearing shake the throned gods,
 Who have been false to Fulvia? Riotous madness,
-To be entangled with those mouth-made vows,
+To be entangled with those mouth-made vows
 Which break themselves in swearing!
 
-MARK ANTONY
-Most sweet queen,-CLEOPATRA
-Nay, pray you, seek no colour for your going,
-But bid farewell, and go: when you sued staying,
-Then was the time for words: no going then;
-Eternity was in our lips and eyes,
-Bliss in our brows' bent; none our parts so poor,
-But was a race of heaven: they are so still,
-Or thou, the greatest soldier of the world,
-Art turn'd the greatest liar.
+ANTONY
+Most sweet queen—
 
-MARK ANTONY
+CLEOPATRA
+Nay, pray you seek no colour for your going,
+But bid farewell and go. When you sued staying,
+Then was the time for words. No going then,
+Eternity was in our lips and eyes,
+Bliss in our brows' bent; none our parts so poor
+But was a race of heaven. They are so still,
+Or thou, the greatest soldier of the world,
+Art turned the greatest liar.
+
+ANTONY
 How now, lady!
 
 CLEOPATRA
-I would I had thy inches; thou shouldst know
+I would I had thy inches, thou shouldst know
 There were a heart in Egypt.
 
-MARK ANTONY
+ANTONY
 Hear me, queen:
 The strong necessity of time commands
-Our services awhile; but my full heart
+Our services awhile, but my full heart
 Remains in use with you. Our Italy
-Shines o'er with civil swords: Sextus Pompeius
-Makes his approaches to the port of Rome:
+Shines o'er with civil swords; Sextus Pompeius
+Makes his approaches to the port of Rome;
 Equality of two domestic powers
-Breed scrupulous faction: the hated, grown to strength,
-Are newly grown to love: the condemn'd Pompey,
-Rich in his father's honour, creeps apace,
+Breed scrupulous faction; the hated, grown to strength,
+Are newly grown to love; the condemned Pompey,
+Rich in his father's honour, creeps apace
 Into the hearts of such as have not thrived
 Upon the present state, whose numbers threaten;
 And quietness, grown sick of rest, would purge
-By any desperate change: my more particular,
+By any desperate change. My more particular,
 And that which most with you should safe my going,
 Is Fulvia's death.
 
 CLEOPATRA
 Though age from folly could not give me freedom,
-It does from childishness: can Fulvia die?
+It does from childishness. Can Fulvia die?
 
-MARK ANTONY
-She's dead, my queen:
+ANTONY
+She's dead, my queen.
 Look here, and at thy sovereign leisure read
-The garboils she awaked; at the last, best:
+The garboils she awaked; at the last, best,
 See when and where she died.
 
 CLEOPATRA
 O most false love!
 Where be the sacred vials thou shouldst fill
 With sorrowful water? Now I see, I see,
-In Fulvia's death, how mine received shall be.
+In Fulvia's death how mine received shall be.
 
-MARK ANTONY
+ANTONY
 Quarrel no more, but be prepared to know
 The purposes I bear; which are, or cease,
-As you shall give the advice. By the fire
+As you shall give th' advice. By the fire
 That quickens Nilus' slime, I go from hence
-Thy soldier, servant; making peace or war
-As thou affect'st.
+Thy soldier, servant, making peace or war
+As thou affects.
 
 CLEOPATRA
-Cut my lace, Charmian, come;
-But let it be: I am quickly ill, and well,
+Cut my lace, Charmian, come!
+But let it be; I am quickly ill and well,
 So Antony loves.
 
-MARK ANTONY
-My precious queen, forbear;
+ANTONY
+My precious queen, forbear,
 And give true evidence to his love, which stands
 An honourable trial.
 
@@ -874,35 +754,37 @@ CLEOPATRA
 So Fulvia told me.
 I prithee, turn aside and weep for her,
 Then bid adieu to me, and say the tears
-Belong to Egypt: good now, play one scene
-Of excellent dissembling; and let it look
-Life perfect honour.
+Belong to Egypt. Good now, play one scene
+Of excellent dissembling, and let it look
+Like perfect honour.
 
-MARK ANTONY
-You'll heat my blood: no more.
+ANTONY
+You'll heat my blood. No more.
 
 CLEOPATRA
-You can do better yet; but this is meetly.
+You can do better yet, but this is meetly.
 
-MARK ANTONY
-Now, by my sword,-CLEOPATRA
-And target. Still he mends;
+ANTONY
+Now, by my sword—
+
+CLEOPATRA
+And target. Still he mends.
 But this is not the best. Look, prithee, Charmian,
 How this Herculean Roman does become
 The carriage of his chafe.
 
-MARK ANTONY
+ANTONY
 I'll leave you, lady.
 
 CLEOPATRA
 Courteous lord, one word.
-Sir, you and I must part, but that's not it:
+Sir, you and I must part, but that's not it;
 Sir, you and I have loved, but there's not it;
-That you know well: something it is I would,
+That you know well. Something it is I would—
 O, my oblivion is a very Antony,
 And I am all forgotten.
 
-MARK ANTONY
+ANTONY
 But that your royalty
 Holds idleness your subject, I should take you
 For idleness itself.
@@ -910,148 +792,153 @@ For idleness itself.
 CLEOPATRA
 'Tis sweating labour
 To bear such idleness so near the heart
-As Cleopatra this. But, sir, forgive me;
-Since my becomings kill me, when they do not
-Eye well to you: your honour calls you hence;
-Therefore be deaf to my unpitied folly.
-And all the gods go with you! upon your sword
-Sit laurel victory! and smooth success
-Be strew'd before your feet!
+As Cleopatra this. But, sir, forgive me,
+Since my becomings kill me when they do not
+Eye well to you. Your honour calls you hence;
+Therefore be deaf to my unpitied folly,
+And all the gods go with you! Upon your sword
+Sit laurel victory, and smooth success
+Be strewed before your feet!
 
-MARK ANTONY
-Let us go. Come;
-Our separation so abides, and flies,
-That thou, residing here, go'st yet with me,
-And I, hence fleeting, here remain with thee. Away!
+ANTONY
+Let us go. Come.
+Our separation so abides and flies
+That thou, residing here, goes yet with me,
+And I, hence fleeting, here remain with thee.
+Away!
 
-[Exeunt]$bk$, 919)
+[Exeunt.]$bk$, 903)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 4, $bk$Act 1, Scene 4: Rome. Octavius Caesar's house$bk$, $bk$[Enter OCTAVIUS CAESAR, reading a letter, LEPIDUS, and their Train]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 4, $bk$Act 1, Scene 4: Rome. An Apartment in Caesar's$bk$, $bk$[Enter Octavius [Caesar], Lepidus and their train.]
 
-OCTAVIUS CAESAR
+CAESAR
 You may see, Lepidus, and henceforth know,
 It is not Caesar's natural vice to hate
-Our great competitor: from Alexandria
+Our great competitor. From Alexandria
 This is the news: he fishes, drinks, and wastes
-The lamps of night in revel; is not more man-like
-Than Cleopatra; nor the queen of Ptolemy
+The lamps of night in revel: is not more manlike
+Than Cleopatra, nor the queen of Ptolemy
 More womanly than he; hardly gave audience, or
-Vouchsafed to think he had partners: you shall find there
+Vouchsafed to think he had partners. You shall find there
 A man who is the abstract of all faults
 That all men follow.
 
 LEPIDUS
 I must not think there are
-Evils enow to darken all his goodness:
+Evils enough to darken all his goodness.
 His faults in him seem as the spots of heaven,
-More fiery by night's blackness; hereditary,
-Rather than purchased; what he cannot change,
+More fiery by night's blackness; hereditary
+Rather than purchased; what he cannot change
 Than what he chooses.
 
-OCTAVIUS CAESAR
-You are too indulgent. Let us grant, it is not
-Amiss to tumble on the bed of Ptolemy;
-To give a kingdom for a mirth; to sit
-And keep the turn of tippling with a slave;
+CAESAR
+You are too indulgent. Let's grant it is not
+Amiss to tumble on the bed of Ptolemy,
+To give a kingdom for a mirth, to sit
+And keep the turn of tippling with a slave,
 To reel the streets at noon, and stand the buffet
-With knaves that smell of sweat: say this
-becomes him,-As his composure must be rare indeed
-Whom these things cannot blemish,--yet must Antony
-No way excuse his soils, when we do bear
-So great weight in his lightness. If he fill'd
+With knaves that smell of sweat. Say this becomes him—
+As his composure must be rare indeed
+Whom these things cannot blemish—yet must Antony
+No way excuse his foils when we do bear
+So great weight in his lightness. If he filled
 His vacancy with his voluptuousness,
-Full surfeits, and the dryness of his bones,
-Call on him for't: but to confound such time,
+Full surfeits and the dryness of his bones
+Call on him for't. But to confound such time
 That drums him from his sport, and speaks as loud
-As his own state and ours,--'tis to be chid
-As we rate boys, who, being mature in knowledge,
-Pawn their experience to their present pleasure,
+As his own state and ours, 'tis to be chid
+As we rate boys who, being mature in knowledge,
+Pawn their experience to their present pleasure
 And so rebel to judgment.
 
-[Enter a Messenger]
+[Enter a Messenger.]
 
 LEPIDUS
 Here's more news.
 
 MESSENGER
-Thy biddings have been done; and every hour,
+Thy biddings have been done, and every hour,
 Most noble Caesar, shalt thou have report
-How 'tis abroad. Pompey is strong at sea;
+How 'tis abroad. Pompey is strong at sea,
 And it appears he is beloved of those
-That only have fear'd Caesar: to the ports
+That only have feared Caesar. To the ports
 The discontents repair, and men's reports
-Give him much wrong'd.
+Give him much wronged.
 
-OCTAVIUS CAESAR
+CAESAR
 I should have known no less.
-It hath been taught us from the primal state,
-That he which is was wish'd until he were;
-And the ebb'd man, ne'er loved till ne'er worth love,
-Comes dear'd by being lack'd. This common body,
+It hath been taught us from the primal state
+That he which is was wished until he were,
+And the ebbed man, ne'er loved till ne'er worth love,
+Comes deared by being lacked. This common body,
 Like to a vagabond flag upon the stream,
 Goes to and back, lackeying the varying tide,
 To rot itself with motion.
 
-MESSENGER
-Caesar, I bring thee word,
+[Enter a second Messenger.]
+
+SECOND MESSENGER
+Caesar, I bring thee word
 Menecrates and Menas, famous pirates,
 Make the sea serve them, which they ear and wound
-With keels of every kind: many hot inroads
-They make in Italy; the borders maritime
-Lack blood to think on't, and flush youth revolt:
-No vessel can peep forth, but 'tis as soon
+With keels of every kind. Many hot inroads
+They make in Italy—the borders maritime
+Lack blood to think on't—and flush youth revolt.
+No vessel can peep forth but 'tis as soon
 Taken as seen; for Pompey's name strikes more
 Than could his war resisted.
 
-OCTAVIUS CAESAR
+CAESAR
 Antony,
 Leave thy lascivious wassails. When thou once
-Wast beaten from Modena, where thou slew'st
+Was beaten from Modena, where thou slew'st
 Hirtius and Pansa, consuls, at thy heel
-Did famine follow; whom thou fought'st against,
+Did famine follow, whom thou fought'st against,
 Though daintily brought up, with patience more
-Than savages could suffer: thou didst drink
-The stale of horses, and the gilded puddle
-Which beasts would cough at: thy palate then did deign
-The roughest berry on the rudest hedge;
-Yea, like the stag, when snow the pasture sheets,
-The barks of trees thou browsed'st; on the Alps
-It is reported thou didst eat strange flesh,
-Which some did die to look on: and all this-It wounds thine honour that I speak it now-Was borne so like a soldier, that thy cheek
-So much as lank'd not.
+Than savages could suffer. Thou didst drink
+The stale of horses and the gilded puddle
+Which beasts would cough at. Thy palate then did deign
+The roughest berry on the rudest hedge.
+Yea, like the stag when snow the pasture sheets,
+The barks of trees thou browsed. On the Alps
+It is reported thou didst eat strange flesh
+Which some did die to look on. And all this—
+It wounds thine honour that I speak it now—
+Was borne so like a soldier that thy cheek
+So much as lanked not.
 
 LEPIDUS
 'Tis pity of him.
 
-OCTAVIUS CAESAR
+CAESAR
 Let his shames quickly
-Drive him to Rome: 'tis time we twain
-Did show ourselves i' the field; and to that end
-Assemble we immediate council: Pompey
+Drive him to Rome. 'Tis time we twain
+Did show ourselves i' th' field, and to that end
+Assemble we immediate council. Pompey
 Thrives in our idleness.
 
 LEPIDUS
-To-morrow, Caesar,
-I shall be furnish'd to inform you rightly
+Tomorrow, Caesar,
+I shall be furnished to inform you rightly
 Both what by sea and land I can be able
 To front this present time.
 
-OCTAVIUS CAESAR
-Till which encounter,
+CAESAR
+Till which encounter
 It is my business too. Farewell.
 
 LEPIDUS
-Farewell, my lord: what you shall know meantime
+Farewell, my lord. What you shall know meantime
 Of stirs abroad, I shall beseech you, sir,
 To let me be partaker.
 
-OCTAVIUS CAESAR
-Doubt not, sir;
+CAESAR
+Doubt not, sir.
 I knew it for my bond.
 
-[Exeunt]$bk$, 713)
+[Exeunt.]$bk$, 705)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 5, $bk$Act 1, Scene 5: Alexandria. Cleopatra's palace$bk$, $bk$[Enter CLEOPATRA, CHARMIAN, IRAS, and MARDIAN]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 5, $bk$Act 1, Scene 5: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Mardian.]
 
 CLEOPATRA
 Charmian!
@@ -1077,7 +964,7 @@ CLEOPATRA
 O, 'tis treason!
 
 CHARMIAN
-Madam, I trust, not so.
+Madam, I trust not so.
 
 CLEOPATRA
 Thou, eunuch Mardian!
@@ -1086,43 +973,43 @@ MARDIAN
 What's your highness' pleasure?
 
 CLEOPATRA
-Not now to hear thee sing; I take no pleasure
-In aught an eunuch has: 'tis well for thee,
-That, being unseminar'd, thy freer thoughts
+Not now to hear thee sing. I take no pleasure
+In aught an eunuch has. 'Tis well for thee
+That, being unseminared, thy freer thoughts
 May not fly forth of Egypt. Hast thou affections?
 
 MARDIAN
 Yes, gracious madam.
 
 CLEOPATRA
-Indeed!
+Indeed?
 
 MARDIAN
-Not in deed, madam; for I can do nothing
-But what indeed is honest to be done:
+Not in deed, madam, for I can do nothing
+But what indeed is honest to be done.
 Yet have I fierce affections, and think
 What Venus did with Mars.
 
 CLEOPATRA
-O Charmian,
+O, Charmian,
 Where think'st thou he is now? Stands he, or sits he?
-Or does he walk? or is he on his horse?
+Or does he walk? Or is he on his horse?
 O happy horse, to bear the weight of Antony!
-Do bravely, horse! for wot'st thou whom thou movest?
+Do bravely, horse, for wot'st thou whom thou mov'st?
 The demi-Atlas of this earth, the arm
 And burgonet of men. He's speaking now,
-Or murmuring 'Where's my serpent of old Nile?'
-For so he calls me: now I feed myself
-With most delicious poison. Think on me,
-That am with Phoebus' amorous pinches black,
+Or murmuring “Where's my serpent of old Nile?”
+For so he calls me. Now I feed myself
+With most delicious poison. Think on me
+That am with Phœbus' amorous pinches black,
 And wrinkled deep in time? Broad-fronted Caesar,
 When thou wast here above the ground, I was
-A morsel for a monarch: and great Pompey
+A morsel for a monarch. And great Pompey
 Would stand and make his eyes grow in my brow;
-There would he anchor his aspect and die
+There would he anchor his aspect, and die
 With looking on his life.
 
-[Enter ALEXAS, from OCTAVIUS CAESAR]
+[Enter Alexas.]
 
 ALEXAS
 Sovereign of Egypt, hail!
@@ -1135,49 +1022,50 @@ How goes it with my brave Mark Antony?
 
 ALEXAS
 Last thing he did, dear queen,
-He kiss'd,--the last of many doubled kisses,-This orient pearl. His speech sticks in my heart.
+He kissed—the last of many doubled kisses—
+This orient pearl. His speech sticks in my heart.
 
 CLEOPATRA
 Mine ear must pluck it thence.
 
 ALEXAS
-'Good friend,' quoth he,
-'Say, the firm Roman to great Egypt sends
+“Good friend,” quoth he,
+“Say, the firm Roman to great Egypt sends
 This treasure of an oyster; at whose foot,
 To mend the petty present, I will piece
-Her opulent throne with kingdoms; all the east,
-Say thou, shall call her mistress.' So he nodded,
+Her opulent throne with kingdoms. All the east,
+Say thou, shall call her mistress.” So he nodded
 And soberly did mount an arm-gaunt steed,
-Who neigh'd so high, that what I would have spoke
-Was beastly dumb'd by him.
+Who neighed so high that what I would have spoke
+Was beastly dumbed by him.
 
 CLEOPATRA
 What, was he sad or merry?
 
 ALEXAS
-Like to the time o' the year between the extremes
+Like to the time o' th' year between the extremes
 Of hot and cold, he was nor sad nor merry.
 
 CLEOPATRA
-O well-divided disposition! Note him,
-Note him good Charmian, 'tis the man; but note him:
+O well-divided disposition!—Note him,
+Note him, good Charmian, 'tis the man; but note him:
 He was not sad, for he would shine on those
 That make their looks by his; he was not merry,
-Which seem'd to tell them his remembrance lay
-In Egypt with his joy; but between both:
-O heavenly mingle! Be'st thou sad or merry,
+Which seemed to tell them his remembrance lay
+In Egypt with his joy; but between both.
+O heavenly mingle!—Be'st thou sad or merry,
 The violence of either thee becomes,
-So does it no man else. Met'st thou my posts?
+So does it no man else.—Met'st thou my posts?
 
 ALEXAS
-Ay, madam, twenty several messengers:
+Ay, madam, twenty several messengers.
 Why do you send so thick?
 
 CLEOPATRA
 Who's born that day
-When I forget to send to Antony,
-Shall die a beggar. Ink and paper, Charmian.
-Welcome, my good Alexas. Did I, Charmian,
+When I forget to send to Antony
+Shall die a beggar.—Ink and paper, Charmian.—
+Welcome, my good Alexas.—Did I, Charmian,
 Ever love Caesar so?
 
 CHARMIAN
@@ -1185,13 +1073,13 @@ O that brave Caesar!
 
 CLEOPATRA
 Be choked with such another emphasis!
-Say, the brave Antony.
+Say “the brave Antony.”
 
 CHARMIAN
 The valiant Caesar!
 
 CLEOPATRA
-By Isis, I will give thee bloody teeth,
+By Isis, I will give thee bloody teeth
 If thou with Caesar paragon again
 My man of men.
 
@@ -1201,15 +1089,15 @@ I sing but after you.
 
 CLEOPATRA
 My salad days,
-When I was green in judgment: cold in blood,
-To say as I said then! But, come, away;
-Get me ink and paper:
+When I was green in judgment, cold in blood,
+To say as I said then. But come, away,
+Get me ink and paper.
 He shall have every day a several greeting,
 Or I'll unpeople Egypt.
 
-[Exeunt]$bk$, 649)
+[Exeunt.]$bk$, 644)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 6, $bk$Act 2, Scene 1: Messina. Pompey's house$bk$, $bk$[Enter POMPEY, MENECRATES, and MENAS, in warlike manner]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 6, $bk$Act 2, Scene 1: Messina. A Room in Pompey's house$bk$, $bk$[Enter Pompey, Menecrates and Menas in warlike manner.]
 
 POMPEY
 If the great gods be just, they shall assist
@@ -1217,7 +1105,7 @@ The deeds of justest men.
 
 MENECRATES
 Know, worthy Pompey,
-That what they do delay, they not deny.
+That what they do delay they not deny.
 
 POMPEY
 Whiles we are suitors to their throne, decays
@@ -1230,38 +1118,38 @@ Deny us for our good; so find we profit
 By losing of our prayers.
 
 POMPEY
-I shall do well:
+I shall do well.
 The people love me, and the sea is mine;
 My powers are crescent, and my auguring hope
-Says it will come to the full. Mark Antony
+Says it will come to th' full. Mark Antony
 In Egypt sits at dinner, and will make
-No wars without doors: Caesar gets money where
-He loses hearts: Lepidus flatters both,
-Of both is flatter'd; but he neither loves,
+No wars without doors. Caesar gets money where
+He loses hearts. Lepidus flatters both,
+Of both is flattered; but he neither loves
 Nor either cares for him.
 
 MENAS
 Caesar and Lepidus
-Are in the field: a mighty strength they carry.
+Are in the field. A mighty strength they carry.
 
 POMPEY
-Where have you this? 'tis false.
+Where have you this? 'Tis false.
 
 MENAS
 From Silvius, sir.
 
 POMPEY
-He dreams: I know they are in Rome together,
+He dreams. I know they are in Rome together,
 Looking for Antony. But all the charms of love,
 Salt Cleopatra, soften thy waned lip!
-Let witchcraft join with beauty, lust with both!
-Tie up the libertine in a field of feasts,
-Keep his brain fuming; Epicurean cooks
-Sharpen with cloyless sauce his appetite;
+Let witchcraft join with beauty, lust with both;
+Tie up the libertine in a field of feasts;
+Keep his brain fuming. Epicurean cooks
+Sharpen with cloyless sauce his appetite,
 That sleep and feeding may prorogue his honour
-Even till a Lethe'd dulness!
+Even till a Lethe'd dullness—
 
-[Enter VARRIUS]
+[Enter Varrius.]
 
 POMPEY
 How now, Varrius!
@@ -1269,237 +1157,232 @@ How now, Varrius!
 VARRIUS
 This is most certain that I shall deliver:
 Mark Antony is every hour in Rome
-Expected: since he went from Egypt 'tis
-A space for further travel.
+Expected. Since he went from Egypt 'tis
+A space for farther travel.
 
 POMPEY
 I could have given less matter
-A better ear. Menas, I did not think
-This amorous surfeiter would have donn'd his helm
-For such a petty war: his soldiership
-Is twice the other twain: but let us rear
+A better ear.—Menas, I did not think
+This amorous surfeiter would have donned his helm
+For such a petty war. His soldiership
+Is twice the other twain. But let us rear
 The higher our opinion, that our stirring
 Can from the lap of Egypt's widow pluck
-The ne'er-lust-wearied Antony.
+The ne'er lust-wearied Antony.
 
 MENAS
 I cannot hope
-Caesar and Antony shall well greet together:
+Caesar and Antony shall well greet together.
 His wife that's dead did trespasses to Caesar;
-His brother warr'd upon him; although, I think,
+His brother warred upon him, although I think,
 Not moved by Antony.
 
 POMPEY
 I know not, Menas,
 How lesser enmities may give way to greater.
 Were't not that we stand up against them all,
-'Twere pregnant they should square between
-themselves;
+'Twere pregnant they should square between themselves,
 For they have entertained cause enough
-To draw their swords: but how the fear of us
-May cement their divisions and bind up
+To draw their swords. But how the fear of us
+May cement their divisions, and bind up
 The petty difference, we yet not know.
 Be't as our gods will have't! It only stands
 Our lives upon to use our strongest hands.
 Come, Menas.
 
-[Exeunt]$bk$, 437)
+[Exeunt.]$bk$, 437)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 7, $bk$Act 2, Scene 2: Rome. The house of Lepidus$bk$, $bk$[Enter DOMITIUS ENOBARBUS and LEPIDUS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 7, $bk$Act 2, Scene 2: Rome. A Room in the House of$bk$, $bk$[Enter Enobarbus and Lepidus.]
 
 LEPIDUS
 Good Enobarbus, 'tis a worthy deed,
 And shall become you well, to entreat your captain
 To soft and gentle speech.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I shall entreat him
-To answer like himself: if Caesar move him,
+To answer like himself. If Caesar move him,
 Let Antony look over Caesar's head
 And speak as loud as Mars. By Jupiter,
 Were I the wearer of Antonius' beard,
-I would not shave't to-day.
+I would not shave't today.
 
 LEPIDUS
 'Tis not a time
 For private stomaching.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Every time
 Serves for the matter that is then born in't.
 
 LEPIDUS
 But small to greater matters must give way.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Not if the small come first.
 
 LEPIDUS
-Your speech is passion:
-But, pray you, stir no embers up. Here comes
+Your speech is passion;
+But pray you stir no embers up. Here comes
 The noble Antony.
 
-[Enter MARK ANTONY and VENTIDIUS]
+[Enter Antony and Ventidius.]
 
-DOMITIUS ENOBARBUS
-And yonder, Caesar.
+ENOBARBUS
+And yonder Caesar.
 
-[Enter OCTAVIUS CAESAR, MECAENAS, and AGRIPPA]
+[Enter Caesar, Maecenas and Agrippa.]
 
-MARK ANTONY
-If we compose well here, to Parthia:
+ANTONY
+If we compose well here, to Parthia.
 Hark, Ventidius.
 
-OCTAVIUS CAESAR
-I do not know,
-Mecaenas; ask Agrippa.
+CAESAR
+I do not know, Maecenas. Ask Agrippa.
 
 LEPIDUS
 Noble friends,
 That which combined us was most great, and let not
 A leaner action rend us. What's amiss,
-May it be gently heard: when we debate
+May it be gently heard. When we debate
 Our trivial difference loud, we do commit
-Murder in healing wounds: then, noble partners,
-The rather, for I earnestly beseech,
+Murder in healing wounds. Then, noble partners,
+The rather for I earnestly beseech,
 Touch you the sourest points with sweetest terms,
-Nor curstness grow to the matter.
+Nor curstness grow to th' matter.
 
-MARK ANTONY
+ANTONY
 'Tis spoken well.
-Were we before our armies, and to fight.
+Were we before our armies, and to fight,
 I should do thus.
 
-[Flourish]
-
-OCTAVIUS CAESAR
+CAESAR
 Welcome to Rome.
 
-MARK ANTONY
+ANTONY
 Thank you.
 
-OCTAVIUS CAESAR
+CAESAR
 Sit.
 
-MARK ANTONY
+ANTONY
 Sit, sir.
 
-OCTAVIUS CAESAR
+CAESAR
 Nay, then.
 
-MARK ANTONY
-I learn, you take things ill which are not so,
+ANTONY
+I learn you take things ill which are not so,
 Or being, concern you not.
 
-OCTAVIUS CAESAR
-I must be laugh'd at,
+CAESAR
+I must be laughed at
 If, or for nothing or a little, I
 Should say myself offended, and with you
-Chiefly i' the world; more laugh'd at, that I should
-Once name you derogately, when to sound your name
-It not concern'd me.
+Chiefly i' th' world; more laughed at that I should
+Once name you derogately when to sound your name
+It not concerned me.
 
-MARK ANTONY
+ANTONY
 My being in Egypt, Caesar,
 What was't to you?
 
-OCTAVIUS CAESAR
+CAESAR
 No more than my residing here at Rome
-Might be to you in Egypt: yet, if you there
+Might be to you in Egypt. Yet if you there
 Did practise on my state, your being in Egypt
 Might be my question.
 
-MARK ANTONY
+ANTONY
 How intend you, practised?
 
-OCTAVIUS CAESAR
+CAESAR
 You may be pleased to catch at mine intent
-By what did here befal me. Your wife and brother
-Made wars upon me; and their contestation
-Was theme for you, you were the word of war.
+By what did here befall me. Your wife and brother
+Made wars upon me, and their contestation
+Was theme for you; you were the word of war.
 
-MARK ANTONY
-You do mistake your business; my brother never
-Did urge me in his act: I did inquire it;
-And have my learning from some true reports,
+ANTONY
+You do mistake your business. My brother never
+Did urge me in his act. I did inquire it,
+And have my learning from some true reports
 That drew their swords with you. Did he not rather
-Discredit my authority with yours;
+Discredit my authority with yours,
 And make the wars alike against my stomach,
 Having alike your cause? Of this my letters
 Before did satisfy you. If you'll patch a quarrel,
 As matter whole you have not to make it with,
 It must not be with this.
 
-OCTAVIUS CAESAR
+CAESAR
 You praise yourself
 By laying defects of judgment to me; but
-You patch'd up your excuses.
+You patched up your excuses.
 
-MARK ANTONY
-Not so, not so;
-I know you could not lack, I am certain on't,
+ANTONY
+Not so, not so.
+I know you could not lack—I am certain on't—
 Very necessity of this thought, that I,
 Your partner in the cause 'gainst which he fought,
 Could not with graceful eyes attend those wars
 Which fronted mine own peace. As for my wife,
-I would you had her spirit in such another:
-The third o' the world is yours; which with a snaffle
+I would you had her spirit in such another.
+The third o' th' world is yours, which with a snaffle
 You may pace easy, but not such a wife.
 
-DOMITIUS ENOBARBUS
-Would we had all such wives, that the men might go
-to wars with the women!
+ENOBARBUS
+Would we had all such wives, that the men
+Might go to wars with the women.
 
-MARK ANTONY
-So much uncurbable, her garboils, Caesar
-Made out of her impatience, which not wanted
-Shrewdness of policy too, I grieving grant
-Did you too much disquiet: for that you must
-But say, I could not help it.
+ANTONY
+So much uncurbable, her garboils, Caesar,
+Made out of her impatience—which not wanted
+Shrewdness of policy too—I grieving grant
+Did you too much disquiet. For that you must
+But say I could not help it.
 
-OCTAVIUS CAESAR
+CAESAR
 I wrote to you
 When rioting in Alexandria; you
 Did pocket up my letters, and with taunts
 Did gibe my missive out of audience.
 
-MARK ANTONY
+ANTONY
 Sir,
-He fell upon me ere admitted: then
+He fell upon me ere admitted, then.
 Three kings I had newly feasted, and did want
-Of what I was i' the morning: but next day
-I told him of myself; which was as much
-As to have ask'd him pardon. Let this fellow
+Of what I was i' th' morning. But next day
+I told him of myself, which was as much
+As to have asked him pardon. Let this fellow
 Be nothing of our strife; if we contend,
 Out of our question wipe him.
 
-OCTAVIUS CAESAR
+CAESAR
 You have broken
-The article of your oath; which you shall never
+The article of your oath, which you shall never
 Have tongue to charge me with.
 
 LEPIDUS
 Soft, Caesar!
 
-MARK ANTONY
-No,
-Lepidus, let him speak:
+ANTONY
+No, Lepidus, let him speak.
 The honour is sacred which he talks on now,
-Supposing that I lack'd it. But, on, Caesar;
-The article of my oath.
+Supposing that I lacked it. But on, Caesar:
+The article of my oath?
 
-OCTAVIUS CAESAR
-To lend me arms and aid when I required them;
+CAESAR
+To lend me arms and aid when I required them,
 The which you both denied.
 
-MARK ANTONY
+ANTONY
 Neglected, rather;
-And then when poison'd hours had bound me up
-From mine own knowledge. As nearly as I may,
-I'll play the penitent to you: but mine honesty
+And then when poisoned hours had bound me up
+From mine own knowledge. As nearly as I may
+I'll play the penitent to you. But mine honesty
 Shall not make poor my greatness, nor my power
-Work without it. Truth is, that Fulvia,
-To have me out of Egypt, made wars here;
+Work without it. Truth is that Fulvia,
+To have me out of Egypt, made wars here,
 For which myself, the ignorant motive, do
 So far ask pardon as befits mine honour
 To stoop in such a case.
@@ -1507,57 +1390,58 @@ To stoop in such a case.
 LEPIDUS
 'Tis noble spoken.
 
-MECAENAS
-If it might please you, to enforce no further
-The griefs between ye: to forget them quite
+MAECENAS
+If it might please you to enforce no further
+The griefs between ye; to forget them quite
 Were to remember that the present need
 Speaks to atone you.
 
 LEPIDUS
-Worthily spoken, Mecaenas.
+Worthily spoken, Maecenas.
 
-DOMITIUS ENOBARBUS
-Or, if you borrow one another's love for the
-instant, you may, when you hear no more words of
-Pompey, return it again: you shall have time to
-wrangle in when you have nothing else to do.
+ENOBARBUS
+Or, if you borrow one another's love for the instant, you may, when you hear no
+more words of Pompey, return it again. You shall have time to wrangle in when
+you have nothing else to do.
 
-MARK ANTONY
-Thou art a soldier only: speak no more.
+ANTONY
+Thou art a soldier only. Speak no more.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 That truth should be silent I had almost forgot.
 
-MARK ANTONY
+ANTONY
 You wrong this presence; therefore speak no more.
 
-DOMITIUS ENOBARBUS
-Go to, then; your considerate stone.
+ENOBARBUS
+Go to, then. Your considerate stone!
 
-OCTAVIUS CAESAR
+CAESAR
 I do not much dislike the matter, but
 The manner of his speech; for't cannot be
 We shall remain in friendship, our conditions
 So differing in their acts. Yet if I knew
-What hoop should hold us stanch, from edge to edge
-O' the world I would pursue it.
+What hoop should hold us staunch, from edge to edge
+O' th' world I would pursue it.
 
 AGRIPPA
-Give me leave, Caesar,-OCTAVIUS CAESAR
+Give me leave, Caesar.
+
+CAESAR
 Speak, Agrippa.
 
 AGRIPPA
 Thou hast a sister by the mother's side,
-Admired Octavia: great Mark Antony
+Admired Octavia. Great Mark Antony
 Is now a widower.
 
-OCTAVIUS CAESAR
-Say not so, Agrippa:
+CAESAR
+Say not so, Agrippa.
 If Cleopatra heard you, your reproof
 Were well deserved of rashness.
 
-MARK ANTONY
-I am not married, Caesar: let me hear
+ANTONY
+I am not married, Caesar. Let me hear
 Agrippa further speak.
 
 AGRIPPA
@@ -1567,208 +1451,204 @@ With an unslipping knot, take Antony
 Octavia to his wife; whose beauty claims
 No worse a husband than the best of men;
 Whose virtue and whose general graces speak
-That which none else can utter. By this marriage,
+That which none else can utter. By this marriage
 All little jealousies, which now seem great,
 And all great fears, which now import their dangers,
-Would then be nothing: truths would be tales,
-Where now half tales be truths: her love to both
-Would, each to other and all loves to both,
-Draw after her. Pardon what I have spoke;
+Would then be nothing. Truths would be tales,
+Where now half-tales be truths. Her love to both
+Would each to other, and all loves to both,
+Draw after her. Pardon what I have spoke,
 For 'tis a studied, not a present thought,
 By duty ruminated.
 
-MARK ANTONY
+ANTONY
 Will Caesar speak?
 
-OCTAVIUS CAESAR
-Not till he hears how Antony is touch'd
+CAESAR
+Not till he hears how Antony is touched
 With what is spoke already.
 
-MARK ANTONY
+ANTONY
 What power is in Agrippa,
-If I would say, 'Agrippa, be it so,'
+If I would say “Agrippa, be it so,”
 To make this good?
 
-OCTAVIUS CAESAR
+CAESAR
 The power of Caesar, and
 His power unto Octavia.
 
-MARK ANTONY
+ANTONY
 May I never
 To this good purpose, that so fairly shows,
-Dream of impediment! Let me have thy hand:
-Further this act of grace: and from this hour
+Dream of impediment! Let me have thy hand.
+Further this act of grace; and from this hour
 The heart of brothers govern in our loves
 And sway our great designs!
 
-OCTAVIUS CAESAR
-There is my hand.
+CAESAR
+There's my hand.
 A sister I bequeath you, whom no brother
-Did ever love so dearly: let her live
+Did ever love so dearly. Let her live
 To join our kingdoms and our hearts; and never
 Fly off our loves again!
 
 LEPIDUS
 Happily, amen!
 
-MARK ANTONY
-I did not think to draw my sword 'gainst Pompey;
+ANTONY
+I did not think to draw my sword 'gainst Pompey,
 For he hath laid strange courtesies and great
-Of late upon me: I must thank him only,
+Of late upon me. I must thank him only,
 Lest my remembrance suffer ill report;
 At heel of that, defy him.
 
 LEPIDUS
-Time calls upon's:
+Time calls upon 's.
 Of us must Pompey presently be sought,
 Or else he seeks out us.
 
-MARK ANTONY
+ANTONY
 Where lies he?
 
-OCTAVIUS CAESAR
-About the mount Misenum.
+CAESAR
+About the Mount Misena.
 
-MARK ANTONY
+ANTONY
 What is his strength by land?
 
-OCTAVIUS CAESAR
-Great and increasing: but by sea
+CAESAR
+Great and increasing; but by sea
 He is an absolute master.
 
-MARK ANTONY
+ANTONY
 So is the fame.
-Would we had spoke together! Haste we for it:
+Would we had spoke together! Haste we for it.
 Yet, ere we put ourselves in arms, dispatch we
-The business we have talk'd of.
+The business we have talked of.
 
-OCTAVIUS CAESAR
-With most gladness:
+CAESAR
+With most gladness,
 And do invite you to my sister's view,
 Whither straight I'll lead you.
 
-MARK ANTONY
-Let us, Lepidus,
-Not lack your company.
+ANTONY
+Let us, Lepidus, not lack your company.
 
 LEPIDUS
-Noble Antony,
-Not sickness should detain me.
+Noble Antony, not sickness should detain me.
 
-[Flourish. Exeunt OCTAVIUS CAESAR, MARK ANTONY, and LEPIDUS]
+[Flourish. Exeunt all except Enobarbus, Agrippa and Maecenas.]
 
-MECAENAS
+MAECENAS
 Welcome from Egypt, sir.
 
-DOMITIUS ENOBARBUS
-Half the heart of Caesar, worthy Mecaenas! My
-honourable friend, Agrippa!
+ENOBARBUS
+Half the heart of Caesar, worthy Maecenas! My honourable friend, Agrippa!
 
 AGRIPPA
 Good Enobarbus!
 
-MECAENAS
-We have cause to be glad that matters are so well
-digested. You stayed well by 't in Egypt.
+MAECENAS
+We have cause to be glad that matters are so well digested. You stayed well by
+'t in Egypt.
 
-DOMITIUS ENOBARBUS
-Ay, sir; we did sleep day out of countenance, and
-made the night light with drinking.
+ENOBARBUS
+Ay, sir, we did sleep day out of countenance and made the night light with
+drinking.
 
-MECAENAS
-Eight wild-boars roasted whole at a breakfast, and
-but twelve persons there; is this true?
+MAECENAS
+Eight wild boars roasted whole at a breakfast, and but twelve persons there. Is
+this true?
 
-DOMITIUS ENOBARBUS
-This was but as a fly by an eagle: we had much more
-monstrous matter of feast, which worthily deserved noting.
+ENOBARBUS
+This was but as a fly by an eagle. We had much more monstrous matter of feast,
+which worthily deserved noting.
 
-MECAENAS
-She's a most triumphant lady, if report be square to
-her.
+MAECENAS
+She's a most triumphant lady, if report be square to her.
 
-DOMITIUS ENOBARBUS
-When she first met Mark Antony, she pursed up
-his heart, upon the river of Cydnus.
+ENOBARBUS
+When she first met Mark Antony, she pursed up his heart upon the river of
+Cydnus.
 
 AGRIPPA
-There she appeared indeed; or my reporter devised
-well for her.
+There she appeared indeed, or my reporter devised well for her.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I will tell you.
-The barge she sat in, like a burnish'd throne,
-Burn'd on the water: the poop was beaten gold;
+The barge she sat in, like a burnished throne,
+Burned on the water. The poop was beaten gold;
 Purple the sails, and so perfumed that
 The winds were love-sick with them; the oars were silver,
 Which to the tune of flutes kept stroke, and made
 The water which they beat to follow faster,
 As amorous of their strokes. For her own person,
-It beggar'd all description: she did lie
-In her pavilion--cloth-of-gold of tissue-O'er-picturing that Venus where we see
-The fancy outwork nature: on each side her
+It beggared all description: she did lie
+In her pavilion, cloth-of-gold of tissue,
+O'erpicturing that Venus where we see
+The fancy outwork nature. On each side her
 Stood pretty dimpled boys, like smiling Cupids,
-With divers-colour'd fans, whose wind did seem
+With divers-coloured fans, whose wind did seem
 To glow the delicate cheeks which they did cool,
 And what they undid did.
 
 AGRIPPA
 O, rare for Antony!
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Her gentlewomen, like the Nereides,
-So many mermaids, tended her i' the eyes,
-And made their bends adornings: at the helm
-A seeming mermaid steers: the silken tackle
-Swell with the touches of those flower-soft hands,
+So many mermaids, tended her i' th' eyes,
+And made their bends adornings. At the helm
+A seeming mermaid steers. The silken tackle
+Swell with the touches of those flower-soft hands
 That yarely frame the office. From the barge
 A strange invisible perfume hits the sense
 Of the adjacent wharfs. The city cast
-Her people out upon her; and Antony,
-Enthroned i' the market-place, did sit alone,
-Whistling to the air; which, but for vacancy,
+Her people out upon her, and Antony,
+Enthroned i' th' market-place, did sit alone,
+Whistling to th' air, which, but for vacancy,
 Had gone to gaze on Cleopatra too,
 And made a gap in nature.
 
 AGRIPPA
 Rare Egyptian!
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Upon her landing, Antony sent to her,
-Invited her to supper: she replied,
-It should be better he became her guest;
-Which she entreated: our courteous Antony,
-Whom ne'er the word of 'No' woman heard speak,
-Being barber'd ten times o'er, goes to the feast,
-And for his ordinary pays his heart
+Invited her to supper. She replied
+It should be better he became her guest,
+Which she entreated. Our courteous Antony,
+Whom ne'er the word of “No” woman heard speak,
+Being barbered ten times o'er, goes to the feast,
+And, for his ordinary, pays his heart
 For what his eyes eat only.
 
 AGRIPPA
 Royal wench!
-She made great Caesar lay his sword to bed:
-He plough'd her, and she cropp'd.
+She made great Caesar lay his sword to bed.
+He ploughed her, and she cropped.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I saw her once
-Hop forty paces through the public street;
-And having lost her breath, she spoke, and panted,
+Hop forty paces through the public street
+And, having lost her breath, she spoke and panted,
 That she did make defect perfection,
-And, breathless, power breathe forth.
+And, breathless, pour breath forth.
 
-MECAENAS
+MAECENAS
 Now Antony must leave her utterly.
 
-DOMITIUS ENOBARBUS
-Never; he will not:
+ENOBARBUS
+Never. He will not.
 Age cannot wither her, nor custom stale
-Her infinite variety: other women cloy
-The appetites they feed: but she makes hungry
-Where most she satisfies; for vilest things
-Become themselves in her: that the holy priests
+Her infinite variety. Other women cloy
+The appetites they feed, but she makes hungry
+Where most she satisfies. For vilest things
+Become themselves in her, that the holy priests
 Bless her when she is riggish.
 
-MECAENAS
-If beauty, wisdom, modesty, can settle
+MAECENAS
+If beauty, wisdom, modesty can settle
 The heart of Antony, Octavia is
 A blessed lottery to him.
 
@@ -1777,14 +1657,14 @@ Let us go.
 Good Enobarbus, make yourself my guest
 Whilst you abide here.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Humbly, sir, I thank you.
 
-[Exeunt]$bk$, 2093)
+[Exeunt.]$bk$, 2024)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 8, $bk$Act 2, Scene 3: The same. Octavius Caesar's house$bk$, $bk$[Enter MARK ANTONY, OCTAVIUS CAESAR, OCTAVIA between them, and Attendants]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 8, $bk$Act 2, Scene 3: Rome. A Room in Caesar's$bk$, $bk$[Enter Antony, Caesar, Octavia between them.]
 
-MARK ANTONY
+ANTONY
 The world and my great office will sometimes
 Divide me from your bosom.
 
@@ -1793,89 +1673,90 @@ All which time
 Before the gods my knee shall bow my prayers
 To them for you.
 
-MARK ANTONY
-Good night, sir. My Octavia,
-Read not my blemishes in the world's report:
-I have not kept my square; but that to come
-Shall all be done by the rule. Good night, dear lady.
+ANTONY
+Good night, sir.—My Octavia,
+Read not my blemishes in the world's report.
+I have not kept my square, but that to come
+Shall all be done by th' rule. Good night, dear lady.
+
+OCTAVIA
 Good night, sir.
 
-OCTAVIUS CAESAR
+CAESAR
 Good night.
 
-[Exeunt OCTAVIUS CAESAR and OCTAVIA]
+[Exeunt Caesar and Octavia.]
 
-[Enter Soothsayer]
+[Enter Soothsayer.]
 
-MARK ANTONY
-Now, sirrah; you do wish yourself in Egypt?
-
-SOOTHSAYER
-Would I had never come from thence, nor you Thither!
-
-MARK ANTONY
-If you can, your reason?
+ANTONY
+Now, sirrah, you do wish yourself in Egypt?
 
 SOOTHSAYER
-I see it in
-My motion, have it not in my tongue: but yet
-Hie you to Egypt again.
+Would I had never come from thence, nor you thither!
 
-MARK ANTONY
+ANTONY
+If you can, your reason.
+
+SOOTHSAYER
+I see it in my motion, have it not in my tongue.
+But yet hie you to Egypt again.
+
+ANTONY
 Say to me,
 Whose fortunes shall rise higher, Caesar's or mine?
 
 SOOTHSAYER
 Caesar's.
-Therefore, O Antony, stay not by his side:
-Thy demon, that's thy spirit which keeps thee, is
-Noble, courageous high, unmatchable,
-Where Caesar's is not; but, near him, thy angel
-Becomes a fear, as being o'erpower'd: therefore
+Therefore, O Antony, stay not by his side.
+Thy dæmon—that thy spirit which keeps thee—is
+Noble, courageous, high, unmatchable,
+Where Caesar's is not. But near him, thy angel
+Becomes afeard, as being o'erpowered. Therefore
 Make space enough between you.
 
-MARK ANTONY
+ANTONY
 Speak this no more.
 
 SOOTHSAYER
-To none but thee; no more, but when to thee.
+To none but thee; no more but when to thee.
 If thou dost play with him at any game,
-Thou art sure to lose; and, of that natural luck,
-He beats thee 'gainst the odds: thy lustre thickens,
-When he shines by: I say again, thy spirit
+Thou art sure to lose; and of that natural luck
+He beats thee 'gainst the odds. Thy lustre thickens
+When he shines by. I say again, thy spirit
 Is all afraid to govern thee near him;
 But, he away, 'tis noble.
 
-MARK ANTONY
-Get thee gone:
-Say to Ventidius I would speak with him:
+ANTONY
+Get thee gone.
+Say to Ventidius I would speak with him.
 
-[Exit Soothsayer]
+[Exit Soothsayer.]
 
-MARK ANTONY
+ANTONY
 He shall to Parthia. Be it art or hap,
-He hath spoken true: the very dice obey him;
+He hath spoken true. The very dice obey him,
 And in our sports my better cunning faints
-Under his chance: if we draw lots, he speeds;
-His cocks do win the battle still of mine,
-When it is all to nought; and his quails ever
-Beat mine, inhoop'd, at odds. I will to Egypt:
+Under his chance. If we draw lots, he speeds;
+His cocks do win the battle still of mine
+When it is all to naught, and his quails ever
+Beat mine, inhooped, at odds. I will to Egypt:
 And though I make this marriage for my peace,
-I' the east my pleasure lies.
+I' th' East my pleasure lies.
 
-[Enter VENTIDIUS]
+[Enter Ventidius.]
 
-MARK ANTONY
+ANTONY
 O, come, Ventidius,
-You must to Parthia: your commission's ready;
-Follow me, and receive't.
+You must to Parthia. Your commission's ready.
+Follow me and receive 't.
 
-[Exeunt]$bk$, 378)
+[Exeunt.]$bk$, 365)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 9, $bk$Act 2, Scene 4: The same. A street$bk$, $bk$[Enter LEPIDUS, MECAENAS, and AGRIPPA]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 9, $bk$Act 2, Scene 4: Rome. A street$bk$, $bk$[Enter Lepidus, Maecenas and Agrippa.]
 
 LEPIDUS
-Trouble yourselves no further: pray you, hasten
+Trouble yourselves no further. Pray you hasten
 Your generals after.
 
 AGRIPPA
@@ -1886,92 +1767,96 @@ LEPIDUS
 Till I shall see you in your soldier's dress,
 Which will become you both, farewell.
 
-MECAENAS
+MAECENAS
 We shall,
 As I conceive the journey, be at the Mount
 Before you, Lepidus.
 
 LEPIDUS
 Your way is shorter;
-My purposes do draw me much about:
+My purposes do draw me much about.
 You'll win two days upon me.
-MECAENAS, AGRIPPA
+
+BOTH
 Sir, good success!
 
 LEPIDUS
 Farewell.
 
-[Exeunt]$bk$, 85)
+[Exeunt.]$bk$, 84)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 10, $bk$Act 2, Scene 5: Alexandria. Cleopatra's palace$bk$, $bk$[Enter CLEOPATRA, CHARMIAN, IRAS, and ALEXAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 10, $bk$Act 2, Scene 5: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras, Alexas.]
 
 CLEOPATRA
-Give me some music; music, moody food
+Give me some music—music, moody food
 Of us that trade in love.
-Attendants
+
+ALL
 The music, ho!
 
-[Enter MARDIAN]
+[Enter Mardian, the eunuch.]
 
 CLEOPATRA
-Let it alone; let's to billiards: come, Charmian.
+Let it alone. Let's to billiards. Come, Charmian.
 
 CHARMIAN
-My arm is sore; best play with Mardian.
+My arm is sore. Best play with Mardian.
 
 CLEOPATRA
-As well a woman with an eunuch play'd
+As well a woman with an eunuch played
 As with a woman. Come, you'll play with me, sir?
 
 MARDIAN
 As well as I can, madam.
 
 CLEOPATRA
-And when good will is show'd, though't come
-too short,
-The actor may plead pardon. I'll none now:
-Give me mine angle; we'll to the river: there,
+And when good will is showed, though't come too short,
+The actor may plead pardon. I'll none now.
+Give me mine angle; we'll to the river. There,
 My music playing far off, I will betray
-Tawny-finn'd fishes; my bended hook shall pierce
-Their slimy jaws; and, as I draw them up,
+Tawny-finned fishes. My bended hook shall pierce
+Their slimy jaws, and as I draw them up
 I'll think them every one an Antony,
-And say 'Ah, ha! you're caught.'
+And say “Ah, ha! You're caught.”
 
 CHARMIAN
 'Twas merry when
-You wager'd on your angling; when your diver
-Did hang a salt-fish on his hook, which he
+You wagered on your angling; when your diver
+Did hang a salt fish on his hook, which he
 With fervency drew up.
 
 CLEOPATRA
-That time,--O times!-I laugh'd him out of patience; and that night
-I laugh'd him into patience; and next morn,
-Ere the ninth hour, I drunk him to his bed;
+That time?—O times!—
+I laughed him out of patience; and that night
+I laughed him into patience, and next morn,
+Ere the ninth hour, I drunk him to his bed,
 Then put my tires and mantles on him, whilst
 I wore his sword Philippan.
 
-[Enter a Messenger]
+[Enter Messenger.]
 
 CLEOPATRA
-O, from Italy
+O! from Italy!
 Ram thou thy fruitful tidings in mine ears,
 That long time have been barren.
 
 MESSENGER
-Madam, madam,-CLEOPATRA
-Antonius dead!--If thou say so, villain,
-Thou kill'st thy mistress: but well and free,
+Madam, madam—
+
+CLEOPATRA
+Antony's dead! If thou say so, villain,
+Thou kill'st thy mistress. But well and free,
 If thou so yield him, there is gold, and here
-My bluest veins to kiss; a hand that kings
-Have lipp'd, and trembled kissing.
+My bluest veins to kiss, a hand that kings
+Have lipped, and trembled kissing.
 
 MESSENGER
-First, madam, he is well.
+First, madam, he's well.
 
 CLEOPATRA
 Why, there's more gold.
-But, sirrah, mark, we use
-To say the dead are well: bring it to that,
+But sirrah, mark, we use
+To say the dead are well. Bring it to that,
 The gold I give thee will I melt and pour
 Down thy ill-uttering throat.
 
@@ -1979,21 +1864,21 @@ MESSENGER
 Good madam, hear me.
 
 CLEOPATRA
-Well, go to, I will;
-But there's no goodness in thy face: if Antony
-Be free and healthful,--so tart a favour
+Well, go to, I will.
+But there's no goodness in thy face if Antony
+Be free and healthful. So tart a favour
 To trumpet such good tidings! If not well,
-Thou shouldst come like a Fury crown'd with snakes,
+Thou shouldst come like a Fury crowned with snakes,
 Not like a formal man.
 
 MESSENGER
 Will't please you hear me?
 
 CLEOPATRA
-I have a mind to strike thee ere thou speak'st:
+I have a mind to strike thee ere thou speak'st.
 Yet if thou say Antony lives, is well,
 Or friends with Caesar, or not captive to him,
-I'll set thee in a shower of gold, and hail
+I'll set thee in a shower of gold and hail
 Rich pearls upon thee.
 
 MESSENGER
@@ -2006,7 +1891,7 @@ MESSENGER
 And friends with Caesar.
 
 CLEOPATRA
-Thou'rt an honest man.
+Th' art an honest man.
 
 MESSENGER
 Caesar and he are greater friends than ever.
@@ -2015,24 +1900,26 @@ CLEOPATRA
 Make thee a fortune from me.
 
 MESSENGER
-But yet, madam,-CLEOPATRA
-I do not like 'But yet,' it does allay
-The good precedence; fie upon 'But yet'!
-'But yet' is as a gaoler to bring forth
+But yet, madam—
+
+CLEOPATRA
+I do not like “But yet”, it does allay
+The good precedence. Fie upon “But yet”!
+“But yet” is as a gaoler to bring forth
 Some monstrous malefactor. Prithee, friend,
 Pour out the pack of matter to mine ear,
-The good and bad together: he's friends with Caesar:
-In state of health thou say'st; and thou say'st free.
+The good and bad together: he's friends with Caesar,
+In state of health, thou say'st; and, thou say'st, free.
 
 MESSENGER
-Free, madam! no; I made no such report:
+Free, madam? No. I made no such report.
 He's bound unto Octavia.
 
 CLEOPATRA
 For what good turn?
 
 MESSENGER
-For the best turn i' the bed.
+For the best turn i' th' bed.
 
 CLEOPATRA
 I am pale, Charmian.
@@ -2043,25 +1930,25 @@ Madam, he's married to Octavia.
 CLEOPATRA
 The most infectious pestilence upon thee!
 
-[Strikes him down]
+[Strikes him down.]
 
 MESSENGER
 Good madam, patience.
 
 CLEOPATRA
-What say you? Hence,
+What say you?
 
-[Strikes him again]
-
-CLEOPATRA
-Horrible villain! or I'll spurn thine eyes
-Like balls before me; I'll unhair thy head:
-
-[She hales him up and down]
+[Strikes him again.]
 
 CLEOPATRA
-Thou shalt be whipp'd with wire, and stew'd in brine,
-Smarting in lingering pickle.
+Hence, horrible villain, or I'll spurn thine eyes
+Like balls before me! I'll unhair thy head!
+
+[She hales him up and down.]
+
+CLEOPATRA
+Thou shalt be whipped with wire and stewed in brine,
+Smarting in ling'ring pickle.
 
 MESSENGER
 Gracious madam,
@@ -2069,8 +1956,8 @@ I that do bring the news made not the match.
 
 CLEOPATRA
 Say 'tis not so, a province I will give thee,
-And make thy fortunes proud: the blow thou hadst
-Shall make thy peace for moving me to rage;
+And make thy fortunes proud. The blow thou hadst
+Shall make thy peace for moving me to rage,
 And I will boot thee with what gift beside
 Thy modesty can beg.
 
@@ -2080,23 +1967,23 @@ He's married, madam.
 CLEOPATRA
 Rogue, thou hast lived too long.
 
-[Draws a knife]
+[Draws a knife.]
 
 MESSENGER
-Nay, then I'll run.
+Nay then I'll run.
 What mean you, madam? I have made no fault.
 
-[Exit]
+[Exit.]
 
 CHARMIAN
-Good madam, keep yourself within yourself:
+Good madam, keep yourself within yourself.
 The man is innocent.
 
 CLEOPATRA
 Some innocents 'scape not the thunderbolt.
-Melt Egypt into Nile! and kindly creatures
-Turn all to serpents! Call the slave again:
-Though I am mad, I will not bite him: call.
+Melt Egypt into Nile, and kindly creatures
+Turn all to serpents! Call the slave again.
+Though I am mad, I will not bite him. Call!
 
 CHARMIAN
 He is afeard to come.
@@ -2104,20 +1991,20 @@ He is afeard to come.
 CLEOPATRA
 I will not hurt him.
 
-[Exit CHARMIAN]
+[Exit Charmian.]
 
 CLEOPATRA
-These hands do lack nobility, that they strike
-A meaner than myself; since I myself
+These hands do lack nobility that they strike
+A meaner than myself, since I myself
 Have given myself the cause.
 
-[Re-enter CHARMIAN and Messenger]
+[Enter the Messenger again with Charmian.]
 
 CLEOPATRA
 Come hither, sir.
 Though it be honest, it is never good
-To bring bad news: give to a gracious message.
-An host of tongues; but let ill tidings tell
+To bring bad news. Give to a gracious message
+An host of tongues, but let ill tidings tell
 Themselves when they be felt.
 
 MESSENGER
@@ -2125,14 +2012,14 @@ I have done my duty.
 
 CLEOPATRA
 Is he married?
-I cannot hate thee worser than I do,
-If thou again say 'Yes.'
+I cannot hate thee worser than I do
+If thou again say “Yes.”
 
 MESSENGER
 He's married, madam.
 
 CLEOPATRA
-The gods confound thee! dost thou hold there still?
+The gods confound thee! Dost thou hold there still!
 
 MESSENGER
 Should I lie, madam?
@@ -2140,7 +2027,7 @@ Should I lie, madam?
 CLEOPATRA
 O, I would thou didst,
 So half my Egypt were submerged and made
-A cistern for scaled snakes! Go, get thee hence:
+A cistern for scaled snakes! Go, get thee hence.
 Hadst thou Narcissus in thy face, to me
 Thou wouldst appear most ugly. He is married?
 
@@ -2151,352 +2038,350 @@ CLEOPATRA
 He is married?
 
 MESSENGER
-Take no offence that I would not offend you:
-To punish me for what you make me do.
-Seems much unequal: he's married to Octavia.
+Take no offence that I would not offend you.
+To punish me for what you make me do
+Seems much unequal. He's married to Octavia.
 
 CLEOPATRA
-O, that his fault should make a knave of thee,
-That art not what thou'rt sure of! Get thee hence:
+O, that his fault should make a knave of thee
+That art not what thou'rt sure of! Get thee hence!
 The merchandise which thou hast brought from Rome
-Are all too dear for me: lie they upon thy hand,
+Are all too dear for me. Lie they upon thy hand,
 And be undone by 'em!
 
-[Exit Messenger]
+[Exit Messenger.]
 
 CHARMIAN
 Good your highness, patience.
 
 CLEOPATRA
-In praising Antony, I have dispraised Caesar.
+In praising Antony I have dispraised Caesar.
 
 CHARMIAN
 Many times, madam.
 
 CLEOPATRA
 I am paid for't now.
-Lead me from hence:
-I faint: O Iras, Charmian! 'tis no matter.
-Go to the fellow, good Alexas; bid him
+Lead me from hence;
+I faint. O Iras, Charmian! 'Tis no matter.
+Go to the fellow, good Alexas, bid him
 Report the feature of Octavia, her years,
-Her inclination, let him not leave out
-The colour of her hair: bring me word quickly.
+Her inclination; let him not leave out
+The colour of her hair. Bring me word quickly.
 
-[Exit ALEXAS]
+[Exit Alexas.]
 
 CLEOPATRA
-Let him for ever go:--let him not--Charmian,
+Let him for ever go—let him not, Charmian.
 Though he be painted one way like a Gorgon,
-The other way's a Mars. Bid you Alexas
-To MARDIAN
+The other way 's a Mars. [To Mardian] Bid you Alexas
 Bring me word how tall she is. Pity me, Charmian,
 But do not speak to me. Lead me to my chamber.
 
-[Exeunt]$bk$, 1091)
+[Exeunt.]$bk$, 1090)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 11, $bk$Act 2, Scene 6: Near Misenum$bk$, $bk$[Flourish. Enter POMPEY and MENAS at one door, with drum and trumpet: at another, OCTAVIUS CAESAR, MARK ANTONY, LEPIDUS, DOMITIUS ENOBARBUS, MECAENAS, with Soldiers marching]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 11, $bk$Act 2, Scene 6: Near Misenum$bk$, $bk$[Flourish. Enter Pompey and Menas at one door, with drum and trumpet; at another, Caesar, Lepidus, Antony, Enobarbus, Maecenas, Agrippa, with Soldiers marching.]
 
 POMPEY
-Your hostages I have, so have you mine;
+Your hostages I have, so have you mine,
 And we shall talk before we fight.
 
-OCTAVIUS CAESAR
+CAESAR
 Most meet
-That first we come to words; and therefore have we
-Our written purposes before us sent;
-Which, if thou hast consider'd, let us know
-If 'twill tie up thy discontented sword,
+That first we come to words, and therefore have we
+Our written purposes before us sent,
+Which if thou hast considered, let us know
+If 'twill tie up thy discontented sword
 And carry back to Sicily much tall youth
 That else must perish here.
 
 POMPEY
 To you all three,
 The senators alone of this great world,
-Chief factors for the gods, I do not know
+Chief factors for the gods: I do not know
 Wherefore my father should revengers want,
-Having a son and friends; since Julius Caesar,
+Having a son and friends, since Julius Caesar,
 Who at Philippi the good Brutus ghosted,
 There saw you labouring for him. What was't
-That moved pale Cassius to conspire; and what
-Made the all-honour'd, honest Roman, Brutus,
-With the arm'd rest, courtiers and beauteous freedom,
-To drench the Capitol; but that they would
+That moved pale Cassius to conspire? And what
+Made the all-honoured, honest Roman, Brutus,
+With the armed rest, courtiers of beauteous freedom,
+To drench the Capitol, but that they would
 Have one man but a man? And that is it
-Hath made me rig my navy; at whose burthen
-The anger'd ocean foams; with which I meant
-To scourge the ingratitude that despiteful Rome
+Hath made me rig my navy, at whose burden
+The angered ocean foams, with which I meant
+To scourge th' ingratitude that despiteful Rome
 Cast on my noble father.
 
-OCTAVIUS CAESAR
+CAESAR
 Take your time.
 
-MARK ANTONY
-Thou canst not fear us, Pompey, with thy sails;
-We'll speak with thee at sea: at land, thou know'st
-How much we do o'er-count thee.
+ANTONY
+Thou canst not fear us, Pompey, with thy sails.
+We'll speak with thee at sea. At land thou know'st
+How much we do o'ercount thee.
 
 POMPEY
-At land, indeed,
-Thou dost o'er-count me of my father's house:
-But, since the cuckoo builds not for himself,
+At land indeed
+Thou dost o'ercount me of my father's house;
+But since the cuckoo builds not for himself,
 Remain in't as thou mayst.
 
 LEPIDUS
-Be pleased to tell us-For this is from the present--how you take
+Be pleased to tell us—
+For this is from the present—how you take
 The offers we have sent you.
 
-OCTAVIUS CAESAR
+CAESAR
 There's the point.
 
-MARK ANTONY
+ANTONY
 Which do not be entreated to, but weigh
 What it is worth embraced.
 
-OCTAVIUS CAESAR
-And what may follow,
+CAESAR
+And what may follow
 To try a larger fortune.
 
 POMPEY
 You have made me offer
 Of Sicily, Sardinia; and I must
-Rid all the sea of pirates; then, to send
-Measures of wheat to Rome; this 'greed upon
-To part with unhack'd edges, and bear back
+Rid all the sea of pirates; then to send
+Measures of wheat to Rome. This 'greed upon,
+To part with unhacked edges and bear back
 Our targes undinted.
-OCTAVIUS CAESAR, MARK ANTONY, LEPIDUS
+
+POMPEY
+CAESAR, ANTONY, and LEPIDUS.
 That's our offer.
 
 POMPEY
 Know, then,
 I came before you here a man prepared
-To take this offer: but Mark Antony
-Put me to some impatience: though I lose
-The praise of it by telling, you must know,
+To take this offer. But Mark Antony
+Put me to some impatience. Though I lose
+The praise of it by telling, you must know
 When Caesar and your brother were at blows,
 Your mother came to Sicily and did find
 Her welcome friendly.
 
-MARK ANTONY
-I have heard it, Pompey;
+ANTONY
+I have heard it, Pompey,
 And am well studied for a liberal thanks
 Which I do owe you.
 
 POMPEY
-Let me have your hand:
+Let me have your hand.
 I did not think, sir, to have met you here.
 
-MARK ANTONY
-The beds i' the east are soft; and thanks to you,
-That call'd me timelier than my purpose hither;
-For I have gain'd by 't.
+ANTONY
+The beds i' th' East are soft; and thanks to you,
+That called me timelier than my purpose hither,
+For I have gained by 't.
 
-OCTAVIUS CAESAR
+CAESAR
 Since I saw you last,
 There is a change upon you.
 
 POMPEY
 Well, I know not
-What counts harsh fortune casts upon my face;
-But in my bosom shall she never come,
+What counts harsh Fortune casts upon my face,
+But in my bosom shall she never come
 To make my heart her vassal.
 
 LEPIDUS
 Well met here.
 
 POMPEY
-I hope so, Lepidus. Thus we are agreed:
-I crave our composition may be written,
-And seal'd between us.
+I hope so, Lepidus. Thus we are agreed.
+I crave our composition may be written
+And sealed between us.
 
-OCTAVIUS CAESAR
+CAESAR
 That's the next to do.
 
 POMPEY
-We'll feast each other ere we part; and let's
+We'll feast each other ere we part, and let's
 Draw lots who shall begin.
 
-MARK ANTONY
+ANTONY
 That will I, Pompey.
 
 POMPEY
-No, Antony, take the lot: but, first
-Or last, your fine Egyptian cookery
+No, Antony, take the lot.
+But, first or last, your fine Egyptian cookery
 Shall have the fame. I have heard that Julius Caesar
 Grew fat with feasting there.
 
-MARK ANTONY
+ANTONY
 You have heard much.
 
 POMPEY
 I have fair meanings, sir.
 
-MARK ANTONY
+ANTONY
 And fair words to them.
 
 POMPEY
-Then so much have I heard:
-And I have heard, Apollodorus carried-DOMITIUS ENOBARBUS
-No more of that: he did so.
+Then so much have I heard.
+And I have heard Apollodorus carried—
+
+ENOBARBUS
+No more of that. He did so.
 
 POMPEY
 What, I pray you?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 A certain queen to Caesar in a mattress.
 
 POMPEY
-I know thee now: how farest thou, soldier?
+I know thee now. How far'st thou, soldier?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Well;
-And well am like to do; for, I perceive,
+And well am like to do, for I perceive
 Four feasts are toward.
 
 POMPEY
-Let me shake thy hand;
-I never hated thee: I have seen thee fight,
-When I have envied thy behavior.
+Let me shake thy hand.
+I never hated thee. I have seen thee fight
+When I have envied thy behaviour.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Sir,
-I never loved you much; but I ha' praised ye,
+I never loved you much, but I ha' praised ye
 When you have well deserved ten times as much
 As I have said you did.
 
 POMPEY
-Enjoy thy plainness,
+Enjoy thy plainness;
 It nothing ill becomes thee.
-Aboard my galley I invite you all:
+Aboard my galley I invite you all.
 Will you lead, lords?
-OCTAVIUS CAESAR, MARK ANTONY, LEPIDUS
-Show us the way, sir.
+
+POMPEY
+CAESAR, ANTONY, and LEPIDUS.
+Show's the way, sir.
 
 POMPEY
 Come.
 
-[Exeunt all but MENAS and ENOBARBUS]
+[Exeunt all but Enobarbus and Menas.]
 
 MENAS
-[Aside]
-Thy father, Pompey, would ne'er have
-made this treaty.--You and I have known, sir.
+[Aside.] Thy father, Pompey, would ne'er have made this treaty.—
+You and I have known, sir.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 At sea, I think.
 
 MENAS
 We have, sir.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 You have done well by water.
 
 MENAS
 And you by land.
 
-DOMITIUS ENOBARBUS
-I will praise any man that will praise me; though it
-cannot be denied what I have done by land.
+ENOBARBUS
+I will praise any man that will praise me, though it cannot be denied what I
+have done by land.
 
 MENAS
 Nor what I have done by water.
 
-DOMITIUS ENOBARBUS
-Yes, something you can deny for your own
-safety: you have been a great thief by sea.
+ENOBARBUS
+Yes, something you can deny for your own safety: you have been a great thief by
+sea.
 
 MENAS
 And you by land.
 
-DOMITIUS ENOBARBUS
-There I deny my land service. But give me your
-hand, Menas: if our eyes had authority, here they
-might take two thieves kissing.
+ENOBARBUS
+There I deny my land service. But give me your hand, Menas. If our eyes had
+authority, here they might take two thieves kissing.
 
 MENAS
 All men's faces are true, whatsome'er their hands are.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 But there is never a fair woman has a true face.
 
 MENAS
-No slander; they steal hearts.
+No slander. They steal hearts.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 We came hither to fight with you.
 
 MENAS
-For my part, I am sorry it is turned to a drinking.
-Pompey doth this day laugh away his fortune.
+For my part, I am sorry it is turned to a drinking. Pompey doth this day laugh
+away his fortune.
 
-DOMITIUS ENOBARBUS
-If he do, sure, he cannot weep't back again.
+ENOBARBUS
+If he do, sure he cannot weep 't back again.
 
 MENAS
-You've said, sir. We looked not for Mark Antony
-here: pray you, is he married to Cleopatra?
+You have said, sir. We looked not for Mark Antony here. Pray you, is he married
+to Cleopatra?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Caesar's sister is called Octavia.
 
 MENAS
-True, sir; she was the wife of Caius Marcellus.
+True, sir. She was the wife of Caius Marcellus.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 But she is now the wife of Marcus Antonius.
 
 MENAS
-Pray ye, sir?
+Pray you, sir?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 'Tis true.
 
 MENAS
 Then is Caesar and he for ever knit together.
 
-DOMITIUS ENOBARBUS
-If I were bound to divine of this unity, I would
-not prophesy so.
+ENOBARBUS
+If I were bound to divine of this unity, I would not prophesy so.
 
 MENAS
-I think the policy of that purpose made more in the
-marriage than the love of the parties.
+I think the policy of that purpose made more in the marriage than the love of
+the parties.
 
-DOMITIUS ENOBARBUS
-I think so too. But you shall find, the band that
-seems to tie their friendship together will be the
-very strangler of their amity: Octavia is of a
-holy, cold, and still conversation.
+ENOBARBUS
+I think so too. But you shall find the band that seems to tie their friendship
+together will be the very strangler of their amity. Octavia is of a holy, cold,
+and still conversation.
 
 MENAS
 Who would not have his wife so?
 
-DOMITIUS ENOBARBUS
-Not he that himself is not so; which is Mark Antony.
-He will to his Egyptian dish again: then shall the
-sighs of Octavia blow the fire up in Caesar; and, as
-I said before, that which is the strength of their
-amity shall prove the immediate author of their
-variance. Antony will use his affection where it is:
-he married but his occasion here.
+ENOBARBUS
+Not he that himself is not so; which is Mark Antony. He will to his Egyptian
+dish again. Then shall the sighs of Octavia blow the fire up in Caesar, and, as
+I said before, that which is the strength of their amity shall prove the
+immediate author of their variance. Antony will use his affection where it is.
+He married but his occasion here.
 
 MENAS
-And thus it may be. Come, sir, will you aboard?
-I have a health for you.
+And thus it may be. Come, sir, will you aboard? I have a health for you.
 
-DOMITIUS ENOBARBUS
-I shall take it, sir: we have used our throats in Egypt.
+ENOBARBUS
+I shall take it, sir. We have used our throats in Egypt.
 
 MENAS
 Come, let's away.
 
-[Exeunt]$bk$, 1210)
+[Exeunt.]$bk$, 1175)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 12, $bk$Act 2, Scene 7: On board Pompey's galley, off Misenum$bk$, $bk$[Music plays. Enter two or three Servants with a banquet]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 12, $bk$Act 2, Scene 7: On board Pompey's Galley, lying$bk$, $bk$[Music. Enter two or three Servants with a banquet.]
 
 FIRST SERVANT
-Here they'll be, man. Some o' their plants are
-ill-rooted already: the least wind i' the world
-will blow them down.
+Here they'll be, man. Some o' their plants are ill-rooted already; the least
+wind i' th' world will blow them down.
 
 SECOND SERVANT
 Lepidus is high-coloured.
@@ -2505,201 +2390,183 @@ FIRST SERVANT
 They have made him drink alms-drink.
 
 SECOND SERVANT
-As they pinch one another by the disposition, he
-cries out 'No more;' reconciles them to his
-entreaty, and himself to the drink.
+As they pinch one another by the disposition, he cries out “no more”,
+reconciles them to his entreaty and himself to th' drink.
 
 FIRST SERVANT
-But it raises the greater war between him and
-his discretion.
+But it raises the greater war between him and his discretion.
 
 SECOND SERVANT
-Why, this is to have a name in great men's
-fellowship: I had as lief have a reed that will do
-me no service as a partisan I could not heave.
+Why, this it is to have a name in great men's fellowship. I had as lief have a
+reed that will do me no service as a partisan I could not heave.
 
 FIRST SERVANT
-To be called into a huge sphere, and not to be seen
-to move in't, are the holes where eyes should be,
-which pitifully disaster the cheeks.
-A sennet sounded. Enter OCTAVIUS CAESAR, MARK ANTONY, LEPIDUS, POMPEY,
-AGRIPPA, MECAENAS, DOMITIUS ENOBARBUS, MENAS, with other captains
+To be called into a huge sphere, and not to be seen to move in 't, are the
+holes where eyes should be, which pitifully disaster the cheeks.
 
-MARK ANTONY
-[To OCTAVIUS CAESAR]
-Thus do they, sir: they take
-the flow o' the Nile
-By certain scales i' the pyramid; they know,
-By the height, the lowness, or the mean, if dearth
-Or foison follow: the higher Nilus swells,
-The more it promises: as it ebbs, the seedsman
+[A sennet sounded. Enter Caesar, Antony, Pompey, Lepidus, Agrippa, Maecenas, Enobarbus, Menas with other Captains.]
+
+ANTONY
+[To Caesar.] Thus do they, sir: they take the flow o' th' Nile
+By certain scales i' th' pyramid; they know
+By th' height, the lowness, or the mean, if dearth
+Or foison follow. The higher Nilus swells,
+The more it promises. As it ebbs, the seedsman
 Upon the slime and ooze scatters his grain,
 And shortly comes to harvest.
 
 LEPIDUS
-You've strange serpents there.
+You've strange serpents there?
 
-MARK ANTONY
+ANTONY
 Ay, Lepidus.
 
 LEPIDUS
-Your serpent of Egypt is bred now of your mud by the
-operation of your sun: so is your crocodile.
+Your serpent of Egypt is bred now of your mud by the operation of your sun; so
+is your crocodile.
 
-MARK ANTONY
+ANTONY
 They are so.
 
 POMPEY
-Sit,--and some wine! A health to Lepidus!
+Sit, and some wine! A health to Lepidus!
 
 LEPIDUS
 I am not so well as I should be, but I'll ne'er out.
 
-DOMITIUS ENOBARBUS
-Not till you have slept; I fear me you'll be in till then.
+ENOBARBUS
+Not till you have slept. I fear me you'll be in till then.
 
 LEPIDUS
-Nay, certainly, I have heard the Ptolemies'
-pyramises are very goodly things; without
-contradiction, I have heard that.
+Nay, certainly, I have heard the Ptolemies' pyramises are very goodly things.
+Without contradiction I have heard that.
 
 MENAS
-[Aside to POMPEY]
-Pompey, a word.
+[Aside to Pompey.] Pompey, a word.
 
 POMPEY
-[Aside to MENAS]
-Say in mine ear:
-what is't?
+[Aside to Menas.] Say in mine ear what is 't?
 
 MENAS
-[Aside to POMPEY]
-Forsake thy seat, I do beseech
-thee, captain,
+[Whispers in 's ear.] Forsake thy seat, I do beseech thee, captain,
 And hear me speak a word.
 
 POMPEY
-[Aside to MENAS]
-Forbear me till anon.
+[Aside to Menas.] Forbear me till anon.—
 This wine for Lepidus!
 
 LEPIDUS
 What manner o' thing is your crocodile?
 
-MARK ANTONY
-It is shaped, sir, like itself; and it is as broad
-as it hath breadth: it is just so high as it is,
-and moves with its own organs: it lives by that
-which nourisheth it; and the elements once out of
-it, it transmigrates.
+ANTONY
+It is shaped, sir, like itself, and it is as broad as it hath breadth. It is
+just so high as it is, and moves with it own organs. It lives by that which
+nourisheth it, and the elements once out of it, it transmigrates.
 
 LEPIDUS
 What colour is it of?
 
-MARK ANTONY
-Of it own colour too.
+ANTONY
+Of its own colour too.
 
 LEPIDUS
 'Tis a strange serpent.
 
-MARK ANTONY
-'Tis so. And the tears of it are wet.
+ANTONY
+'Tis so, and the tears of it are wet.
 
-OCTAVIUS CAESAR
+CAESAR
 Will this description satisfy him?
 
-MARK ANTONY
-With the health that Pompey gives him, else he is a
-very epicure.
+ANTONY
+With the health that Pompey gives him, else he is a very epicure.
 
 POMPEY
-[Aside to MENAS]
-Go hang, sir, hang! Tell me of
-that? away!
-Do as I bid you. Where's this cup I call'd for?
+[Aside to Menas.] Go hang, sir, hang! Tell me of that? Away!
+Do as I bid you.—Where's this cup I called for?
 
 MENAS
-[Aside to POMPEY]
-If for the sake of merit thou
-wilt hear me,
+[Aside to Pompey.] If for the sake of merit thou wilt hear me,
 Rise from thy stool.
 
 POMPEY
-[Aside to MENAS]
-I think thou'rt mad.
+[Aside to Menas.] I think thou'rt mad.
+
+[Rises and walks aside.]
+
+POMPEY
 The matter?
-Rises, and walks aside
 
 MENAS
 I have ever held my cap off to thy fortunes.
 
 POMPEY
-Thou hast served me with much faith. What's else to say?
+Thou hast served me with much faith. What's else to say?—
 Be jolly, lords.
 
-MARK ANTONY
-These quick-sands, Lepidus,
+ANTONY
+These quicksands, Lepidus,
 Keep off them, for you sink.
 
 MENAS
 Wilt thou be lord of all the world?
 
 POMPEY
-What say'st thou?
+What sayst thou?
 
 MENAS
-Wilt thou be lord of the whole world? That's twice.
+Wilt thou be lord of the whole world?
+That's twice.
 
 POMPEY
 How should that be?
 
 MENAS
 But entertain it,
-And, though thou think me poor, I am the man
+And though you think me poor, I am the man
 Will give thee all the world.
 
 POMPEY
 Hast thou drunk well?
 
 MENAS
-Now, Pompey, I have kept me from the cup.
-Thou art, if thou darest be, the earthly Jove:
-Whate'er the ocean pales, or sky inclips,
-Is thine, if thou wilt ha't.
+No, Pompey, I have kept me from the cup.
+Thou art, if thou dar'st be, the earthly Jove.
+Whate'er the ocean pales or sky inclips
+Is thine, if thou wilt have't.
 
 POMPEY
 Show me which way.
 
 MENAS
 These three world-sharers, these competitors,
-Are in thy vessel: let me cut the cable;
-And, when we are put off, fall to their throats:
-All there is thine.
+Are in thy vessel. Let me cut the cable,
+And when we are put off, fall to their throats.
+All then is thine.
 
 POMPEY
-Ah, this thou shouldst have done,
-And not have spoke on't! In me 'tis villany;
-In thee't had been good service. Thou must know,
+Ah, this thou shouldst have done
+And not have spoke on 't! In me 'tis villainy;
+In thee 't had been good service. Thou must know
 'Tis not my profit that does lead mine honour;
-Mine honour, it. Repent that e'er thy tongue
-Hath so betray'd thine act: being done unknown,
-I should have found it afterwards well done;
+Mine honour it. Repent that e'er thy tongue
+Hath so betray'd thine act. Being done unknown,
+I should have found it afterwards well done,
 But must condemn it now. Desist, and drink.
 
 MENAS
-[Aside]
-For this,
-I'll never follow thy pall'd fortunes more.
-Who seeks, and will not take when once 'tis offer'd,
+[Aside.] For this,
+I'll never follow thy palled fortunes more.
+Who seeks, and will not take when once 'tis offered,
 Shall never find it more.
 
 POMPEY
 This health to Lepidus!
 
-MARK ANTONY
+ANTONY
 Bear him ashore. I'll pledge it for him, Pompey.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Here's to thee, Menas!
 
 MENAS
@@ -2708,24 +2575,23 @@ Enobarbus, welcome!
 POMPEY
 Fill till the cup be hid.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 There's a strong fellow, Menas.
 
-[Pointing to the Attendant who carries off LEPIDUS]
+[Pointing to the servant who carries off Lepidus.]
 
 MENAS
 Why?
 
-DOMITIUS ENOBARBUS
-A' bears the third part of the world, man; see'st
-not?
+ENOBARBUS
+'A bears the third part of the world, man. Seest not?
 
 MENAS
-The third part, then, is drunk: would it were all,
+The third part, then, is drunk. Would it were all,
 That it might go on wheels!
 
-DOMITIUS ENOBARBUS
-Drink thou; increase the reels.
+ENOBARBUS
+Drink thou. Increase the reels.
 
 MENAS
 Come.
@@ -2733,104 +2599,102 @@ Come.
 POMPEY
 This is not yet an Alexandrian feast.
 
-MARK ANTONY
-It ripens towards it. Strike the vessels, ho?
+ANTONY
+It ripens towards it. Strike the vessels, ho!
 Here is to Caesar!
 
-OCTAVIUS CAESAR
+CAESAR
 I could well forbear't.
-It's monstrous labour, when I wash my brain,
+It's monstrous labour when I wash my brain
 And it grows fouler.
 
-MARK ANTONY
+ANTONY
 Be a child o' the time.
 
-OCTAVIUS CAESAR
-Possess it, I'll make answer:
-But I had rather fast from all four days
+CAESAR
+Possess it, I'll make answer.
+But I had rather fast from all, four days,
 Than drink so much in one.
 
-DOMITIUS ENOBARBUS
-Ha, my brave emperor!
-To MARK ANTONY
-Shall we dance now the Egyptian Bacchanals,
+ENOBARBUS
+[To Antony.] Ha, my brave emperor,
+Shall we dance now the Egyptian Bacchanals
 And celebrate our drink?
 
 POMPEY
 Let's ha't, good soldier.
 
-MARK ANTONY
-Come, let's all take hands,
-Till that the conquering wine hath steep'd our sense
+ANTONY
+Come, let's all take hands
+Till that the conquering wine hath steeped our sense
 In soft and delicate Lethe.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 All take hands.
-Make battery to our ears with the loud music:
-The while I'll place you: then the boy shall sing;
-The holding every man shall bear as loud
+Make battery to our ears with the loud music,
+The while I'll place you; then the boy shall sing.
+The holding every man shall beat as loud
 As his strong sides can volley.
 
-[Music plays. DOMITIUS ENOBARBUS places them hand in hand THE SONG.]
+[Music plays. Enobarbus places them hand in hand.]
 
-DOMITIUS ENOBARBUS
+THE SONG
 Come, thou monarch of the vine,
 Plumpy Bacchus with pink eyne!
-In thy fats our cares be drown'd,
-With thy grapes our hairs be crown'd:
-Cup us, till the world go round,
-Cup us, till the world go round!
+In thy vats our cares be drowned,
+With thy grapes our hairs be crowned.
+Cup us till the world go round,
+Cup us till the world go round!
 
-OCTAVIUS CAESAR
+CAESAR
 What would you more? Pompey, good night. Good brother,
-Let me request you off: our graver business
-Frowns at this levity. Gentle lords, let's part;
-You see we have burnt our cheeks: strong Enobarb
-Is weaker than the wine; and mine own tongue
-Splits what it speaks: the wild disguise hath almost
-Antick'd us all. What needs more words? Good night.
+Let me request you off. Our graver business
+Frowns at this levity.—Gentle lords, let's part.
+You see we have burnt our cheeks. Strong Enobarb
+Is weaker than the wine, and mine own tongue
+Splits what it speaks. The wild disguise hath almost
+Anticked us all. What needs more words. Good night.
 Good Antony, your hand.
 
 POMPEY
 I'll try you on the shore.
 
-MARK ANTONY
-And shall, sir; give's your hand.
+ANTONY
+And shall, sir. Give's your hand.
 
 POMPEY
 O Antony,
-You have my father's house,--But, what? we are friends.
-Come, down into the boat.
+You have my father's house.
+But, what? We are friends. Come, down into the boat.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Take heed you fall not.
 
-[Exeunt all but DOMITIUS ENOBARBUS and MENAS]
+[Exeunt Pompey, Caesar, Antony and Attendants.]
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Menas, I'll not on shore.
 
 MENAS
-No, to my cabin.
-These drums! these trumpets, flutes! what!
+No, to my cabin. These drums, these trumpets, flutes! What!
 Let Neptune hear we bid a loud farewell
-To these great fellows: sound and be hang'd, sound out!
+To these great fellows. Sound and be hanged, sound out!
 
-[Sound a flourish, with drums]
+[Sound a flourish with drums.]
 
-DOMITIUS ENOBARBUS
-Ho! says a' There's my cap.
+ENOBARBUS
+Hoo, says 'a! There's my cap!
 
 MENAS
-Ho! Noble captain, come.
+Hoo! Noble captain, come.
 
-[Exeunt]$bk$, 1246)
+[Exeunt.]$bk$, 1214)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 13, $bk$Act 3, Scene 1: A plain in Syria$bk$, $bk$[Enter VENTIDIUS as it were in triumph, with SILIUS, and other Romans, Officers, and Soldiers; the dead body of PACORUS borne before him]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 13, $bk$Act 3, Scene 1: A plain in Syria$bk$, $bk$[Enter Ventidius as it were in triumph, with Silius and other Romans, Officers and Soldiers; the dead body of Pacorus borne before him.]
 
 VENTIDIUS
-Now, darting Parthia, art thou struck; and now
-Pleased fortune does of Marcus Crassus' death
+Now, darting Parthia, art thou struck, and now
+Pleased Fortune does of Marcus Crassus' death
 Make me revenger. Bear the king's son's body
 Before our army. Thy Pacorus, Orodes,
 Pays this for Marcus Crassus.
@@ -2838,241 +2702,234 @@ Pays this for Marcus Crassus.
 SILIUS
 Noble Ventidius,
 Whilst yet with Parthian blood thy sword is warm,
-The fugitive Parthians follow; spur through Media,
+The fugitive Parthians follow. Spur through Media,
 Mesopotamia, and the shelters whither
-The routed fly: so thy grand captain Antony
-Shall set thee on triumphant chariots and
+The routed fly. So thy grand captain Antony
+Shall set thee on triumphant chariots, and
 Put garlands on thy head.
 
 VENTIDIUS
 O Silius, Silius,
-I have done enough; a lower place, note well,
-May make too great an act: for learn this, Silius;
-Better to leave undone, than by our deed
+I have done enough. A lower place, note well,
+May make too great an act. For learn this, Silius:
+Better to leave undone than by our deed
 Acquire too high a fame when him we serve's away.
 Caesar and Antony have ever won
-More in their officer than person: Sossius,
+More in their officer, than person. Sossius,
 One of my place in Syria, his lieutenant,
 For quick accumulation of renown,
-Which he achieved by the minute, lost his favour.
-Who does i' the wars more than his captain can
-Becomes his captain's captain: and ambition,
-The soldier's virtue, rather makes choice of loss,
+Which he achieved by th' minute, lost his favour.
+Who does i' th' wars more than his captain can
+Becomes his captain's captain; and ambition,
+The soldier's virtue, rather makes choice of loss
 Than gain which darkens him.
 I could do more to do Antonius good,
-But 'twould offend him; and in his offence
+But 'twould offend him, and in his offence
 Should my performance perish.
 
 SILIUS
-Thou hast, Ventidius,
-that
-Without the which a soldier, and his sword,
-Grants scarce distinction. Thou wilt write to Antony!
+Thou hast, Ventidius, that
+Without the which a soldier and his sword
+Grants scarce distinction. Thou wilt write to Antony?
 
 VENTIDIUS
 I'll humbly signify what in his name,
 That magical word of war, we have effected;
-How, with his banners and his well-paid ranks,
+How, with his banners, and his well-paid ranks,
 The ne'er-yet-beaten horse of Parthia
-We have jaded out o' the field.
+We have jaded out o' th' field.
 
 SILIUS
 Where is he now?
 
 VENTIDIUS
-He purposeth to Athens: whither, with what haste
-The weight we must convey with's will permit,
-We shall appear before him. On there; pass along!
+He purposeth to Athens, whither, with what haste
+The weight we must convey with 's will permit,
+We shall appear before him.—On there, pass along!
 
-[Exeunt]$bk$, 319)
+[Exeunt.]$bk$, 320)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 14, $bk$Act 3, Scene 2: Rome. An ante-chamber in Octavius Caesar's house$bk$, $bk$[Enter AGRIPPA at one door, DOMITIUS ENOBARBUS at another]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 14, $bk$Act 3, Scene 2: Rome. An Ante-chamber in Caesar's$bk$, $bk$[Enter Agrippa at one door, Enobarbus at another.]
 
 AGRIPPA
 What, are the brothers parted?
 
-DOMITIUS ENOBARBUS
-They have dispatch'd with Pompey, he is gone;
+ENOBARBUS
+They have dispatched with Pompey; he is gone.
 The other three are sealing. Octavia weeps
-To part from Rome; Caesar is sad; and Lepidus,
+To part from Rome. Caesar is sad, and Lepidus,
 Since Pompey's feast, as Menas says, is troubled
-With the green sickness.
+With the greensickness.
 
 AGRIPPA
 'Tis a noble Lepidus.
 
-DOMITIUS ENOBARBUS
-A very fine one: O, how he loves Caesar!
+ENOBARBUS
+A very fine one. O, how he loves Caesar!
 
 AGRIPPA
 Nay, but how dearly he adores Mark Antony!
 
-DOMITIUS ENOBARBUS
-Caesar? Why, he's the Jupiter of men.
+ENOBARBUS
+Caesar? Why he's the Jupiter of men.
 
 AGRIPPA
 What's Antony? The god of Jupiter.
 
-DOMITIUS ENOBARBUS
-Spake you of Caesar? How! the non-pareil!
+ENOBARBUS
+Spake you of Caesar? How, the nonpareil!
 
 AGRIPPA
-O Antony! O thou Arabian bird!
+O, Antony! O thou Arabian bird!
 
-DOMITIUS ENOBARBUS
-Would you praise Caesar, say 'Caesar:' go no further.
+ENOBARBUS
+Would you praise Caesar, say “Caesar”. Go no further.
 
 AGRIPPA
 Indeed, he plied them both with excellent praises.
 
-DOMITIUS ENOBARBUS
-But he loves Caesar best; yet he loves Antony:
-Ho! hearts, tongues, figures, scribes, bards,
-poets, cannot
-Think, speak, cast, write, sing, number, ho!
+ENOBARBUS
+But he loves Caesar best, yet he loves Antony.
+Hoo! Hearts, tongues, figures, scribes, bards, poets, cannot
+Think, speak, cast, write, sing, number—hoo!—
 His love to Antony. But as for Caesar,
 Kneel down, kneel down, and wonder.
 
 AGRIPPA
 Both he loves.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 They are his shards, and he their beetle.
 
-[Trumpets within]
+[Trumpets within.]
 
-DOMITIUS ENOBARBUS
-So;
+ENOBARBUS
+So,
 This is to horse. Adieu, noble Agrippa.
 
 AGRIPPA
-Good fortune, worthy soldier; and farewell.
+Good fortune, worthy soldier, and farewell.
 
-[Enter OCTAVIUS CAESAR, MARK ANTONY, LEPIDUS, and OCTAVIA]
+[Enter Caesar, Antony, Lepidus and Octavia.]
 
-MARK ANTONY
+ANTONY
 No further, sir.
 
-OCTAVIUS CAESAR
-You take from me a great part of myself;
-Use me well in 't. Sister, prove such a wife
-As my thoughts make thee, and as my farthest band
+CAESAR
+You take from me a great part of myself.
+Use me well in't. Sister, prove such a wife
+As my thoughts make thee, and as my farthest bond
 Shall pass on thy approof. Most noble Antony,
-Let not the piece of virtue, which is set
-Betwixt us as the cement of our love,
+Let not the piece of virtue which is set
+Betwixt us, as the cement of our love
 To keep it builded, be the ram to batter
-The fortress of it; for better might we
+The fortress of it. For better might we
 Have loved without this mean, if on both parts
-This be not cherish'd.
+This be not cherished.
 
-MARK ANTONY
+ANTONY
 Make me not offended
 In your distrust.
 
-OCTAVIUS CAESAR
+CAESAR
 I have said.
 
-MARK ANTONY
+ANTONY
 You shall not find,
 Though you be therein curious, the least cause
-For what you seem to fear: so, the gods keep you,
-And make the hearts of Romans serve your ends!
+For what you seem to fear. So the gods keep you,
+And make the hearts of Romans serve your ends.
 We will here part.
 
-OCTAVIUS CAESAR
-Farewell, my dearest sister, fare thee well:
+CAESAR
+Farewell, my dearest sister, fare thee well.
 The elements be kind to thee, and make
-Thy spirits all of comfort! fare thee well.
+Thy spirits all of comfort! Fare thee well.
 
 OCTAVIA
 My noble brother!
 
-MARK ANTONY
-The April 's in her eyes: it is love's spring,
-And these the showers to bring it on. Be cheerful.
+ANTONY
+The April's in her eyes. It is love's spring,
+And these the showers to bring it on.—Be cheerful.
 
 OCTAVIA
-Sir, look well to my husband's house; and-OCTAVIUS CAESAR
+Sir, look well to my husband's house, and—
+
+CAESAR
 What, Octavia?
 
 OCTAVIA
 I'll tell you in your ear.
 
-MARK ANTONY
+ANTONY
 Her tongue will not obey her heart, nor can
-Her heart inform her tongue,--the swan's
-down-feather,
-That stands upon the swell at full of tide,
+Her heart inform her tongue—the swan's-down feather,
+That stands upon the swell at the full of tide,
 And neither way inclines.
 
-DOMITIUS ENOBARBUS
-[Aside to AGRIPPA]
-Will Caesar weep?
+ENOBARBUS
+[Aside to Agrippa.] Will Caesar weep?
 
 AGRIPPA
-[Aside to DOMITIUS ENOBARBUS]
-He has a cloud in 's face.
+[Aside to Enobarbus.] He has a cloud in 's face.
 
-DOMITIUS ENOBARBUS
-[Aside to AGRIPPA]
-He were the worse for that,
-were he a horse;
+ENOBARBUS
+[Aside to Agrippa.] He were the worse for that were he a horse;
 So is he, being a man.
 
 AGRIPPA
-[Aside to DOMITIUS ENOBARBUS]
-Why, Enobarbus,
+[Aside to Enobarbus.] Why, Enobarbus,
 When Antony found Julius Caesar dead,
-He cried almost to roaring; and he wept
+He cried almost to roaring, and he wept
 When at Philippi he found Brutus slain.
 
-DOMITIUS ENOBARBUS
-[Aside to AGRIPPA]
-That year, indeed, he was
-troubled with a rheum;
-What willingly he did confound he wail'd,
-Believe't, till I wept too.
+ENOBARBUS
+[Aside to Agrippa.] That year, indeed, he was troubled with a
+rheum;
+What willingly he did confound he wailed,
+Believe 't, till I weep too.
 
-OCTAVIUS CAESAR
+CAESAR
 No, sweet Octavia,
-You shall hear from me still; the time shall not
-Out-go my thinking on you.
+You shall hear from me still. The time shall not
+Outgo my thinking on you.
 
-MARK ANTONY
-Come, sir, come;
-I'll wrestle with you in my strength of love:
-Look, here I have you; thus I let you go,
+ANTONY
+Come, sir, come,
+I'll wrestle with you in my strength of love.
+Look, here I have you, thus I let you go,
 And give you to the gods.
 
-OCTAVIUS CAESAR
-Adieu; be happy!
+CAESAR
+Adieu, be happy!
 
 LEPIDUS
 Let all the number of the stars give light
 To thy fair way!
 
-OCTAVIUS CAESAR
+CAESAR
 Farewell, farewell!
 
-[Kisses OCTAVIA]
+[Kisses Octavia.]
 
-MARK ANTONY
+ANTONY
 Farewell!
 
-[Trumpets sound. Exeunt]$bk$, 637)
+[Trumpets sound. Exeunt.]$bk$, 603)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 15, $bk$Act 3, Scene 3: Alexandria. Cleopatra's palace$bk$, $bk$[Enter CLEOPATRA, CHARMIAN, IRAS, and ALEXAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 15, $bk$Act 3, Scene 3: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Alexas.]
 
 CLEOPATRA
 Where is the fellow?
 
 ALEXAS
-Half afeard to come.
+Half afeared to come.
 
 CLEOPATRA
 Go to, go to.
 
-[Enter the Messenger as before]
+[Enter a Messenger as before.]
 
 CLEOPATRA
 Come hither, sir.
@@ -3084,11 +2941,13 @@ But when you are well pleased.
 
 CLEOPATRA
 That Herod's head
-I'll have: but how, when Antony is gone
-Through whom I might command it? Come thou near.
+I'll have! But how, when Antony is gone,
+Through whom I might command it?—Come thou near.
 
 MESSENGER
-Most gracious majesty,-CLEOPATRA
+Most gracious majesty!
+
+CLEOPATRA
 Didst thou behold Octavia?
 
 MESSENGER
@@ -3098,8 +2957,8 @@ CLEOPATRA
 Where?
 
 MESSENGER
-Madam, in Rome;
-I look'd her in the face, and saw her led
+Madam, in Rome
+I looked her in the face, and saw her led
 Between her brother and Mark Antony.
 
 CLEOPATRA
@@ -3109,25 +2968,25 @@ MESSENGER
 She is not, madam.
 
 CLEOPATRA
-Didst hear her speak? is she shrill-tongued or low?
+Didst hear her speak? Is she shrill-tongued or low?
 
 MESSENGER
-Madam, I heard her speak; she is low-voiced.
+Madam, I heard her speak. She is low-voiced.
 
 CLEOPATRA
-That's not so good: he cannot like her long.
+That's not so good. He cannot like her long.
 
 CHARMIAN
-Like her! O Isis! 'tis impossible.
+Like her? O Isis! 'Tis impossible.
 
 CLEOPATRA
-I think so, Charmian: dull of tongue, and dwarfish!
+I think so, Charmian: dull of tongue and dwarfish!
 What majesty is in her gait? Remember,
 If e'er thou look'dst on majesty.
 
 MESSENGER
-She creeps:
-Her motion and her station are as one;
+She creeps.
+Her motion and her station are as one.
 She shows a body rather than a life,
 A statue than a breather.
 
@@ -3143,7 +3002,7 @@ Cannot make better note.
 
 CLEOPATRA
 He's very knowing;
-I do perceive't: there's nothing in her yet:
+I do perceive't. There's nothing in her yet.
 The fellow has good judgment.
 
 CHARMIAN
@@ -3154,14 +3013,16 @@ Guess at her years, I prithee.
 
 MESSENGER
 Madam,
-She was a widow,-CLEOPATRA
-Widow! Charmian, hark.
+She was a widow.
+
+CLEOPATRA
+Widow! Charmian, hark!
 
 MESSENGER
 And I do think she's thirty.
 
 CLEOPATRA
-Bear'st thou her face in mind? is't long or round?
+Bear'st thou her face in mind? Is't long or round?
 
 MESSENGER
 Round even to faultiness.
@@ -3171,23 +3032,23 @@ For the most part, too, they are foolish that are so.
 Her hair, what colour?
 
 MESSENGER
-Brown, madam: and her forehead
+Brown, madam, and her forehead
 As low as she would wish it.
 
 CLEOPATRA
 There's gold for thee.
-Thou must not take my former sharpness ill:
+Thou must not take my former sharpness ill.
 I will employ thee back again; I find thee
-Most fit for business: go make thee ready;
+Most fit for business. Go make thee ready;
 Our letters are prepared.
 
-[Exit Messenger]
+[Exit Messenger.]
 
 CHARMIAN
 A proper man.
 
 CLEOPATRA
-Indeed, he is so: I repent me much
+Indeed, he is so. I repent me much
 That so I harried him. Why, methinks, by him,
 This creature's no such thing.
 
@@ -3202,130 +3063,130 @@ Hath he seen majesty? Isis else defend,
 And serving you so long!
 
 CLEOPATRA
-I have one thing more to ask him yet, good Charmian:
+I have one thing more to ask him yet, good Charmian.
 But 'tis no matter; thou shalt bring him to me
 Where I will write. All may be well enough.
 
 CHARMIAN
 I warrant you, madam.
 
-[Exeunt]$bk$, 432)
+[Exeunt.]$bk$, 432)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 16, $bk$Act 3, Scene 4: Athens. A room in Mark Antony's house$bk$, $bk$[Enter MARK ANTONY and OCTAVIA]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 16, $bk$Act 3, Scene 4: Athens. A Room in Antony's$bk$, $bk$[Enter Antony and Octavia.]
 
-MARK ANTONY
-Nay, nay, Octavia, not only that,-That were excusable, that, and thousands more
-Of semblable import,--but he hath waged
+ANTONY
+Nay, nay, Octavia, not only that—
+That were excusable, that and thousands more
+Of semblable import—but he hath waged
 New wars 'gainst Pompey; made his will, and read it
-To public ear:
-Spoke scantly of me: when perforce he could not
+To public ear;
+Spoke scantly of me; when perforce he could not
 But pay me terms of honour, cold and sickly
-He vented them; most narrow measure lent me:
-When the best hint was given him, he not took't,
+He vented them; most narrow measure lent me;
+When the best hint was given him, he not took 't,
 Or did it from his teeth.
 
 OCTAVIA
-O my good lord,
-Believe not all; or, if you must believe,
+O, my good lord,
+Believe not all, or if you must believe,
 Stomach not all. A more unhappy lady,
 If this division chance, ne'er stood between,
-Praying for both parts:
-The good gods me presently,
-When I shall pray, 'O bless my lord and husband!'
-Undo that prayer, by crying out as loud,
-'O, bless my brother!' Husband win, win brother,
-Prays, and destroys the prayer; no midway
+Praying for both parts.
+The good gods will mock me presently
+When I shall pray “O, bless my lord and husband!”
+Undo that prayer by crying out as loud
+“O, bless my brother!” Husband win, win brother,
+Prays and destroys the prayer; no midway
 'Twixt these extremes at all.
 
-MARK ANTONY
+ANTONY
 Gentle Octavia,
-Let your best love draw to that point, which seeks
-Best to preserve it: if I lose mine honour,
-I lose myself: better I were not yours
+Let your best love draw to that point which seeks
+Best to preserve it. If I lose mine honour,
+I lose myself; better I were not yours
 Than yours so branchless. But, as you requested,
-Yourself shall go between 's: the mean time, lady,
+Yourself shall go between's. The meantime, lady,
 I'll raise the preparation of a war
-Shall stain your brother: make your soonest haste;
+Shall stain your brother. Make your soonest haste,
 So your desires are yours.
 
 OCTAVIA
 Thanks to my lord.
-The Jove of power make me most weak, most weak,
+The Jove of power make me, most weak, most weak,
 Your reconciler! Wars 'twixt you twain would be
 As if the world should cleave, and that slain men
 Should solder up the rift.
 
-MARK ANTONY
+ANTONY
 When it appears to you where this begins,
-Turn your displeasure that way: for our faults
-Can never be so equal, that your love
+Turn your displeasure that way, for our faults
+Can never be so equal that your love
 Can equally move with them. Provide your going;
 Choose your own company, and command what cost
 Your heart has mind to.
 
-[Exeunt]$bk$, 312)
+[Exeunt.]$bk$, 307)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 17, $bk$Act 3, Scene 5: The same. Another room$bk$, $bk$[Enter DOMITIUS ENOBARBUS and EROS, meeting]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 17, $bk$Act 3, Scene 5: Athens. Another Room in Antony's$bk$, $bk$[Enter Enobarbus and Eros meeting.]
 
-DOMITIUS ENOBARBUS
-How now, friend Eros!
+ENOBARBUS
+How now, friend Eros?
 
 EROS
 There's strange news come, sir.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 What, man?
 
 EROS
 Caesar and Lepidus have made wars upon Pompey.
 
-DOMITIUS ENOBARBUS
-This is old: what is the success?
+ENOBARBUS
+This is old. What is the success?
 
 EROS
-Caesar, having made use of him in the wars 'gainst
-Pompey, presently denied him rivality; would not let
-him partake in the glory of the action: and not
-resting here, accuses him of letters he had formerly
-wrote to Pompey; upon his own appeal, seizes him: so
-the poor third is up, till death enlarge his confine.
+Caesar, having made use of him in the wars 'gainst Pompey, presently denied him
+rivality; would not let him partake in the glory of the action, and, not
+resting here, accuses him of letters he had formerly wrote to Pompey; upon his
+own appeal, seizes him. So the poor third is up, till death enlarge his
+confine.
 
-DOMITIUS ENOBARBUS
-Then, world, thou hast a pair of chaps, no more;
+ENOBARBUS
+Then, world, thou hast a pair of chaps, no more,
 And throw between them all the food thou hast,
 They'll grind the one the other. Where's Antony?
 
 EROS
-He's walking in the garden--thus; and spurns
-The rush that lies before him; cries, 'Fool Lepidus!'
+He's walking in the garden, thus, and spurns
+The rush that lies before him; cries “Fool Lepidus!”
 And threats the throat of that his officer
-That murder'd Pompey.
+That murdered Pompey.
 
-DOMITIUS ENOBARBUS
-Our great navy's rigg'd.
+ENOBARBUS
+Our great navy's rigged.
 
 EROS
-For Italy and Caesar. More, Domitius;
-My lord desires you presently: my news
+For Italy and Caesar. More, Domitius:
+My lord desires you presently. My news
 I might have told hereafter.
 
-DOMITIUS ENOBARBUS
-'Twill be naught:
+ENOBARBUS
+'Twill be naught,
 But let it be. Bring me to Antony.
 
 EROS
 Come, sir.
 
-[Exeunt]$bk$, 199)
+[Exeunt.]$bk$, 191)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 18, $bk$Act 3, Scene 6: Rome. Octavius Caesar's house$bk$, $bk$[Enter OCTAVIUS CAESAR, AGRIPPA, and MECAENAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 18, $bk$Act 3, Scene 6: Rome. A Room in Caesar's$bk$, $bk$[Enter Agrippa, Maecenas and Caesar.]
 
-OCTAVIUS CAESAR
-Contemning Rome, he has done all this, and more,
-In Alexandria: here's the manner of 't:
-I' the market-place, on a tribunal silver'd,
+CAESAR
+Contemning Rome, he has done all this, and more
+In Alexandria. Here's the manner of 't:
+I' th' market-place, on a tribunal silvered,
 Cleopatra and himself in chairs of gold
-Were publicly enthroned: at the feet sat
+Were publicly enthroned. At the feet sat
 Caesarion, whom they call my father's son,
 And all the unlawful issue that their lust
 Since then hath made between them. Unto her
@@ -3333,103 +3194,103 @@ He gave the stablishment of Egypt; made her
 Of lower Syria, Cyprus, Lydia,
 Absolute queen.
 
-MECAENAS
+MAECENAS
 This in the public eye?
 
-OCTAVIUS CAESAR
-I' the common show-place, where they exercise.
-His sons he there proclaim'd the kings of kings:
-Great Media, Parthia, and Armenia.
-He gave to Alexander; to Ptolemy he assign'd
-Syria, Cilicia, and Phoenicia: she
-In the habiliments of the goddess Isis
-That day appear'd; and oft before gave audience,
+CAESAR
+I' th' common showplace where they exercise.
+His sons he there proclaimed the kings of kings:
+Great Media, Parthia, and Armenia
+He gave to Alexander; to Ptolemy he assigned
+Syria, Cilicia, and Phoenicia. She
+In th' habiliments of the goddess Isis
+That day appeared, and oft before gave audience,
 As 'tis reported, so.
 
-MECAENAS
-Let Rome be thus Inform'd.
+MAECENAS
+Let Rome be thus informed.
 
 AGRIPPA
-Who, queasy with his insolence
-Already, will their good thoughts call from him.
+Who, queasy with his insolence already,
+Will their good thoughts call from him.
 
-OCTAVIUS CAESAR
-The people know it; and have now received
+CAESAR
+The people knows it and have now received
 His accusations.
 
 AGRIPPA
 Who does he accuse?
 
-OCTAVIUS CAESAR
-Caesar: and that, having in Sicily
-Sextus Pompeius spoil'd, we had not rated him
-His part o' the isle: then does he say, he lent me
-Some shipping unrestored: lastly, he frets
+CAESAR
+Caesar, and that, having in Sicily
+Sextus Pompeius spoiled, we had not rated him
+His part o' th' isle. Then does he say he lent me
+Some shipping, unrestored. Lastly, he frets
 That Lepidus of the triumvirate
-Should be deposed; and, being, that we detain
+Should be deposed and, being, that we detain
 All his revenue.
 
 AGRIPPA
-Sir, this should be answer'd.
+Sir, this should be answered.
 
-OCTAVIUS CAESAR
-'Tis done already, and the messenger gone.
-I have told him, Lepidus was grown too cruel;
+CAESAR
+'Tis done already, and messenger gone.
+I have told him Lepidus was grown too cruel,
 That he his high authority abused,
-And did deserve his change: for what I have conquer'd,
-I grant him part; but then, in his Armenia,
-And other of his conquer'd kingdoms, I
+And did deserve his change. For what I have conquered
+I grant him part; but then in his Armenia
+And other of his conquered kingdoms, I
 Demand the like.
 
-MECAENAS
+MAECENAS
 He'll never yield to that.
 
-OCTAVIUS CAESAR
+CAESAR
 Nor must not then be yielded to in this.
 
-[Enter OCTAVIA with her train]
+[Enter Octavia with her train.]
 
 OCTAVIA
-Hail, Caesar, and my lord! hail, most dear Caesar!
+Hail, Caesar, and my lord! Hail, most dear Caesar!
 
-OCTAVIUS CAESAR
+CAESAR
 That ever I should call thee castaway!
 
 OCTAVIA
-You have not call'd me so, nor have you cause.
+You have not called me so, nor have you cause.
 
-OCTAVIUS CAESAR
-Why have you stol'n upon us thus! You come not
-Like Caesar's sister: the wife of Antony
+CAESAR
+Why have you stolen upon us thus? You come not
+Like Caesar's sister. The wife of Antony
 Should have an army for an usher, and
 The neighs of horse to tell of her approach
-Long ere she did appear; the trees by the way
-Should have borne men; and expectation fainted,
-Longing for what it had not; nay, the dust
+Long ere she did appear. The trees by th' way
+Should have borne men, and expectation fainted,
+Longing for what it had not. Nay, the dust
 Should have ascended to the roof of heaven,
-Raised by your populous troops: but you are come
-A market-maid to Rome; and have prevented
+Raised by your populous troops. But you are come
+A market-maid to Rome, and have prevented
 The ostentation of our love, which, left unshown,
-Is often left unloved; we should have met you
-By sea and land; supplying every stage
+Is often left unloved. We should have met you
+By sea and land, supplying every stage
 With an augmented greeting.
 
 OCTAVIA
 Good my lord,
-To come thus was I not constrain'd, but did
+To come thus was I not constrained, but did it
 On my free will. My lord, Mark Antony,
 Hearing that you prepared for war, acquainted
-My grieved ear withal; whereon, I begg'd
+My grieved ear withal, whereon I begged
 His pardon for return.
 
-OCTAVIUS CAESAR
+CAESAR
 Which soon he granted,
-Being an obstruct 'tween his lust and him.
+Being an abstract 'tween his lust and him.
 
 OCTAVIA
 Do not say so, my lord.
 
-OCTAVIUS CAESAR
+CAESAR
 I have eyes upon him,
 And his affairs come to me on the wind.
 Where is he now?
@@ -3437,15 +3298,15 @@ Where is he now?
 OCTAVIA
 My lord, in Athens.
 
-OCTAVIUS CAESAR
-No, my most wronged sister; Cleopatra
+CAESAR
+No, my most wronged sister. Cleopatra
 Hath nodded him to her. He hath given his empire
-Up to a whore; who now are levying
-The kings o' the earth for war; he hath assembled
-Bocchus, the king of Libya; Archelaus,
+Up to a whore, who now are levying
+The kings o' th' earth for war. He hath assembled
+Bocchus, the king of Libya; Archelaus
 Of Cappadocia; Philadelphos, king
 Of Paphlagonia; the Thracian king, Adallas;
-King Malchus of Arabia; King of Pont;
+King Manchus of Arabia; King of Pont;
 Herod of Jewry; Mithridates, king
 Of Comagene; Polemon and Amyntas,
 The kings of Mede and Lycaonia,
@@ -3454,202 +3315,200 @@ With a more larger list of sceptres.
 OCTAVIA
 Ay me, most wretched,
 That have my heart parted betwixt two friends
-That do afflict each other!
+That does afflict each other!
 
-OCTAVIUS CAESAR
-Welcome hither:
-Your letters did withhold our breaking forth;
-Till we perceived, both how you were wrong led,
-And we in negligent danger. Cheer your heart;
+CAESAR
+Welcome hither.
+Your letters did withhold our breaking forth
+Till we perceived both how you were wrong led
+And we in negligent danger. Cheer your heart.
 Be you not troubled with the time, which drives
-O'er your content these strong necessities;
+O'er your content these strong necessities,
 But let determined things to destiny
-Hold unbewail'd their way. Welcome to Rome;
+Hold unbewailed their way. Welcome to Rome,
 Nothing more dear to me. You are abused
-Beyond the mark of thought: and the high gods,
-To do you justice, make them ministers
-Of us and those that love you. Best of comfort;
+Beyond the mark of thought, and the high gods,
+To do you justice, make their ministers
+Of us and those that love you. Best of comfort,
 And ever welcome to us.
 
 AGRIPPA
 Welcome, lady.
 
-MECAENAS
+MAECENAS
 Welcome, dear madam.
-Each heart in Rome does love and pity you:
-Only the adulterous Antony, most large
-In his abominations, turns you off;
-And gives his potent regiment to a trull,
+Each heart in Rome does love and pity you.
+Only th' adulterous Antony, most large
+In his abominations, turns you off
+And gives his potent regiment to a trull
 That noises it against us.
 
 OCTAVIA
 Is it so, sir?
 
-OCTAVIUS CAESAR
-Most certain. Sister, welcome: pray you,
-Be ever known to patience: my dear'st sister!
+CAESAR
+Most certain. Sister, welcome. Pray you
+Be ever known to patience. My dear'st sister!
 
-[Exeunt]$bk$, 802)
+[Exeunt.]$bk$, 787)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 19, $bk$Act 3, Scene 7: Near Actium. Mark Antony's camp$bk$, $bk$[Enter CLEOPATRA and DOMITIUS ENOBARBUS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 19, $bk$Act 3, Scene 7: Antony's Camp near the Promontory$bk$, $bk$[Enter Cleopatra and Enobarbus.]
 
 CLEOPATRA
 I will be even with thee, doubt it not.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 But why, why, why?
 
 CLEOPATRA
-Thou hast forspoke my being in these wars,
+Thou hast forspoke my being in these wars
 And say'st it is not fit.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Well, is it, is it?
 
 CLEOPATRA
-If not denounced against us, why should not we
+Is 't not denounced against us? Why should not we
 Be there in person?
 
-DOMITIUS ENOBARBUS
-[Aside]
+ENOBARBUS
 Well, I could reply:
 If we should serve with horse and mares together,
-The horse were merely lost; the mares would bear
+The horse were merely lost. The mares would bear
 A soldier and his horse.
 
 CLEOPATRA
 What is't you say?
 
-DOMITIUS ENOBARBUS
-Your presence needs must puzzle Antony;
-Take from his heart, take from his brain,
-from's time,
+ENOBARBUS
+Your presence needs must puzzle Antony,
+Take from his heart, take from his brain, from 's time,
 What should not then be spared. He is already
-Traduced for levity; and 'tis said in Rome
-That Photinus an eunuch and your maids
+Traduced for levity, and 'tis said in Rome
+That Photinus, an eunuch, and your maids
 Manage this war.
 
 CLEOPATRA
 Sink Rome, and their tongues rot
-That speak against us! A charge we bear i' the war,
+That speak against us! A charge we bear i' th' war,
 And, as the president of my kingdom, will
-Appear there for a man. Speak not against it:
+Appear there for a man. Speak not against it.
 I will not stay behind.
 
-DOMITIUS ENOBARBUS
+[Enter Antony and Canidius.]
+
+ENOBARBUS
 Nay, I have done.
-Here comes the emperor.
+Here comes the Emperor.
 
-[Enter MARK ANTONY and CANIDIUS]
-
-MARK ANTONY
+ANTONY
 Is it not strange, Canidius,
 That from Tarentum and Brundusium
-He could so quickly cut the Ionian sea,
-And take in Toryne? You have heard on't, sweet?
+He could so quickly cut the Ionian sea
+And take in Toryne?—You have heard on 't, sweet?
 
 CLEOPATRA
 Celerity is never more admired
 Than by the negligent.
 
-MARK ANTONY
+ANTONY
 A good rebuke,
-Which might have well becomed the best of men,
-To taunt at slackness. Canidius, we
+Which might have well becomed the best of men
+To taunt at slackness.—Canidius, we
 Will fight with him by sea.
 
 CLEOPATRA
-By sea! what else?
+By sea, what else?
 
 CANIDIUS
 Why will my lord do so?
 
-MARK ANTONY
-For that he dares us to't.
+ANTONY
+For that he dares us to 't.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 So hath my lord dared him to single fight.
 
 CANIDIUS
-Ay, and to wage this battle at Pharsalia.
-Where Caesar fought with Pompey: but these offers,
-Which serve not for his vantage, be shakes off;
+Ay, and to wage this battle at Pharsalia,
+Where Caesar fought with Pompey. But these offers,
+Which serve not for his vantage, he shakes off,
 And so should you.
 
-DOMITIUS ENOBARBUS
-Your ships are not well mann'd;
-Your mariners are muleters, reapers, people
-Ingross'd by swift impress; in Caesar's fleet
-Are those that often have 'gainst Pompey fought:
-Their ships are yare; yours, heavy: no disgrace
+ENOBARBUS
+Your ships are not well manned,
+Your mariners are muleteers, reapers, people
+Engrossed by swift impress. In Caesar's fleet
+Are those that often have 'gainst Pompey fought.
+Their ships are yare, yours heavy. No disgrace
 Shall fall you for refusing him at sea,
 Being prepared for land.
 
-MARK ANTONY
+ANTONY
 By sea, by sea.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Most worthy sir, you therein throw away
 The absolute soldiership you have by land;
 Distract your army, which doth most consist
-Of war-mark'd footmen; leave unexecuted
-Your own renowned knowledge; quite forego
+Of war-marked footmen; leave unexecuted
+Your own renowned knowledge; quite forgo
 The way which promises assurance; and
-Give up yourself merely to chance and hazard,
+Give up yourself merely to chance and hazard
 From firm security.
 
-MARK ANTONY
+ANTONY
 I'll fight at sea.
 
 CLEOPATRA
 I have sixty sails, Caesar none better.
 
-MARK ANTONY
-Our overplus of shipping will we burn;
-And, with the rest full-mann'd, from the head of Actium
-Beat the approaching Caesar. But if we fail,
-We then can do't at land.
+ANTONY
+Our overplus of shipping will we burn,
+And with the rest full-manned, from th' head of Actium
+Beat th' approaching Caesar. But if we fail,
+We then can do 't at land.
 
-[Enter a Messenger]
+[Enter a Messenger.]
 
-MARK ANTONY
+ANTONY
 Thy business?
 
 MESSENGER
-The news is true, my lord; he is descried;
+The news is true, my lord; he is descried.
 Caesar has taken Toryne.
 
-MARK ANTONY
-Can he be there in person? 'tis impossible;
-Strange that power should be. Canidius,
+ANTONY
+Can he be there in person? 'Tis impossible;
+Strange that his power should be. Canidius,
 Our nineteen legions thou shalt hold by land,
-And our twelve thousand horse. We'll to our ship:
+And our twelve thousand horse. We'll to our ship.
 Away, my Thetis!
 
-[Enter a Soldier]
+[Enter a Soldier.]
 
-MARK ANTONY
+ANTONY
 How now, worthy soldier?
 
 SOLDIER
-O noble emperor, do not fight by sea;
-Trust not to rotten planks: do you misdoubt
-This sword and these my wounds? Let the Egyptians
-And the Phoenicians go a-ducking; we
-Have used to conquer, standing on the earth,
+O noble emperor, do not fight by sea.
+Trust not to rotten planks. Do you misdoubt
+This sword and these my wounds? Let th' Egyptians
+And the Phoenicians go a-ducking. We
+Have used to conquer standing on the earth
 And fighting foot to foot.
 
-MARK ANTONY
-Well, well: away!
+ANTONY
+Well, well, away.
 
-[Exeunt MARK ANTONY, QUEEN CLEOPATRA, and DOMITIUS ENOBARBUS]
+[Exeunt Antony, Cleopatra and Enobarbus.]
 
 SOLDIER
-By Hercules, I think I am i' the right.
+By Hercules, I think I am i' th' right.
 
 CANIDIUS
-Soldier, thou art: but his whole action grows
-Not in the power on't: so our leader's led,
+Soldier, thou art. But his whole action grows
+Not in the power on 't. So our leader's led,
 And we are women's men.
 
 SOLDIER
@@ -3658,7 +3517,7 @@ The legions and the horse whole, do you not?
 
 CANIDIUS
 Marcus Octavius, Marcus Justeius,
-Publicola, and Caelius, are for sea:
+Publicola, and Caelius are for sea,
 But we keep whole by land. This speed of Caesar's
 Carries beyond belief.
 
@@ -3671,110 +3530,111 @@ CANIDIUS
 Who's his lieutenant, hear you?
 
 SOLDIER
-They say, one Taurus.
+They say one Taurus.
 
 CANIDIUS
 Well I know the man.
 
-[Enter a Messenger]
+[Enter a Messenger.]
 
 MESSENGER
-The emperor calls Canidius.
+The Emperor calls Canidius.
 
 CANIDIUS
-With news the time's with labour, and throes forth,
-Each minute, some.
+With news the time's with labour, and throes forth
+Each minute some.
 
-[Exeunt]$bk$, 726)
+[Exeunt.]$bk$, 709)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 20, $bk$Act 3, Scene 8: A plain near Actium$bk$, $bk$[Enter OCTAVIUS CAESAR, and TAURUS, with his army, marching]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 20, $bk$Act 3, Scene 8: A plain near Actium$bk$, $bk$[Enter Caesar with his army and Taurus marching.]
 
-OCTAVIUS CAESAR
+CAESAR
 Taurus!
 
 TAURUS
 My lord?
 
-OCTAVIUS CAESAR
-Strike not by land; keep whole: provoke not battle,
+CAESAR
+Strike not by land; keep whole; provoke not battle
 Till we have done at sea. Do not exceed
-The prescript of this scroll: our fortune lies
+The prescript of this scroll. Our fortune lies
 Upon this jump.
 
-[Exeunt]$bk$, 47)
+[Exeunt.]$bk$, 44)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 21, $bk$Act 3, Scene 9: Another part of the plain$bk$, $bk$[Enter MARK ANTONY and DOMITIUS ENOBARBUS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 21, $bk$Act 3, Scene 9: Another part of the Plain$bk$, $bk$[Enter Antony and Enobarbus.]
 
-MARK ANTONY
-Set we our squadrons on yond side o' the hill,
-In eye of Caesar's battle; from which place
-We may the number of the ships behold,
+ANTONY
+Set we our squadrons on yon side o' th' hill
+In eye of Caesar's battle, from which place
+We may the number of the ships behold
 And so proceed accordingly.
 
-[Exeunt]$bk$, 39)
+[Exeunt.]$bk$, 36)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 22, $bk$Act 3, Scene 10: Another part of the plain$bk$, $bk$[CANIDIUS marcheth with his land army one way over the stage; and TAURUS, the lieutenant of OCTAVIUS CAESAR, the other way. After their going in, is heard the noise of a sea-fight]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 22, $bk$Act 3, Scene 10: Another part of the Plain$bk$, $bk$[Canidius marching with his land army one way over the stage, and Taurus, the Lieutenant of Caesar, with his Army, the other way. After their going in, is heard the noise of a sea fight.]
 
-[Alarum. Enter DOMITIUS ENOBARBUS]
+[Alarum. Enter Enobarbus.]
 
-DOMITIUS ENOBARBUS
-Naught, naught all, naught! I can behold no longer:
-The Antoniad, the Egyptian admiral,
-With all their sixty, fly and turn the rudder:
-To see't mine eyes are blasted.
+ENOBARBUS
+Naught, naught, all naught! I can behold no longer.
+Th' Antoniad, the Egyptian admiral,
+With all their sixty, fly and turn the rudder.
+To see 't mine eyes are blasted.
 
-[Enter SCARUS]
+[Enter Scarus.]
 
 SCARUS
 Gods and goddesses,
 All the whole synod of them!
 
-DOMITIUS ENOBARBUS
-What's thy passion!
+ENOBARBUS
+What's thy passion?
 
 SCARUS
 The greater cantle of the world is lost
-With very ignorance; we have kiss'd away
+With very ignorance. We have kissed away
 Kingdoms and provinces.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 How appears the fight?
 
 SCARUS
-On our side like the token'd pestilence,
-Where death is sure. Yon ribaudred nag of Egypt,-Whom leprosy o'ertake!--i' the midst o' the fight,
-When vantage like a pair of twins appear'd,
-Both as the same, or rather ours the elder,
-The breese upon her, like a cow in June,
+On our side, like the tokened pestilence,
+Where death is sure. Yon ribaudred nag of Egypt,
+Whom leprosy o'ertake, i' th' midst o' th' fight,
+When vantage like a pair of twins appeared,
+Both as the same—or, rather, ours the elder—
+The breeze upon her, like a cow in June,
 Hoists sails and flies.
 
-DOMITIUS ENOBARBUS
-That I beheld:
-Mine eyes did sicken at the sight, and could not
+ENOBARBUS
+That I beheld.
+Mine eyes did sicken at the sight and could not
 Endure a further view.
 
 SCARUS
-She once being loof'd,
+She once being loofed,
 The noble ruin of her magic, Antony,
-Claps on his sea-wing, and, like a doting mallard,
-Leaving the fight in height, flies after her:
-I never saw an action of such shame;
+Claps on his sea-wing and, like a doting mallard,
+Leaving the fight in height, flies after her.
+I never saw an action of such shame.
 Experience, manhood, honour, ne'er before
 Did violate so itself.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Alack, alack!
 
-[Enter CANIDIUS]
+[Enter Canidius.]
 
 CANIDIUS
-Our fortune on the sea is out of breath,
+Our fortune on the sea is out of breath
 And sinks most lamentably. Had our general
-Been what he knew himself, it had gone well:
-O, he has given example for our flight,
-Most grossly, by his own!
+Been what he knew himself, it had gone well.
+O, he has given example for our flight
+Most grossly by his own!
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Ay, are you thereabouts?
 Why, then, good night indeed.
 
@@ -3782,133 +3642,136 @@ CANIDIUS
 Toward Peloponnesus are they fled.
 
 SCARUS
-'Tis easy to't; and there I will attend
+'Tis easy to't, and there I will attend
 What further comes.
 
 CANIDIUS
 To Caesar will I render
-My legions and my horse: six kings already
+My legions and my horse. Six kings already
 Show me the way of yielding.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I'll yet follow
 The wounded chance of Antony, though my reason
 Sits in the wind against me.
 
-[Exeunt]$bk$, 346)
+[Exeunt.]$bk$, 341)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 23, $bk$Act 3, Scene 11: Alexandria. Cleopatra's palace$bk$, $bk$[Enter MARK ANTONY with Attendants]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 23, $bk$Act 3, Scene 11: Alexandria. A Room in the$bk$, $bk$[Enter Antony with attendants.]
 
-MARK ANTONY
-Hark! the land bids me tread no more upon't;
-It is ashamed to bear me! Friends, come hither:
-I am so lated in the world, that I
-Have lost my way for ever: I have a ship
-Laden with gold; take that, divide it; fly,
+ANTONY
+Hark, the land bids me tread no more upon't.
+It is ashamed to bear me. Friends, come hither.
+I am so lated in the world that I
+Have lost my way for ever. I have a ship
+Laden with gold. Take that, divide it. Fly,
 And make your peace with Caesar.
 
 ALL
-Fly! not we.
+Fly? Not we.
 
-MARK ANTONY
-I have fled myself; and have instructed cowards
-To run and show their shoulders. Friends, be gone;
+ANTONY
+I have fled myself, and have instructed cowards
+To run and show their shoulders. Friends, be gone.
 I have myself resolved upon a course
-Which has no need of you; be gone:
-My treasure's in the harbour, take it. O,
-I follow'd that I blush to look upon:
-My very hairs do mutiny; for the white
+Which has no need of you. Be gone.
+My treasure's in the harbour. Take it. O,
+I followed that I blush to look upon.
+My very hairs do mutiny, for the white
 Reprove the brown for rashness, and they them
-For fear and doting. Friends, be gone: you shall
+For fear and doting. Friends, be gone. You shall
 Have letters from me to some friends that will
 Sweep your way for you. Pray you, look not sad,
-Nor make replies of loathness: take the hint
-Which my despair proclaims; let that be left
-Which leaves itself: to the sea-side straightway:
+Nor make replies of loathness. Take the hint
+Which my despair proclaims. Let that be left
+Which leaves itself. To the sea-side straightway.
 I will possess you of that ship and treasure.
-Leave me, I pray, a little: pray you now:
-Nay, do so; for, indeed, I have lost command,
-Therefore I pray you: I'll see you by and by.
-Sits down
+Leave me, I pray, a little—pray you, now,
+Nay, do so; for indeed I have lost command.
+Therefore I pray you. I'll see you by and by.
 
-[Enter CLEOPATRA led by CHARMIAN and IRAS; EROS following]
+[Sits down.]
+
+[Enter Cleopatra led by Charmian, Iras and Eros.]
 
 EROS
-Nay, gentle madam, to him, comfort him.
+Nay, gentle madam, to him! Comfort him.
 
 IRAS
 Do, most dear queen.
 
 CHARMIAN
-Do! why: what else?
+Do! Why, what else?
 
 CLEOPATRA
 Let me sit down. O Juno!
 
-MARK ANTONY
+ANTONY
 No, no, no, no, no.
 
 EROS
 See you here, sir?
 
-MARK ANTONY
-O fie, fie, fie!
+ANTONY
+O, fie, fie, fie!
 
 CHARMIAN
-Madam!
+Madam.
 
 IRAS
 Madam, O good empress!
 
 EROS
-Sir, sir,-MARK ANTONY
-Yes, my lord, yes; he at Philippi kept
-His sword e'en like a dancer; while I struck
-The lean and wrinkled Cassius; and 'twas I
-That the mad Brutus ended: he alone
-Dealt on lieutenantry, and no practise had
-In the brave squares of war: yet now--No matter.
+Sir, sir!
+
+ANTONY
+Yes, my lord, yes. He at Philippi kept
+His sword e'en like a dancer, while I struck
+The lean and wrinkled Cassius, and 'twas I
+That the mad Brutus ended. He alone
+Dealt on lieutenantry, and no practice had
+In the brave squares of war. Yet now—no matter.
 
 CLEOPATRA
 Ah, stand by.
 
 EROS
-The queen, my lord, the queen.
+The Queen, my lord, the Queen!
 
 IRAS
-Go to him, madam, speak to him:
+Go to him, madam; speak to him.
 He is unqualitied with very shame.
 
 CLEOPATRA
-Well then, sustain him: O!
+Well then, sustain me. O!
 
 EROS
-Most noble sir, arise; the queen approaches:
-Her head's declined, and death will seize her, but
+Most noble sir, arise. The Queen approaches.
+Her head's declined, and death will seize her but
 Your comfort makes the rescue.
 
-MARK ANTONY
+ANTONY
 I have offended reputation,
 A most unnoble swerving.
 
 EROS
-Sir, the queen.
+Sir, the Queen.
 
-MARK ANTONY
-O, whither hast thou led me, Egypt? See,
+ANTONY
+O, whither hast thou led me, Egypt? See
 How I convey my shame out of thine eyes
 By looking back what I have left behind
-'Stroy'd in dishonour.
+'Stroyed in dishonour.
 
 CLEOPATRA
 O my lord, my lord,
 Forgive my fearful sails! I little thought
-You would have follow'd.
+You would have followed.
 
-MARK ANTONY
+ANTONY
 Egypt, thou knew'st too well
-My heart was to thy rudder tied by the strings,
-And thou shouldst tow me after: o'er my spirit
+My heart was to thy rudder tied by th' strings,
+And thou shouldst tow me after. O'er my spirit
 Thy full supremacy thou knew'st, and that
 Thy beck might from the bidding of the gods
 Command me.
@@ -3916,149 +3779,150 @@ Command me.
 CLEOPATRA
 O, my pardon!
 
-MARK ANTONY
+ANTONY
 Now I must
 To the young man send humble treaties, dodge
-And palter in the shifts of lowness; who
-With half the bulk o' the world play'd as I pleased,
+And palter in the shifts of lowness, who
+With half the bulk o' th' world played as I pleased,
 Making and marring fortunes. You did know
-How much you were my conqueror; and that
+How much you were my conqueror, and that
 My sword, made weak by my affection, would
 Obey it on all cause.
 
 CLEOPATRA
 Pardon, pardon!
 
-MARK ANTONY
+ANTONY
 Fall not a tear, I say; one of them rates
-All that is won and lost: give me a kiss;
-Even this repays me. We sent our schoolmaster;
-Is he come back? Love, I am full of lead.
-Some wine, within there, and our viands! Fortune knows
+All that is won and lost. Give me a kiss.
+Even this repays me.
+We sent our schoolmaster. Is he come back?
+Love, I am full of lead. Some wine
+Within there, and our viands! Fortune knows
 We scorn her most when most she offers blows.
 
-[Exeunt]$bk$, 616)
+[Exeunt.]$bk$, 604)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 24, $bk$Act 3, Scene 12: Egypt. Octavius Caesar's camp$bk$, $bk$[Enter OCTAVIUS CAESAR, DOLABELLA, THYREUS, with others]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 24, $bk$Act 3, Scene 12: Caesar's camp in Egypt$bk$, $bk$[Enter Caesar, Agrippa, Dolabella with others.]
 
-OCTAVIUS CAESAR
+CAESAR
 Let him appear that's come from Antony.
 Know you him?
 
 DOLABELLA
-Caesar, 'tis his schoolmaster:
-An argument that he is pluck'd, when hither
-He sends so poor a pinion off his wing,
+Caesar, 'tis his schoolmaster—
+An argument that he is plucked, when hither
+He sends so poor a pinion of his wing,
 Which had superfluous kings for messengers
 Not many moons gone by.
 
-[Enter EUPHRONIUS, ambassador from MARK ANTONY]
+[Enter Ambassador from Anthony.]
 
-OCTAVIUS CAESAR
+CAESAR
 Approach, and speak.
 
-EUPHRONIUS
-Such as I am, I come from Antony:
+AMBASSADOR
+Such as I am, I come from Antony.
 I was of late as petty to his ends
-As is the morn-dew on the myrtle-leaf
+As is the morn-dew on the myrtle leaf
 To his grand sea.
 
-OCTAVIUS CAESAR
-Be't so: declare thine office.
+CAESAR
+Be't so. Declare thine office.
 
-EUPHRONIUS
+AMBASSADOR
 Lord of his fortunes he salutes thee, and
-Requires to live in Egypt: which not granted,
-He lessens his requests; and to thee sues
+Requires to live in Egypt, which not granted,
+He lessens his requests, and to thee sues
 To let him breathe between the heavens and earth,
-A private man in Athens: this for him.
-Next, Cleopatra does confess thy greatness;
-Submits her to thy might; and of thee craves
+A private man in Athens. This for him.
+Next, Cleopatra does confess thy greatness,
+Submits her to thy might, and of thee craves
 The circle of the Ptolemies for her heirs,
 Now hazarded to thy grace.
 
-OCTAVIUS CAESAR
+CAESAR
 For Antony,
 I have no ears to his request. The queen
 Of audience nor desire shall fail, so she
 From Egypt drive her all-disgraced friend,
-Or take his life there: this if she perform,
+Or take his life there. This if she perform,
 She shall not sue unheard. So to them both.
 
-EUPHRONIUS
+AMBASSADOR
 Fortune pursue thee!
 
-OCTAVIUS CAESAR
+CAESAR
 Bring him through the bands.
 
-[Exit EUPHRONIUS [To THYREUS]]
+[Exit Ambassador, attended.]
 
-OCTAVIUS CAESAR
-To try eloquence, now 'tis time: dispatch;
-From Antony win Cleopatra: promise,
+CAESAR
+[To Thidias.] To try thy eloquence now 'tis time. Dispatch.
+From Antony win Cleopatra. Promise,
 And in our name, what she requires; add more,
-From thine invention, offers: women are not
-In their best fortunes strong; but want will perjure
-The ne'er touch'd vestal: try thy cunning, Thyreus;
+From thine invention, offers. Women are not
+In their best fortunes strong, but want will perjure
+The ne'er-touch'd vestal. Try thy cunning, Thidias;
 Make thine own edict for thy pains, which we
 Will answer as a law.
 
-THYREUS
+THIDIAS
 Caesar, I go.
 
-OCTAVIUS CAESAR
+CAESAR
 Observe how Antony becomes his flaw,
 And what thou think'st his very action speaks
 In every power that moves.
 
-THYREUS
+THIDIAS
 Caesar, I shall.
 
-[Exeunt]$bk$, 323)
+[Exeunt.]$bk$, 315)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 25, $bk$Act 3, Scene 13: Alexandria. Cleopatra's palace$bk$, $bk$[Enter CLEOPATRA, DOMITIUS ENOBARBUS, CHARMIAN, and IRAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 25, $bk$Act 3, Scene 13: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Enobarbus, Charmian and Iras.]
 
 CLEOPATRA
 What shall we do, Enobarbus?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Think, and die.
 
 CLEOPATRA
 Is Antony or we in fault for this?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Antony only, that would make his will
 Lord of his reason. What though you fled
 From that great face of war, whose several ranges
-Frighted each other? why should he follow?
+Frighted each other? Why should he follow?
 The itch of his affection should not then
-Have nick'd his captainship; at such a point,
+Have nicked his captainship, at such a point,
 When half to half the world opposed, he being
-The meered question: 'twas a shame no less
-Than was his loss, to course your flying flags,
+The mered question. 'Twas a shame no less
+Than was his loss, to course your flying flags
 And leave his navy gazing.
 
 CLEOPATRA
 Prithee, peace.
 
-[Enter MARK ANTONY with EUPHRONIUS, the Ambassador]
+[Enter the Ambassador with Antony.]
 
-MARK ANTONY
+ANTONY
 Is that his answer?
 
-EUPHRONIUS
+AMBASSADOR
 Ay, my lord.
 
-MARK ANTONY
-The queen shall then have courtesy, so she
+ANTONY
+The Queen shall then have courtesy, so she
 Will yield us up.
 
-EUPHRONIUS
+AMBASSADOR
 He says so.
 
-MARK ANTONY
-Let her know't.
+ANTONY
+Let her know't.—
 To the boy Caesar send this grizzled head,
 And he will fill thy wishes to the brim
 With principalities.
@@ -4066,133 +3930,129 @@ With principalities.
 CLEOPATRA
 That head, my lord?
 
-MARK ANTONY
-To him again: tell him he wears the rose
-Of youth upon him; from which the world should note
+ANTONY
+To him again. Tell him he wears the rose
+Of youth upon him, from which the world should note
 Something particular: his coin, ships, legions,
 May be a coward's; whose ministers would prevail
 Under the service of a child as soon
-As i' the command of Caesar: I dare him therefore
+As i' th' command of Caesar. I dare him therefore
 To lay his gay comparisons apart,
 And answer me declined, sword against sword,
-Ourselves alone. I'll write it: follow me.
+Ourselves alone. I'll write it. Follow me.
 
-[Exeunt MARK ANTONY and EUPHRONIUS]
+[Exeunt Antony and Ambassador.]
 
-DOMITIUS ENOBARBUS
-[Aside]
-Yes, like enough, high-battled Caesar will
-Unstate his happiness, and be staged to the show,
+ENOBARBUS
+Yes, like enough high-battled Caesar will
+Unstate his happiness, and be staged to th' show
 Against a sworder! I see men's judgments are
-A parcel of their fortunes; and things outward
-Do draw the inward quality after them,
+A parcel of their fortunes, and things outward
+Do draw the inward quality after them
 To suffer all alike. That he should dream,
 Knowing all measures, the full Caesar will
 Answer his emptiness! Caesar, thou hast subdued
 His judgment too.
 
-[Enter an Attendant]
+[Enter a Servant.]
 
-DOMITIUS ENOBARBUS
-Attendant
-A messenger from CAESAR.
+SERVANT
+A messenger from Caesar.
 
 CLEOPATRA
-What, no more ceremony? See, my women!
+What, no more ceremony? See, my women,
 Against the blown rose may they stop their nose
-That kneel'd unto the buds. Admit him, sir.
+That kneeled unto the buds. Admit him, sir.
 
-[Exit Attendant]
+[Exit Servant.]
 
-DOMITIUS ENOBARBUS
-[Aside]
-Mine honesty and I begin to square.
+ENOBARBUS
+[Aside.] Mine honesty and I begin to square.
 The loyalty well held to fools does make
-Our faith mere folly: yet he that can endure
-To follow with allegiance a fall'n lord
-Does conquer him that did his master conquer
-And earns a place i' the story.
+Our faith mere folly. Yet he that can endure
+To follow with allegiance a fallen lord
+Does conquer him that did his master conquer,
+And earns a place i' th' story.
 
-[Enter THYREUS]
+[Enter Thidias.]
 
 CLEOPATRA
 Caesar's will?
 
-THYREUS
+THIDIAS
 Hear it apart.
 
 CLEOPATRA
-None but friends: say boldly.
+None but friends. Say boldly.
 
-THYREUS
-So, haply, are they friends to Antony.
+THIDIAS
+So haply are they friends to Antony.
 
-DOMITIUS ENOBARBUS
-He needs as many, sir, as Caesar has;
+ENOBARBUS
+He needs as many, sir, as Caesar has,
 Or needs not us. If Caesar please, our master
-Will leap to be his friend: for us, you know,
-Whose he is we are, and that is, Caesar's.
+Will leap to be his friend. For us, you know
+Whose he is we are, and that is Caesar's.
 
-THYREUS
-So.
-Thus then, thou most renown'd: Caesar entreats,
-Not to consider in what case thou stand'st,
+THIDIAS
+So.—
+Thus then, thou most renowned: Caesar entreats
+Not to consider in what case thou stand'st
 Further than he is Caesar.
 
 CLEOPATRA
-Go on: right royal.
+Go on; right royal.
 
-THYREUS
+THIDIAS
 He knows that you embrace not Antony
-As you did love, but as you fear'd him.
+As you did love, but as you feared him.
 
 CLEOPATRA
 O!
 
-THYREUS
+THIDIAS
 The scars upon your honour, therefore, he
-Does pity, as constrained blemishes,
+Does pity as constrained blemishes,
 Not as deserved.
 
 CLEOPATRA
-He is a god, and knows
-What is most right: mine honour was not yielded,
-But conquer'd merely.
+He is a god and knows
+What is most right. Mine honour was not yielded,
+But conquered merely.
 
-DOMITIUS ENOBARBUS
-[Aside]
-To be sure of that,
-I will ask Antony. Sir, sir, thou art so leaky,
+ENOBARBUS
+[Aside.] To be sure of that,
+I will ask Antony. Sir, sir, thou art so leaky
 That we must leave thee to thy sinking, for
 Thy dearest quit thee.
 
-[Exit]
+[Exit Enobarbus.]
 
-THYREUS
+THIDIAS
 Shall I say to Caesar
-What you require of him? for he partly begs
-To be desired to give. It much would please him,
+What you require of him? For he partly begs
+To be desired to give. It much would please him
 That of his fortunes you should make a staff
-To lean upon: but it would warm his spirits,
+To lean upon. But it would warm his spirits
 To hear from me you had left Antony,
-And put yourself under his shrowd,
+And put yourself under his shroud,
 The universal landlord.
 
 CLEOPATRA
 What's your name?
 
-THYREUS
-My name is Thyreus.
+THIDIAS
+My name is Thidias.
 
 CLEOPATRA
 Most kind messenger,
-Say to great Caesar this: in deputation
-I kiss his conquering hand: tell him, I am prompt
-To lay my crown at 's feet, and there to kneel:
-Tell him from his all-obeying breath I hear
+Say to great Caesar this in deputation:
+I kiss his conqu'ring hand. Tell him I am prompt
+To lay my crown at's feet, and there to kneel.
+Tell him, from his all-obeying breath I hear
 The doom of Egypt.
 
-THYREUS
+THIDIAS
 'Tis your noblest course.
 Wisdom and fortune combating together,
 If that the former dare but what it can,
@@ -4202,368 +4062,361 @@ My duty on your hand.
 CLEOPATRA
 Your Caesar's father oft,
 When he hath mused of taking kingdoms in,
-Bestow'd his lips on that unworthy place,
-As it rain'd kisses.
+Bestowed his lips on that unworthy place
+As it rained kisses.
 
-[Re-enter MARK ANTONY and DOMITIUS ENOBARBUS]
+[Enter Antony and Enobarbus.]
 
-MARK ANTONY
+ANTONY
 Favours, by Jove that thunders!
 What art thou, fellow?
 
-THYREUS
+THIDIAS
 One that but performs
-The bidding of the fullest man, and worthiest
-To have command obey'd.
+The bidding of the fullest man and worthiest
+To have command obeyed.
 
-DOMITIUS ENOBARBUS
-[Aside]
-You will be whipp'd.
+ENOBARBUS
+[Aside.] You will be whipped.
 
-MARK ANTONY
-Approach, there! Ah, you kite! Now, gods
-and devils!
-Authority melts from me: of late, when I cried 'Ho!'
-Like boys unto a muss, kings would start forth,
-And cry 'Your will?' Have you no ears? I am
+ANTONY
+Approach there.—Ah, you kite!—Now, gods and devils,
+Authority melts from me. Of late when I cried “Ho!”
+Like boys unto a muss, kings would start forth
+And cry “Your will?” Have you no ears? I am
 Antony yet.
 
-[Enter Attendants]
+[Enter Servants.]
 
-MARK ANTONY
-Take hence this Jack, and whip him.
+ANTONY
+Take hence this jack and whip him.
 
-DOMITIUS ENOBARBUS
-[Aside]
+ENOBARBUS
 'Tis better playing with a lion's whelp
 Than with an old one dying.
 
-MARK ANTONY
+ANTONY
 Moon and stars!
 Whip him. Were't twenty of the greatest tributaries
 That do acknowledge Caesar, should I find them
-So saucy with the hand of she here,--what's her name,
+So saucy with the hand of she here—what's her name
 Since she was Cleopatra? Whip him, fellows,
-Till, like a boy, you see him cringe his face,
-And whine aloud for mercy: take him hence.
+Till like a boy you see him cringe his face
+And whine aloud for mercy. Take him hence.
 
-THYREUS
-Mark Antony!
+THIDIAS
+Mark Antony—
 
-MARK ANTONY
-Tug him away: being whipp'd,
-Bring him again: this Jack of Caesar's shall
+ANTONY
+Tug him away. Being whipp'd,
+Bring him again. This jack of Caesar's shall
 Bear us an errand to him.
 
-[Exeunt Attendants with THYREUS]
+[Exeunt Servants with Thidias.]
 
-MARK ANTONY
-You were half blasted ere I knew you: ha!
-Have I my pillow left unpress'd in Rome,
+ANTONY
+You were half blasted ere I knew you. Ha!
+Have I my pillow left unpressed in Rome,
 Forborne the getting of a lawful race,
 And by a gem of women, to be abused
 By one that looks on feeders?
 
 CLEOPATRA
-Good my lord,-MARK ANTONY
-You have been a boggler ever:
-But when we in our viciousness grow hard-O misery on't!--the wise gods seel our eyes;
-In our own filth drop our clear judgments; make us
-Adore our errors; laugh at's, while we strut
+Good my lord—
+
+ANTONY
+You have been a boggler ever.
+But when we in our viciousness grow hard—
+O misery on't!—the wise gods seal our eyes,
+In our own filth drop our clear judgments, make us
+Adore our errors, laugh at's while we strut
 To our confusion.
 
 CLEOPATRA
 O, is't come to this?
 
-MARK ANTONY
+ANTONY
 I found you as a morsel cold upon
 Dead Caesar's trencher; nay, you were a fragment
-Of Cneius Pompey's; besides what hotter hours,
-Unregister'd in vulgar fame, you have
-Luxuriously pick'd out: for, I am sure,
+Of Gneius Pompey's, besides what hotter hours,
+Unregistered in vulgar fame, you have
+Luxuriously pick'd out. For I am sure,
 Though you can guess what temperance should be,
 You know not what it is.
 
 CLEOPATRA
 Wherefore is this?
 
-MARK ANTONY
+ANTONY
 To let a fellow that will take rewards
-And say 'God quit you!' be familiar with
-My playfellow, your hand; this kingly seal
-And plighter of high hearts! O, that I were
+And say “God quit you!” be familiar with
+My playfellow, your hand, this kingly seal
+And plighter of high hearts! O that I were
 Upon the hill of Basan, to outroar
-The horned herd! for I have savage cause;
-And to proclaim it civilly, were like
-A halter'd neck which does the hangman thank
+The horned herd! For I have savage cause,
+And to proclaim it civilly were like
+A haltered neck which does the hangman thank
 For being yare about him.
 
-[Re-enter Attendants with THYREUS]
+[Enter a Servant with Thidias.]
 
-MARK ANTONY
-Is he whipp'd?
+ANTONY
+Is he whipped?
 
-FIRST ATTENDANT
+SERVANT
+Soundly, my lord.
 
+ANTONY
+Cried he? And begged he pardon?
 
-[Soundly, my lord.]
-
-MARK ANTONY
-Cried he? and begg'd a' pardon?
-
-FIRST ATTENDANT
+SERVANT
 He did ask favour.
 
-MARK ANTONY
+ANTONY
 If that thy father live, let him repent
 Thou wast not made his daughter; and be thou sorry
 To follow Caesar in his triumph, since
-Thou hast been whipp'd for following him: henceforth
-The white hand of a lady fever thee,
-Shake thou to look on 't. Get thee back to Caesar,
-Tell him thy entertainment: look, thou say
+Thou hast been whipped for following him. Henceforth
+The white hand of a lady fever thee;
+Shake thou to look on't. Get thee back to Caesar;
+Tell him thy entertainment. Look thou say
 He makes me angry with him; for he seems
 Proud and disdainful, harping on what I am,
-Not what he knew I was: he makes me angry;
+Not what he knew I was. He makes me angry,
 And at this time most easy 'tis to do't,
-When my good stars, that were my former guides,
-Have empty left their orbs, and shot their fires
-Into the abysm of hell. If he mislike
+When my good stars that were my former guides
+Have empty left their orbs and shot their fires
+Into th' abysm of hell. If he mislike
 My speech and what is done, tell him he has
 Hipparchus, my enfranched bondman, whom
 He may at pleasure whip, or hang, or torture,
-As he shall like, to quit me: urge it thou:
-Hence with thy stripes, begone!
+As he shall like, to quit me. Urge it thou.
+Hence with thy stripes, be gone.
 
-[Exit THYREUS]
+[Exit Thidias.]
 
 CLEOPATRA
 Have you done yet?
 
-MARK ANTONY
-Alack, our terrene moon
-Is now eclipsed; and it portends alone
-The fall of Antony!
+ANTONY
+Alack, our terrene moon is now eclipsed,
+And it portends alone the fall of Antony.
 
 CLEOPATRA
 I must stay his time.
 
-MARK ANTONY
+ANTONY
 To flatter Caesar, would you mingle eyes
 With one that ties his points?
 
 CLEOPATRA
 Not know me yet?
 
-MARK ANTONY
+ANTONY
 Cold-hearted toward me?
 
 CLEOPATRA
 Ah, dear, if I be so,
-From my cold heart let heaven engender hail,
-And poison it in the source; and the first stone
-Drop in my neck: as it determines, so
-Dissolve my life! The next Caesarion smite!
-Till by degrees the memory of my womb,
+From my cold heart let heaven engender hail
+And poison it in the source, and the first stone
+Drop in my neck; as it determines, so
+Dissolve my life! The next Caesarion smite,
+Till, by degrees the memory of my womb,
 Together with my brave Egyptians all,
 By the discandying of this pelleted storm,
 Lie graveless, till the flies and gnats of Nile
 Have buried them for prey!
 
-MARK ANTONY
+ANTONY
 I am satisfied.
-Caesar sits down in Alexandria; where
+Caesar sits down in Alexandria, where
 I will oppose his fate. Our force by land
-Hath nobly held; our sever'd navy too
-Have knit again, and fleet, threatening most sea-like.
+Hath nobly held; our severed navy too
+Have knit again, and fleet, threat'ning most sea-like.
 Where hast thou been, my heart? Dost thou hear, lady?
 If from the field I shall return once more
-To kiss these lips, I will appear in blood;
-I and my sword will earn our chronicle:
+To kiss these lips, I will appear in blood.
+I and my sword will earn our chronicle.
 There's hope in't yet.
 
 CLEOPATRA
 That's my brave lord!
 
-MARK ANTONY
-I will be treble-sinew'd, hearted, breathed,
-And fight maliciously: for when mine hours
+ANTONY
+I will be treble-sinewed, hearted, breathed,
+And fight maliciously. For when mine hours
 Were nice and lucky, men did ransom lives
-Of me for jests; but now I'll set my teeth,
+Of me for jests. But now I'll set my teeth
 And send to darkness all that stop me. Come,
-Let's have one other gaudy night: call to me
-All my sad captains; fill our bowls once more;
+Let's have one other gaudy night. Call to me
+All my sad captains. Fill our bowls once more
 Let's mock the midnight bell.
 
 CLEOPATRA
-It is my birth-day:
-I had thought to have held it poor: but, since my lord
+It is my birthday.
+I had thought t'have held it poor, but since my lord
 Is Antony again, I will be Cleopatra.
 
-MARK ANTONY
+ANTONY
 We will yet do well.
 
 CLEOPATRA
 Call all his noble captains to my lord.
 
-MARK ANTONY
-Do so, we'll speak to them; and to-night I'll force
-The wine peep through their scars. Come on, my queen;
-There's sap in't yet. The next time I do fight,
-I'll make death love me; for I will contend
+ANTONY
+Do so; we'll speak to them; and tonight I'll force
+The wine peep through their scars. Come on, my queen,
+There's sap in't yet. The next time I do fight
+I'll make Death love me, for I will contend
 Even with his pestilent scythe.
 
-[Exeunt all but DOMITIUS ENOBARBUS]
+[Exeunt all but Enobarbus.]
 
-DOMITIUS ENOBARBUS
-Now he'll outstare the lightning. To be furious,
-Is to be frighted out of fear; and in that mood
-The dove will peck the estridge; and I see still,
+ENOBARBUS
+Now he'll outstare the lightning. To be furious
+Is to be frighted out of fear, and in that mood
+The dove will peck the estridge; and I see still
 A diminution in our captain's brain
-Restores his heart: when valour preys on reason,
+Restores his heart. When valour preys on reason,
 It eats the sword it fights with. I will seek
 Some way to leave him.
 
-[Exit]$bk$, 1795)
+[Exit.]$bk$, 1743)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 26, $bk$Act 4, Scene 1: Before Alexandria. Octavius Caesar's camp$bk$, $bk$[Enter OCTAVIUS CAESAR, AGRIPPA, and MECAENAS, with his Army; OCTAVIUS CAESAR reading a letter]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 26, $bk$Act 4, Scene 1: Caesar's Camp at Alexandria$bk$, $bk$[Enter Caesar, Agrippa, and Maecenas, with his army.  Caesar reading a letter.]
 
-OCTAVIUS CAESAR
-He calls me boy; and chides, as he had power
-To beat me out of Egypt; my messenger
-He hath whipp'd with rods; dares me to personal combat,
-Caesar to Antony: let the old ruffian know
+CAESAR
+He calls me boy, and chides as he had power
+To beat me out of Egypt. My messenger
+He hath whipped with rods; dares me to personal combat,
+Caesar to Antony. Let the old ruffian know
 I have many other ways to die; meantime
 Laugh at his challenge.
 
-MECAENAS
+MAECENAS
 Caesar must think,
 When one so great begins to rage, he's hunted
 Even to falling. Give him no breath, but now
-Make boot of his distraction: never anger
+Make boot of his distraction. Never anger
 Made good guard for itself.
 
-OCTAVIUS CAESAR
+CAESAR
 Let our best heads
-Know, that to-morrow the last of many battles
-We mean to fight: within our files there are,
+Know that tomorrow the last of many battles
+We mean to fight. Within our files there are,
 Of those that served Mark Antony but late,
-Enough to fetch him in. See it done:
+Enough to fetch him in. See it done,
 And feast the army; we have store to do't,
-And they have earn'd the waste. Poor Antony!
+And they have earned the waste. Poor Antony!
 
-[Exeunt]$bk$, 156)
+[Exeunt.]$bk$, 151)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 27, $bk$Act 4, Scene 2: Alexandria. Cleopatra's palace$bk$, $bk$[Enter MARK ANTONY, CLEOPATRA, DOMITIUS ENOBARBUS, CHARMIAN, IRAS, ALEXAS, with others]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 27, $bk$Act 4, Scene 2: Alexandria. A Room in the$bk$, $bk$[Enter Antony, Cleopatra, Enobarbus, Charmian, Iras, Alexas with others.]
 
-MARK ANTONY
-He will not fight with me, Domitius.
+ANTONY
+He will not fight with me, Domitius?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 No.
 
-MARK ANTONY
+ANTONY
 Why should he not?
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 He thinks, being twenty times of better fortune,
 He is twenty men to one.
 
-MARK ANTONY
-To-morrow, soldier,
-By sea and land I'll fight: or I will live,
+ANTONY
+Tomorrow, soldier,
+By sea and land I'll fight. Or I will live,
 Or bathe my dying honour in the blood
 Shall make it live again. Woo't thou fight well?
 
-DOMITIUS ENOBARBUS
-I'll strike, and cry 'Take all.'
+ENOBARBUS
+I'll strike, and cry “Take all.”
 
-MARK ANTONY
-Well said; come on.
-Call forth my household servants: let's to-night
-Be bounteous at our meal.
+ANTONY
+Well said. Come on.
+Call forth my household servants. Let's tonight
+Be bounteous at our meal.—
 
-[Enter three or four Servitors]
+[Enter Servants.]
 
-MARK ANTONY
-Give me thy hand,
-Thou hast been rightly honest;--so hast thou;-Thou,--and thou,--and thou:--you have served me well,
+ANTONY
+Give me thy hand.
+Thou has been rightly honest; so hast thou,
+Thou, and thou, and thou. You have served me well,
 And kings have been your fellows.
 
 CLEOPATRA
-[Aside to DOMITIUS ENOBARBUS]
-What means this?
+[Aside to Enobarbus.] What means this?
 
-DOMITIUS ENOBARBUS
-[Aside to CLEOPATRA]
-'Tis one of those odd
-tricks which sorrow shoots
+ENOBARBUS
+[Aside to Cleopatra.] 'Tis one of those odd tricks which sorrow
+shoots
 Out of the mind.
 
-MARK ANTONY
+ANTONY
 And thou art honest too.
 I wish I could be made so many men,
-And all of you clapp'd up together in
+And all of you clapped up together in
 An Antony, that I might do you service
 So good as you have done.
 
-ALL
+ALL THE SERVANTS
 The gods forbid!
 
-MARK ANTONY
-Well, my good fellows, wait on me to-night:
-Scant not my cups; and make as much of me
-As when mine empire was your fellow too,
-And suffer'd my command.
+ANTONY
+Well, my good fellows, wait on me tonight.
+Scant not my cups, and make as much of me
+As when mine empire was your fellow too
+And suffered my command.
 
 CLEOPATRA
-[Aside to DOMITIUS ENOBARBUS]
-What does he mean?
+[Aside to Enobarbus.] What does he mean?
 
-DOMITIUS ENOBARBUS
-[Aside to CLEOPATRA]
-To make his followers weep.
+ENOBARBUS
+[Aside to Cleopatra.] To make his followers weep.
 
-MARK ANTONY
-Tend me to-night;
-May be it is the period of your duty:
-Haply you shall not see me more; or if,
-A mangled shadow: perchance to-morrow
+ANTONY
+Tend me tonight;
+May be it is the period of your duty.
+Haply you shall not see me more, or if,
+A mangled shadow. Perchance tomorrow
 You'll serve another master. I look on you
 As one that takes his leave. Mine honest friends,
-I turn you not away; but, like a master
-Married to your good service, stay till death:
-Tend me to-night two hours, I ask no more,
+I turn you not away, but, like a master
+Married to your good service, stay till death.
+Tend me tonight two hours, I ask no more,
 And the gods yield you for't!
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 What mean you, sir,
-To give them this discomfort? Look, they weep;
-And I, an ass, am onion-eyed: for shame,
+To give them this discomfort? Look, they weep,
+And I, an ass, am onion-eyed. For shame,
 Transform us not to women.
 
-MARK ANTONY
+ANTONY
 Ho, ho, ho!
-Now the witch take me, if I meant it thus!
-Grace grow where those drops fall!
-My hearty friends,
-You take me in too dolorous a sense;
-For I spake to you for your comfort; did desire you
-To burn this night with torches: know, my hearts,
-I hope well of to-morrow; and will lead you
+Now the witch take me if I meant it thus!
+Grace grow where those drops fall! My hearty friends,
+You take me in too dolorous a sense,
+For I spake to you for your comfort, did desire you
+To burn this night with torches. Know, my hearts,
+I hope well of tomorrow, and will lead you
 Where rather I'll expect victorious life
 Than death and honour. Let's to supper, come,
 And drown consideration.
 
-[Exeunt]$bk$, 448)
+[Exeunt.]$bk$, 420)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 28, $bk$Act 4, Scene 3: The same. Before the palace$bk$, $bk$[Enter two Soldiers to their guard]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 28, $bk$Act 4, Scene 3: Alexandria. Before the$bk$, $bk$[Enter a Company of Soldiers.]
 
 FIRST SOLDIER
-Brother, good night: to-morrow is the day.
+Brother, good night. Tomorrow is the day.
 
 SECOND SOLDIER
-It will determine one way: fare you well.
+It will determine one way. Fare you well.
 Heard you of nothing strange about the streets?
 
 FIRST SOLDIER
@@ -4575,28 +4428,28 @@ Belike 'tis but a rumour. Good night to you.
 FIRST SOLDIER
 Well, sir, good night.
 
-[Enter two other Soldiers]
+[Enter two other Soldiers.]
 
 SECOND SOLDIER
 Soldiers, have careful watch.
 
 THIRD SOLDIER
 And you. Good night, good night.
-They place themselves in every corner of the stage
 
-FOURTH SOLDIER
-Here we: and if to-morrow
+[They place themselves in every corner of the stage.]
+
+SECOND SOLDIER
+Here we. And if tomorrow
 Our navy thrive, I have an absolute hope
 Our landmen will stand up.
 
-THIRD SOLDIER
-'Tis a brave army,
-And full of purpose.
+FIRST SOLDIER
+'Tis a brave army, and full of purpose.
 
-[Music of the hautboys as under the stage]
+[Music of the hautboys under the stage.]
 
-FOURTH SOLDIER
-Peace! what noise?
+SECOND SOLDIER
+Peace, what noise?
 
 FIRST SOLDIER
 List, list!
@@ -4605,9 +4458,7 @@ SECOND SOLDIER
 Hark!
 
 FIRST SOLDIER
-
-
-[Music i' the air.]
+Music i' th' air.
 
 THIRD SOLDIER
 Under the earth.
@@ -4619,73 +4470,70 @@ THIRD SOLDIER
 No.
 
 FIRST SOLDIER
-Peace, I say!
-What should this mean?
+Peace, I say! What should this mean?
 
 SECOND SOLDIER
 'Tis the god Hercules, whom Antony loved,
 Now leaves him.
 
 FIRST SOLDIER
-Walk; let's see if other watchmen
-Do hear what we do?
+Walk. Let's see if other watchmen
+Do hear what we do.
 
-[They advance to another post]
+[They advance to another post.]
 
 SECOND SOLDIER
 How now, masters!
 
 ALL
-[Speaking together]
-How now!
-How now! do you hear this?
+How now! How now! Do you hear this?
 
 FIRST SOLDIER
-Ay; is't not strange?
+Ay. Is't not strange?
 
 THIRD SOLDIER
-Do you hear, masters? do you hear?
+Do you hear, masters? Do you hear?
 
 FIRST SOLDIER
-Follow the noise so far as we have quarter;
+Follow the noise so far as we have quarter.
 Let's see how it will give off.
 
 ALL
 Content. 'Tis strange.
 
-[Exeunt]$bk$, 249)
+[Exeunt.]$bk$, 243)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 29, $bk$Act 4, Scene 4: The same. A room in the palace$bk$, $bk$[Enter MARK ANTONY and CLEOPATRA, CHARMIAN, and others attending]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 29, $bk$Act 4, Scene 4: Alexandria. A Room in the$bk$, $bk$[Enter Antony and Cleopatra with others.]
 
-MARK ANTONY
-Eros! mine armour, Eros!
+ANTONY
+Eros! Mine armour, Eros!
 
 CLEOPATRA
 Sleep a little.
 
-MARK ANTONY
-No, my chuck. Eros, come; mine armour, Eros!
+ANTONY
+No, my chuck.—Eros! Come, mine armour, Eros!
 
-[Enter EROS with armour]
+[Enter Eros with armour.]
 
-MARK ANTONY
-Come good fellow, put mine iron on:
-If fortune be not ours to-day, it is
-Because we brave her: come.
+ANTONY
+Come, good fellow, put thine iron on.
+If fortune be not ours today, it is
+Because we brave her. Come.
 
 CLEOPATRA
 Nay, I'll help too.
 What's this for?
 
-MARK ANTONY
-Ah, let be, let be! thou art
-The armourer of my heart: false, false; this, this.
+ANTONY
+Ah, let be, let be! Thou art
+The armourer of my heart. False, false. This, this!
 
 CLEOPATRA
-Sooth, la, I'll help: thus it must be.
+Sooth, la, I'll help. Thus it must be.
 
-MARK ANTONY
-Well, well;
+ANTONY
+Well, well,
 We shall thrive now. Seest thou, my good fellow?
 Go put on thy defences.
 
@@ -4695,57 +4543,53 @@ Briefly, sir.
 CLEOPATRA
 Is not this buckled well?
 
-MARK ANTONY
-Rarely, rarely:
+ANTONY
+Rarely, rarely.
 He that unbuckles this, till we do please
 To daff't for our repose, shall hear a storm.
-Thou fumblest, Eros; and my queen's a squire
-More tight at this than thou: dispatch. O love,
-That thou couldst see my wars to-day, and knew'st
-The royal occupation! thou shouldst see
+Thou fumblest, Eros, and my queen's a squire
+More tight at this than thou. Dispatch. O love,
+That thou couldst see my wars today, and knew'st
+The royal occupation, thou shouldst see
 A workman in't.
 
-[Enter an armed Soldier]
+[Enter an Officer, armed.]
 
-MARK ANTONY
-Good morrow to thee; welcome:
-Thou look'st like him that knows a warlike charge:
-To business that we love we rise betime,
+ANTONY
+Good morrow to thee. Welcome.
+Thou look'st like him that knows a warlike charge.
+To business that we love we rise betime
 And go to't with delight.
 
-SOLDIER
+OFFICER
 A thousand, sir,
-Early though't be, have on their riveted trim,
+Early though't be, have on their riveted trim
 And at the port expect you.
 
-[Shout. Trumpets flourish]
+[Shout. Trumpets flourish.]
 
-[Enter Captains and Soldiers]
+[Enter other Captains and Soldiers.]
 
-SOLDIER
-Captain
+CAPTAIN
 The morn is fair. Good morrow, general.
 
 ALL
 Good morrow, general.
 
-MARK ANTONY
-'Tis well blown, lads:
+ANTONY
+'Tis well blown, lads.
 This morning, like the spirit of a youth
 That means to be of note, begins betimes.
-So, so; come, give me that: this way; well said.
-Fare thee well, dame, whate'er becomes of me:
-This is a soldier's kiss: rebukeable
+So, so. Come, give me that. This way. Well said.
+Fare thee well, dame.
+Whate'er becomes of me,
+This is a soldier's kiss. [Kisses her.] Rebukeable
+And worthy shameful check it were, to stand
+On more mechanic compliment. I'll leave thee
+Now like a man of steel.—You that will fight,
+Follow me close, I'll bring you to't. Adieu.
 
-[Kisses her]
-
-MARK ANTONY
-And worthy shameful cheque it were, to stand
-On more mechanic compliment; I'll leave thee
-Now, like a man of steel. You that will fight,
-Follow me close; I'll bring you to't. Adieu.
-
-[Exeunt MARK ANTONY, EROS, Captains, and Soldiers]
+[Exeunt Antony, Eros, Captains and Soldiers.]
 
 CHARMIAN
 Please you, retire to your chamber.
@@ -4754,36 +4598,36 @@ CLEOPATRA
 Lead me.
 He goes forth gallantly. That he and Caesar might
 Determine this great war in single fight!
-Then Antony,--but now--Well, on.
+Then Antony—but now—. Well, on.
 
-[Exeunt]$bk$, 369)
+[Exeunt.]$bk$, 353)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 30, $bk$Act 4, Scene 5: Alexandria. Mark Antony's camp$bk$, $bk$[Trumpets sound. Enter MARK ANTONY and EROS; a Soldier meeting them]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 30, $bk$Act 4, Scene 5: Antony's camp near$bk$, $bk$[Trumpets sound. Enter Antony and Eros, a Soldier meeting them.]
 
 SOLDIER
 The gods make this a happy day to Antony!
 
-MARK ANTONY
-Would thou and those thy scars had once prevail'd
+ANTONY
+Would thou and those thy scars had once prevailed
 To make me fight at land!
 
 SOLDIER
 Hadst thou done so,
-The kings that have revolted, and the soldier
-That has this morning left thee, would have still
-Follow'd thy heels.
+The kings that have revolted and the soldier
+That has this morning left thee would have still
+Followed thy heels.
 
-MARK ANTONY
+ANTONY
 Who's gone this morning?
 
 SOLDIER
-Who!
-One ever near thee: call for Enobarbus,
-He shall not hear thee; or from Caesar's camp
-Say 'I am none of thine.'
+Who?
+One ever near thee. Call for Enobarbus,
+He shall not hear thee, or from Caesar's camp
+Say “I am none of thine.”
 
-MARK ANTONY
-What say'st thou?
+ANTONY
+What sayest thou?
 
 SOLDIER
 Sir,
@@ -4793,664 +4637,655 @@ EROS
 Sir, his chests and treasure
 He has not with him.
 
-MARK ANTONY
+ANTONY
 Is he gone?
 
 SOLDIER
 Most certain.
 
-MARK ANTONY
-Go, Eros, send his treasure after; do it;
-Detain no jot, I charge thee: write to him-I will subscribe--gentle adieus and greetings;
+ANTONY
+Go, Eros, send his treasure after. Do it.
+Detain no jot, I charge thee. Write to him—
+I will subscribe—gentle adieus and greetings.
 Say that I wish he never find more cause
 To change a master. O, my fortunes have
-Corrupted honest men! Dispatch.--Enobarbus!
+Corrupted honest men! Dispatch.—Enobarbus!
 
-[Exeunt]$bk$, 173)
+[Exeunt.]$bk$, 166)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 31, $bk$Act 4, Scene 6: Alexandria. Octavius Caesar's camp$bk$, $bk$[Flourish. Enter OCTAVIUS CAESAR, AGRIPPA, with DOMITIUS ENOBARBUS, and others]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 31, $bk$Act 4, Scene 6: Alexandria. Caesar's camp$bk$, $bk$[Flourish. Enter Agrippa, Caesar with Enobarbus and Dolabella.]
 
-OCTAVIUS CAESAR
-Go forth, Agrippa, and begin the fight:
+CAESAR
+Go forth, Agrippa, and begin the fight.
 Our will is Antony be took alive;
 Make it so known.
 
 AGRIPPA
 Caesar, I shall.
 
-[Exit]
+[Exit.]
 
-OCTAVIUS CAESAR
-The time of universal peace is near:
-Prove this a prosperous day, the three-nook'd world
+CAESAR
+The time of universal peace is near.
+Prove this a prosp'rous day, the three-nooked world
 Shall bear the olive freely.
 
-[Enter a Messenger]
+[Enter a Messenger.]
 
 MESSENGER
 Antony
 Is come into the field.
 
-OCTAVIUS CAESAR
+CAESAR
 Go charge Agrippa
-Plant those that have revolted in the van,
+Plant those that have revolted in the van
 That Antony may seem to spend his fury
 Upon himself.
 
-[Exeunt all but DOMITIUS ENOBARBUS]
+[Exeunt Caesar and his Train.]
 
-DOMITIUS ENOBARBUS
-Alexas did revolt; and went to Jewry on
-Affairs of Antony; there did persuade
-Great Herod to incline himself to Caesar,
-And leave his master Antony: for this pains
-Caesar hath hang'd him. Canidius and the rest
-That fell away have entertainment, but
-No honourable trust. I have done ill;
-Of which I do accuse myself so sorely,
+ENOBARBUS
+Alexas did revolt and went to Jewry on
+Affairs of Antony; there did dissuade
+Great Herod to incline himself to Caesar
+And leave his master Antony. For this pains
+Caesar hath hanged him. Canidius and the rest
+That fell away have entertainment but
+No honourable trust. I have done ill,
+Of which I do accuse myself so sorely
 That I will joy no more.
 
-[Enter a Soldier of CAESAR's]
+[Enter a Soldier of Caesar's.]
 
 SOLDIER
 Enobarbus, Antony
 Hath after thee sent all thy treasure, with
-His bounty overplus: the messenger
-Came on my guard; and at thy tent is now
+His bounty overplus. The messenger
+Came on my guard, and at thy tent is now
 Unloading of his mules.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I give it you.
 
 SOLDIER
 Mock not, Enobarbus.
-I tell you true: best you safed the bringer
-Out of the host; I must attend mine office,
+I tell you true. Best you safed the bringer
+Out of the host. I must attend mine office,
 Or would have done't myself. Your emperor
 Continues still a Jove.
 
-[Exit]
+[Exit.]
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 I am alone the villain of the earth,
 And feel I am so most. O Antony,
 Thou mine of bounty, how wouldst thou have paid
 My better service, when my turpitude
-Thou dost so crown with gold! This blows my heart:
+Thou dost so crown with gold! This blows my heart.
 If swift thought break it not, a swifter mean
-Shall outstrike thought: but thought will do't, I feel.
-I fight against thee! No: I will go seek
+Shall outstrike thought, but thought will do't, I feel.
+I fight against thee! No, I will go seek
 Some ditch wherein to die; the foul'st best fits
 My latter part of life.
 
-[Exit]$bk$, 322)
+[Exit.]$bk$, 314)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 32, $bk$Act 4, Scene 7: Field of battle between the camps$bk$, $bk$[Alarum. Drums and trumpets. Enter AGRIPPA and others]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 32, $bk$Act 4, Scene 7: Field of battle between the$bk$, $bk$[Alarum. Drums and Trumpets. Enter Agrippa and others.]
 
 AGRIPPA
-Retire, we have engaged ourselves too far:
+Retire! We have engaged ourselves too far.
 Caesar himself has work, and our oppression
 Exceeds what we expected.
 
-[Exeunt]
+[Exeunt.]
 
-[Alarums. Enter MARK ANTONY and SCARUS wounded]
+[Alarums. Enter Antony and Scarus wounded.]
 
 SCARUS
 O my brave emperor, this is fought indeed!
 Had we done so at first, we had droven them home
 With clouts about their heads.
 
-MARK ANTONY
+ANTONY
 Thou bleed'st apace.
 
 SCARUS
 I had a wound here that was like a T,
 But now 'tis made an H.
 
-MARK ANTONY
+[Sounds retreat far off.]
+
+ANTONY
 They do retire.
 
 SCARUS
-We'll beat 'em into bench-holes: I have yet
+We'll beat 'em into bench-holes. I have yet
 Room for six scotches more.
 
-[Enter EROS]
+[Enter Eros.]
 
 EROS
 They are beaten, sir, and our advantage serves
 For a fair victory.
 
 SCARUS
-Let us score their backs,
-And snatch 'em up, as we take hares, behind:
+Let us score their backs
+And snatch 'em up as we take hares, behind.
 'Tis sport to maul a runner.
 
-MARK ANTONY
+ANTONY
 I will reward thee
-Once for thy spritely comfort, and ten-fold
+Once for thy sprightly comfort, and tenfold
 For thy good valour. Come thee on.
 
 SCARUS
 I'll halt after.
 
-[Exeunt]$bk$, 164)
+[Exeunt.]$bk$, 163)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 33, $bk$Act 4, Scene 8: Under the walls of Alexandria$bk$, $bk$[Alarum. Enter MARK ANTONY, in a march; SCARUS, with others]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 33, $bk$Act 4, Scene 8: Under the Walls of$bk$, $bk$[Alarum. Enter Antony again in a march; Scarus with others.]
 
-MARK ANTONY
-We have beat him to his camp: run one before,
-And let the queen know of our gests. To-morrow,
-Before the sun shall see 's, we'll spill the blood
-That has to-day escaped. I thank you all;
+ANTONY
+We have beat him to his camp. Run one before
+And let the Queen know of our gests.
+Tomorrow,
+Before the sun shall see's, we'll spill the blood
+That has today escaped. I thank you all,
 For doughty-handed are you, and have fought
-Not as you served the cause, but as 't had been
-Each man's like mine; you have shown all Hectors.
-
-[Enter the city, clip your wives, your friends,]
-
-MARK ANTONY
+Not as you served the cause, but as't had been
+Each man's like mine. You have shown all Hectors.
+Enter the city, clip your wives, your friends,
 Tell them your feats; whilst they with joyful tears
-Wash the congealment from your wounds, and kiss
-The honour'd gashes whole.
-To SCARUS
-Give me thy hand
+Wash the congealment from your wounds and kiss
+The honoured gashes whole.
 
-[Enter CLEOPATRA, attended]
+[Enter Cleopatra.]
 
-MARK ANTONY
+ANTONY
+[To Scarus.] Give me thy hand.
 To this great fairy I'll commend thy acts,
-Make her thanks bless thee.
-To CLEOPATRA
-O thou day o' the world,
-Chain mine arm'd neck; leap thou, attire and all,
+Make her thanks bless thee. O thou day o' th' world,
+Chain mine armed neck. Leap thou, attire and all,
 Through proof of harness to my heart, and there
-Ride on the pants triumphing!
+Ride on the pants triumphing.
 
 CLEOPATRA
 Lord of lords!
-O infinite virtue, comest thou smiling from
+O infinite virtue, com'st thou smiling from
 The world's great snare uncaught?
 
-MARK ANTONY
-My nightingale,
-We have beat them to their beds. What, girl!
-though grey
+ANTONY
+Mine nightingale,
+We have beat them to their beds. What, girl! Though grey
 Do something mingle with our younger brown, yet ha' we
-A brain that nourishes our nerves, and can
-Get goal for goal of youth. Behold this man;
-Commend unto his lips thy favouring hand:
-Kiss it, my warrior: he hath fought to-day
+A brain that nourishes our nerves and can
+Get goal for goal of youth. Behold this man.
+Commend unto his lips thy favouring hand.—
+Kiss it, my warrior. He hath fought today
 As if a god, in hate of mankind, had
-Destroy'd in such a shape.
+Destroyed in such a shape.
 
 CLEOPATRA
 I'll give thee, friend,
-An armour all of gold; it was a king's.
+An armour all of gold. It was a king's.
 
-MARK ANTONY
+ANTONY
 He has deserved it, were it carbuncled
-Like holy Phoebus' car. Give me thy hand:
+Like holy Phœbus' car. Give me thy hand.
 Through Alexandria make a jolly march;
-Bear our hack'd targets like the men that owe them:
+Bear our hacked targets like the men that owe them.
 Had our great palace the capacity
-To camp this host, we all would sup together,
+To camp this host, we all would sup together
 And drink carouses to the next day's fate,
-Which promises royal peril. Trumpeters,
+Which promises royal peril.—Trumpeters,
 With brazen din blast you the city's ear;
-Make mingle with rattling tabourines;
+Make mingle with our rattling tabourines,
 That heaven and earth may strike their sounds together,
 Applauding our approach.
 
-[Exeunt]$bk$, 354)
+[Exeunt.]$bk$, 342)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 34, $bk$Act 4, Scene 9: Octavius Caesar's camp$bk$, $bk$[Sentinels at their post]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 34, $bk$Act 4, Scene 9: Caesar's camp$bk$, $bk$[Enter a Sentry and his company. Enobarbus follows.]
 
-FIRST SOLDIER
+SENTRY
 If we be not relieved within this hour,
-We must return to the court of guard: the night
-Is shiny; and they say we shall embattle
-By the second hour i' the morn.
+We must return to th' court of guard. The night
+Is shiny, and they say we shall embattle
+By th' second hour i' th' morn.
 
-SECOND SOLDIER
-This last day was
-A shrewd one to's.
+FIRST WATCH
+This last day was a shrewd one to's.
 
-[Enter DOMITIUS ENOBARBUS]
+ENOBARBUS
+O, bear me witness, night.—
 
-DOMITIUS ENOBARBUS
-O, bear me witness, night,-Third Soldier
+SECOND WATCH
 What man is this?
 
-SECOND SOLDIER
-Stand close, and list him.
+FIRST WATCH
+Stand close and list him.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 Be witness to me, O thou blessed moon,
 When men revolted shall upon record
 Bear hateful memory, poor Enobarbus did
-Before thy face repent!
+Before thy face repent.
 
-FIRST SOLDIER
-Enobarbus!
+SENTRY
+Enobarbus?
 
-THIRD SOLDIER
-Peace!
-Hark further.
+SECOND WATCH
+Peace! Hark further.
 
-DOMITIUS ENOBARBUS
+ENOBARBUS
 O sovereign mistress of true melancholy,
 The poisonous damp of night disponge upon me,
 That life, a very rebel to my will,
-May hang no longer on me: throw my heart
-Against the flint and hardness of my fault:
-Which, being dried with grief, will break to powder,
+May hang no longer on me. Throw my heart
+Against the flint and hardness of my fault,
+Which, being dried with grief, will break to powder
 And finish all foul thoughts. O Antony,
 Nobler than my revolt is infamous,
-Forgive me in thine own particular;
+Forgive me in thine own particular,
 But let the world rank me in register
-A master-leaver and a fugitive:
+A master-leaver and a fugitive.
 O Antony! O Antony!
 
-[Dies]
+[Dies.]
 
-SECOND SOLDIER
-Let's speak To him.
+FIRST WATCH
+Let's speak to him.
 
-FIRST SOLDIER
-Let's hear him, for the things he speaks
-May concern Caesar.
+SENTRY
+Let's hear him, for the things he speaks may concern Caesar.
 
-THIRD SOLDIER
+SECOND WATCH
 Let's do so. But he sleeps.
 
-FIRST SOLDIER
-Swoons rather; for so bad a prayer as his
+SENTRY
+Swoons rather, for so bad a prayer as his
 Was never yet for sleep.
 
-SECOND SOLDIER
+FIRST WATCH
 Go we to him.
 
-THIRD SOLDIER
-Awake, sir, awake; speak to us.
+SECOND WATCH
+Awake, sir, awake! Speak to us.
 
-SECOND SOLDIER
+FIRST WATCH
 Hear you, sir?
 
-FIRST SOLDIER
+SENTRY
 The hand of death hath raught him.
 
-[Drums afar off]
+[Drums afar off.]
 
-FIRST SOLDIER
-Hark! the drums
+SENTRY
+Hark! The drums
 Demurely wake the sleepers. Let us bear him
-To the court of guard; he is of note: our hour
+To th' court of guard; he is of note. Our hour
 Is fully out.
 
-THIRD SOLDIER
-Come on, then;
-He may recover yet.
+SECOND WATCH
+Come on, then. He may recover yet.
 
-[Exeunt with the body]$bk$, 308)
+[Exeunt with the body.]$bk$, 300)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 35, $bk$Act 4, Scene 10: Between the two camps$bk$, $bk$[Enter MARK ANTONY and SCARUS, with their Army]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 35, $bk$Act 4, Scene 10: Ground between the two$bk$, $bk$[Enter Antony and Scarus with their army.]
 
-MARK ANTONY
-Their preparation is to-day by sea;
+ANTONY
+Their preparation is today by sea;
 We please them not by land.
 
 SCARUS
 For both, my lord.
 
-MARK ANTONY
-I would they'ld fight i' the fire or i' the air;
-We'ld fight there too. But this it is; our foot
+ANTONY
+I would they'd fight i' th' fire or i' th' air;
+We'd fight there too. But this it is: our foot
 Upon the hills adjoining to the city
-Shall stay with us: order for sea is given;
-They have put forth the haven . . . . .
-Where their appointment we may best discover,
+Shall stay with us—order for sea is given;
+They have put forth the haven—
+Where their appointment we may best discover
 And look on their endeavour.
 
-[Exeunt]$bk$, 86)
+[Exeunt.]$bk$, 82)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 36, $bk$Act 4, Scene 11: Another part of the same$bk$, $bk$[Enter OCTAVIUS CAESAR, and his Army]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 36, $bk$Act 4, Scene 11: Another part of the$bk$, $bk$[Enter Caesar and his army.]
 
-OCTAVIUS CAESAR
+CAESAR
 But being charged, we will be still by land,
-Which, as I take't, we shall; for his best force
+Which, as I take't, we shall, for his best force
 Is forth to man his galleys. To the vales,
 And hold our best advantage.
 
-[Exeunt]$bk$, 42)
+[Exeunt.]$bk$, 40)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 37, $bk$Act 4, Scene 12: Another part of the same$bk$, $bk$[Enter MARK ANTONY and SCARUS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 37, $bk$Act 4, Scene 12: Another part of the$bk$, $bk$[Alarum afar off, as at a sea fight. Enter Antony and Scarus.]
 
-MARK ANTONY
-Yet they are not join'd: where yond pine
-does stand,
-I shall discover all: I'll bring thee word
-Straight, how 'tis like to go.
+ANTONY
+Yet they are not joined. Where yond pine does stand
+I shall discover all. I'll bring thee word
+Straight how 'tis like to go.
 
-[Exit]
+[Exit.]
 
 SCARUS
 Swallows have built
-In Cleopatra's sails their nests: the augurers
+In Cleopatra's sails their nests. The augurs
 Say they know not, they cannot tell; look grimly,
 And dare not speak their knowledge. Antony
-Is valiant, and dejected; and, by starts,
-His fretted fortunes give him hope, and fear,
-Of what he has, and has not.
+Is valiant and dejected, and by starts
+His fretted fortunes give him hope and fear
+Of what he has and has not.
 
-[Alarum afar off, as at a sea-fight]
+[Enter Antony.]
 
-[Re-enter MARK ANTONY]
-
-MARK ANTONY
-All is lost;
-This foul Egyptian hath betrayed me:
-My fleet hath yielded to the foe; and yonder
+ANTONY
+All is lost!
+This foul Egyptian hath betrayed me.
+My fleet hath yielded to the foe, and yonder
 They cast their caps up and carouse together
-Like friends long lost. Triple-turn'd whore!
-'tis thou
-Hast sold me to this novice; and my heart
+Like friends long lost. Triple-turned whore! 'Tis thou
+Hast sold me to this novice, and my heart
 Makes only wars on thee. Bid them all fly;
 For when I am revenged upon my charm,
-I have done all. Bid them all fly; begone.
+I have done all. Bid them all fly! Be gone!
 
-[Exit SCARUS]
+[Exit Scarus.]
 
-MARK ANTONY
-O sun, thy uprise shall I see no more:
+ANTONY
+O sun, thy uprise shall I see no more.
 Fortune and Antony part here; even here
-Do we shake hands. All come to this? The hearts
-That spaniel'd me at heels, to whom I gave
+Do we shake hands. All come to this! The hearts
+That spanieled me at heels, to whom I gave
 Their wishes, do discandy, melt their sweets
-On blossoming Caesar; and this pine is bark'd,
-That overtopp'd them all. Betray'd I am:
-O this false soul of Egypt! this grave charm,-Whose eye beck'd forth my wars, and call'd them home;
-Whose bosom was my crownet, my chief end,-Like a right gipsy, hath, at fast and loose,
+On blossoming Caesar, and this pine is barked
+That overtopped them all. Betray'd I am:
+O this false soul of Egypt! This grave charm,
+Whose eye becked forth my wars and called them home,
+Whose bosom was my crownet, my chief end,
+Like a right gypsy hath at fast and loose
 Beguiled me to the very heart of loss.
 What, Eros, Eros!
 
-[Enter CLEOPATRA]
+[Enter Cleopatra.]
 
-MARK ANTONY
+ANTONY
 Ah, thou spell! Avaunt!
 
 CLEOPATRA
 Why is my lord enraged against his love?
 
-MARK ANTONY
-Vanish, or I shall give thee thy deserving,
-And blemish Caesar's triumph. Let him take thee,
-And hoist thee up to the shouting plebeians:
+ANTONY
+Vanish, or I shall give thee thy deserving
+And blemish Caesar's triumph. Let him take thee
+And hoist thee up to the shouting plebeians!
 Follow his chariot, like the greatest spot
-Of all thy sex; most monster-like, be shown
-For poor'st diminutives, for doits; and let
+Of all thy sex; most monster-like be shown
+For poor'st diminutives, for dolts, and let
 Patient Octavia plough thy visage up
 With her prepared nails.
 
-[Exit CLEOPATRA]
+[Exit Cleopatra.]
 
-MARK ANTONY
+ANTONY
 'Tis well thou'rt gone,
 If it be well to live; but better 'twere
 Thou fell'st into my fury, for one death
-Might have prevented many. Eros, ho!
-The shirt of Nessus is upon me: teach me,
-Alcides, thou mine ancestor, thy rage:
-Let me lodge Lichas on the horns o' the moon;
-And with those hands, that grasp'd the heaviest club,
-Subdue my worthiest self. The witch shall die:
+Might have prevented many.—Eros, ho!—
+The shirt of Nessus is upon me. Teach me,
+Alcides, thou mine ancestor, thy rage.
+Let me lodge Lichas on the horns o' th' moon,
+And with those hands that grasped the heaviest club
+Subdue my worthiest self. The witch shall die.
 To the young Roman boy she hath sold me, and I fall
-Under this plot; she dies for't. Eros, ho!
+Under this plot. She dies for't.—Eros, ho!
 
-[Exit]$bk$, 443)
+[Exit.]$bk$, 435)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 38, $bk$Act 4, Scene 13: Alexandria. Cleopatra's palace$bk$, $bk$[Enter CLEOPATRA, CHARMIAN, IRAS, and MARDIAN]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 38, $bk$Act 4, Scene 13: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian, Iras and Mardian.]
 
 CLEOPATRA
 Help me, my women! O, he is more mad
 Than Telamon for his shield; the boar of Thessaly
-Was never so emboss'd.
+Was never so embossed.
 
 CHARMIAN
-To the monument!
-There lock yourself, and send him word you are dead.
+To th' monument!
+There lock yourself and send him word you are dead.
 The soul and body rive not more in parting
 Than greatness going off.
 
 CLEOPATRA
-To the monument!
-Mardian, go tell him I have slain myself;
-Say, that the last I spoke was 'Antony,'
-And word it, prithee, piteously: hence, Mardian,
-And bring me how he takes my death.
-To the monument!
+To th' monument!
+Mardian, go tell him I have slain myself.
+Say that the last I spoke was “Antony”,
+And word it, prithee, piteously. Hence, Mardian,
+And bring me how he takes my death.—To th' monument!
 
-[Exeunt]$bk$, 96)
+[Exeunt.]$bk$, 95)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 39, $bk$Act 4, Scene 14: The same. Another room$bk$, $bk$[Enter MARK ANTONY and EROS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 39, $bk$Act 4, Scene 14: Alexandria. Another Room$bk$, $bk$[Enter Antony and Eros.]
 
-MARK ANTONY
+ANTONY
 Eros, thou yet behold'st me?
 
 EROS
 Ay, noble lord.
 
-MARK ANTONY
-Sometimes we see a cloud that's dragonish;
+ANTONY
+Sometime we see a cloud that's dragonish,
 A vapour sometime like a bear or lion,
-A tower'd citadel, a pendent rock,
+A towered citadel, a pendant rock,
 A forked mountain, or blue promontory
-With trees upon't, that nod unto the world,
-And mock our eyes with air: thou hast seen
-these signs;
+With trees upon't, that nod unto the world
+And mock our eyes with air. Thou hast seen these signs.
 They are black vesper's pageants.
 
 EROS
-Ay, my lord,
+Ay, my lord.
 
-MARK ANTONY
+ANTONY
 That which is now a horse, even with a thought
-The rack dislimns, and makes it indistinct,
+The rack dislimns and makes it indistinct
 As water is in water.
 
 EROS
 It does, my lord.
 
-MARK ANTONY
+ANTONY
 My good knave Eros, now thy captain is
-Even such a body: here I am Antony:
+Even such a body. Here I am Antony,
 Yet cannot hold this visible shape, my knave.
-I made these wars for Egypt: and the queen,-Whose heart I thought I had, for she had mine;
-Which whilst it was mine had annex'd unto't
-A million more, now lost,--she, Eros, has
-Pack'd cards with Caesar, and false-play'd my glory
+I made these wars for Egypt, and the Queen,
+Whose heart I thought I had, for she had mine,
+Which, whilst it was mine, had annexed unto't
+A million more, now lost—she, Eros, has
+Packed cards with Caesar, and false-played my glory
 Unto an enemy's triumph.
-Nay, weep not, gentle Eros; there is left us
+Nay, weep not, gentle Eros. There is left us
 Ourselves to end ourselves.
 
-[Enter MARDIAN]
+[Enter Mardian.]
 
-MARK ANTONY
-O! thy vile lady!
-She has robb'd me of my sword.
+ANTONY
+O, thy vile lady!
+She has robbed me of my sword.
 
 MARDIAN
-No, Antony;
-My mistress loved thee, and her fortunes mingled
+No, Antony,
+My mistress loved thee and her fortunes mingled
 With thine entirely.
 
-MARK ANTONY
-Hence, saucy eunuch; peace!
-She hath betray'd me and shall die the death.
+ANTONY
+Hence, saucy eunuch! Peace!
+She hath betrayed me and shall die the death.
 
 MARDIAN
 Death of one person can be paid but once,
-And that she has discharged: what thou wouldst do
-Is done unto thy hand: the last she spake
-Was 'Antony! most noble Antony!'
+And that she has discharged. What thou wouldst do
+Is done unto thy hand. The last she spake
+Was “Antony! Most noble Antony!”
 Then in the midst a tearing groan did break
 The name of Antony; it was divided
-Between her heart and lips: she render'd life,
+Between her heart and lips. She rendered life,
 Thy name so buried in her.
 
-MARK ANTONY
+ANTONY
 Dead, then?
 
 MARDIAN
 Dead.
 
-MARK ANTONY
-Unarm, Eros; the long day's task is done,
-And we must sleep.
-To MARDIAN
-That thou depart'st hence safe,
-Does pay thy labour richly; go.
+ANTONY
+Unarm, Eros. The long day's task is done,
+And we must sleep.—That thou depart'st hence safe
+Does pay thy labour richly. Go.
 
-[Exit MARDIAN]
+[Exit Mardian.]
 
-MARK ANTONY
-Off, pluck off:
-The seven-fold shield of Ajax cannot keep
+ANTONY
+Off, pluck off!
+The sevenfold shield of Ajax cannot keep
 The battery from my heart. O, cleave, my sides!
-Heart, once be stronger than thy continent,
-Crack thy frail case! Apace, Eros, apace.
-No more a soldier: bruised pieces, go;
+Heart, once be stronger than thy continent;
+Crack thy frail case! Apace, Eros, apace!
+No more a soldier. Bruised pieces, go;
 You have been nobly borne. From me awhile.
 
-[Exit EROS]
+[Exit Eros.]
 
-MARK ANTONY
+ANTONY
 I will o'ertake thee, Cleopatra, and
 Weep for my pardon. So it must be, for now
-All length is torture: since the torch is out,
-Lie down, and stray no farther: now all labour
+All length is torture. Since the torch is out,
+Lie down, and stray no farther. Now all labour
 Mars what it does; yea, very force entangles
-Itself with strength: seal then, and all is done.
-Eros!--I come, my queen:--Eros!--Stay for me:
+Itself with strength. Seal then, and all is done.
+Eros!—I come, my queen.—Eros!—Stay for me.
 Where souls do couch on flowers, we'll hand in hand,
-And with our sprightly port make the ghosts gaze:
-Dido and her AEneas shall want troops,
-And all the haunt be ours. Come, Eros, Eros!
+And with our sprightly port make the ghosts gaze.
+Dido and her Aeneas shall want troops,
+And all the haunt be ours.—Come, Eros, Eros!
 
-[Re-enter EROS]
+[Enter Eros.]
 
 EROS
 What would my lord?
 
-MARK ANTONY
+ANTONY
 Since Cleopatra died,
-I have lived in such dishonour, that the gods
+I have lived in such dishonour that the gods
 Detest my baseness. I, that with my sword
-Quarter'd the world, and o'er green Neptune's back
+Quartered the world, and o'er green Neptune's back
 With ships made cities, condemn myself to lack
 The courage of a woman; less noble mind
-Than she which by her death our Caesar tells
-'I am conqueror of myself.' Thou art sworn, Eros,
-That, when the exigent should come, which now
+Than she which, by her death, our Caesar tells
+“I am conqueror of myself.” Thou art sworn, Eros,
+That when the exigent should come, which now
 Is come indeed, when I should see behind me
-The inevitable prosecution of
-Disgrace and horror, that, on my command,
-Thou then wouldst kill me: do't; the time is come:
-Thou strikest not me, 'tis Caesar thou defeat'st.
+Th' inevitable prosecution of
+Disgrace and horror, that on my command
+Thou then wouldst kill me. Do't. The time is come.
+Thou strik'st not me; 'tis Caesar thou defeat'st.
 Put colour in thy cheek.
 
 EROS
 The gods withhold me!
 Shall I do that which all the Parthian darts,
-Though enemy, lost aim, and could not?
+Though enemy, lost aim and could not?
 
-MARK ANTONY
+ANTONY
 Eros,
-Wouldst thou be window'd in great Rome and see
-Thy master thus with pleach'd arms, bending down
+Wouldst thou be windowed in great Rome and see
+Thy master thus with pleached arms, bending down
 His corrigible neck, his face subdued
-To penetrative shame, whilst the wheel'd seat
+To penetrative shame, whilst the wheeled seat
 Of fortunate Caesar, drawn before him, branded
 His baseness that ensued?
 
 EROS
 I would not see't.
 
-MARK ANTONY
-Come, then; for with a wound I must be cured.
+ANTONY
+Come, then, for with a wound I must be cured.
 Draw that thy honest sword, which thou hast worn
 Most useful for thy country.
 
 EROS
 O, sir, pardon me!
 
-MARK ANTONY
-When I did make thee free, sworest thou not then
-To do this when I bade thee? Do it at once;
+ANTONY
+When I did make thee free, swor'st thou not then
+To do this when I bade thee? Do it at once,
 Or thy precedent services are all
 But accidents unpurposed. Draw, and come.
 
 EROS
-Turn from me, then, that noble countenance,
+Turn from me then that noble countenance
 Wherein the worship of the whole world lies.
 
-MARK ANTONY
+ANTONY
 Lo thee!
-Turning from him
+
+[Turning from him.]
 
 EROS
 My sword is drawn.
 
-MARK ANTONY
+ANTONY
 Then let it do at once
 The thing why thou hast drawn it.
 
 EROS
 My dear master,
-My captain, and my emperor, let me say,
+My captain and my emperor, let me say,
 Before I strike this bloody stroke, farewell.
 
-MARK ANTONY
-'Tis said, man; and farewell.
+ANTONY
+'Tis said, man, and farewell.
 
 EROS
 Farewell, great chief. Shall I strike now?
 
-MARK ANTONY
+ANTONY
 Now, Eros.
 
 EROS
-Why, there then: thus I do escape the sorrow
+Why, there then! [kills himself]
+Thus do I escape the sorrow
 Of Antony's death.
-Kills himself
 
-MARK ANTONY
-Thrice-nobler than myself!
+[Dies.]
+
+ANTONY
+Thrice nobler than myself!
 Thou teachest me, O valiant Eros, what
-I should, and thou couldst not. My queen and Eros
+I should and thou couldst not. My queen and Eros
 Have by their brave instruction got upon me
-A nobleness in record: but I will be
-A bridegroom in my death, and run into't
-As to a lover's bed. Come, then; and, Eros,
-Thy master dies thy scholar: to do thus
+A nobleness in record. But I will be
+A bridegroom in my death and run into't
+As to a lover's bed. Come then, and, Eros,
+Thy master dies thy scholar. To do thus
 
-[Falling on his sword]
+[Falling on his sword.]
 
-MARK ANTONY
-I learn'd of thee. How! not dead? not dead?
+ANTONY
+I learned of thee. How? Not dead? Not dead?
 The guard, ho! O, dispatch me!
 
-[Enter DERCETAS and Guard]
+[Enter a company of the Guard, one of them Dercetus.]
 
 FIRST GUARD
 What's the noise?
 
-MARK ANTONY
-I have done my work in, friends: O, make an end
+ANTONY
+I have done my work ill, friends. O, make an end
 Of what I have begun.
 
 SECOND GUARD
-The star is fall'n.
+The star is fallen.
 
 FIRST GUARD
 And time is at his period.
@@ -5458,7 +5293,7 @@ And time is at his period.
 ALL
 Alas, and woe!
 
-MARK ANTONY
+ANTONY
 Let him that loves me strike me dead.
 
 FIRST GUARD
@@ -5466,67 +5301,68 @@ Not I.
 
 SECOND GUARD
 Nor I.
-Third Guard
-Nor any one.
 
-[Exeunt Guard]
+THIRD GUARD
+Nor anyone.
 
-DERCETAS
+[Exeunt guard.]
+
+DERCETUS
 Thy death and fortunes bid thy followers fly.
-This sword but shown to Caesar, with this tidings,
+This sword but shown to Caesar with this tidings,
 Shall enter me with him.
 
-[Enter DIOMEDES]
+[Enter Diomedes.]
 
 DIOMEDES
 Where's Antony?
 
-DERCETAS
-There, Diomed there.
+DERCETUS
+There, Diomed, there.
 
 DIOMEDES
-Lives he?
-Wilt thou not answer, man?
+Lives he? Wilt thou not answer, man?
 
-[Exit DERCETAS]
+[Exit Dercetus.]
 
-MARK ANTONY
-Art thou there, Diomed? Draw thy sword, and give me
+ANTONY
+Art thou there, Diomed? Draw thy sword and give me
 Sufficing strokes for death.
 
 DIOMEDES
 Most absolute lord,
 My mistress Cleopatra sent me to thee.
 
-MARK ANTONY
+ANTONY
 When did she send thee?
 
 DIOMEDES
 Now, my lord.
 
-MARK ANTONY
+ANTONY
 Where is she?
 
 DIOMEDES
-Lock'd in her monument. She had a prophesying fear
-Of what hath come to pass: for when she saw-Which never shall be found--you did suspect
+Locked in her monument. She had a prophesying fear
+Of what hath come to pass. For when she saw—
+Which never shall be found—you did suspect
 She had disposed with Caesar, and that your rage
 Would not be purged, she sent you word she was dead;
-But, fearing since how it might work, hath sent
-Me to proclaim the truth; and I am come,
+But fearing since how it might work, hath sent
+Me to proclaim the truth, and I am come,
 I dread, too late.
 
-MARK ANTONY
-Too late, good Diomed: call my guard, I prithee.
+ANTONY
+Too late, good Diomed. Call my guard, I prithee.
 
 DIOMEDES
-What, ho, the emperor's guard! The guard, what, ho!
+What, ho! The emperor's guard! The guard, what ho!
 Come, your lord calls!
 
-[Enter four or five of the Guard of MARK ANTONY]
+[Enter four or five of the Guard of Antony.]
 
-MARK ANTONY
-Bear me, good friends, where Cleopatra bides;
+ANTONY
+Bear me, good friends, where Cleopatra bides.
 'Tis the last service that I shall command you.
 
 FIRST GUARD
@@ -5536,17 +5372,17 @@ All your true followers out.
 ALL
 Most heavy day!
 
-MARK ANTONY
+ANTONY
 Nay, good my fellows, do not please sharp fate
-To grace it with your sorrows: bid that welcome
-Which comes to punish us, and we punish it
-Seeming to bear it lightly. Take me up:
-I have led you oft: carry me now, good friends,
+To grace it with your sorrows. Bid that welcome
+Which comes to punish us, and we punish it,
+Seeming to bear it lightly. Take me up.
+I have led you oft; carry me now, good friends,
 And have my thanks for all.
 
-[Exeunt, bearing MARK ANTONY]$bk$, 1280)
+[Exeunt, bearing Antony.]$bk$, 1249)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 40, $bk$Act 4, Scene 15: The same. A monument$bk$, $bk$[Enter CLEOPATRA and her maids aloft, with CHARMIAN and IRAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 40, $bk$Act 4, Scene 15: Alexandria. A monument$bk$, $bk$[Enter Cleopatra and her maids aloft, with Charmian and Iras.]
 
 CLEOPATRA
 O Charmian, I will never go from hence.
@@ -5555,125 +5391,132 @@ CHARMIAN
 Be comforted, dear madam.
 
 CLEOPATRA
-No, I will not:
+No, I will not.
 All strange and terrible events are welcome,
-But comforts we despise; our size of sorrow,
-Proportion'd to our cause, must be as great
+But comforts we despise. Our size of sorrow,
+Proportioned to our cause, must be as great
 As that which makes it.
 
-[Enter, below, DIOMEDES]
+[Enter, below Diomedes.]
 
 CLEOPATRA
-How now! is he dead?
+How now! Is he dead?
 
 DIOMEDES
 His death's upon him, but not dead.
-Look out o' the other side your monument;
+Look out o' th' other side your monument;
 His guard have brought him thither.
 
-[Enter, below, MARK ANTONY, borne by the Guard]
+[Enter, below Antony borne by the Guard.]
 
 CLEOPATRA
 O sun,
-Burn the great sphere thou movest in!
-darkling stand
-The varying shore o' the world. O Antony,
-Antony, Antony! Help, Charmian, help, Iras, help;
-Help, friends below; let's draw him hither.
+Burn the great sphere thou mov'st in! Darkling stand
+The varying shore o' th' world. O Antony,
+Antony, Antony! Help, Charmian! Help, Iras, help!
+Help, friends below! Let's draw him hither.
 
-MARK ANTONY
+ANTONY
 Peace!
 Not Caesar's valour hath o'erthrown Antony,
-But Antony's hath triumph'd on itself.
+But Antony's hath triumphed on itself.
 
 CLEOPATRA
 So it should be, that none but Antony
-Should conquer Antony; but woe 'tis so!
+Should conquer Antony, but woe 'tis so!
 
-MARK ANTONY
-I am dying, Egypt, dying; only
-I here importune death awhile, until
+ANTONY
+I am dying, Egypt, dying. Only
+I here importune death awhile until
 Of many thousand kisses the poor last
-I lay up thy lips.
+I lay upon thy lips.
 
 CLEOPATRA
-I dare not, dear,-Dear my lord, pardon,--I dare not,
-Lest I be taken: not the imperious show
+I dare not, dear
+Dear my lord, pardon. I dare not,
+Lest I be taken. Not th' imperious show
 Of the full-fortuned Caesar ever shall
-Be brooch'd with me; if knife, drugs,
-serpents, have
-Edge, sting, or operation, I am safe:
+Be brooched with me; if knife, drugs, serpents, have
+Edge, sting, or operation, I am safe.
 Your wife Octavia, with her modest eyes
 And still conclusion, shall acquire no honour
-Demuring upon me. But come, come, Antony,-Help me, my women,--we must draw thee up:
+Demuring upon me. But come, come, Antony—
+Help me, my women—we must draw thee up.
 Assist, good friends.
 
-MARK ANTONY
+ANTONY
 O, quick, or I am gone.
 
 CLEOPATRA
 Here's sport indeed! How heavy weighs my lord!
-Our strength is all gone into heaviness,
-That makes the weight: had I great Juno's power,
-The strong-wing'd Mercury should fetch thee up,
-And set thee by Jove's side. Yet come a little,--
-Wishes were ever fools,--O, come, come, come;
-They heave MARK ANTONY aloft to CLEOPATRA
-And welcome, welcome! die where thou hast lived:
-Quicken with kissing: had my lips that power,
+Our strength is all gone into heaviness;
+That makes the weight. Had I great Juno's power,
+The strong-winged Mercury should fetch thee up
+And set thee by Jove's side. Yet come a little;
+Wishers were ever fools. O come, come come,
+
+[They heave Antony aloft to Cleopatra.]
+
+CLEOPATRA
+And welcome, welcome! Die where thou hast lived;
+Quicken with kissing. Had my lips that power,
 Thus would I wear them out.
 
 ALL
 A heavy sight!
 
-MARK ANTONY
-I am dying, Egypt, dying:
+ANTONY
+I am dying, Egypt, dying.
 Give me some wine, and let me speak a little.
 
 CLEOPATRA
-No, let me speak; and let me rail so high,
-That the false housewife Fortune break her wheel,
+No, let me speak, and let me rail so high
+That the false huswife Fortune break her wheel,
 Provoked by my offence.
 
-MARK ANTONY
+ANTONY
 One word, sweet queen:
 Of Caesar seek your honour, with your safety. O!
 
 CLEOPATRA
 They do not go together.
 
-MARK ANTONY
-Gentle, hear me:
+ANTONY
+Gentle, hear me.
 None about Caesar trust but Proculeius.
 
 CLEOPATRA
 My resolution and my hands I'll trust;
 None about Caesar.
 
-MARK ANTONY
+ANTONY
 The miserable change now at my end
-Lament nor sorrow at; but please your thoughts
+Lament nor sorrow at, but please your thoughts
 In feeding them with those my former fortunes
-Wherein I lived, the greatest prince o' the world,
+Wherein I lived the greatest prince o' th' world,
 The noblest; and do now not basely die,
 Not cowardly put off my helmet to
-My countryman,--a Roman by a Roman
-Valiantly vanquish'd. Now my spirit is going;
+My countryman; a Roman by a Roman
+Valiantly vanquished. Now my spirit is going;
 I can no more.
 
 CLEOPATRA
 Noblest of men, woo't die?
-Hast thou no care of me? shall I abide
+Hast thou no care of me? Shall I abide
 In this dull world, which in thy absence is
 No better than a sty? O, see, my women,
-MARK ANTONY dies
-The crown o' the earth doth melt. My lord!
-O, wither'd is the garland of the war,
-The soldier's pole is fall'n: young boys and girls
-Are level now with men; the odds is gone,
+
+[Antony dies.]
+
+CLEOPATRA
+The crown o' th' earth doth melt.—My lord!
+O, withered is the garland of the war,
+The soldier's pole is fallen; young boys and girls
+Are level now with men. The odds is gone,
 And there is nothing left remarkable
 Beneath the visiting moon.
-Faints
+
+[Faints.]
 
 CHARMIAN
 O, quietness, lady!
@@ -5697,197 +5540,198 @@ CHARMIAN
 Peace, peace, Iras!
 
 CLEOPATRA
-No more, but e'en a woman, and commanded
+No more but e'en a woman, and commanded
 By such poor passion as the maid that milks
 And does the meanest chares. It were for me
-To throw my sceptre at the injurious gods;
+To throw my sceptre at the injurious gods,
 To tell them that this world did equal theirs
-Till they had stol'n our jewel. All's but naught;
-Patience is scottish, and impatience does
-Become a dog that's mad: then is it sin
-To rush into the secret house of death,
+Till they had stolen our jewel. All's but naught;
+Patience is sottish, and impatience does
+Become a dog that's mad. Then is it sin
+To rush into the secret house of death
 Ere death dare come to us? How do you, women?
-What, what! good cheer! Why, how now, Charmian!
-My noble girls! Ah, women, women, look,
-Our lamp is spent, it's out! Good sirs, take heart:
-We'll bury him; and then, what's brave,
-what's noble,
-Let's do it after the high Roman fashion,
-And make death proud to take us. Come, away:
-This case of that huge spirit now is cold:
-Ah, women, women! come; we have no friend
-But resolution, and the briefest end.
+What, what! good cheer! Why, how now, Charmian?
+My noble girls! Ah, women, women! Look,
+Our lamp is spent, it's out! Good sirs, take heart.
+We'll bury him; and then, what's brave, what's noble,
+Let's do it after the high Roman fashion
+And make death proud to take us. Come, away.
+This case of that huge spirit now is cold.
+Ah, women, women! Come, we have no friend
+But resolution and the briefest end.
 
-[Exeunt; those above bearing off MARK ANTONY's body]$bk$, 783)
+[Exeunt, bearing off Antony's body.]$bk$, 772)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 41, $bk$Act 5, Scene 1: Alexandria. Octavius Caesar's camp$bk$, $bk$[Enter OCTAVIUS CAESAR, AGRIPPA, DOLABELLA, MECAENAS, GALLUS, PROCULEIUS, and others, his council of war]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 41, $bk$Act 5, Scene 1: Caesar's Camp before Alexandria$bk$, $bk$[Enter Caesar, Agrippa, Dolabella, Maecenas, Gallus, Proculeius with his council of war.]
 
-OCTAVIUS CAESAR
-Go to him, Dolabella, bid him yield;
-Being so frustrate, tell him he mocks
+CAESAR
+Go to him, Dolabella, bid him yield.
+Being so frustrate, tell him, he mocks
 The pauses that he makes.
 
 DOLABELLA
 Caesar, I shall.
 
-[Exit]
+[Exit.]
 
-[Enter DERCETAS, with the sword of MARK ANTONY]
+[Enter Dercetus with the sword of Antony.]
 
-OCTAVIUS CAESAR
-Wherefore is that? and what art thou that darest
+CAESAR
+Wherefore is that? And what art thou that dar'st
 Appear thus to us?
 
-DERCETAS
-I am call'd Dercetas;
+DERCETUS
+I am called Dercetus.
 Mark Antony I served, who best was worthy
-Best to be served: whilst he stood up and spoke,
-He was my master; and I wore my life
+Best to be served. Whilst he stood up and spoke,
+He was my master, and I wore my life
 To spend upon his haters. If thou please
 To take me to thee, as I was to him
 I'll be to Caesar; if thou pleasest not,
 I yield thee up my life.
 
-OCTAVIUS CAESAR
+CAESAR
 What is't thou say'st?
 
-DERCETAS
+DERCETUS
 I say, O Caesar, Antony is dead.
 
-OCTAVIUS CAESAR
+CAESAR
 The breaking of so great a thing should make
-A greater crack: the round world
+A greater crack. The round world
 Should have shook lions into civil streets,
-And citizens to their dens: the death of Antony
+And citizens to their dens. The death of Antony
 Is not a single doom; in the name lay
 A moiety of the world.
 
-DERCETAS
-He is dead, Caesar:
+DERCETUS
+He is dead, Caesar,
 Not by a public minister of justice,
-Nor by a hired knife; but that self hand,
-Which writ his honour in the acts it did,
+Nor by a hired knife, but that self hand
+Which writ his honour in the acts it did
 Hath, with the courage which the heart did lend it,
-Splitted the heart. This is his sword;
-I robb'd his wound of it; behold it stain'd
+Splitted the heart. This is his sword.
+I robbed his wound of it. Behold it stained
 With his most noble blood.
 
-OCTAVIUS CAESAR
+CAESAR
 Look you sad, friends?
 The gods rebuke me, but it is tidings
 To wash the eyes of kings.
 
 AGRIPPA
-And strange it is,
+And strange it is
 That nature must compel us to lament
 Our most persisted deeds.
 
-MECAENAS
+MAECENAS
 His taints and honours
 Waged equal with him.
 
 AGRIPPA
 A rarer spirit never
-Did steer humanity: but you, gods, will give us
-Some faults to make us men. Caesar is touch'd.
+Did steer humanity, but you gods will give us
+Some faults to make us men. Caesar is touched.
 
-MECAENAS
+MAECENAS
 When such a spacious mirror's set before him,
 He needs must see himself.
 
-OCTAVIUS CAESAR
-O Antony!
-I have follow'd thee to this; but we do lance
-Diseases in our bodies: I must perforce
-Have shown to thee such a declining day,
-Or look on thine; we could not stall together
-In the whole world: but yet let me lament,
+CAESAR
+O Antony,
+I have followed thee to this, but we do lance
+Diseases in our bodies. I must perforce
+Have shown to thee such a declining day
+Or look on thine. We could not stall together
+In the whole world. But yet let me lament
 With tears as sovereign as the blood of hearts,
 That thou, my brother, my competitor
 In top of all design, my mate in empire,
 Friend and companion in the front of war,
 The arm of mine own body, and the heart
-Where mine his thoughts did kindle,--that our stars,
+Where mine his thoughts did kindle, that our stars,
 Unreconciliable, should divide
-Our equalness to this. Hear me, good friends-But I will tell you at some meeter season:
+Our equalness to this. Hear me, good friends—
 
-[Enter an Egyptian]
+[Enter an Egyptian.]
 
-OCTAVIUS CAESAR
+CAESAR
+But I will tell you at some meeter season.
 The business of this man looks out of him;
 We'll hear him what he says. Whence are you?
-Egyptian
-A poor Egyptian yet. The queen my mistress,
+
+EGYPTIAN
+A poor Egyptian yet. The queen, my mistress,
 Confined in all she has, her monument,
 Of thy intents desires instruction,
 That she preparedly may frame herself
 To the way she's forced to.
 
-OCTAVIUS CAESAR
-Bid her have good heart:
+CAESAR
+Bid her have good heart.
 She soon shall know of us, by some of ours,
 How honourable and how kindly we
-Determine for her; for Caesar cannot live
+Determine for her. For Caesar cannot lean
 To be ungentle.
-Egyptian
+
+EGYPTIAN
 So the gods preserve thee!
 
-[Exit]
+[Exit.]
 
-OCTAVIUS CAESAR
-Come hither, Proculeius. Go and say,
-We purpose her no shame: give her what comforts
+CAESAR
+Come hither, Proculeius. Go and say
+We purpose her no shame. Give her what comforts
 The quality of her passion shall require,
 Lest, in her greatness, by some mortal stroke
-She do defeat us; for her life in Rome
-Would be eternal in our triumph: go,
-And with your speediest bring us what she says,
+She do defeat us, for her life in Rome
+Would be eternal in our triumph. Go,
+And with your speediest bring us what she says
 And how you find of her.
 
 PROCULEIUS
 Caesar, I shall.
 
-[Exit]
+[Exit Proculeius.]
 
-OCTAVIUS CAESAR
+CAESAR
 Gallus, go you along.
 
-[Exit GALLUS]
+[Exit Gallus.]
 
-OCTAVIUS CAESAR
-Where's Dolabella,
-To second Proculeius?
+CAESAR
+Where's Dolabella, to second Proculeius?
 
 ALL
 Dolabella!
 
-OCTAVIUS CAESAR
+CAESAR
 Let him alone, for I remember now
-How he's employ'd: he shall in time be ready.
-Go with me to my tent; where you shall see
-How hardly I was drawn into this war;
+How he's employed. He shall in time be ready.
+Go with me to my tent, where you shall see
+How hardly I was drawn into this war,
 How calm and gentle I proceeded still
-In all my writings: go with me, and see
+In all my writings. Go with me and see
 What I can show in this.
 
-[Exeunt]$bk$, 688)
+[Exeunt.]$bk$, 674)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
-insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 42, $bk$Act 5, Scene 2: Alexandria. A room in the monument$bk$, $bk$[Enter CLEOPATRA, CHARMIAN, and IRAS]
+insert into public.book_chapters (slug, no, title, body, words) values ('antony-and-cleopatra', 42, $bk$Act 5, Scene 2: Alexandria. A Room in the$bk$, $bk$[Enter Cleopatra, Charmian and Iras.]
 
 CLEOPATRA
 My desolation does begin to make
 A better life. 'Tis paltry to be Caesar;
 Not being Fortune, he's but Fortune's knave,
-A minister of her will: and it is great
-To do that thing that ends all other deeds;
-Which shackles accidents and bolts up change;
-Which sleeps, and never palates more the dug,
+A minister of her will. And it is great
+To do that thing that ends all other deeds,
+Which shackles accidents and bolts up change,
+Which sleeps and never palates more the dung,
 The beggar's nurse and Caesar's.
 
-[Enter, to the gates of the monument, PROCULEIUS, GALLUS and Soldiers]
+[Enter Proculeius.]
 
 PROCULEIUS
-Caesar sends greeting to the Queen of Egypt;
+Caesar sends greetings to the queen of Egypt,
 And bids thee study on what fair demands
 Thou mean'st to have him grant thee.
 
@@ -5899,65 +5743,63 @@ My name is Proculeius.
 
 CLEOPATRA
 Antony
-Did tell me of you, bade me trust you; but
-I do not greatly care to be deceived,
+Did tell me of you, bade me trust you, but
+I do not greatly care to be deceived
 That have no use for trusting. If your master
-Would have a queen his beggar, you must tell him,
+Would have a queen his beggar, you must tell him
 That majesty, to keep decorum, must
-No less beg than a kingdom: if he please
-To give me conquer'd Egypt for my son,
-He gives me so much of mine own, as I
+No less beg than a kingdom. If he please
+To give me conquered Egypt for my son,
+He gives me so much of mine own as I
 Will kneel to him with thanks.
 
 PROCULEIUS
-Be of good cheer;
-You're fall'n into a princely hand, fear nothing:
+Be of good cheer.
+You are fallen into a princely hand; fear nothing.
 Make your full reference freely to my lord,
-Who is so full of grace, that it flows over
-On all that need: let me report to him
-Your sweet dependency; and you shall find
-A conqueror that will pray in aid for kindness,
-Where he for grace is kneel'd to.
+Who is so full of grace that it flows over
+On all that need. Let me report to him
+Your sweet dependency, and you shall find
+A conqueror that will pray in aid for kindness
+Where he for grace is kneeled to.
 
 CLEOPATRA
-Pray you, tell him
-I am his fortune's vassal, and I send him
+Pray you tell him
+I am his fortune's vassal and I send him
 The greatness he has got. I hourly learn
-A doctrine of obedience; and would gladly
-Look him i' the face.
+A doctrine of obedience, and would gladly
+Look him i' th' face.
 
 PROCULEIUS
 This I'll report, dear lady.
 Have comfort, for I know your plight is pitied
 Of him that caused it.
 
-GALLUS
-You see how easily she may be surprised:
-Here PROCULEIUS and two of the Guard ascend the monument by a ladder placed against a window,
-and, having descended, come behind CLEOPATRA. Some of the Guard unbar and open the gates
-To PROCULEIUS and the Guard
-Guard her till Caesar come.
+[Enter Gallus and Roman Soldiers.]
 
-[Exit]
+PROCULEIUS
+You see how easily she may be surprised.
+Guard her till Caesar come.
 
 IRAS
 Royal queen!
 
 CHARMIAN
-O Cleopatra! thou art taken, queen:
+O Cleopatra, thou art taken, queen!
 
 CLEOPATRA
 Quick, quick, good hands.
-Drawing a dagger
+
+[Drawing a dagger.]
 
 PROCULEIUS
-Hold, worthy lady, hold:
+Hold, worthy lady, hold!
 
-[Seizes and disarms her]
+[Seizes and disarms her.]
 
 PROCULEIUS
 Do not yourself such wrong, who are in this
-Relieved, but not betray'd.
+Relieved, but not betrayed.
 
 CLEOPATRA
 What, of death too,
@@ -5966,32 +5808,32 @@ That rids our dogs of languish?
 PROCULEIUS
 Cleopatra,
 Do not abuse my master's bounty by
-The undoing of yourself: let the world see
+Th' undoing of yourself. Let the world see
 His nobleness well acted, which your death
 Will never let come forth.
 
 CLEOPATRA
-Where art thou, death?
-Come hither, come! come, come, and take a queen
-Worthy many babes and beggars!
+Where art thou, Death?
+Come hither, come! Come, come, and take a queen
+Worth many babes and beggars!
 
 PROCULEIUS
 O, temperance, lady!
 
 CLEOPATRA
-Sir, I will eat no meat, I'll not drink, sir;
+Sir, I will eat no meat; I'll not drink, sir;
 If idle talk will once be necessary,
-I'll not sleep neither: this mortal house I'll ruin,
+I'll not sleep neither. This mortal house I'll ruin,
 Do Caesar what he can. Know, sir, that I
-Will not wait pinion'd at your master's court;
+Will not wait pinioned at your master's court,
 Nor once be chastised with the sober eye
 Of dull Octavia. Shall they hoist me up
 And show me to the shouting varletry
 Of censuring Rome? Rather a ditch in Egypt
-Be gentle grave unto me! rather on Nilus' mud
-Lay me stark naked, and let the water-flies
-Blow me into abhorring! rather make
-My country's high pyramides my gibbet,
+Be gentle grave unto me! Rather on Nilus' mud
+Lay me stark-naked, and let the water-flies
+Blow me into abhorring! Rather make
+My country's high pyramides my gibbet
 And hang me up in chains!
 
 PROCULEIUS
@@ -5999,25 +5841,24 @@ You do extend
 These thoughts of horror further than you shall
 Find cause in Caesar.
 
-[Enter DOLABELLA]
+[Enter Dolabella.]
 
 DOLABELLA
 Proculeius,
 What thou hast done thy master Caesar knows,
-And he hath sent for thee: for the queen,
+And he hath sent for thee. For the queen,
 I'll take her to my guard.
 
 PROCULEIUS
 So, Dolabella,
-It shall content me best: be gentle to her.
-To CLEOPATRA
-To Caesar I will speak what you shall please,
+It shall content me best. Be gentle to her.
+[To Cleopatra.] To Caesar I will speak what you shall please,
 If you'll employ me to him.
 
 CLEOPATRA
-Say, I would die.
+Say I would die.
 
-[Exeunt PROCULEIUS and Soldiers]
+[Exeunt Proculeius and Soldiers.]
 
 DOLABELLA
 Most noble empress, you have heard of me?
@@ -6037,144 +5878,152 @@ DOLABELLA
 I understand not, madam.
 
 CLEOPATRA
-I dream'd there was an Emperor Antony:
+I dreamt there was an Emperor Antony.
 O, such another sleep, that I might see
 But such another man!
 
 DOLABELLA
-If it might please ye,-CLEOPATRA
-His face was as the heavens; and therein stuck
-A sun and moon, which kept their course,
-and lighted
+If it might please you—
+
+CLEOPATRA
+His face was as the heavens, and therein stuck
+A sun and moon, which kept their course, and lighted
 The little O, the earth.
 
 DOLABELLA
-Most sovereign creature,-CLEOPATRA
-His legs bestrid the ocean: his rear'd arm
-Crested the world: his voice was propertied
+Most sovereign creature—
+
+CLEOPATRA
+His legs bestrid the ocean; his reared arm
+Crested the world; his voice was propertied
 As all the tuned spheres, and that to friends;
 But when he meant to quail and shake the orb,
 He was as rattling thunder. For his bounty,
 There was no winter in't; an autumn 'twas
-That grew the more by reaping: his delights
-Were dolphin-like; they show'd his back above
-The element they lived in: in his livery
-Walk'd crowns and crownets; realms and islands were
-As plates dropp'd from his pocket.
+That grew the more by reaping. His delights
+Were dolphin-like; they showed his back above
+The element they lived in. In his livery
+Walked crowns and crownets; realms and islands were
+As plates dropped from his pocket.
 
 DOLABELLA
-Cleopatra!
+Cleopatra—
 
 CLEOPATRA
-Think you there was, or might be, such a man
-As this I dream'd of?
+Think you there was or might be such a man
+As this I dreamt of?
 
 DOLABELLA
 Gentle madam, no.
 
 CLEOPATRA
-You lie, up to the hearing of the gods.
-But, if there be, or ever were, one such,
-It's past the size of dreaming: nature wants stuff
-To vie strange forms with fancy; yet, to imagine
-And Antony, were nature's piece 'gainst fancy,
+You lie up to the hearing of the gods!
+But if there be nor ever were one such,
+It's past the size of dreaming. Nature wants stuff
+To vie strange forms with fancy; yet t' imagine
+An Antony were nature's piece 'gainst fancy,
 Condemning shadows quite.
 
 DOLABELLA
 Hear me, good madam.
-Your loss is as yourself, great; and you bear it
-As answering to the weight: would I might never
+Your loss is, as yourself, great; and you bear it
+As answering to the weight. Would I might never
 O'ertake pursued success, but I do feel,
 By the rebound of yours, a grief that smites
 My very heart at root.
 
 CLEOPATRA
-I thank you, sir,
+I thank you, sir.
 Know you what Caesar means to do with me?
 
 DOLABELLA
 I am loath to tell you what I would you knew.
 
 CLEOPATRA
-Nay, pray you, sir,--
+Nay, pray you, sir.
 
 DOLABELLA
-Though he be honourable,-CLEOPATRA
-He'll lead me, then, in triumph?
+Though he be honourable—
+
+CLEOPATRA
+He'll lead me, then, in triumph.
 
 DOLABELLA
-Madam, he will; I know't.
+Madam, he will. I know it.
 
-[Flourish, and shout within, 'Make way there: Octavius Caesar!']
+[Flourish. Enter Caesar, Proculeius, Gallus, Maecenas and others of his train.]
 
-[Enter OCTAVIUS CAESAR, GALLUS, PROCULEIUS, MECAENAS, SELEUCUS, and others of his Train]
+ALL
+Make way there! Caesar!
 
-OCTAVIUS CAESAR
+CAESAR
 Which is the Queen of Egypt?
 
 DOLABELLA
-It is the emperor, madam.
-CLEOPATRA kneels
+It is the Emperor, madam.
 
-OCTAVIUS CAESAR
-Arise, you shall not kneel:
-I pray you, rise; rise, Egypt.
+[Cleopatra kneels.]
+
+CAESAR
+Arise, you shall not kneel.
+I pray you, rise. Rise, Egypt.
 
 CLEOPATRA
 Sir, the gods
-Will have it thus; my master and my lord
+Will have it thus. My master and my lord
 I must obey.
 
-OCTAVIUS CAESAR
-Take to you no hard thoughts:
+CAESAR
+Take to you no hard thoughts.
 The record of what injuries you did us,
 Though written in our flesh, we shall remember
 As things but done by chance.
 
 CLEOPATRA
-Sole sir o' the world,
+Sole sir o' th' world,
 I cannot project mine own cause so well
-To make it clear; but do confess I have
+To make it clear, but do confess I have
 Been laden with like frailties which before
 Have often shamed our sex.
 
-OCTAVIUS CAESAR
-Cleopatra, know,
-We will extenuate rather than enforce:
+CAESAR
+Cleopatra, know
+We will extenuate rather than enforce.
 If you apply yourself to our intents,
 Which towards you are most gentle, you shall find
 A benefit in this change; but if you seek
-To lay on me a cruelty, by taking
+To lay on me a cruelty by taking
 Antony's course, you shall bereave yourself
 Of my good purposes, and put your children
-To that destruction which I'll guard them from,
+To that destruction which I'll guard them from
 If thereon you rely. I'll take my leave.
 
 CLEOPATRA
-And may, through all the world: 'tis yours; and we,
+And may, through all the world. 'Tis yours, and we,
 Your scutcheons and your signs of conquest, shall
 Hang in what place you please. Here, my good lord.
 
-OCTAVIUS CAESAR
+CAESAR
 You shall advise me in all for Cleopatra.
 
 CLEOPATRA
-This is the brief of money, plate, and jewels,
-I am possess'd of: 'tis exactly valued;
+This is the brief of money, plate, and jewels
+I am possessed of. 'Tis exactly valued,
 Not petty things admitted. Where's Seleucus?
+
+[Enter Seleucus.]
 
 SELEUCUS
 Here, madam.
 
 CLEOPATRA
-This is my treasurer: let him speak, my lord,
+This is my treasurer. Let him speak, my lord,
 Upon his peril, that I have reserved
 To myself nothing. Speak the truth, Seleucus.
 
 SELEUCUS
-Madam,
-I had rather seal my lips, than, to my peril,
-Speak that which is not.
+Madam, I had rather seal my lips
+Than to my peril speak that which is not.
 
 CLEOPATRA
 What have I kept back?
@@ -6182,104 +6031,103 @@ What have I kept back?
 SELEUCUS
 Enough to purchase what you have made known.
 
-OCTAVIUS CAESAR
-Nay, blush not, Cleopatra; I approve
+CAESAR
+Nay, blush not, Cleopatra. I approve
 Your wisdom in the deed.
 
 CLEOPATRA
 See, Caesar! O, behold,
-How pomp is follow'd! mine will now be yours;
-And, should we shift estates, yours would be mine.
+How pomp is followed! Mine will now be yours
+And should we shift estates, yours would be mine.
 The ingratitude of this Seleucus does
-Even make me wild: O slave, of no more trust
-Than love that's hired! What, goest thou back? thou shalt
-Go back, I warrant thee; but I'll catch thine eyes,
-Though they had wings: slave, soulless villain, dog!
+Even make me wild. O slave, of no more trust
+Than love that's hired! What, goest thou back? Thou shalt
+Go back, I warrant thee! But I'll catch thine eyes
+Though they had wings. Slave, soulless villain, dog!
 O rarely base!
 
-OCTAVIUS CAESAR
+CAESAR
 Good queen, let us entreat you.
 
 CLEOPATRA
 O Caesar, what a wounding shame is this,
-That thou, vouchsafing here to visit me,
+That thou vouchsafing here to visit me,
 Doing the honour of thy lordliness
 To one so meek, that mine own servant should
 Parcel the sum of my disgraces by
 Addition of his envy! Say, good Caesar,
 That I some lady trifles have reserved,
 Immoment toys, things of such dignity
-As we greet modern friends withal; and say,
+As we greet modern friends withal; and say
 Some nobler token I have kept apart
 For Livia and Octavia, to induce
-Their mediation; must I be unfolded
-With one that I have bred? The gods! it smites me
+Their mediation, must I be unfolded
+With one that I have bred? The gods! It smites me
 Beneath the fall I have.
-To SELEUCUS
-Prithee, go hence;
+[To Seleucus.] Prithee go hence,
 Or I shall show the cinders of my spirits
-Through the ashes of my chance: wert thou a man,
+Through th' ashes of my chance. Wert thou a man,
 Thou wouldst have mercy on me.
 
-OCTAVIUS CAESAR
+CAESAR
 Forbear, Seleucus.
 
-[Exit SELEUCUS]
+[Exit Seleucus.]
 
 CLEOPATRA
-Be it known, that we, the greatest, are misthought
-For things that others do; and, when we fall,
+Be it known that we, the greatest, are misthought
+For things that others do; and when we fall,
 We answer others' merits in our name,
 Are therefore to be pitied.
 
-OCTAVIUS CAESAR
+CAESAR
 Cleopatra,
-Not what you have reserved, nor what acknowledged,
-Put we i' the roll of conquest: still be't yours,
-Bestow it at your pleasure; and believe,
-Caesar's no merchant, to make prize with you
-Of things that merchants sold. Therefore be cheer'd;
-Make not your thoughts your prisons: no, dear queen;
+Not what you have reserved nor what acknowledged
+Put we i' th' roll of conquest. Still be't yours;
+Bestow it at your pleasure, and believe
+Caesar's no merchant to make prize with you
+Of things that merchants sold. Therefore be cheered;
+Make not your thoughts your prisons. No, dear queen;
 For we intend so to dispose you as
-Yourself shall give us counsel. Feed, and sleep:
-Our care and pity is so much upon you,
+Yourself shall give us counsel. Feed and sleep.
+Our care and pity is so much upon you
 That we remain your friend; and so, adieu.
 
 CLEOPATRA
-My master, and my lord!
+My master and my lord!
 
-OCTAVIUS CAESAR
+CAESAR
 Not so. Adieu.
 
-[Flourish. Exeunt OCTAVIUS CAESAR and his train]
+[Flourish. Exeunt Caesar and his train.]
 
 CLEOPATRA
 He words me, girls, he words me, that I should not
-Be noble to myself: but, hark thee, Charmian.
+Be noble to myself. But hark thee, Charmian!
 
-[Whispers CHARMIAN]
+[Whispers to Charmian.]
 
 IRAS
-Finish, good lady; the bright day is done,
+Finish, good lady. The bright day is done,
 And we are for the dark.
 
 CLEOPATRA
-Hie thee again:
-I have spoke already, and it is provided;
+Hie thee again.
+I have spoke already, and it is provided.
 Go put it to the haste.
 
 CHARMIAN
 Madam, I will.
 
-[Re-enter DOLABELLA]
+[Enter Dolabella.]
 
 DOLABELLA
-Where is the queen?
+Where's the Queen?
 
 CHARMIAN
 Behold, sir.
 
-[Exit]
+[Exit.]
 
 CLEOPATRA
 Dolabella!
@@ -6288,9 +6136,9 @@ DOLABELLA
 Madam, as thereto sworn by your command,
 Which my love makes religion to obey,
 I tell you this: Caesar through Syria
-Intends his journey; and within three days
-You with your children will he send before:
-Make your best use of this: I have perform'd
+Intends his journey, and within three days
+You with your children will he send before.
+Make your best use of this. I have performed
 Your pleasure and my promise.
 
 CLEOPATRA
@@ -6298,35 +6146,35 @@ Dolabella,
 I shall remain your debtor.
 
 DOLABELLA
-I your servant,
-Adieu, good queen; I must attend on Caesar.
+I your servant.
+Adieu, good queen. I must attend on Caesar.
 
 CLEOPATRA
 Farewell, and thanks.
 
-[Exit DOLABELLA]
+[Exit Dolabella.]
 
 CLEOPATRA
 Now, Iras, what think'st thou?
-Thou, an Egyptian puppet, shalt be shown
-In Rome, as well as I mechanic slaves
-With greasy aprons, rules, and hammers, shall
-Uplift us to the view; in their thick breaths,
-Rank of gross diet, shall be enclouded,
+Thou an Egyptian puppet shall be shown
+In Rome as well as I. Mechanic slaves
+With greasy aprons, rules, and hammers shall
+Uplift us to the view. In their thick breaths,
+Rank of gross diet, shall we be enclouded,
 And forced to drink their vapour.
 
 IRAS
 The gods forbid!
 
 CLEOPATRA
-Nay, 'tis most certain, Iras: saucy lictors
-Will catch at us, like strumpets; and scald rhymers
-Ballad us out o' tune: the quick comedians
-Extemporally will stage us, and present
+Nay, 'tis most certain, Iras. Saucy lictors
+Will catch at us like strumpets, and scald rhymers
+Ballad us out o' tune. The quick comedians
+Extemporally will stage us and present
 Our Alexandrian revels; Antony
 Shall be brought drunken forth, and I shall see
 Some squeaking Cleopatra boy my greatness
-I' the posture of a whore.
+I' th' posture of a whore.
 
 IRAS
 O the good gods!
@@ -6335,173 +6183,167 @@ CLEOPATRA
 Nay, that's certain.
 
 IRAS
-I'll never see 't; for, I am sure, my nails
+I'll never see't, for I am sure mine nails
 Are stronger than mine eyes.
 
 CLEOPATRA
 Why, that's the way
-To fool their preparation, and to conquer
+To fool their preparation and to conquer
 Their most absurd intents.
 
-[Re-enter CHARMIAN]
+[Enter Charmian.]
 
 CLEOPATRA
 Now, Charmian!
-Show me, my women, like a queen: go fetch
-My best attires: I am again for Cydnus,
-To meet Mark Antony: sirrah Iras, go.
-Now, noble Charmian, we'll dispatch indeed;
-And, when thou hast done this chare, I'll give thee leave
+Show me, my women, like a queen. Go fetch
+My best attires. I am again for Cydnus
+To meet Mark Antony. Sirrah, Iras, go.
+Now, noble Charmian, we'll dispatch indeed,
+And when thou hast done this chare, I'll give thee leave
 To play till doomsday. Bring our crown and all.
-Wherefore's this noise?
 
-[Exit IRAS. A noise within]
-
-[Enter a Guardsman]
+[Exit Iras. A noise within.]
 
 CLEOPATRA
-Guard
+Wherefore's this noise?
+
+[Enter a Guardsman.]
+
+GUARDSMAN
 Here is a rural fellow
-That will not be denied your highness presence:
+That will not be denied your highness' presence.
 He brings you figs.
 
 CLEOPATRA
 Let him come in.
 
-[Exit Guardsman]
+[Exit Guardsman.]
 
 CLEOPATRA
 What poor an instrument
-May do a noble deed! he brings me liberty.
+May do a noble deed! He brings me liberty.
 My resolution's placed, and I have nothing
-Of woman in me: now from head to foot
-I am marble-constant; now the fleeting moon
+Of woman in me. Now from head to foot
+I am marble-constant. Now the fleeting moon
 No planet is of mine.
 
-[Re-enter Guardsman, with Clown bringing in a basket]
+[Enter Guardsman and Clown with a basket.]
 
-CLEOPATRA
-Guard
+GUARDSMAN
 This is the man.
 
 CLEOPATRA
 Avoid, and leave him.
 
-[Exit Guardsman]
+[Exit Guardsman.]
 
 CLEOPATRA
-Hast thou the pretty worm of Nilus there,
+Hast thou the pretty worm of Nilus there
 That kills and pains not?
 
 CLOWN
-Truly, I have him: but I would not be the party
-that should desire you to touch him, for his biting
-is immortal; those that do die of it do seldom or
-never recover.
+Truly, I have him, but I would not be the party that should desire you to touch
+him, for his biting is immortal. Those that do die of it do seldom or never
+recover.
 
 CLEOPATRA
-Rememberest thou any that have died on't?
+Remember'st thou any that have died on't?
 
 CLOWN
-Very many, men and women too. I heard of one of
-them no longer than yesterday: a very honest woman,
-but something given to lie; as a woman should not
-do, but in the way of honesty: how she died of the
-biting of it, what pain she felt: truly, she makes
-a very good report o' the worm; but he that will
-believe all that they say, shall never be saved by
-half that they do: but this is most fallible, the
-worm's an odd worm.
+Very many, men and women too. I heard of one of them no longer than yesterday—a
+very honest woman, but something given to lie; as a woman should not do but in
+the way of honesty—how she died of the biting of it, what pain she felt. Truly
+she makes a very good report o' th' worm; but he that will believe all that
+they say shall never be saved by half that they do. But this is most falliable,
+the worm's an odd worm.
 
 CLEOPATRA
-Get thee hence; farewell.
+Get thee hence. Farewell.
 
 CLOWN
 I wish you all joy of the worm.
-Setting down his basket
+
+[Sets down the basket.]
 
 CLEOPATRA
 Farewell.
 
 CLOWN
-You must think this, look you, that the worm will
-do his kind.
+You must think this, look you, that the worm will do his kind.
 
 CLEOPATRA
-Ay, ay; farewell.
+Ay, ay, farewell.
 
 CLOWN
-Look you, the worm is not to be trusted but in the
-keeping of wise people; for, indeed, there is no
-goodness in worm.
+Look you, the worm is not to be trusted but in the keeping of wise people; for
+indeed there is no goodness in the worm.
 
 CLEOPATRA
 Take thou no care; it shall be heeded.
 
 CLOWN
-Very good. Give it nothing, I pray you, for it is
-not worth the feeding.
+Very good. Give it nothing, I pray you, for it is not worth the feeding.
 
 CLEOPATRA
 Will it eat me?
 
 CLOWN
-You must not think I am so simple but I know the
-devil himself will not eat a woman: I know that a
-woman is a dish for the gods, if the devil dress her
-not. But, truly, these same whoreson devils do the
-gods great harm in their women; for in every ten
-that they make, the devils mar five.
+You must not think I am so simple but I know the devil himself will not eat a
+woman. I know that a woman is a dish for the gods if the devil dress her not.
+But truly, these same whoreson devils do the gods great harm in their women,
+for in every ten that they make, the devils mar five.
 
 CLEOPATRA
-Well, get thee gone; farewell.
+Well, get thee gone. Farewell.
 
 CLOWN
-Yes, forsooth: I wish you joy o' the worm.
+Yes, forsooth. I wish you joy o' th' worm.
 
-[Exit]
+[Exit.]
 
-[Re-enter IRAS with a robe, crown, &c.]
+[Enter Iras with a robe, crown, &c.]
 
 CLEOPATRA
-Give me my robe, put on my crown; I have
-Immortal longings in me: now no more
-The juice of Egypt's grape shall moist this lip:
+Give me my robe. Put on my crown. I have
+Immortal longings in me. Now no more
+The juice of Egypt's grape shall moist this lip.
 Yare, yare, good Iras; quick. Methinks I hear
-Antony call; I see him rouse himself
-To praise my noble act; I hear him mock
+Antony call. I see him rouse himself
+To praise my noble act. I hear him mock
 The luck of Caesar, which the gods give men
-To excuse their after wrath: husband, I come:
+To excuse their after wrath. Husband, I come!
 Now to that name my courage prove my title!
 I am fire and air; my other elements
-I give to baser life. So; have you done?
+I give to baser life.—So, have you done?
 Come then, and take the last warmth of my lips.
-Farewell, kind Charmian; Iras, long farewell.
+Farewell, kind Charmian. Iras, long farewell.
 
-[Kisses them. IRAS falls and dies]
+[Kisses them. Iras falls and dies.]
 
 CLEOPATRA
 Have I the aspic in my lips? Dost fall?
 If thou and nature can so gently part,
 The stroke of death is as a lover's pinch,
-Which hurts, and is desired. Dost thou lie still?
+Which hurts and is desired. Dost thou lie still?
 If thus thou vanishest, thou tell'st the world
 It is not worth leave-taking.
 
 CHARMIAN
-Dissolve, thick cloud, and rain; that I may say,
+Dissolve, thick cloud, and rain, that I may say
 The gods themselves do weep!
 
 CLEOPATRA
-This proves me base:
+This proves me base.
 If she first meet the curled Antony,
 He'll make demand of her, and spend that kiss
-Which is my heaven to have. Come, thou
-mortal wretch,
-To an asp, which she applies to her breast
+Which is my heaven to have.—Come, thou mortal wretch,
+
+[To an asp, which she applies to her breast.]
+
+CLEOPATRA
 With thy sharp teeth this knot intrinsicate
-Of life at once untie: poor venomous fool
-Be angry, and dispatch. O, couldst thou speak,
+Of life at once untie. Poor venomous fool,
+Be angry and dispatch. O couldst thou speak,
 That I might hear thee call great Caesar ass
 Unpolicied!
 
@@ -6510,59 +6352,67 @@ O eastern star!
 
 CLEOPATRA
 Peace, peace!
-Dost thou not see my baby at my breast,
+Dost thou not see my baby at my breast
 That sucks the nurse asleep?
 
 CHARMIAN
 O, break! O, break!
 
 CLEOPATRA
-As sweet as balm, as soft as air, as gentle,-O Antony!--Nay, I will take thee too.
+As sweet as balm, as soft as air, as gentle—
+O Antony!—Nay, I will take thee too.
 
-[Applying another asp to her arm]
+[Applying another asp to her arm.]
 
 CLEOPATRA
-What should I stay-Dies
+What should I stay—
+
+[Dies.]
 
 CHARMIAN
 In this vile world? So, fare thee well.
-Now boast thee, death, in thy possession lies
-A lass unparallel'd. Downy windows, close;
-And golden Phoebus never be beheld
+Now boast thee, Death, in thy possession lies
+A lass unparalleled. Downy windows, close,
+And golden Phœbus never be beheld
 Of eyes again so royal! Your crown's awry;
-I'll mend it, and then play.
+I'll mend it and then play.
 
-[Enter the Guard, rushing in]
+[Enter the Guard rustling in.]
 
 FIRST GUARD
-Where is the queen?
+Where's the queen?
 
 CHARMIAN
-Speak softly, wake her not.
+Speak softly. Wake her not.
 
 FIRST GUARD
-Caesar hath sent-CHARMIAN
+Caesar hath sent—
+
+CHARMIAN
 Too slow a messenger.
-Applies an asp
+
+[Applies an asp.]
+
+CHARMIAN
 O, come apace, dispatch! I partly feel thee.
 
 FIRST GUARD
-Approach, ho! All's not well: Caesar's beguiled.
+Approach, ho! All's not well. Caesar's beguiled.
 
 SECOND GUARD
-There's Dolabella sent from Caesar; call him.
+There's Dolabella sent from Caesar. Call him.
 
 FIRST GUARD
-What work is here! Charmian, is this well done?
+What work is here, Charmian? Is this well done?
 
 CHARMIAN
 It is well done, and fitting for a princess
 Descended of so many royal kings.
 Ah, soldier!
 
-[Dies]
+[Charmian dies.]
 
-[Re-enter DOLABELLA]
+[Enter Dolabella.]
 
 DOLABELLA
 How goes it here?
@@ -6572,21 +6422,22 @@ All dead.
 
 DOLABELLA
 Caesar, thy thoughts
-Touch their effects in this: thyself art coming
-To see perform'd the dreaded act which thou
+Touch their effects in this. Thyself art coming
+To see performed the dreaded act which thou
 So sought'st to hinder.
 
-[Within 'A way there, a way for Caesar!']
+[Enter Caesar and all his train, marching.]
 
-[Re-enter OCTAVIUS CAESAR and all his train marching]
+ALL
+A way there, a way for Caesar!
 
 DOLABELLA
-O sir, you are too sure an augurer;
+O sir, you are too sure an augurer:
 That you did fear is done.
 
-OCTAVIUS CAESAR
+CAESAR
 Bravest at the last,
-She levell'd at our purposes, and, being royal,
+She levelled at our purposes and, being royal,
 Took her own way. The manner of their deaths?
 I do not see them bleed.
 
@@ -6594,58 +6445,53 @@ DOLABELLA
 Who was last with them?
 
 FIRST GUARD
-A simple countryman, that brought her figs:
+A simple countryman that brought her figs.
 This was his basket.
 
-OCTAVIUS CAESAR
-Poison'd, then.
+CAESAR
+Poisoned then.
 
 FIRST GUARD
 O Caesar,
-This Charmian lived but now; she stood and spake:
+This Charmian lived but now; she stood and spake.
 I found her trimming up the diadem
-On her dead mistress; tremblingly she stood
-And on the sudden dropp'd.
+On her dead mistress; tremblingly she stood,
+And on the sudden dropped.
 
-OCTAVIUS CAESAR
+CAESAR
 O noble weakness!
-If they had swallow'd poison, 'twould appear
-By external swelling: but she looks like sleep,
+If they had swallowed poison 'twould appear
+By external swelling; but she looks like sleep,
 As she would catch another Antony
 In her strong toil of grace.
 
 DOLABELLA
-Here, on her breast,
-There is a vent of blood and something blown:
+Here on her breast
+There is a vent of blood, and something blown.
 The like is on her arm.
 
 FIRST GUARD
-This is an aspic's trail: and these fig-leaves
-Have slime upon them, such as the aspic leaves
+This is an aspic's trail, and these fig leaves
+Have slime upon them, such as th' aspic leaves
 Upon the caves of Nile.
 
-OCTAVIUS CAESAR
+CAESAR
 Most probable
-That so she died; for her physician tells me
+That so she died, for her physician tells me
 She hath pursued conclusions infinite
-Of easy ways to die. Take up her bed;
-And bear her women from the monument:
-She shall be buried by her Antony:
+Of easy ways to die. Take up her bed,
+And bear her women from the monument.
+She shall be buried by her Antony.
 No grave upon the earth shall clip in it
 A pair so famous. High events as these
 Strike those that make them; and their story is
 No less in pity than his glory which
 Brought them to be lamented. Our army shall
-In solemn show attend this funeral;
+In solemn show attend this funeral,
 And then to Rome. Come, Dolabella, see
 High order in this great solemnity.
 
-[Exeunt]
-
-OCTAVIUS CAESAR
-About this Title
-This eBook was created using ReaderWorks™Publisher Preview, produced by OverDrive, Inc.
-For more information on ReaderWorks, visit us on the Web at "www.readerworks.com"$bk$, 3281)
+[Exeunt omnes.]$bk$, 3186)
   on conflict (slug, no) do update set title = excluded.title, body = excluded.body, words = excluded.words, updated_at = now();
 delete from public.book_chapters where slug = 'antony-and-cleopatra' and no > 42;
 select count(*) as parts, sum(words) as words from public.book_chapters where slug = 'antony-and-cleopatra';
