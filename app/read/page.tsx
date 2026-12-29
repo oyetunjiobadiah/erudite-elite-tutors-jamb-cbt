@@ -102,7 +102,7 @@ export default function Reader() {
     supabase.rpc('book_toc', { p_slug: key }).then(({ data, error }: any) => { if (alive) setToc(!error && Array.isArray(data) ? data : []) }, () => alive && setToc([]))
     return () => { alive = false }
   }, [key])
-  const openText = (n: number, resume = false) => router.push(`/read/chapter?text=${encodeURIComponent(title)}&ch=${n}${resume ? '&resume=1' : ''}`)
+  const openText = (n: number, resume = false) => { try { sessionStorage.setItem('eet_toc_open', title) } catch {} ; router.push(`/read/chapter?text=${encodeURIComponent(title)}&ch=${n}${resume ? '&resume=1' : ''}`) }
   const info: any = LIT_TEXTS.find((x: any) => x.title === title) || {}
 
   // 1) which text, and its files + signed links
@@ -244,7 +244,7 @@ export default function Reader() {
     <div className={`${FONT_CLASSES} min-h-screen bg-[#EEF1F8] pb-16`}>
       <div className="bg-[#0A2463] text-white px-3 py-3 sticky top-0 z-20 shadow-lg">
         <div className="max-w-4xl mx-auto flex items-center gap-2">
-          <button onClick={() => cur !== null && chapters && chapters.length > 1 ? (setCur(null), window.scrollTo(0, 0)) : router.back()} className="font-bold text-sm shrink-0">← {cur !== null && chapters && chapters.length > 1 ? 'Contents' : 'Back'}</button>
+          <button onClick={() => cur !== null && chapters && chapters.length > 1 ? (setCur(null), window.scrollTo(0, 0)) : (window.history.length > 1 ? router.back() : router.push('/literature'))} className="font-bold text-sm shrink-0">← {cur !== null && chapters && chapters.length > 1 ? 'Contents' : 'Back'}</button>
           <p className="font-black text-sm flex-1 text-center truncate min-w-0">📖 {cur !== null && chapters ? chapters[cur].t : title}</p>
           {cur !== null && (
             <div className="flex items-center gap-1 shrink-0">

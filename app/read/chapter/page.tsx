@@ -100,9 +100,17 @@ export default function ChapterPage() {
   const idx = toc.findIndex(x => x.no === no)
   const prev = idx > 0 ? toc[idx - 1] : null
   const next = idx >= 0 && idx < toc.length - 1 ? toc[idx + 1] : null
+  // back to the contents page WITHOUT adding a new page to the history (so Back there leaves the book, no loop)
+  const toContents = () => {
+    let fromToc = false
+    try { fromToc = sessionStorage.getItem('eet_toc_open') === title } catch {}
+    if (fromToc && window.history.length > 1) router.back()
+    else router.replace(`/read?text=${encodeURIComponent(title)}`)
+  }
   const go = useCallback((n: number) => {
     restored.current = true
-    window.history.pushState(null, '', `/read/chapter?text=${encodeURIComponent(title)}&ch=${n}`)
+    // previous / next replace this page in the history instead of stacking chapters
+    window.history.replaceState(window.history.state, '', `/read/chapter?text=${encodeURIComponent(title)}&ch=${n}`)
     setNo(n); window.scrollTo(0, 0)
   }, [title])
   const paras = useMemo(() => (ch?.body || '').replace(/\r\n?/g, '\n').split(/\n[ \t]*\n/).map(s => s.trim()).filter(Boolean), [ch])
@@ -112,7 +120,7 @@ export default function ChapterPage() {
     <div className={`${FONT_CLASSES} min-h-screen pb-16`} style={{ background: T.bg }}>
       <div className="bg-[#0A2463] text-white sticky top-0 z-20 shadow-lg">
         <div className="max-w-3xl mx-auto px-3 py-2.5 flex items-center gap-2">
-          <button onClick={() => router.push(`/read?text=${encodeURIComponent(title)}`)} className="font-bold text-sm shrink-0">← Contents</button>
+          <button onClick={toContents} className="font-bold text-sm shrink-0">← Contents</button>
           <p className="font-black text-xs sm:text-sm flex-1 text-center truncate min-w-0">{title}</p>
           <button aria-label="Smaller text" disabled={size === 0} onClick={() => setSize(s => Math.max(0, s - 1))} className="w-9 h-9 rounded-lg bg-white/15 font-black text-xs disabled:opacity-40">A−</button>
           <button aria-label="Bigger text" disabled={size === SIZES.length - 1} onClick={() => setSize(s => Math.min(SIZES.length - 1, s + 1))} className="w-9 h-9 rounded-lg bg-white/15 font-black disabled:opacity-40">A+</button>
@@ -122,7 +130,7 @@ export default function ChapterPage() {
       </div>
 
       <div className="max-w-3xl mx-auto px-3 mt-4">
-        {err && <div className="rounded-2xl p-5 border text-sm" style={{ background: T.card, color: T.ink }}>{err}<div className="mt-3"><button onClick={() => router.push(`/read?text=${encodeURIComponent(title)}`)} className="text-xs font-bold bg-[#0A2463] text-white px-3 py-2 rounded-lg">Back to contents</button></div></div>}
+        {err && <div className="rounded-2xl p-5 border text-sm" style={{ background: T.card, color: T.ink }}>{err}<div className="mt-3"><button onClick={toContents} className="text-xs font-bold bg-[#0A2463] text-white px-3 py-2 rounded-lg">Back to contents</button></div></div>}
         {!err && !ch && <div className="rounded-2xl p-6 border space-y-3 animate-pulse" style={{ background: T.card }}>{[90, 100, 95, 98, 70, 100, 92].map((w, i) => <div key={i} className="h-3 rounded" style={{ width: `${w}%`, background: T.sub, opacity: 0.2 }} />)}</div>}
         {ch && (
           <article onCopy={block} onCut={block} onContextMenu={block} onDragStart={block}
