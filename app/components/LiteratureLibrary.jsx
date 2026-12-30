@@ -82,7 +82,7 @@ async function listLitFilesFresh() {
   return names
 }
 
-export default function LiteratureLibrary({ onPractice }) {
+export default function LiteratureLibrary({ onPractice, onBack }) {
   const router = useRouter()
 
   const read = t => router.push(`/read?text=${encodeURIComponent(t.title)}`)
@@ -93,6 +93,7 @@ export default function LiteratureLibrary({ onPractice }) {
   return (
     <div className="mt-4">
       <div className="bg-[#0A2463] text-white rounded-2xl p-5">
+        <button onClick={() => (onBack ? onBack() : router.push('/dashboard'))} className="mb-3 bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">← Dashboard</button>
         <h2 className="font-black text-lg">Literature Library</h2>
         <p className="text-xs text-white/70">JAMB UTME recommended texts, 2026–2030. Read the study guide (Summary) for every text, then practise questions on it. Full texts are being added.</p>
       </div>
