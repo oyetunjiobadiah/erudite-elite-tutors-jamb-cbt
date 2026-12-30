@@ -18,8 +18,8 @@ Work down this list once. Tick each box as you finish it. Never paste a secret k
 
 - [ ] **SQL Editor > New query.** Paste the **whole** `supabase-setup.sql` and click **Run**. It is safe to run again.
 - [ ] **Authentication > URL Configuration:**
-  - **Site URL** = your Netlify address, e.g. `https://your-site.netlify.app`.
-  - **Redirect URLs**: add `https://your-site.netlify.app/**`.
+  - **Site URL** = your Netlify address, e.g. `https://eruditetesthub.netlify.app`.
+  - **Redirect URLs**: add `https://eruditetesthub.netlify.app/**`.
 - [ ] **Authentication > Users:** confirm your own account is there. `profiles.role` should be `super_admin` (you set this earlier).
 - [ ] **Storage:** you should see the buckets `avatars`, `content`, `centre-logos` (public) and `backups` (private).
 
@@ -40,7 +40,7 @@ Go to **Site configuration > Environment variables > Add a variable** for each l
 |---|---|---|
 | `SUPABASE_SERVICE_ROLE_KEY` 🔒 | Supabase > Project Settings > API > service_role | payments, Monthly Assessment, emails, notifications, backups |
 | `PAYSTACK_SECRET_KEY` 🔒 | Paystack > Settings > API Keys & Webhooks (use `sk_test_...` first) | payments |
-| `NEXT_PUBLIC_SITE_URL` | your site address, e.g. `https://your-site.netlify.app` | links in emails and payments |
+| `NEXT_PUBLIC_SITE_URL` | your site address, e.g. `https://eruditetesthub.netlify.app` | links in emails and payments |
 | `RESEND_API_KEY` 🔒 | resend.com > API Keys | emails |
 | `EMAIL_FROM` | e.g. `Erudite Elite Tutors <noreply@yourdomain.com>` (domain verified in Resend) | emails to students |
 | `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | Admin dashboard > 📢 Announcements > **Make my push keys** | phone notifications |
@@ -72,7 +72,7 @@ Go to **Site configuration > Environment variables > Add a variable** for each l
 
 ## 4. Paystack
 
-- [ ] **Settings > API Keys & Webhooks > Webhook URL:** `https://your-site.netlify.app/api/paystack/webhook`
+- [ ] **Settings > API Keys & Webhooks > Webhook URL:** `https://eruditetesthub.netlify.app/api/paystack/webhook`
 - [ ] With the **test** secret key, buy Premium using Paystack's test card. Premium should switch on, and a receipt should appear on the ⭐ Premium page.
 - [ ] Complete Paystack's business verification, then change `PAYSTACK_SECRET_KEY` to the **live** key (`sk_live_...`) and redeploy.
 

@@ -81,7 +81,7 @@ git push
    - Publish directory: `.next`
 3. **Before you click Deploy**, click **Add environment variables** and add every key from Part 5. If you skip this and click Deploy first, just add them afterwards and redeploy.
 4. Click **Deploy**. The first build takes 3 to 6 minutes.
-5. **Give it a nice address:** go to **Site configuration > General > Site details > Change site name**. For example, `eruditecbt` gives `https://eruditecbt.netlify.app`.
+5. **Give it a nice address:** go to **Site configuration > General > Site details > Change site name**. For example, `eruditetesthub` gives `https://eruditetesthub.netlify.app`.
 
 ## Part 5. Environment variables
 
@@ -92,7 +92,7 @@ Add these under **Site configuration > Environment variables**. 🔒 = secret.
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase > Project Settings > API > Project URL (same as in your `.env.local`) |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase > Project Settings > API > anon public key |
 | `SUPABASE_SERVICE_ROLE_KEY` 🔒 | Supabase > Project Settings > API > service_role |
-| `NEXT_PUBLIC_SITE_URL` | `https://eruditecbt.netlify.app` (your app's address from Part 4) |
+| `NEXT_PUBLIC_SITE_URL` | `https://eruditetesthub.netlify.app` (your app's address from Part 4) |
 | `NODE_VERSION` | `22` |
 | `PAYSTACK_SECRET_KEY` 🔒 | Paystack > Settings > API Keys (start with `sk_test_...`) |
 | `RESEND_API_KEY` 🔒 | resend.com > API Keys (when you set up emails) |
@@ -108,15 +108,15 @@ Tip: open your `.env.local` and copy the two `NEXT_PUBLIC_SUPABASE_...` values f
 ## Part 6. Tell Supabase and Paystack the new address
 
 1. **Supabase > Authentication > URL Configuration:**
-   - Site URL: `https://eruditecbt.netlify.app`
-   - Redirect URLs: add `https://eruditecbt.netlify.app/**`
+   - Site URL: `https://eruditetesthub.netlify.app`
+   - Redirect URLs: add `https://eruditetesthub.netlify.app/**`
    - Keep `http://localhost:3000/**` too, so it still works on your computer.
 2. In **Supabase > SQL Editor**, run the whole `supabase-setup.sql` once more if you haven't run the latest one.
-3. **Paystack > Settings > API Keys & Webhooks > Webhook URL:** `https://eruditecbt.netlify.app/api/paystack/webhook`
+3. **Paystack > Settings > API Keys & Webhooks > Webhook URL:** `https://eruditetesthub.netlify.app/api/paystack/webhook`
 
 ## Part 7. First checks on the live app
 
-1. Open `https://eruditecbt.netlify.app`, log in with your Super Admin account and open the dashboard.
+1. Open `https://eruditetesthub.netlify.app`, log in with your Super Admin account and open the dashboard.
 2. Do one Quick Practice and check that it shows up in Exam History.
 3. Admin > 📢 Announcements > **Make my push keys**. Add the two keys to Netlify (Part 5), then **Clear cache and deploy site**.
 4. Netlify > **Logs > Functions**: the 5 scheduled jobs should be listed (daily-reminders, finalize-monthly, class-reminders, weekly-backup, weekly-parent-report).
@@ -127,7 +127,7 @@ Tip: open your `.env.local` and copy the two `NEXT_PUBLIC_SUPABASE_...` values f
 
 In the tutorial website's `index.html`, change this one line, then push or redeploy the website:
 ```
-const CBT_APP_URL="https://eruditecbt.netlify.app";
+const CBT_APP_URL="https://eruditetesthub.netlify.app";
 ```
 The "launching soon" message then turns into real links to the app and to `/get-app`.
 

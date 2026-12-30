@@ -31,7 +31,7 @@ export default function Home() {
   const [loading, setLoading] = useState(false)
   // FORGOT PASSWORD (Dec 30): Supabase emails a 6-digit code (and a link, as a backup that opens /reset-password).
   // The student types the code and a new password here, inside the app: verifyOtp(type 'recovery') then updateUser.
-  const [reset, setReset] = useState<{ sent: boolean, code: string, pw: string } | null>(null)
+  const [reset, setReset] = useState<{ sent: boolean, code: string, pw: string, useCode?: boolean } | null>(null)
   const forgot = async () => {
     const e = email.trim()
     if (!/^\S+@\S+\.\S+$/.test(e)) return setMessage('Type your email address above first, then tap "Forgot password?" again.')
@@ -40,8 +40,8 @@ export default function Home() {
     const { error } = await supabase.auth.resetPasswordForEmail(e, { redirectTo: `${site}/reset-password` })
     setLoading(false)
     if (error) return setMessage('Error: ' + error.message)
-    setReset({ sent: true, code: '', pw: '' })
-    setMessage(`📧 We sent a 6-digit code to ${e}. Check your inbox (and spam folder), then type the code and your new password below.`)
+    setReset({ sent: true, code: '', pw: '', useCode: false })
+    setMessage(`📧 We sent a password reset email to ${e}. Open it (check spam too) and tap "Reset password" to choose a new password.`)
   }
   const confirmReset = async () => {
     if (!reset) return
@@ -124,12 +124,20 @@ export default function Home() {
           {isLogin && <div className="text-right -mt-2 mb-3"><button type="button" onClick={forgot} className="text-xs font-bold text-[#0A2463] underline">Forgot password?</button></div>}
           {isLogin && reset?.sent && <div className="rounded-xl border-2 border-[#D4AF37] bg-[#FFF8DC] p-3 mb-3 space-y-2">
             <p className="text-xs font-black text-[#0A2463]">🔑 Reset your password</p>
+            {!reset.useCode ? <>
+              <p className="text-xs text-gray-700">Open the email we just sent and tap <b>Reset password</b>. It opens a page where you type your new password.</p>
+              <div className="flex gap-2">
+                <button type="button" onClick={() => setReset({ ...reset, useCode: true })} className="flex-1 border-2 border-[#0A2463] text-[#0A2463] font-bold rounded-xl py-2 text-xs">My email has a 6-digit code</button>
+                <button type="button" onClick={() => { setReset(null); setMessage('') }} className="px-3 text-xs font-bold text-gray-600">Close</button>
+              </div>
+            </> : <>
             <input value={reset.code} onChange={e => setReset({ ...reset, code: e.target.value.replace(/\D/g, '').slice(0, 6) })} inputMode="numeric" autoComplete="one-time-code" placeholder="6-digit code from the email" className={`${field} tracking-[0.3em] font-mono focus:border-[#0A2463]`} />
             <PasswordInput value={reset.pw} onChange={(e: any) => setReset({ ...reset, pw: e.target.value })} onKeyDown={(e: any) => { if (e.key === 'Enter') confirmReset() }} autoComplete="new-password" placeholder="New password (min 6 characters)" className={`${field} focus:border-[#0A2463]`} />
             <div className="flex gap-2">
               <button type="button" disabled={loading} onClick={confirmReset} className="flex-1 bg-[#0A2463] text-white font-black rounded-xl py-2.5 text-sm disabled:opacity-50">Save new password</button>
               <button type="button" onClick={() => { setReset(null); setMessage('') }} className="px-3 text-xs font-bold text-gray-600">Cancel</button>
             </div>
+            </>}
           </div>}
 
           {!isLogin && (
