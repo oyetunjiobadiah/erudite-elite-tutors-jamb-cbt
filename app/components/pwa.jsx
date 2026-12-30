@@ -4,7 +4,7 @@
 //                     browser's "Install app" offer, and keeps this phone's notifications linked to whoever is logged in.
 //   useInstall()    - { canInstall, installed, ios, install() } for an "Install the app" button.
 //   InstallHelp     - pop-up with the steps for iPhone / Android / PC when the browser cannot show its own offer.
-//   PushToggle      - "📲 Phone notifications" card: Turn on / Send me a test / Turn off.
+//   PushToggle      - "🔔 Notifications" card (phone or computer): Turn on / Send me a test / Turn off.
 //   PushKeyMaker    - Super Admin only: makes the two push keys in the browser, to paste into Netlify.
 // Server side: app/api/notify/_push.ts, app/api/notify/push/route.ts, supabase-setup.sql section 22.
 import { useEffect, useState } from 'react'
@@ -85,18 +85,18 @@ export async function pushStatus() {
 
 export async function enablePush() {
   if (!pushConfigured()) return { ok: false, error: 'Phone notifications are not set up yet. Please tell the admin.' }
-  if (!pushSupported()) return { ok: false, error: isIos() && !isStandalone() ? 'On iPhone: tap Share ⬆️, then "Add to Home Screen". Open the app from your Home Screen and turn notifications on there.' : 'This browser cannot show notifications. Please use Chrome.' }
+  if (!pushSupported()) return { ok: false, error: isIos() && !isStandalone() ? 'On iPhone: tap Share ⬆️, then "Add to Home Screen". Open the app from your Home Screen and turn notifications on there.' : 'This browser cannot show notifications. Please use Chrome or Edge.' }
   const perm = await Notification.requestPermission()
   if (perm !== 'granted') return { ok: false, error: perm === 'denied' ? 'Notifications are blocked for this site. Tap 🔒 next to the web address ▸ Notifications ▸ Allow, then try again.' : 'Notifications were not allowed.' }
   const reg = await registerServiceWorker()
-  if (!reg) return { ok: false, error: 'Could not start notifications on this phone. Refresh the page and try again.' }
+  if (!reg) return { ok: false, error: 'Could not start notifications on this device. Refresh the page and try again.' }
   await navigator.serviceWorker.ready
   try {
     let sub = await reg.pushManager.getSubscription()
     if (sub && !sameKey(sub)) { try { await sub.unsubscribe() } catch {} sub = null }
     if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(VAPID_PUBLIC) })
     const error = await saveSub(sub)
-    if (error) return { ok: false, error: /sign in/i.test(error.message) ? 'Please log in first.' : 'Could not save this phone: ' + error.message }
+    if (error) return { ok: false, error: /sign in/i.test(error.message) ? 'Please log in first.' : 'Could not save this device: ' + error.message }
     try { localStorage.setItem('eet_push_sync', new Date().toDateString()) } catch {}
     return { ok: true }
   } catch (e) {
@@ -161,12 +161,12 @@ export function PwaSetup() {
 
 // ---------- UI ----------
 const STATUS_TEXT = {
-  'not-setup': '',
-  unsupported: 'This browser cannot show notifications. Open the app in Chrome to get them.',
+  'not-setup': 'Notifications are not switched on for this copy of the app yet (the notification key is missing). On the live site they work once the admin adds the push keys in Netlify; on your own computer (localhost) add NEXT_PUBLIC_VAPID_PUBLIC_KEY to .env.local.',
+  unsupported: 'This browser cannot show notifications. Open the app in Chrome or Edge to get them.',
   'ios-install': 'On iPhone, first add the app to your Home Screen (Share ⬆️ ▸ Add to Home Screen), open it from there, then turn notifications on.',
   blocked: 'Notifications are blocked for this site. Tap 🔒 next to the web address ▸ Notifications ▸ Allow, then come back here.',
-  off: 'Get a message on your phone when a live class starts, when your tutor posts an announcement, and before your Premium or the Monthly Assessment.',
-  on: 'This phone gets class, announcement, Premium and Monthly Assessment messages.',
+  off: 'Get a message on this device (phone or computer) when a live class starts, when your tutor posts an announcement, and before your Premium or the Monthly Assessment.',
+  on: 'This device gets class, announcement, Premium and Monthly Assessment messages.',
 }
 
 export function PushToggle({ compact = false }) {
@@ -175,7 +175,8 @@ export function PushToggle({ compact = false }) {
   const [msg, setMsg] = useState('')
   const refresh = () => pushStatus().then(setSt).catch(() => setSt('unsupported'))
   useEffect(() => { refresh() }, [])
-  if (!st || st === 'not-setup') return null
+  if (!st) return null
+  if (st === 'not-setup' && compact) return null
   if (compact && st === 'on') return null
   const run = async (fn, okText) => {
     setBusy(true); setMsg('')
@@ -185,13 +186,13 @@ export function PushToggle({ compact = false }) {
   }
   return (
     <div className={`rounded-xl border ${st === 'on' ? 'border-green-300 bg-green-50' : 'border-[#D4AF37] bg-[#FFF8DC]'} p-3`}>
-      <p className="font-black text-sm text-[#0A2463]">📲 Phone notifications {st === 'on' ? <span className="text-green-700">• ON</span> : st === 'off' ? <span className="text-gray-500">• OFF</span> : null}</p>
-      <p className="text-xs text-gray-600 mt-1">{STATUS_TEXT[st]}</p>
+      <p className="font-black text-sm text-[#0A2463]">🔔 Notifications {st === 'on' ? <span className="text-green-700">• ON</span> : st === 'off' ? <span className="text-gray-500">• OFF</span> : null}</p>
+      <p className="text-xs text-gray-600 mt-1">{st === 'not-setup' && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'Notifications are not available yet. They will be switched on soon.' : STATUS_TEXT[st]}</p>
       <div className="flex gap-2 mt-2 flex-wrap">
-        {st === 'off' && <button disabled={busy} onClick={() => run(enablePush, '✅ Done! Notifications are on for this phone.')} className="bg-[#0A2463] text-white text-xs font-black rounded-lg px-3 py-2 disabled:opacity-50">{busy ? 'Please wait…' : '🔔 Turn on notifications'}</button>}
+        {st === 'off' && <button disabled={busy} onClick={() => run(enablePush, '✅ Done! Notifications are on for this device.')} className="bg-[#0A2463] text-white text-xs font-black rounded-lg px-3 py-2 disabled:opacity-50">{busy ? 'Please wait…' : '🔔 Turn on notifications'}</button>}
         {st === 'on' && <>
-          <button disabled={busy} onClick={() => run(sendTestPush, 'Test sent. It should pop up on this phone in a few seconds.')} className="bg-[#0A2463] text-white text-xs font-black rounded-lg px-3 py-2 disabled:opacity-50">Send me a test</button>
-          <button disabled={busy} onClick={() => run(disablePush, 'Notifications are off for this phone.')} className="bg-white border border-gray-300 text-xs font-bold rounded-lg px-3 py-2 disabled:opacity-50">Turn off</button>
+          <button disabled={busy} onClick={() => run(sendTestPush, 'Test sent. It should pop up on this device in a few seconds.')} className="bg-[#0A2463] text-white text-xs font-black rounded-lg px-3 py-2 disabled:opacity-50">Send me a test</button>
+          <button disabled={busy} onClick={() => run(disablePush, 'Notifications are off for this device.')} className="bg-white border border-gray-300 text-xs font-bold rounded-lg px-3 py-2 disabled:opacity-50">Turn off</button>
         </>}
       </div>
       {msg && <p className="text-xs font-bold text-[#0A2463] mt-2">{msg}</p>}
