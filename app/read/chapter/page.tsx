@@ -160,7 +160,16 @@ export default function ChapterPage() {
             <div style={{ fontSize: SIZES[size], lineHeight: 1.75, fontFamily: 'Georgia, "Times New Roman", serif' }}>
               {paras.map((p, i) => p === '* * *'
                 ? <p key={i} className="text-center my-6 tracking-[0.5em]" style={{ color: T.sub }}>* * *</p>
-                : <p key={i} className="mb-4 break-words" style={{ textIndent: i === 0 || paras[i - 1] === '* * *' ? 0 : '1.5em' }}>{p}</p>)}
+                // PLAYS (Dec 29): [stage direction] in italics; a speech is "NAME" + its lines, verse kept line by line
+                // STUDY GUIDES (Dec 29): '## Heading' = a sub-heading, '• point' = a bullet point
+                : p.startsWith('## ') ? <h2 key={i} className="font-black mt-6 mb-2 leading-snug" style={{ fontSize: '1.08em', color: theme === 'dark' ? '#F5D76E' : '#0A2463', fontFamily: 'var(--font-poppins, Arial, sans-serif)' }}>{p.slice(3)}</h2>
+                : p.startsWith('• ') ? <p key={i} className="mb-2 break-words pl-5 -indent-4">{p}</p>
+                : /^\[[\s\S]*\]$/.test(p) ? <p key={i} className="my-3 italic break-words" style={{ color: T.sub, fontSize: '0.92em' }}>{p.slice(1, -1)}</p>
+                : p.includes('\n') ? <div key={i} className="mb-4 break-words">
+                    <p className="font-black tracking-wide" style={{ fontSize: '0.8em', color: theme === 'dark' ? '#F5D76E' : '#9A6B00', fontFamily: 'var(--font-poppins, Arial, sans-serif)' }}>{p.split('\n')[0]}</p>
+                    <p style={{ whiteSpace: 'pre-line', paddingLeft: '0.75em', lineHeight: 1.5 }}>{p.split('\n').slice(1).join('\n')}</p>
+                  </div>
+                : <p key={i} className="mb-4 break-words" style={{ textIndent: i === 0 || paras[i - 1] === '* * *' || /^(\[|## |• )/.test(paras[i - 1] || '') ? 0 : '1.5em' }}>{p}</p>)}
             </div>
             <p className="text-center text-xs mt-8" style={{ color: T.sub }}>— End of {ch.title.split(':')[0]} —</p>
           </article>

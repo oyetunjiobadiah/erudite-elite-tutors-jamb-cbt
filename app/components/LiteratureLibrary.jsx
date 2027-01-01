@@ -36,6 +36,13 @@ export const LIT_TEXTS = [
   { group: 'Poetry - Non-African', title: 'Digging', author: 'Seamus Heaney', keys: ['digging'] },
   { group: 'Poetry - Non-African', title: 'Still I Rise', author: 'Maya Angelou', keys: ['still i rise', 'still-i-rise'] },
 ]
+// READ NOW (user, Dec 29): only these texts can be read in full by students for now. Every other text shows
+// "Coming soon" until Erudite Elite Tutors has the publisher's licence. Wounds to Wings is the official JAMB text;
+// Antony and Cleopatra is Shakespeare (public domain). Add a title here once its licence is in place.
+export const READABLE = ['Wounds to Wings', 'Antony and Cleopatra']
+export const canRead = (title) => READABLE.includes(title)
+// study guides (our own writing, free to publish): public/guides/<slug>.json, opened on /summary?text=<title>
+export const litSlug = (t) => t.replace(/^\s*the\s+/i, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
 const GROUPS = ['Use of English', 'Drama - African', 'Drama - Non-African', 'Prose - African', 'Prose - Non-African', 'Poetry - African', 'Poetry - Non-African']
 
 const norm = s => s.toLowerCase().replace(/[_]+/g, ' ')
@@ -75,40 +82,39 @@ async function listLitFilesFresh() {
   return names
 }
 
-export default function LiteratureLibrary({ onPractice }) {
+export default function LiteratureLibrary({ onPractice, onBack }) {
   const router = useRouter()
-  const [files, setFiles] = useState(null)      // null = loading, [] = none found
-
-  useEffect(() => {
-    let alive = true
-    listLitFiles().then(n => { if (alive) setFiles(n) }).catch(() => { if (alive) setFiles([]) })
-    return () => { alive = false }
-  }, [])
 
   const read = t => router.push(`/read?text=${encodeURIComponent(t.title)}`)
+  const summary = t => router.push(`/summary?text=${encodeURIComponent(t.title)}`)
+  const [soon, setSoon] = useState('')
   const practise = t => router.push(`/text-practice?text=${encodeURIComponent(t.title)}`)
 
   return (
     <div className="mt-4">
       <div className="bg-[#0A2463] text-white rounded-2xl p-5">
+        <button onClick={() => (onBack ? onBack() : router.push('/dashboard'))} className="mb-3 bg-white/10 border border-white/30 px-3 py-1.5 rounded-lg text-xs font-bold">← Dashboard</button>
         <h2 className="font-black text-lg">Literature Library</h2>
-        <p className="text-xs text-white/70">JAMB UTME recommended texts, 2026–2030. Read each text inside the app, chapter by chapter, then practise questions on it.</p>
+        <p className="text-xs text-white/70">JAMB UTME recommended texts, 2026–2030. Read the study guide (Summary) for every text, then practise questions on it. Full texts are being added.</p>
       </div>
       {GROUPS.map(g => (
         <div key={g} className="mt-4">
           <h3 className="font-black text-[#0A2463] text-sm">{g === 'Use of English' ? '✍️ Use of English text (compulsory for all candidates)' : <>{g.startsWith('Poetry') ? '🖋️' : g.startsWith('Drama') ? '🎭' : '📘'} {g}</>}</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
             {LIT_TEXTS.filter(t => t.group === g).map(t => {
-              const has = files && findFile(t, files)
               return (
                 <div key={t.title} className="bg-white rounded-xl p-4 shadow-sm border">
                   <p className="font-bold text-sm">{t.title}</p>
                   <p className="text-xs text-gray-500">{t.author}</p>
                   <span className="inline-block mt-2 text-[10px] bg-[#FFF8DC] text-[#0A2463] font-bold px-2 py-0.5 rounded-full border border-[#D4AF37]">{t.group === 'Use of English' ? 'OFFICIAL JAMB TEXT' : 'JAMB 2026–2030'}</span>
-                  <div className="flex gap-2 mt-3">
-                    <button onClick={() => read(t)} disabled={!has} className={`flex-1 py-2 rounded-lg text-xs font-bold ${has ? 'bg-[#0A2463] text-white' : 'bg-gray-100 text-gray-500'}`}>{files === null ? 'Loading…' : has ? '📖 Read Now' : 'Not uploaded yet'}</button>
-                    <button onClick={() => practise(t)} className="flex-1 bg-[#D4AF37] text-[#0A2463] py-2 rounded-lg text-xs font-bold">Practice Questions</button>
+                  <div className="grid grid-cols-3 gap-2 mt-3">
+                    {canRead(t.title)
+                      ? <button onClick={() => read(t)} className="py-2 rounded-lg text-xs font-bold bg-[#0A2463] text-white">📖 Read</button>
+                      : <button onClick={() => setSoon(soon === t.title ? '' : t.title)} className="py-2 rounded-lg text-xs font-bold bg-gray-100 text-gray-500 border border-dashed border-gray-300">📖 Coming soon</button>}
+                    <button onClick={() => summary(t)} className="py-2 rounded-lg text-xs font-bold bg-[#7C3AED] text-white">📝 Summary</button>
+                    <button onClick={() => practise(t)} className="bg-[#D4AF37] text-[#0A2463] py-2 rounded-lg text-xs font-bold">🎯 Practice</button>
                   </div>
+                  {soon === t.title && <p className="text-[11px] text-gray-600 mt-2 bg-[#F5F7FF] rounded-lg p-2">The full text of {t.title} is coming soon to the app. Meanwhile, read the 📝 Summary: a full study guide with the plot, characters, themes and key quotations.</p>}
                 </div>
               )
             })}

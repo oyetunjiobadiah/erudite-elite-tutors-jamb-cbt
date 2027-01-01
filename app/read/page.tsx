@@ -17,7 +17,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '../../lib/supabase'
 import '../components/offlineAuth'
-import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles } from '../components/LiteratureLibrary'
+import { LIT_TEXTS, LIT_BUCKET, findFiles, listLitFiles, canRead } from '../components/LiteratureLibrary'
 import { FONT_CLASSES } from '../components/fonts'
 import { useProfile } from '../components/useProfile'
 import { usePresence } from '../components/presence'
@@ -98,7 +98,8 @@ export default function Reader() {
   usePresence(title ? `Reading ${title} 📖`.slice(0, 60) : '')
   const [user, setUser] = useState<any>(null)
   useEffect(() => { supabase.auth.getSession().then(({ data }: any) => setUser(data.session?.user || null), () => {}) }, [])
-  const canDownload = useProfile(user).staff
+  const prof2 = useProfile(user)
+  const canDownload = prof2.staff
   const [toc, setToc] = useState<{ no: number; title: string; words: number }[] | null>(null)   // null = still checking
   const textMode = !!toc?.length
   const wantPdf = toc !== null && !textMode
@@ -161,7 +162,7 @@ export default function Reader() {
 
   // 2) open the PDFs with pdf.js
   useEffect(() => {
-    if (!parts.length || !wantPdf || docs.length) return
+    if (!parts.length || !wantPdf || docs.length || !(canRead(title) || canDownload)) return
     let alive = true
     ;(async () => {
       try {
@@ -176,7 +177,7 @@ export default function Reader() {
       } catch { if (alive) setErr('PDF') }
     })()
     return () => { alive = false }
-  }, [parts, wantPdf, docs.length])
+  }, [parts, wantPdf, docs.length, title, canDownload])
 
   // 3) chapters: saved list -> headings in the text -> groups of 10 pages
   useEffect(() => {
@@ -272,6 +273,24 @@ export default function Reader() {
     </div>
   )
 
+  // COMING SOON (Dec 29): full texts without a publisher's licence are closed to students (staff can still check them)
+  if (title && !canRead(title) && prof2.loaded && !prof2.staff) {
+    return (
+      <div className={`${FONT_CLASSES} min-h-screen bg-[#F5F7FF] flex items-center justify-center p-4`}>
+        <div className="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 text-center border-t-4 border-[#D4AF37]">
+          <p className="text-5xl">📖</p>
+          <h1 className="font-black text-xl text-[#0A2463] mt-2">{title}: full text coming soon</h1>
+          <p className="text-sm text-gray-600 mt-2">We are getting permission from the publisher to put the full text in the app. Meanwhile, the study guide covers the whole story, the characters, themes and key quotations.</p>
+          <div className="flex flex-col gap-2 mt-5">
+            <button onClick={() => router.push(`/summary?text=${encodeURIComponent(title)}`)} className="bg-[#7C3AED] text-white font-black py-3 rounded-xl">📝 Read the summary</button>
+            <button onClick={() => router.push(`/text-practice?text=${encodeURIComponent(title)}`)} className="bg-[#D4AF37] text-[#0A2463] font-black py-3 rounded-xl">🎯 Practice questions</button>
+            <button onClick={() => router.push('/literature')} className="border font-bold py-2.5 rounded-xl text-sm">← Back to Literature</button>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className={`${FONT_CLASSES} min-h-screen bg-[#EEF1F8] pb-16`}>
       <div className="bg-[#0A2463] text-white px-3 py-3 sticky top-0 z-20 shadow-lg">
@@ -304,7 +323,7 @@ export default function Reader() {
               <p className="text-[#D4AF37] text-xs font-bold tracking-widest">{info.group === 'Use of English' ? 'USE OF ENGLISH • JAMB READING TEXT' : (info.group || 'LITERATURE').toUpperCase()}</p>
               <h1 className="text-xl font-black mt-1 break-words">{title}</h1>
               {info.author && <p className="text-white/80 text-xs mt-0.5">by {info.author}</p>}
-              <p className="text-white/70 text-xs mt-2">{textMode ? `${toc!.filter(c => /^chapter/i.test(c.title)).length || toc!.length} chapters · about ${Math.max(1, Math.round(toc!.reduce((a, c) => a + c.words, 0) / 200))} minutes of reading` : pages.length ? `${pages.length} pages` : 'Opening the book…'}</p>
+              <p className="text-white/70 text-xs mt-2">{textMode ? `${toc!.some(c => /^study guide/i.test(c.title)) ? `Study guide by Erudite Elite Tutors (not the full text) · ${toc!.length} parts` : `${toc!.filter(c => /^(chapter|act)/i.test(c.title)).length || toc!.length} ${toc!.some(c => /^act/i.test(c.title)) ? 'scenes' : 'chapters'}`} · about ${Math.max(1, Math.round(toc!.reduce((a, c) => a + c.words, 0) / 200))} minutes of reading` : pages.length ? `${pages.length} pages` : 'Opening the book…'}</p>
               <div className="flex flex-wrap gap-2 mt-3">
                 {textMode && textMem && toc!.some(c => c.no === textMem.c) && <button onClick={() => openText(textMem.c, true)} className="text-xs font-bold bg-white text-[#0A2463] px-3 py-2 rounded-lg">▶ Continue: {toc!.find(c => c.no === textMem.c)!.title}</button>}
                 {textMode && !textMem && <button onClick={() => openText(toc![0].no)} className="text-xs font-bold bg-white text-[#0A2463] px-3 py-2 rounded-lg">▶ Start reading</button>}
@@ -319,12 +338,13 @@ export default function Reader() {
                 <p className="font-black text-[#0A2463] text-sm">Contents</p>
                 <div className="mt-2 divide-y">
                   {toc!.map(c => {
-                    const isCh = /^chapter/i.test(c.title)
-                    const m = c.title.match(/^chapter\s+(\d+):\s*(.*)$/i)
+                    const isCh = /^(chapter|act)/i.test(c.title)
+                    const sc = c.title.match(/^act\s+(\d+),\s*scene\s+(\d+):\s*(.*)$/i)     // plays: "Act 1, Scene 2: A street"
+                    const m = sc ? [c.title, `${sc[1]}.${sc[2]}`, sc[3]] : c.title.match(/^chapter\s+(\d+):\s*(.*)$/i)
                     return (
                       <button key={c.no} onClick={() => openText(c.no)} className="w-full text-left py-3 flex items-center gap-3 hover:bg-[#F5F7FF] rounded-lg px-2">
                         <span className={`w-8 h-8 shrink-0 rounded-full text-xs font-black flex items-center justify-center ${isCh ? 'bg-[#FFF8DC] border border-[#D4AF37] text-[#0A2463]' : 'bg-gray-100 text-gray-500'}`}>{m ? m[1] : '📄'}</span>
-                        <span className="flex-1 min-w-0"><span className="block font-bold text-sm break-words">{m ? m[2] : c.title}</span><span className="block text-[11px] text-gray-500">{m ? `Chapter ${m[1]} · ` : ''}{Math.max(1, Math.round(c.words / 200))} min read{textMem?.c === c.no ? ' · 📍 you stopped here' : ''}</span></span>
+                        <span className="flex-1 min-w-0"><span className="block font-bold text-sm break-words">{m ? m[2] : c.title}</span><span className="block text-[11px] text-gray-500">{sc ? `Act ${sc[1]} · Scene ${sc[2]} · ` : m ? `Chapter ${m[1]} · ` : ''}{Math.max(1, Math.round(c.words / 200))} min read{textMem?.c === c.no ? ' · 📍 you stopped here' : ''}</span></span>
                         <span className="text-[#0A2463] font-black">›</span>
                       </button>
                     )

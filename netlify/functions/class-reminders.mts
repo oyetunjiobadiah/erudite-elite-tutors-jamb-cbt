@@ -1,4 +1,4 @@
-// Netlify SCHEDULED FUNCTION: every 10 minutes on the live site.
+// Netlify SCHEDULED FUNCTION: every 15 minutes (Dec 29: fewer runs, fewer Netlify credits) on the live site.
 // Put this file at  netlify/functions/class-reminders.mts  (next to daily-reminders.mts).
 // A live class that was SCHEDULED ahead of time gets a "starts soon" phone notification about 15 minutes
 // before it starts (once only). Classes started "now" were already announced when the tutor started them.
@@ -7,7 +7,7 @@ import { createClient } from '@supabase/supabase-js'
 import { pushReady } from '../../app/api/notify/_push'
 import { classReminders } from '../../app/api/notify/_classes'
 
-export const config = { schedule: '*/10 * * * *' }
+export const config = { schedule: '*/15 * * * *' }
 
 export default async () => {
   const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL

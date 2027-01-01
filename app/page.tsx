@@ -29,6 +29,35 @@ export default function Home() {
   const [isLogin, setIsLogin] = useState(true)
   const [message, setMessage] = useState('')
   const [loading, setLoading] = useState(false)
+  // FORGOT PASSWORD (Dec 30): Supabase emails a 6-digit code (and a link, as a backup that opens /reset-password).
+  // The student types the code and a new password here, inside the app: verifyOtp(type 'recovery') then updateUser.
+  const [reset, setReset] = useState<{ sent: boolean, code: string, pw: string } | null>(null)
+  const forgot = async () => {
+    const e = email.trim()
+    if (!/^\S+@\S+\.\S+$/.test(e)) return setMessage('Type your email address above first, then tap "Forgot password?" again.')
+    setLoading(true); setMessage('')
+    const site = (process.env.NEXT_PUBLIC_SITE_URL || window.location.origin).replace(/\/+$/, '')
+    const { error } = await supabase.auth.resetPasswordForEmail(e, { redirectTo: `${site}/reset-password` })
+    setLoading(false)
+    if (error) return setMessage('Error: ' + error.message)
+    setReset({ sent: true, code: '', pw: '' })
+    setMessage(`📧 We sent a 6-digit code to ${e}. Check your inbox (and spam folder), then type the code and your new password below.`)
+  }
+  const confirmReset = async () => {
+    if (!reset) return
+    const token = reset.code.replace(/\D/g, '')
+    if (token.length < 6) return setMessage('Type the 6-digit code from the email.')
+    if (reset.pw.length < 6) return setMessage('The new password must have at least 6 characters.')
+    setLoading(true); setMessage('')
+    const v = await supabase.auth.verifyOtp({ email: email.trim(), token, type: 'recovery' })
+    if (v.error) { setLoading(false); return setMessage('That code is wrong or has expired. Check the email again, or tap "Forgot password?" for a new code.') }
+    const u = await supabase.auth.updateUser({ password: reset.pw })
+    setLoading(false)
+    if (u.error) return setMessage('Error: ' + u.error.message)
+    setReset(null); setMessage('✅ Password changed. Opening your dashboard…')
+    router.push('/dashboard')
+  }
+
 
   const handleAuth = async () => {
     if (!email || !password) return setMessage('Please fill email and password')
@@ -92,6 +121,16 @@ export default function Home() {
             <PasswordInput value={password} onChange={(e: any) => setPassword(e.target.value)} onKeyDown={(e: any) => { if (e.key === 'Enter') handleAuth() }}
               autoComplete={isLogin ? 'current-password' : 'new-password'} placeholder="Password (min 6 characters)" className={`${field} focus:border-[#0A2463]`} />
           </div>
+          {isLogin && <div className="text-right -mt-2 mb-3"><button type="button" onClick={forgot} className="text-xs font-bold text-[#0A2463] underline">Forgot password?</button></div>}
+          {isLogin && reset?.sent && <div className="rounded-xl border-2 border-[#D4AF37] bg-[#FFF8DC] p-3 mb-3 space-y-2">
+            <p className="text-xs font-black text-[#0A2463]">🔑 Reset your password</p>
+            <input value={reset.code} onChange={e => setReset({ ...reset, code: e.target.value.replace(/\D/g, '').slice(0, 6) })} inputMode="numeric" autoComplete="one-time-code" placeholder="6-digit code from the email" className={`${field} tracking-[0.3em] font-mono focus:border-[#0A2463]`} />
+            <PasswordInput value={reset.pw} onChange={(e: any) => setReset({ ...reset, pw: e.target.value })} onKeyDown={(e: any) => { if (e.key === 'Enter') confirmReset() }} autoComplete="new-password" placeholder="New password (min 6 characters)" className={`${field} focus:border-[#0A2463]`} />
+            <div className="flex gap-2">
+              <button type="button" disabled={loading} onClick={confirmReset} className="flex-1 bg-[#0A2463] text-white font-black rounded-xl py-2.5 text-sm disabled:opacity-50">Save new password</button>
+              <button type="button" onClick={() => { setReset(null); setMessage('') }} className="px-3 text-xs font-bold text-gray-600">Cancel</button>
+            </div>
+          </div>}
 
           {!isLogin && (
             <>

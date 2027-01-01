@@ -1,5 +1,5 @@
 // "Class starts soon" phone reminders for live classes scheduled ahead of time
-// (used by netlify/functions/class-reminders.mts every 10 minutes).
+// (used by netlify/functions/class-reminders.mts every 15 minutes; the 2-20 minute window below is longer than 15, so no class is missed).
 import { sendPush, dropGone } from './_push'
 
 const lagosTime = (iso: string) => new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', hour: 'numeric', minute: '2-digit', hour12: true }).format(new Date(iso))
